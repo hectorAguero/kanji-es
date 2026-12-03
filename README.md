@@ -20,7 +20,7 @@ Hay tres tipos de tarjeta por kanji y una por componente:
 | --- | --- | --- |
 | **Componente** (azul) | componente | su nombre en español |
 | **1 · Significado** (rosa, barra clara) | kanji | el significado en español |
-| **2 · Lectura** (rosa, barra oscura) | kanji y «on'yomi» o «kun'yomi» | la lectura objetivo |
+| **2 · Lectura** (rosa, barra oscura) | kanji, y «音 on'yomi» si se pide la on'yomi | la lectura objetivo |
 | **3 · Segunda lectura** | solo si el kanji tiene dos lecturas imprescindibles | la segunda lectura |
 
 1. Escribe la respuesta y pulsa **Enter**.
@@ -32,7 +32,8 @@ Reglas de corrección:
 - **Lecturas:** hiragana, katakana y rōmaji son equivalentes. Si escribes otra lectura válida del kanji, como la kun'yomi cuando se pide la on'yomi, o una variante como にっ por にち, la tarjeta **avisa y deja reintentar** sin contarlo como fallo.
 - Si en la tarjeta de significado escribes una lectura, o al revés, también avisa y deja reintentar.
 - Si estás seguro de una respuesta que ha recibido un aviso, pulsa **Enter otra vez** para enviarla igualmente.
-- Cuando un kanji tiene dos tarjetas de lectura, una pide la on'yomi y otra la kun'yomi, y el anverso lo indica. Con una sola tarjeta no hay pista: si escribes otra lectura válida, la tarjeta te avisa.
+- Cuando se pide la on'yomi, el anverso lleva siempre la etiqueta **音 on'yomi**. Cuando se pide la kun'yomi, dice solo **Lectura**. Así las dos tarjetas de lectura de un mismo kanji nunca son iguales. Ejemplo con 日: «Lectura 音 on'yomi» pide にち (日曜日, にちようび); «Lectura» pide ひ (日, «sol, día»). El reverso explica cada una: la on'yomi es la lectura de origen chino, habitual en compuestos; la kun'yomi es la japonesa, habitual sola o con okurigana (son tendencias, no reglas). Si escribes otra lectura válida, la tarjeta te avisa y deja reintentar.
+- En el reverso de lectura, «Todas las lecturas» empieza cerrada para no mostrar la respuesta de la otra tarjeta de lectura del mismo kanji. Para que no salgan seguidas, conviene activar en las opciones del mazo «Enterrar hermanas nuevas» y «Enterrar hermanas de repaso».
 - En las kun'yomi con okurigana se pide la palabra completa (やすむ, はれる). Si escribes solo la raíz (やす, は), la tarjeta avisa y deja completar. Las formas con cambio de sonido que solo aparecen en compuestos (ぷた en 真っ二つ) avisan con un mensaje propio.
 - La ñ cuenta como letra, no como tilde: «montana» no vale por «montaña»; avisa «Ojo con la ñ» y deja corregir.
 - Si escribes el significado de un kanji parecido (por ejemplo 未 cuando se pide 末), la tarjeta lo marca como fallo y te dice cuál era.

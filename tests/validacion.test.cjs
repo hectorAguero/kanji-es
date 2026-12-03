@@ -127,6 +127,13 @@ test('lecturas: otra forma de la misma palabra (はれ por はれる)', () => {
   assert.match(r.msg, /misma palabra/);
 });
 
+test('lecturas: con una sola tarjeta kun, el aviso no nombra on/kun', () => {
+  const d = readingData({ on: ['セン'], kun: ['かわ'], r1: 'かわ', types: ['kun'] });
+  const r = KZ.evalReading('せん', d, 1);
+  assert.equal(r.status, 'warn');
+  assert.doesNotMatch(r.msg, /on'yomi|kun'yomi/);
+});
+
 test('lecturas: macrones', () => {
   const d = readingData({ on: ['ダイ', 'タイ'], kun: ['おお-', 'おお(きい)', '-おお(いに)'], r1: 'だい', r2: 'おお(きい)', types: ['on', 'kun'] });
   assert.equal(KZ.evalReading('ōkii', d, 2).status, 'correct');

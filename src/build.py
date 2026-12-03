@@ -562,7 +562,7 @@ def kanji_templates():
         return (f'<div id="kz" class="kz kz-kanji kz-back {cls}" data-card="{kind}" data-slot="{slot}" data-key="{key}">'
                 f'{HERO_KANJI}<div class="kz-prompt">{prompt}</div>'
                 f'<div class="kz-typeans">{{{{type:{typed}}}}}</div><div id="kz-result" class="kz-result" aria-live="polite"></div>'
-                f'<div class="kz-answer" id="answer">{answer}</div><div id="kz-grade" class="kz-grade"></div>'
+                f'<div class="kz-answer">{answer}</div><div id="kz-grade" class="kz-grade"></div>'
                 f'<div class="kz-sections">{sections}</div>{DATA_KANJI}</div>{script("back")}')
 
     strokes = details("strokes", "Orden de trazos", '<div class="kz-strokes">{{Diagrama de trazos}}</div>', cond="Diagrama de trazos")
@@ -583,12 +583,13 @@ def kanji_templates():
 
     def r_answer(field):
         return (f'<div class="kz-main" lang="ja">{{{{{field}}}}}</div>'
-                '<div class="kz-sub"><span class="kz-tag kz-rtype">lectura</span> · {{Significado principal}}</div>')
+                '<div class="kz-sub"><span class="kz-tag kz-rtype">lectura</span> · {{Significado principal}}</div>'
+                '<div class="kz-rhint kz-small"></div>')
 
     def r_sections(mnemo, exfield):
         return (details(f"r-mnemo", "Mnemotecnia de lectura", f'<div class="kz-mnemo">{{{{{mnemo}}}}}</div>', open_=True, cond=mnemo)
                 + details("r-ex", "Palabras con esta lectura", f"{{{{{exfield}}}}}", open_=True, cond=exfield)
-                + details("r-readings", "Todas las lecturas", READINGS_BODY, open_=True)
+                + details("r-readings", "Todas las lecturas", READINGS_BODY)
                 + details("r-comp", "Componentes", COMP_BODY) + strokes + notes + info)
 
     return [
@@ -597,7 +598,7 @@ def kanji_templates():
          "afmt": back("meaning", 1, "Significado principal", "Significado", m_answer, m_sections)},
         {"name": "2 · Lectura",
          "qfmt": front("reading", 1, "Lectura objetivo",
-                       'Lectura{{#Lectura objetivo 2}} <span class="kz-tag kz-rtype">…</span>{{/Lectura objetivo 2}}'),
+                       'Lectura <span class="kz-tag kz-rtype">…</span>'),
          "afmt": back("reading", 1, "Lectura objetivo", 'Lectura', r_answer("Lectura objetivo"),
                       r_sections("Mnemotecnia de lectura", "Ejemplos de vocabulario"))},
         {"name": "3 · Segunda lectura",
@@ -615,7 +616,7 @@ def comp_templates():
     back = ('<div id="kz" class="kz kz-comp kz-back kz-meaning" data-card="meaning" data-slot="1" data-key="{{ID}}-c">'
             f'{HERO_COMP}<div class="kz-prompt">Nombre del componente</div>'
             '<div class="kz-typeans">{{type:Nombre}}</div><div id="kz-result" class="kz-result" aria-live="polite"></div>'
-            '<div class="kz-answer" id="answer"><div class="kz-main">{{Nombre}}</div>'
+            '<div class="kz-answer"><div class="kz-main">{{Nombre}}</div>'
             '{{#Descripción}}<div class="kz-sub">{{Descripción}}</div>{{/Descripción}}'
             '{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}</div>'
             '<div id="kz-grade" class="kz-grade"></div><div class="kz-sections">'
@@ -686,7 +687,8 @@ def main() -> int:
                            templates=comp_templates(), css=css, sort_field_index=0)
     deck = genanki.Deck(DECK_ID, DECK_NAME, description=(
         "Kanji en español, con respuestas escritas. Prototipo de 30 kanji y 6 componentes. "
-        "Escribe la respuesta y pulsa Enter. Más información en el README del proyecto."))
+        "Escribe la respuesta y pulsa Enter. On'yomi (音): lectura de origen chino, habitual en compuestos. "
+        "Kun'yomi (訓): lectura japonesa, habitual sola o con okurigana. Más información en el README del proyecto."))
 
     records = []
     for pos, x in enumerate(order, start=1):

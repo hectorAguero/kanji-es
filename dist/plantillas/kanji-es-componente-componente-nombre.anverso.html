@@ -248,6 +248,7 @@
     var target = d['r' + slot], other = d['r' + (slot === 1 ? 2 : 1)];
     var cands = readingCandidates(raw, true);
     var label = typeLabel(target.type);
+    var ask = other || target.type === 'on' ? ' (' + label + ')' : '';
     // ¿Ha escrito el significado? (antes o después de convertir a kana)
     var meaningSeen = false, rawNorm = stripAccents(normMeaning(raw));
     var meanings = d.accepted.concat(d.personal);
@@ -278,10 +279,11 @@
       return { status: 'warn', msg: 'Es otra forma de la misma palabra. Aquí se pide «' + full.join(' / ') + '».',
         msgBack: 'Otra forma de la misma palabra; se pedía «' + full.join(' / ') + '».' };
     if (!anyKey(cands, d.baseReadings || d.validReadings) && anyIn(cands, d.variants || []))
-      return { status: 'warn', msg: 'Esa forma solo aparece en compuestos o derivados. Aquí se pide la lectura base (' + label + ').',
+      return { status: 'warn', msg: 'Esa forma solo aparece en compuestos o derivados. Aquí se pide la lectura base' + ask + '.',
         msgBack: 'Es una forma de compuesto o derivado de una lectura de este kanji, no la que se pedía.' };
     if (anyKey(cands, d.validReadings))
-      return { status: 'warn', msg: 'Es una lectura válida de este kanji, pero aquí se pide otra (' + label + ').',
+      return { status: 'warn', msg: ask ? 'Es una lectura válida de este kanji, pero aquí se pide otra' + ask + '.'
+        : 'Es una lectura válida de este kanji, pero no la que pide esta tarjeta.',
         msgBack: 'Es una lectura válida, pero no la que se pedía.' };
     return { status: 'wrong' };
   };
@@ -415,6 +417,10 @@
       els[i].textContent = (r.type === 'on' ? '音 ' : '訓 ') + typeLabel(r.type);
       els[i].classList.add(r.type === 'on' ? 'kz-on' : 'kz-kun');
     }
+    var hints = document.querySelectorAll('.kz-rhint');
+    for (i = 0; i < hints.length; i++)
+      hints[i].textContent = r.type === 'on' ? "On'yomi: lectura de origen chino, habitual en compuestos."
+        : "Kun'yomi: lectura japonesa, habitual sola o con okurigana.";
   }
 
   KZ.front = function () {

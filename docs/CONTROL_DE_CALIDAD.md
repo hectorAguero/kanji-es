@@ -110,3 +110,16 @@ Pregunta: ¿color distinto por tipo de tarjeta (significado / on'yomi / kun'yomi
 
 Rechazado por los tres: teñir el fondo de toda la tarjeta (fatiga en sesiones largas; el fondo de `.card` no cubre toda la pantalla en todos los clientes) y tocar el héroe magenta/azul.
 Contraste comprobado con script para todos los pares nuevos: todos ≥ 4,5:1. Sin verificar todavía en AnkiDroid, AnkiMobile ni en el tema oscuro de AnkiWeb.
+
+## Council on'yomi/kun'yomi (GPT Sol 8 · Gemini 4 Neon 8,5 · Claude Fable 5.2 7,5)
+
+- Color distinto para on/kun en la barra: **no** (3 de 3).
+- Quitar la etiqueta y dejar solo «Lectura» en ambas tarjetas (B), «Otra lectura» con pista (C), una sola tarjeta (D) o pistas tipo «en compuestos» (E): rechazadas (3 de 3). Las tres recomendaron mantener una señal que distinga las dos tarjetas.
+- **Decisión del usuario, compatible con eso:** la on'yomi lleva siempre «音 on'yomi» (también con una sola tarjeta); la kun'yomi dice solo «Lectura». Las dos tarjetas de un kanji siguen siendo distintas.
+- Adoptado de Fable y GPT: el reverso explica on/kun en una línea; la descripción del mazo y el README también. Los avisos ya no nombran la familia cuando el anverso no la muestra.
+- Adoptado de Fable: «Todas las lecturas» empieza cerrada en el reverso de lectura (mostraba la respuesta de la tarjeta hermana); el README recomienda enterrar hermanas.
+- No adoptado (solo Neon): quitar 音/訓 de la etiqueta.
+
+## AnkiMobile (captura del usuario en iOS)
+
+El reverso se abría desplazado: Anki y AnkiMobile desplazan hasta el elemento `id="answer"`, y el kanji y el resultado ✓/✗ quedaban bajo la barra superior. Se quitó el ancla y el kanji del reverso es más compacto en móvil; E2E comprueba que el resultado se ve sin desplazar a 390 px. Pendiente de confirmar en el iPhone.

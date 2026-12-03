@@ -135,7 +135,8 @@ ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), 
 await page.screenshot({ path: path.join(shots, '06-reverso-lectura.png'), fullPage: true });
 
 await open('川 · 2 · Lectura');
-ok(await page.$('.kz-rtype') === null, 'con una sola tarjeta de lectura, el anverso no dice si es on\'yomi o kun\'yomi');
+const tagShown = () => page.$eval('.kz-prompt .kz-rtype', (e) => getComputedStyle(e).display !== 'none').catch(() => false);
+ok(!(await tagShown()), '川 (kun, una sola tarjeta): el anverso dice solo «Lectura»');
 
 await open('晴 · 2 · Lectura');
 await typeAndEnter('ha');
@@ -144,8 +145,7 @@ await typeAndEnter('hareru');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '晴: «hareru» es correcta');
 
 await open('人 · 3 · Segunda lectura');
-ok((await text('.kz-rtype')).includes("kun'yomi"), 'la segunda tarjeta de 人 pide la kun\'yomi (anversos distintos)');
-ok(await page.$eval('.kz-rtype', (e) => e.classList.contains('kz-kun') && e.textContent.startsWith('訓')), 'la etiqueta kun\'yomi es de contorno y lleva 訓');
+ok(!(await tagShown()), 'la segunda tarjeta de 人 (kun) dice solo «Lectura»; la primera lleva 音 on\'yomi (anversos distintos)');
 await typeAndEnter('hito');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«hito» → ひと es correcta');
 
@@ -157,7 +157,7 @@ await new Promise((r) => setTimeout(r, 120));
 ok(await state() === 'question' && (await text('#kz-msg')).includes('significado'), 'escribir el significado en la de lectura avisa: ' + (await text('#kz-msg')));
 
 await open('休 · 3 · Segunda lectura');
-ok((await text('.kz-rtype')).includes("kun'yomi"), 'la segunda tarjeta de 休 pide la kun\'yomi');
+ok(!(await tagShown()), 'la segunda tarjeta de 休 (kun) dice solo «Lectura»');
 await typeAndEnter('やすむ');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«やすむ» es correcta para やす(む)');
 
@@ -239,11 +239,14 @@ await page.screenshot({ path: path.join(shots, '09-oscuro-reverso.png'), fullPag
 await page.click('#sim-night');
 await page.setViewport({ width: 390, height: 844, isMobile: true, deviceScaleFactor: 2 });
 await open('語 · 2 · Lectura');
+ok(await tagShown() && (await text('.kz-prompt .kz-rtype')).includes("on'yomi"), '語 (on, una sola tarjeta): el anverso lleva siempre 音 on\'yomi');
 await page.screenshot({ path: path.join(shots, '10-movil-anverso.png') });
 await typeAndEnter('go');
 await page.screenshot({ path: path.join(shots, '11-movil-reverso.png'), fullPage: true });
 const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
 ok(!overflow, 'sin desplazamiento horizontal en móvil');
+ok(await page.$('#answer') === null, 'el reverso no tiene ancla #answer (Anki no lo desplaza y el ✓/✗ queda a la vista)');
+ok(await page.$eval('#kz-result', (e) => e.getBoundingClientRect().bottom <= window.innerHeight), 'móvil: el resultado ✓/✗ se ve sin desplazar');
 
 // Recorrer todas las tarjetas: ninguna debe producir errores de JavaScript
 await page.setViewport({ width: 720, height: 1100 });
