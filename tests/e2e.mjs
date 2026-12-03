@@ -61,6 +61,10 @@ await open('人 · 1 · Significado');
 await typeAndEnter('gente');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), 'acepta el sinónimo «gente»');
 
+await open('川 · 1 · Significado');
+await typeAndEnter('rio');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '川: «rio» sin tilde es correcta (las tildes nunca se exigen)');
+
 await open('末 · 1 · Significado');
 await typeAndEnter('todavia no');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-wrong'), '末: «todavia no» es incorrecta');

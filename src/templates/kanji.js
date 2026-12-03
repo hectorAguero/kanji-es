@@ -18,11 +18,6 @@
   /* ---------------- Normalización de texto ---------------- */
 
   var ARTICLES = /^(el|la|los|las|un|una|unos|unas|lo)\s+/;
-  // Formas sin tilde que son otra palabra española: sin la tilde no se aceptan.
-  var AMBIG = ['te', 'se', 'si', 'mas', 'el', 'tu', 'mi', 'de', 'ano', 'cana', 'pena', 'papa',
-    'mama', 'esta', 'este', 'esto', 'ese', 'esa', 'aun', 'continuo', 'publico', 'practico',
-    'celebre', 'termino', 'limite', 'animo', 'deposito', 'transito', 'calculo', 'liquido',
-    'valido', 'sueno', 'cono', 'pano', 'pina', 'una', 'sabana', 'secretaria', 'ingles', 'rio'];
 
   function nfkc(s) { return (s || '').normalize ? (s || '').normalize('NFKC') : (s || ''); }
 
@@ -35,6 +30,9 @@
   function stripAccents(s) {
     return s.normalize('NFD').replace(/n\u0303/g, '\u00f1').replace(/N\u0303/g, '\u00d1').replace(/[\u0300-\u036f]/g, '');
   }
+
+  // Sin ninguna marca: tildes, diéresis y la virgulilla de la ñ (montana = montaña).
+  function noMarks(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
 
   function damerau1(a, b) {
     // ¿distancia Damerau-Levenshtein <= 1?
@@ -195,30 +193,16 @@
     var acc = d.accepted.concat(d.personal);
     var i, a;
     for (i = 0; i < acc.length; i++) if (normMeaning(acc[i]) === u) return { status: 'correct' };
-    var us = stripAccents(u);
+    // Las tildes nunca se exigen (río = rio, año = ano, árbol = arbol = arból): se compara sin ellas.
+    var us = noMarks(u);
     for (i = 0; i < acc.length; i++) {
-      a = normMeaning(acc[i]);
-      if (stripAccents(a) === us) {
-        if (AMBIG.indexOf(us) >= 0 || (d.ambig || []).indexOf(us) >= 0)
-          return { status: 'warn', msg: 'Ojo con la tilde: sin ella es otra palabra.',
-            msgBack: 'Sin tilde es otra palabra; se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
-        if (u !== us)
-          return { status: 'warn', msg: 'Revisa la tilde.', msgBack: 'Tilde en otro sitio; se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
-        return { status: 'correct', msgBack: 'Correcto (sin tildes: «' + acc[i] + '»).' };
-      }
-    }
-    // ¿Falta la ñ (montana, ano)? Es otra letra: avisa y deja corregir.
-    var noEnye = function (x) { return x.replace(/ñ/g, 'n'); };
-    for (i = 0; i < acc.length; i++) {
-      a = stripAccents(normMeaning(acc[i]));
-      if (a.indexOf('ñ') >= 0 && noEnye(a) === noEnye(us))
-        return { status: 'warn', msg: 'Ojo con la ñ.', msgBack: 'Falta la ñ; se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
+      if (noMarks(normMeaning(acc[i])) === us) return { status: 'correct' };
     }
     // ¿Es el significado de un kanji parecido?
     var sim = d.similar || [];
     for (i = 0; i < sim.length; i++) {
       for (var j = 0; j < sim[i].acc.length; j++) {
-        if (stripAccents(normMeaning(sim[i].acc[j])) === us)
+        if (noMarks(normMeaning(sim[i].acc[j])) === us)
           return { status: 'wrong', msgBack: '«' + typed.trim() + '» es ' + sim[i].k + '. Fíjate en la diferencia.' };
       }
     }
@@ -228,7 +212,7 @@
         msgBack: 'Escribiste una lectura; se pedía el significado.' };
     // ¿Posible errata en una palabra larga? No se da por buena: se avisa.
     for (i = 0; i < acc.length; i++) {
-      a = stripAccents(normMeaning(acc[i]));
+      a = noMarks(normMeaning(acc[i]));
       if (a.length >= 7 && damerau1(us, a))
         return { status: 'warn', typo: true, msg: 'Casi: revisa la ortografía.',
           msgBack: '¿Errata? Se esperaba «' + acc[i] + '». Decide tú si cuenta.' };

@@ -163,19 +163,19 @@ test('significados: sinónimos, mayúsculas, tildes, artículos y espacios', () 
   assert.equal(KZ.evalMeaning('no', d).status, 'wrong');
   const r = meaningData(['río', 'arroyo']);
   assert.equal(KZ.evalMeaning('el río', r).status, 'correct');
-  assert.equal(KZ.evalMeaning('rio', r).status, 'warn'); // «rio» es el pretérito de «reír»: avisa, no penaliza
+  assert.equal(KZ.evalMeaning('rio', r).status, 'correct'); // las tildes nunca se exigen
   assert.equal(KZ.evalMeaning('ríos', r).status, 'wrong');
 });
 
-test('significados: tildes que cambian el significado', () => {
+test('significados: las tildes y la ñ nunca se exigen', () => {
   const d = meaningData(['té']);
   assert.equal(KZ.evalMeaning('té', d).status, 'correct');
-  assert.equal(KZ.evalMeaning('te', d).status, 'warn');
+  assert.equal(KZ.evalMeaning('te', d).status, 'correct');
   const a = meaningData(['año']);
-  assert.equal(KZ.evalMeaning('ano', a).status, 'warn');
+  assert.equal(KZ.evalMeaning('ano', a).status, 'correct');
   const b = meaningData(['árbol'], { ambig: [] });
   assert.equal(KZ.evalMeaning('arbol', b).status, 'correct');
-  assert.equal(KZ.evalMeaning('arból', b).status, 'warn'); // tilde en otro sitio
+  assert.equal(KZ.evalMeaning('arból', b).status, 'correct');
   assert.equal(KZ.evalMeaning('ÁRBOL', b).status, 'correct');
 });
 
@@ -187,7 +187,7 @@ test('significados: una posible errata avisa (no se da por buena)', () => {
   assert.equal(KZ.evalMeaning('descansa', d).status, 'warn');
   assert.equal(KZ.evalMeaning('despojado', meaningData(['despejado'])).status, 'warn');
   assert.equal(KZ.evalMeaning('personal', meaningData(['persona'])).status, 'warn');
-  assert.equal(KZ.evalMeaning('montana', meaningData(['montaña'])).status, 'warn'); // la ñ no es una tilde
+  assert.equal(KZ.evalMeaning('montana', meaningData(['montaña'])).status, 'correct'); // la ñ tampoco se exige
   assert.equal(KZ.evalMeaning('MONTAÑA', meaningData(['montaña'])).status, 'correct');
   const s = meaningData(['boca']);
   assert.equal(KZ.evalMeaning('bica', s).status, 'wrong'); // palabra corta: sin tolerancia

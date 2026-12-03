@@ -141,3 +141,7 @@ A partir de la grabación del usuario en AnkiMobile (build/video-ios/).
 | Kanji parecidos fijos | No | Sí | No | En «Más» (el fallo por parecido ya lo explica el resultado) |
 
 Pendiente: «An image is missing: kvg-04e09.svg» en el iPhone. El SVG está en el .apkg (42 archivos multimedia); probablemente la sincronización de medios no había terminado. Verificar con «Comprobar multimedia» en AnkiMobile.
+
+## Tildes (decisión del usuario)
+
+Las tildes y la ñ nunca se exigen en los significados: «rio» = «río», «arból» = «árbol», «montana» = «montaña». Se eliminan los avisos de tilde ambigua (lista AMBIG), tilde mal colocada y ñ. Prima la comodidad al teclear sobre distinguir pares como té/te o año/ano.
