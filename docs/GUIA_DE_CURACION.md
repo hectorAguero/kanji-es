@@ -39,22 +39,23 @@ Claves permitidas: `significado, secundarios, aceptadas_extra, lectura, lectura2
 ### Significado
 
 - **`significado`**: 1 a 3 palabras, en minúscula. Es la respuesta principal y se muestra en grande. Elige el sentido más útil para aprender el kanji, partiendo de los significados de KANJIDIC2 y de las palabras de ejemplo, no de una traducción literal del inglés. Verbos en infinitivo; adjetivos en masculino singular; sustantivos sin artículo.
+- **Ya está fijado** en `data/curado/significados.yaml` (tabla global de los 2.136 kanji, campo `significado_fijado` del paquete): cópialo exacto; el validador lo exige. Si crees que está mal, dilo en tu respuesta en vez de cambiarlo. Criterios con los que se fijó:
 - **El más útil para un principiante, sin «reservar» palabras para kanji futuros.** 天 es «cielo», no «firmamento»; 中 es «dentro» o «centro», no un término raro. El principal debe ser único en todo el mazo: si al validar choca con otro kanji ya curado, busca el matiz (思 pensar, 考 considerar). Las respuestas **aceptadas sí pueden coincidir** con el principal de otro kanji (no hay tarjetas inversas): 天 acepta «cielo» aunque otro kanji lo use; solo da un aviso.
 - El sentido que enseñan las palabras básicas manda: 者 «persona (que…)» por 医者, 記者; 太 «grueso» (太い), no «gordo».
-- **`secundarios`** (0–3): otros sentidos habituales. **`aceptadas_extra`**: sinónimos o formas que también deben valer (femenino, plural, un número «3»). No pongas significados demasiado genéricos.
+- **`secundarios`** (0–3): otros sentidos habituales. **`aceptadas_extra`**: solo flexiones, sinónimos estrictos del principal y variantes regionales (femenino, plural, un número «3»; 車: auto, coche, carro; 立: pararse, levantarse). Un sentido distinto va en `secundarios`, no aquí. No pongas significados demasiado genéricos.
 
 ### Lecturas
 
 - **`lectura`**: por defecto, `lectura_propuesta` del paquete. Puedes cambiarla si otra es claramente más útil, explicándolo en `motivo_lectura`. Debe figurar en KANJIDIC2 (`on`/`kun` del paquete). On'yomi en hiragana; kun'yomi con punto antes del okurigana (`あか.るい`).
 - **`lectura2`**: solo si el paquete la propone **o** si la palabra suelta es vocabulario básico (nivel N5–N4) que da sentido al kanji. Debe ser **de la otra familia** (on frente a kun): con dos lecturas de la misma familia, las dos tarjetas serían iguales. La otra lectura frecuente de la misma familia va a `notas`. Objetivo: no más de un tercio del lote con segunda tarjeta, salvo kanji muy básicos.
-- **Nunca** el contador 〜つ como tarjeta (八つ, 九つ): va en `notas`. Cuando el recuento del paquete prefiera una forma derivada, elige la palabra nuclear que coincide con el significado: 上 うえ, 入 はい.る, 出 で.る (no あげる, いれる, だす).
+- **Nunca** el contador 〜つ como tarjeta (八つ, 九つ): va en `notas`. Los numerales no llevan tarjeta kun. Si hay `lectura2` kun, debe ser la palabra que expresa el significado principal (出 «salir» → で.る, no だ.す). Cuando el recuento del paquete prefiera una forma derivada, elige la palabra nuclear que coincide con el significado: 上 うえ, 入 はい.る, 出 で.る (no あげる, いれる, だす).
 - **`motivo_lectura`**: una o dos frases. Obligatorio si cambias la propuesta o si hay `lectura2`.
 
 ### Componentes
 
 - **`componentes`**: por defecto, los de `componentes_kanjivg` del paquete y en ese orden (campo `c`). Cada uno debe ser un kanji Jōyō o un componente definido en `data/curado/componentes/`. Lista vacía si el kanji no se descompone.
 - **`componentes_nombres`**: cuando un componente significa otra cosa en este kanji (月 como «carne» en 胸, 王 como «joya» en 理). Ejemplo: `{月: carne}`.
-- **`fonetico`**: solo si el componente aporta la misma on'yomi en al menos dos kanji Jōyō (青→清・晴・精). La etiqueta de KanjiVG sola no basta (癶 no predice はつ en 発).
+- **`fonetico`**: solo si el componente aporta la misma on'yomi en al menos dos kanji Jōyō (青→清・晴・精). Mira `serie_fonetica` en el paquete: si `comparten_on_con_este` está vacío, no lo pongas (el validador lo rechaza). La etiqueta de KanjiVG sola no basta (癶 no predice はつ en 発).
 
 ### Mnemotecnias
 
