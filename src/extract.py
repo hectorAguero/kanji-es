@@ -141,6 +141,13 @@ def reading_usage(joyo: dict, pri: dict) -> tuple[dict[str, dict], dict]:
     También devuelve un índice palabra|lectura -> [puntuación, segmentos, glosas es] para
     verificar los ejemplos curados."""
     data = json.loads((SRC / "JmdictFurigana.json").read_text(encoding="utf-8-sig"))
+    # La forma Jōyō oficial 𠮟 (U+20B9F) no tiene furigana propia: se copia la de 叱, su variante habitual.
+    for item in [x for x in data if "叱" in x["text"]]:
+        t = item["text"].replace("叱", "𠮟")
+        if (item["text"], item["reading"]) in pri:
+            pri[(t, item["reading"])] = pri[(item["text"], item["reading"])]
+        data.append({"text": t, "reading": item["reading"],
+                     "furigana": [{**s, "ruby": s["ruby"].replace("叱", "𠮟")} for s in item["furigana"]]})
     index = {}
     for item in data:
         if any(ch in joyo for ch in item["text"]):

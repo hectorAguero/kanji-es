@@ -330,8 +330,8 @@
   motivo_lectura: 'Se cambia la propuesta しつ por しか(る): el kanji se usa casi solo en el verbo 𠮟る «regañar»; しつ aparece en 𠮟責.'
   componentes: [口, 七]
   mnemo_significado: 'Una boca (口) que repite lo mismo siete (七) veces seguidas: está a punto de regañar.'
-  ejemplos: []
-  notas: 'El verbo 𠮟る (しかる) es «regañar, reprender»; los diccionarios lo recogen casi siempre con la forma 叱, que se ve mucho: 叱る. 𠮟責 (しっせき) es «reprimenda».'
+  ejemplos: [[𠮟る, しかる, regañar], [𠮟り付ける, しかりつける, reñir con dureza]]
+  notas: 'Fuera de la lista oficial se escribe casi siempre con la variante 叱 (叱る), que verás mucho más. 𠮟責 (しっせき) es «reprimenda».'
   similares: [吐, 叫]
 
 率:
