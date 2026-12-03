@@ -33,7 +33,7 @@ Se revisaron a mano los 30 kanji y los 6 componentes, contrastando con KANJIDIC2
 - **JLPT**: no existe lista oficial desde 2010. Los niveles son los de Jonathan Waller, una estimación comunitaria, y se muestran como «orientativo».
 - **Frecuencia de KANJIDIC2**: prensa de los años 90. Se complementa con prensa, Wikipedia y Aozora (scriptin). Las tres son de corpus escritos, no de habla.
 - **Componente fonético**: se indica solo cuando la relación de sonido es clara (青 en 晴 y 清, 吾 en 語). KanjiVG marca 舌 como fonético en 話, pero no se recoge porque no aporta la lectura わ.
-- **Borrador completo** (`dist/base-completa-borrador.*`): sin revisar. El significado propuesto es el primero de KANJIDIC2, que a menudo no es el mejor (月 → «mes», 言 → «palabras»). **73 kanji** no tienen significado en español en KANJIDIC2. Las lecturas y el orden propuestos salen del algoritmo y coinciden con la revisión manual en 26 de los 30 kanji del prototipo. Las diferencias son decisiones pedagógicas (犬, 休, 明 y una segunda lectura en 月).
+- **Borrador completo** (`dist/base-completa-borrador.*`): sin revisar. El significado propuesto es el primero de KANJIDIC2, que a menudo no es el mejor (月 → «mes», 言 → «palabras»). **73 kanji** no tienen significado en español en KANJIDIC2. Las lecturas y el orden propuestos salen del algoritmo. Comparado con la revisión manual del prototipo, la lectura principal coincide en 29 de 30 kanji y el par completo en 25 de 30. Las diferencias son decisiones pedagógicas: en 犬 se invirtió el orden a propósito, en 休 y 明 se añadió a mano la kun'yomi, y en 森 y 晴 se descartó la segunda lectura que proponía el algoritmo.
 
 ## Limitaciones conocidas
 
