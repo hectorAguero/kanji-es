@@ -122,6 +122,7 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
 
     # Comprobaciones del build sobre todo lo curado hasta ahora (incluido este archivo).
     build.PARTIAL = True
+    build.SOLO_LOTE = path
     build.errors.clear()
     build.warnings.clear()
     src, vocab, cur, rad = build.load()  # incluye este archivo (está en data/curado/kanji/)

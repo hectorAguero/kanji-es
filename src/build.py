@@ -45,6 +45,7 @@ VOICE_P = dict(zip("はひふへほ", "ぱぴぷぺぽ"))
 PARTIAL = "--parcial" in sys.argv
 # --prototipo: solo los 30 kanji revisados (es el mazo que usan las pruebas automáticas).
 ONLY_PROTO = "--prototipo" in sys.argv
+SOLO_LOTE = None  # validar.py: cargar solo este lote (otros pueden estar a medio escribir)
 OUT_STEM = "kanji-es-prototipo" if ONLY_PROTO else ("kanji-es-parcial" if PARTIAL else "kanji-es")
 CURADO = ROOT / "data" / "curado"
 ESTADO_PROTOTIPO = "Revisado (prototipo)"
@@ -209,7 +210,8 @@ def load():
     for f in ([] if ONLY_PROTO else sorted((CURADO / "componentes").glob("*.yaml"))):
         for ch, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items():
             cur["componentes"].setdefault(ch, c)
-    for f in ([] if ONLY_PROTO else sorted((CURADO / "kanji").glob("*.yaml"))):
+    kfiles = [SOLO_LOTE] if SOLO_LOTE else sorted((CURADO / "kanji").glob("*.yaml"))
+    for f in ([] if ONLY_PROTO else kfiles):
         for k, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items():
             if k in cur["kanji"]:
                 if cur["kanji"][k]["_lote"] != "prototipo":
