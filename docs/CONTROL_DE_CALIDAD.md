@@ -58,10 +58,13 @@ Se revisaron a mano los 30 kanji y los 6 componentes, contrastando con KANJIDIC2
 | --- | --- | --- |
 | 1 | 6.5/10 | 7.5/10 |
 | 2 | 7.8/10 · aprobar con correcciones | 8.2/10 · aprobar con correcciones |
+| 3 | 8.5/10 · aprobar con correcciones (un falso acierto: カー por か, corregido en `0f33adb`) | 9.0/10 · aprobar, solo detalles menores |
 
 Ronda 1, aceptado y corregido: anversos idénticos en 人 y 月 (dos on'yomi), manejador de teclado global que afectaba a otros mazos, pérdida del foco tras abrir secciones, significado destrozado por la conversión a kana en la tarjeta de lectura, casos de rōmaji (nn, n', dzu, macrones, guiones), formas kun aceptadas en tarjetas on'yomi, tolerancia de erratas demasiado laxa, AnkiWeb sin caja de respuesta, botones en AnkiDroid cuando hay que decidir, estado de secciones compartido entre tarjetas, 三 antes de 二, límites de nivel, etiqueta jlpt::N0, contraste en modo oscuro, componentes sin glifo (龶), notas de 月 y 明, mnemotecnias de 言 y 士.
 
 Ronda 2, aceptado y corregido: AnkiDroid en modo clásico duplicaba la caja (la caja propia ahora es solo para AnkiWeb, y la plataforma se detecta por las clases del revisor, no por el navegador), guiones de afijo convertidos en vivo (`-bi` → ーび), Enter mantenido confirmaba un aviso, significados con tilde o ñ escritos en la tarjeta de lectura, Ctrl/Cmd+tecla calificaba en vez de poner bandera, abrir una sección hacía saltar los botones, el aviso de foco perdido afirmaba algo que depende de una preferencia de Anki, un aviso se podía confirmar tras editar, 青 mostraba «月 luna» como componente (ahora «forma de 月, aquí no es luna»), «rio» sin tilde (pretérito de reír), el componente 龶 en texto en su reverso.
+
+Ronda 3, aceptado y corregido: el ー final se aceptaba como guion de afijo y daba por buena una vocal larga (カー por か). Ahora solo los guiones en los extremos se tratan como afijo y se conservan como «-» al convertir en vivo.
 
 Ronda 2, aplazado al mazo completo: en el borrador automático, una raíz kun idéntica a una on'yomi (死: シ / し(ぬ)) se cuenta como on. Corregirlo exige distinguir el uso con okurigana; se hará al curar los lotes.
 
