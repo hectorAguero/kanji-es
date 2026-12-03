@@ -8,11 +8,11 @@ Las secciones «Mazo completo» y «Council final» describen la versión 1.0 (2
 | --- | --- |
 | `validar.py` en los 36 lotes: lecturas contra KANJIDIC2, ejemplos en JMdict con la lectura objetivo, significado igual al de la tabla global, regionalismos, formato de ganchos, pistas fonéticas con familia real, pares transitivo/intransitivo | ✔ 0 errores en los 36 lotes |
 | `significados.py comprobar`: un significado principal único por kanji | ✔ 2.136 kanji, 0 duplicados |
-| `build.py`: sin respuestas compartidas entre kanji, orden de dependencias | ✔ 2.136 kanji, 359 componentes, 5.107 tarjetas, 2.854 imágenes, 6.166 clips de audio |
-| `tests/test_mazo.py kanji-es.apkg`: importación con la biblioteca oficial de Anki, plantillas, multimedia sin huecos ni sobrantes, anverso sin pistas | ✔ 2.612 tarjetas de lectura con audio automático en el reverso |
+| `build.py`: sin respuestas compartidas entre kanji, orden de dependencias | ✔ 2.136 kanji, 359 componentes, 5.130 tarjetas, 2.854 imágenes, 6.207 clips de audio |
+| `tests/test_mazo.py kanji-es.apkg`: importación con la biblioteca oficial de Anki, plantillas, multimedia sin huecos ni sobrantes, anverso sin pistas | ✔ 2.635 tarjetas de lectura con audio automático en el reverso |
 | `node --test tests/` | ✔ 19 pruebas |
 
-Audio: 3.124 clips de Kanji alive y 118 de WaniKani (grabaciones humanas, acento de Tokio) y 2.924 sintetizados con VOICEVOX (voz «冥鳴ひまり»). Cada clip sintetizado se comprueba contra la lectura del ejemplo: si VOICEVOX leería la palabra escrita de otra forma, se sintetiza desde el kana.
+Audio: 3.155 clips de Kanji alive y 118 de WaniKani (grabaciones humanas, acento de Tokio) y 2.934 sintetizados con VOICEVOX (voz «冥鳴ひまり»). Cada clip sintetizado se comprueba contra la lectura del ejemplo: si VOICEVOX leería la palabra escrita de otra forma, se sintetiza desde el kana.
 
 
 ## Comprobaciones automáticas
@@ -192,3 +192,18 @@ Sol y Neon votaron por separado 54 significados de la tabla global. Si los dos p
 | 節 殿 苛 頓 慢 匿 遇 憂 棟 醸 栃 載 | — | sin cambio | Uno de los dos pedía mantener y el cambio propuesto no era claramente mejor |
 
 煩 mantiene «molestar», pero ahora enseña わずら.わす (煩わす), que sí expresa ese sentido.
+
+## Council final del mazo completo (lotes 01–16)
+
+Misma regla: cada lote lo revisó un modelo distinto del que lo escribió (Sol revisó los de Neon, Neon los de Sol; los dos de Opus, 11 y 14, se repartieron). Opus aplicó las correcciones.
+
+| Lotes | Revisor | Puntuación | Lo principal |
+| --- | --- | --- | --- |
+| 01, 02, 04, 06 | Gemini Neon | 8/10 | Kun N5 sin tarjeta (ひがし, きた, かみ, うま, いけ, おっと, こころ, ちから…); 中 no aceptaba «dentro» ni «centro»; mnemotecnias que no explicaban todos los trazos (事, 首, 主, 半, 丹, 無) |
+| 03, 05, 07, 08 | GPT Sol | 8,5/10 | Ejemplos con el verbo de la pareja (付く en 付ける, 返る en 返す, 抜ける en 抜く); transitividad en respuestas aceptadas; まもる, から y otras kun N4 |
+| 09, 11, 12, 15 | Gemini Neon | 8,2/10 | 座る, 忙しい, 苦しい y 努力 sin tarjeta; regionalismos (bus, balde, hielera, celular, frijol); tres ganchos con sílabas que no existen |
+| 10, 13, 14, 16 | GPT Sol | 8/10 | 侍 y 柳 pasan a さむらい y やなぎ (también 丘, 胸, 珍); trazos sin explicar en 挙 y en 誉, 塁 y 監 (lotes 25–27) |
+
+Cambio de regla: el techo de `lectura2` en los lotes 01–08 (los ~480 kanji más frecuentes) pasa de un tercio a la mitad del lote. El techo de un tercio obligaba a dejar en notas vocabulario N5 básico (東 ひがし, 北 きた).
+
+Significados: cada propuesta venía de un solo revisor (46 en total). Se cambiaron 17, solo cuando el actual era engañoso o no cubría el sentido de las palabras frecuentes y la alternativa era breve: 活 actividad, 恋 amor romántico, 面 superficie, 匹 contador de animales, 剣 espada recta, 伏 postrarse, 片 un solo lado (con lectura かた), 府 gobierno, 仲 relación personal, 階 piso de edificio, 掛 colgar algo, 席 puesto, 房 cuarto, 束 manojo, 旨 idea principal, 覚 memorizar, 厚 grosor. No se cambiaron los que dan nombre a componentes muy usados (寸 pulgada, 斤 hacha, 貝 concha, 臣 súbdito) ni las propuestas largas de teclear («contar objetos planos»). Las mnemotecnias de otros kanji que usaban esos nombres se adaptaron (版, 指, 速, 腐, 麺…); el componente 𠔉 pasa a llamarse «fajo» para no chocar con 束.

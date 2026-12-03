@@ -2,7 +2,7 @@
 
 Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el inglés. Escribes la respuesta y la tarjeta la corrige al estilo de WaniKani. No necesita complementos.
 
-> **Estado: 1.0 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.107 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los lotes 17–36. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
+> **Estado: 1.0 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.130 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los 36 lotes. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
 
 ## Instalación (3 pasos)
 
