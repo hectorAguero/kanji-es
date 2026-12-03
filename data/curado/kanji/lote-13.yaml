@@ -1,0 +1,795 @@
+# Lote 13 del mazo completo (60 kanji), en el orden del paquete build/paquetes/lote-13.json.
+# Contenido original de Kanji ES (CC BY-SA 4.0); los datos de lecturas, componentes y vocabulario
+# proceden de KANJIDIC2, KanjiVG y JMdict.
+
+祖:
+  significado: antepasado
+  secundarios: [fundador, pionero]
+  aceptadas_extra: [ancestro, antepasados]
+  lectura: そ
+  motivo_lectura: 'そ (y su variante sonora ぞ) es la única lectura; la predice el componente fonético 且.'
+  componentes: [礻, 且]
+  semantico: 礻 (altar)
+  fonetico: 且 (ソ)
+  mnemo_significado: 'Ante el altar (礻) familiar recuerdas a tus padres y también (且) a cada antepasado.'
+  ejemplos: [[祖先, そせん, antepasado], [祖父, そふ, abuelo], [祖母, そぼ, abuela]]
+  notas: 'En compuestos puede sonorizar a ぞ: 先祖 (せんぞ, antepasado).'
+  similares: [組, 粗, 阻]
+
+招:
+  significado: invitar
+  secundarios: [convocar, llamar]
+  aceptadas_extra: [citar]
+  lectura: しょう
+  motivo_lectura: 'しょう domina en compuestos y la predice el componente fonético 召; まね(く) aparece en menos palabras.'
+  componentes: [扌, 召]
+  semantico: 扌 (mano)
+  fonetico: 召 (ショウ)
+  mnemo_significado: 'Haces señas con la mano (扌) para convocar (召) a alguien a quien quieres invitar.'
+  ejemplos: [[招待, しょうたい, invitación], [招集, しょうしゅう, convocatoria], [招致, しょうち, invitación; atracción]]
+  notas: 'La lectura kun まね(く) se usa en 招く (まねく, invitar) y 手招き (てまねき, hacer señas con la mano).'
+  similares: [紹, 昭, 沼]
+
+革:
+  significado: revolucionar
+  secundarios: [reforma, cuero]
+  aceptadas_extra: [reformar, transformar]
+  lectura: かく
+  motivo_lectura: 'かく cuadruplica a かわ en palabras frecuentes (改革, 革命, 革新); かわ «cuero» queda en notas.'
+  componentes: [廿, 口]
+  mnemo_significado: 'Con veinte (廿) ideas nuevas que salen de tu boca (口), todo está listo para revolucionar.'
+  ejemplos: [[改革, かいかく, reforma], [革命, かくめい, revolución], [革新, かくしん, innovación; reforma]]
+  notas: 'Con la lectura かわ significa «cuero, piel curtida»: 革 (かわ, cuero), 革靴 (かわぐつ, zapatos de cuero).'
+  similares: [靴, 勤]
+
+凸:
+  significado: convexo
+  secundarios: [sobresaliente, relieve]
+  aceptadas_extra: [saliente, convexa]
+  lectura: とつ
+  motivo_lectura: 'とつ (y su variante とっ) aparece en los compuestos principales (凹凸, 凸版).'
+  componentes: [一, 凵]
+  mnemo_significado: 'Una barra de uno (一) que sobresale en medio de una caja abierta (凵) dibuja un perfil convexo.'
+  ejemplos: [[凹凸, おうとつ, irregularidad; desnivel], [凸版, とっぱん, impresión en relieve], [凸版印刷, とっぱんいんさつ, tipografía en relieve]]
+  notas: 'Con su pareja 凹 forma 凸凹 (でこぼこ, desigual; lleno de baches).'
+  similares: [凹]
+
+栄:
+  significado: prosperar
+  secundarios: [prosperidad, gloria]
+  aceptadas_extra: [florecer]
+  lectura: えい
+  motivo_lectura: 'えい domina ampliamente en compuestos (繁栄, 栄光, 栄養); las lecturas kun son mucho menos frecuentes.'
+  componentes: [⺍, 冖, 木]
+  mnemo_significado: 'Tres chispas (⺍) brillan sobre la cubierta (冖) de un árbol (木) lleno de flores que no deja de prosperar.'
+  ejemplos: [[繁栄, はんえい, prosperidad], [栄光, えいこう, gloria], [栄養, えいよう, nutrición]]
+  notas: 'El verbo 栄える se lee さかえる (prosperar) o はえる (lucir); 見栄 (みえ) significa «apariencia, vanidad».'
+  similares: [営, 労, 覚]
+
+兆:
+  significado: presagio
+  secundarios: [indicio, billón]
+  aceptadas_extra: [augurio, síntoma]
+  lectura: ちょう
+  motivo_lectura: 'ちょう cubre la mayoría de compuestos (兆候, 前兆, 兆 «billón»); きざ(し) solo tiene una palabra frecuente, así que va en notas.'
+  componentes: [儿, 冫]
+  mnemo_significado: 'Dos piernas (儿) rodeadas de marcas de hielo (冫) que se agrieta anuncian un claro presagio.'
+  ejemplos: [[兆候, ちょうこう, indicio; síntoma], [前兆, ぜんちょう, presagio; augurio], [兆, ちょう, billón]]
+  notas: 'La lectura kun aparece en 兆し (きざし, indicio; señal). En números, 兆 equivale a 10¹² (un billón en español).'
+  similares: [逃, 挑, 桃]
+
+逃:
+  significado: huir
+  secundarios: [escapar, fuga]
+  aceptadas_extra: [fugarse, escaparse]
+  lectura: に.げる
+  lectura2: とう
+  motivo_lectura: 'に(げる) es el verbo básico «huir» y la lectura más frecuente; とう es muy productiva en compuestos (逃走, 逃亡) y la comparte con 桃 vía 兆.'
+  componentes: [兆, ⻌]
+  semantico: ⻌ (carretera)
+  fonetico: 兆 (トウ)
+  mnemo_significado: 'Al ver un mal presagio (兆), sales corriendo por la carretera (⻌) para huir.'
+  ejemplos: [[逃げる, にげる, huir; escapar], [逃げ出す, にげだす, fugarse; salir huyendo], [逃げ道, にげみち, salida de escape]]
+  ejemplos2: [[逃走, とうそう, fuga; huida], [逃亡, とうぼう, huida; evasión], [逃避, とうひ, evasión; escape]]
+  notas: 'También se lee のが(れる) «librarse de» y のが(す) «dejar escapar»: 逃れる (のがれる), 見逃す (みのがす, pasar por alto).'
+  similares: [兆, 挑, 桃]
+
+望:
+  significado: desear
+  secundarios: [esperanza, anhelo]
+  aceptadas_extra: [anhelar, aspirar]
+  lectura: ぼう
+  motivo_lectura: 'ぼう es casi cinco veces más frecuente que のぞ(む) en compuestos básicos (希望, 失望, 絶望).'
+  componentes: [亡, 月, 王]
+  mnemo_significado: 'Al recordar a quien pudo fallecer (亡), un rey (王) mira la luna (月) llena para pedir lo que más suele desear.'
+  ejemplos: [[希望, きぼう, esperanza; deseo], [失望, しつぼう, decepción; desilusión], [絶望, ぜつぼう, desesperación]]
+  notas: 'El verbo 望む se lee のぞむ (desear) y el sustantivo 望み se lee のぞみ (deseo). También もち en 望月 (もちづき, luna llena).'
+  similares: [忘, 忙]
+
+説:
+  significado: teoría
+  secundarios: [explicación, opinión]
+  aceptadas_extra: [doctrina, tesis]
+  lectura: せつ
+  motivo_lectura: 'せつ (y su variante せっ) domina casi todo el uso (説明, 小説, 伝説).'
+  componentes: [言, 兌]
+  semantico: 言 (decir)
+  mnemo_significado: 'Un diablillo (兌) curioso no deja de decir (言) argumentos hasta exponer toda su teoría.'
+  ejemplos: [[説明, せつめい, explicación], [小説, しょうせつ, novela], [伝説, でんせつ, leyenda]]
+  notas: 'En compuestos puede sonar せっ (説得 せっとく, persuasión), ぜつ (演説 えんぜつ, discurso) o ぜい (遊説 ゆうぜい, gira electoral).'
+  similares: [税, 脱, 読]
+
+怖:
+  significado: espantoso
+  secundarios: [miedo, pavor]
+  aceptadas_extra: [espantosa, aterrador, temible]
+  lectura: ふ
+  lectura2: こわ.い
+  motivo_lectura: 'ふ es la lectura on más frecuente (恐怖) y la predice el componente fonético 布; こわ(い) es el adjetivo básico «dar miedo».'
+  componentes: [忄, 布]
+  semantico: 忄 (corazón)
+  fonetico: 布 (フ)
+  mnemo_significado: 'Se te encoge el corazón (忄) al ver moverse sola una tela (布) blanca en la oscuridad: algo espantoso.'
+  ejemplos: [[恐怖, きょうふ, terror; pavor], [恐怖症, きょうふしょう, fobia], [畏怖, いふ, temor reverencial]]
+  ejemplos2: [[怖い, こわい, dar miedo; temible], [怖がる, こわがる, tener miedo; asustarse]]
+  similares: [布, 恐, 懐]
+
+然:
+  significado: así
+  secundarios: [natural, de esa manera]
+  aceptadas_extra: [así es, en ese caso]
+  lectura: ぜん
+  motivo_lectura: 'ぜん es con mucha diferencia la lectura más productiva (自然, 当然, 全然); ねん aparece sobre todo con 天然.'
+  componentes: [月, 犬, 灬]
+  mnemo_significado: 'Bajo la luna (月), un perro (犬) descansa junto al fuego (灬) tranquilo: el mundo es simplemente así.'
+  ejemplos: [[自然, しぜん, naturaleza; natural], [当然, とうぜん, por supuesto; natural], [全然, ぜんぜん, en absoluto; del todo]]
+  notas: 'También se lee ねん en 天然 (てんねん, natural, no artificial), como en 天然ガス (gas natural).'
+  similares: [燃, 黙]
+
+展:
+  significado: desplegar
+  secundarios: [expandir, exhibir]
+  aceptadas_extra: [desarrollar, extender]
+  lectura: てん
+  motivo_lectura: 'てん es la única lectura en uso.'
+  componentes: [尸, 廾]
+  mnemo_significado: 'Bajo el toldo (尸), usas las manos juntas (廾) para abrir una gran lona y poderla desplegar.'
+  mnemo_lectura: '«¡Ten, ayuda a desplegar este mapa sobre la mesa!» → てん.'
+  ejemplos: [[展示, てんじ, exhibición; muestra], [発展, はってん, desarrollo; progreso], [展開, てんかい, despliegue; desarrollo]]
+  similares: [屋, 屈, 届]
+
+荒:
+  significado: salvaje
+  secundarios: [áspero, brusco]
+  aceptadas_extra: [indómito, feroz]
+  lectura: あら.い
+  lectura2: こう
+  motivo_lectura: 'あら(い) es la lectura más frecuente y coincide con el sentido «salvaje, brusco»; こう aparece en compuestos habituales (荒野, 荒廃).'
+  componentes: [艹, 亡, 川]
+  mnemo_significado: 'Donde la hierba (艹) cubre un río (川) que parece fallecer (亡) sin nadie que lo cuide, todo se vuelve salvaje.'
+  ejemplos: [[荒い, あらい, brusco; rudo; agitado], [荒波, あらなみ, olas embravecidas], [荒っぽい, あらっぽい, rudo; brusco]]
+  ejemplos2: [[荒野, こうや, páramo; terreno yermo], [荒廃, こうはい, ruina; devastación], [荒天, こうてん, tiempo tormentoso]]
+  notas: 'También se lee あ(れる) «embravecerse, deteriorarse» y あ(らす) «devastar»: 荒れる (あれる), 荒らす (あらす).'
+  similares: [慌, 流]
+
+廷:
+  significado: corte
+  secundarios: [tribunal]
+  aceptadas_extra: [corte imperial, juzgado]
+  lectura: てい
+  motivo_lectura: 'てい es la única lectura.'
+  componentes: [壬, 廴]
+  mnemo_significado: 'Un rey torcido (壬) avanza con paso largo (廴) por el gran salón hasta presidir la corte.'
+  ejemplos: [[法廷, ほうてい, tribunal de justicia], [宮廷, きゅうてい, corte imperial], [出廷, しゅってい, comparecencia judicial]]
+  similares: [庭, 延, 艇]
+
+伎:
+  significado: arte escénico
+  secundarios: [habilidad, técnica]
+  aceptadas_extra: [artes escénicas, destreza]
+  lectura: き
+  motivo_lectura: 'き es la lectura de 歌舞伎 (kabuki), con diferencia la palabra más conocida con este kanji.'
+  componentes: [亻, 支]
+  semantico: 亻 (persona)
+  mnemo_significado: 'Una persona (亻) logra apoyar (支) todo su cuerpo en el escenario para lucir su arte escénico.'
+  ejemplos: [[歌舞伎, かぶき, teatro kabuki]]
+  notas: 'En compuestos raros también puede leerse ぎ (雑伎 ざつぎ, acrobacia).'
+  similares: [技, 枝, 岐]
+
+恐:
+  significado: temer
+  secundarios: [miedo, temor]
+  aceptadas_extra: [tener miedo, asustarse]
+  lectura: おそ.れる
+  lectura2: きょう
+  motivo_lectura: 'おそ(れる) es el verbo «temer» y domina con 恐れ y 恐ろしい; きょう tiene un uso casi igual de alto en compuestos clave (恐怖, 恐竜).'
+  componentes: [工, 凡, 心]
+  semantico: 心 (corazón)
+  mnemo_significado: 'En una construcción (工) de aspecto ordinario (凡) oyes un crujido y se te acelera el corazón (心) al empezar a temer.'
+  ejemplos: [[恐れる, おそれる, temer], [恐れ, おそれ, temor; riesgo], [恐ろしい, おそろしい, terrible; espantoso]]
+  ejemplos2: [[恐怖, きょうふ, terror; pavor], [恐竜, きょうりゅう, dinosaurio], [恐慌, きょうこう, pánico; crisis]]
+  notas: '恐らく se lee おそらく (probablemente; quizá). 恐縮 (きょうしゅく) se usa en japonés formal para pedir disculpas o agradecer.'
+  similares: [怖, 築, 凡]
+
+被:
+  significado: sufrir
+  secundarios: [recibir daño, cubrir]
+  aceptadas_extra: [padecer]
+  lectura: ひ
+  motivo_lectura: 'ひ domina claramente en compuestos (被害, 被告, 被災) y la predice el componente fonético 皮.'
+  componentes: [衤, 皮]
+  semantico: 衤 (ropa)
+  fonetico: 皮 (ヒ)
+  mnemo_significado: 'Sin ropa (衤) suficiente sobre la piel (皮) bajo una tormenta helada, te toca sufrir.'
+  ejemplos: [[被害, ひがい, daño; perjuicio], [被告, ひこく, acusado], [被害者, ひがいしゃ, víctima; perjudicado]]
+  notas: 'El verbo 被る se lee かぶる (ponerse en la cabeza; quedar cubierto) o こうむる (sufrir un daño, formal).'
+  similares: [彼, 破, 披]
+
+麦:
+  significado: cereal
+  secundarios: [trigo, cebada]
+  aceptadas_extra: [grano, cereales]
+  lectura: むぎ
+  motivo_lectura: 'むぎ es con mucho la lectura más usada (麦, 小麦, 大麦, 麦茶); ばく apenas aparece en 麦芽.'
+  componentes: [龶, 夂]
+  mnemo_significado: 'Un brote (龶) dorado se mece sobre unos pies cansados (夂) tras la cosecha de cereal.'
+  ejemplos: [[麦, むぎ, cereal; trigo; cebada], [小麦, こむぎ, trigo], [大麦, おおむぎ, cebada]]
+  notas: 'La lectura on ばく aparece en 麦芽 (ばくが, malta).'
+  similares: [表, 青, 素]
+
+尚:
+  significado: aún
+  secundarios: [todavía, además]
+  aceptadas_extra: [aun]
+  lectura: なお
+  motivo_lectura: 'なお expresa directamente el significado «aún» y aparece en la palabra más frecuente (尚, 尚更); しょう solo sale en pocos términos formales y va en notas.'
+  componentes: [⺌, 冋]
+  mnemo_significado: 'Incluso desde un pequeño (⺌) rincón junto al ventanal (冋) se ve luz que brilla aún.'
+  ejemplos: [[尚, なお, aún; además], [尚更, なおさら, aún más; todavía más], [尚且つ, なおかつ, además; y aun así]]
+  notas: 'La lectura on しょう aparece en 高尚 (こうしょう, elevado; noble), 時期尚早 (じきしょうそう, prematuro) y 和尚 (おしょう, monje budista).'
+  similares: [常, 党, 当]
+
+常:
+  significado: habitual
+  secundarios: [normal, siempre]
+  aceptadas_extra: [usual, ordinario, común]
+  lectura: じょう
+  motivo_lectura: 'じょう domina de forma abrumadora en compuestos (通常, 常識, 正常, 異常); つね queda en notas.'
+  componentes: [尚]
+  mnemo_significado: 'Un paño que aún (尚) cuelga en el mismo lugar día tras día forma parte de lo habitual.'
+  ejemplos: [[通常, つうじょう, habitual; normalmente], [常識, じょうしき, sentido común], [異常, いじょう, anomalía; anormal]]
+  notas: 'Con la lectura kun つね se usa mucho 常に (つねに, siempre; constantemente). En 常夏 (とこなつ, verano eterno) suena とこ.'
+  similares: [尚, 党, 堂]
+
+党:
+  significado: partido
+  secundarios: [facción, bando]
+  aceptadas_extra: [partido político]
+  lectura: とう
+  motivo_lectura: 'とう es prácticamente la única lectura en uso.'
+  componentes: [尚]
+  mnemo_significado: 'Un grupo de personas que aún (尚) caminan juntas con las mismas ideas forman un partido.'
+  ejemplos: [[党, とう, partido político], [政党, せいとう, partido político], [野党, やとう, partido de oposición]]
+  similares: [常, 堂, 賞]
+
+択:
+  significado: elegir
+  secundarios: [seleccionar, escoger]
+  aceptadas_extra: [elección, selección]
+  lectura: たく
+  motivo_lectura: 'たく es la única lectura productiva en el uso moderno (選択, 採択) y coincide con 沢.'
+  componentes: [扌, 尺]
+  semantico: 扌 (mano)
+  fonetico: 尺 (タク)
+  mnemo_significado: 'Usas la mano (扌) y una escala (尺) de medida para comparar opciones y saber cuál elegir.'
+  ejemplos: [[選択, せんたく, selección; elección], [選択肢, せんたくし, opciones; alternativas], [採択, さいたく, adopción; aprobación]]
+  similares: [沢, 訳, 駅]
+
+泊:
+  significado: pernoctar
+  secundarios: [alojarse, hospedarse]
+  aceptadas_extra: [pasar la noche, quedarse a dormir]
+  lectura: はく
+  lectura2: と.まる
+  motivo_lectura: 'はく (y ぱく) es productiva en compuestos (宿泊, 一泊) y la predice el componente fonético 白; と(まる) es un verbo básico del mismo sentido.'
+  componentes: [氵, 白]
+  semantico: 氵 (agua)
+  fonetico: 白 (ハク)
+  mnemo_significado: 'Tras lavarte con agua (氵) y acostarte entre sábanas de color blanco (白), te quedas a pernoctar.'
+  ejemplos: [[宿泊, しゅくはく, alojamiento; hospedaje], [停泊, ていはく, fondeo; anclaje], [一泊, いっぱく, estancia de una noche]]
+  ejemplos2: [[泊まる, とまる, alojarse; pasar la noche], [泊める, とめる, alojar; dar posada], [泊まり, とまり, estancia nocturna]]
+  notas: 'Al contar noches de hotel suena はく o ぱく: 一泊 (いっぱく, una noche), 二泊 (にはく, dos noches).'
+  similares: [拍, 迫, 伯]
+
+倒:
+  significado: derrumbarse
+  secundarios: [derribar, caer]
+  aceptadas_extra: [colapsar, desplomarse]
+  lectura: とう
+  lectura2: たお.れる
+  motivo_lectura: 'とう es la más frecuente en compuestos (倒産, 圧倒) y la predice el componente fonético 到; たお(れる) es el verbo básico «derrumbarse».'
+  componentes: [亻, 到]
+  semantico: 亻 (persona)
+  fonetico: 到 (トウ)
+  mnemo_significado: 'Una persona (亻) agotada justo en su llegada (到) a la meta tropieza y está a punto de derrumbarse.'
+  ejemplos: [[倒産, とうさん, quiebra; bancarrota], [圧倒, あっとう, abrumar; aplastar], [打倒, だとう, derrocamiento]]
+  ejemplos2: [[倒れる, たおれる, derrumbarse; caer], [倒す, たおす, derribar; vencer]]
+  notas: 'En 面倒 (めんどう, molestia; problema) suena どう. En compuestos たお suele sonorizar a だお: 共倒れ (ともだおれ, ruina mutua).'
+  similares: [到, 側, 例]
+
+沼:
+  significado: pantano
+  secundarios: [ciénaga, laguna]
+  aceptadas_extra: [marisma, pantanal]
+  lectura: ぬま
+  motivo_lectura: 'ぬま es la palabra «pantano» y domina claramente el uso; しょう solo aparece en pocos compuestos técnicos (湖沼) y la aporta el componente fonético 召.'
+  componentes: [氵, 召]
+  semantico: 氵 (agua)
+  fonetico: 召 (ショウ)
+  mnemo_significado: 'El agua (氵) estancada parece convocar (召) a ranas y juncos en medio de un pantano.'
+  ejemplos: [[沼, ぬま, pantano; ciénaga], [泥沼, どろぬま, lodazal; atolladero], [沼地, ぬまち, terreno pantanoso]]
+  notas: 'La lectura on しょう viene del componente fonético 召 y aparece en 湖沼 (こしょう, lagos y pantanos).'
+  similares: [招, 昭, 紹]
+
+朴:
+  significado: sencillo
+  secundarios: [simple, natural]
+  aceptadas_extra: [sencilla, modesto, sin adornos]
+  lectura: ぼく
+  motivo_lectura: 'ぼく es la única lectura frecuente en uso moderno.'
+  componentes: [木, 卜]
+  mnemo_significado: 'Un trozo de árbol (木) sin pulir junto a una pequeña varita (卜) bastan para hacer algo sencillo.'
+  ejemplos: [[素朴, そぼく, sencillo; ingenuo], [純朴, じゅんぼく, simple y honesto]]
+  similares: [木, 札, 机]
+
+寄:
+  significado: acercarse
+  secundarios: [acercar, donar]
+  aceptadas_extra: [arrimarse, aproximarse]
+  lectura: よ.る
+  lectura2: き
+  motivo_lectura: 'よ(る) es la lectura dominante en verbos y compuestos cotidianos (立ち寄る, 寄せる); き es muy productiva (寄付, 寄贈) y la predice el componente fonético 奇.'
+  componentes: [宀, 奇]
+  fonetico: 奇 (キ)
+  mnemo_significado: 'Bajo un tejado (宀) ocurre algo tan extraño (奇) que todo el mundo siente curiosidad y quiere acercarse.'
+  ejemplos: [[寄せる, よせる, acercar; reunir], [立ち寄る, たちよる, pasar por; hacer una parada], [年寄り, としより, persona mayor; anciano]]
+  ejemplos2: [[寄付, きふ, donación], [寄贈, きぞう, donación de bienes], [寄港, きこう, hacer escala en un puerto]]
+  similares: [奇, 崎, 騎]
+
+陸:
+  significado: tierra firme
+  secundarios: [tierra, continente]
+  lectura: りく
+  motivo_lectura: 'りく (y su variante りっ) es prácticamente la única lectura en uso.'
+  componentes: [⻖, 坴]
+  semantico: ⻖ (colina)
+  mnemo_significado: 'Cuando ves una colina (⻖) y un montículo (坴) desde el barco, sabes que ya llegaste a tierra firme.'
+  ejemplos: [[陸, りく, tierra firme], [大陸, たいりく, continente], [着陸, ちゃくりく, aterrizaje]]
+  notas: 'Antes de k suena りっ: 陸橋 (りっきょう, paso elevado).'
+  similares: [隆, 陽, 陣]
+
+逆:
+  significado: inverso
+  secundarios: [opuesto, al revés]
+  aceptadas_extra: [inversa, contrario, invertido]
+  lectura: ぎゃく
+  lectura2: さか
+  motivo_lectura: 'ぎゃく domina en compuestos y como palabra suelta (逆, 逆転); さか es muy habitual en expresiones de inversión (逆さ, 逆らう, 逆立ち).'
+  componentes: [屰, ⻌]
+  semantico: ⻌ (carretera)
+  mnemo_significado: 'Caminar al revés (屰) por toda la carretera (⻌) es ir justo en sentido inverso.'
+  mnemo_lectura2: 'Le da la vuelta al sombrero y saca un conejo del lado inverso → さか.'
+  ejemplos: [[逆, ぎゃく, opuesto; inverso], [逆転, ぎゃくてん, giro; inversión], [反逆, はんぎゃく, rebelión]]
+  ejemplos2: [[逆さ, さかさ, al revés], [逆らう, さからう, oponerse; ir en contra], [逆立ち, さかだち, pino; ponerse cabeza abajo]]
+  notas: 'Antes de k suele sonar ぎゃっ: 逆境 (ぎゃっきょう, adversidad).'
+  similares: [送, 迷, 退]
+
+登:
+  significado: subir
+  secundarios: [ascender, escalar]
+  aceptadas_extra: [trepar]
+  lectura: とう
+  lectura2: のぼ.る
+  motivo_lectura: 'とう es la lectura más productiva en compuestos (登録, 登場, 登校); のぼ(る) se añade porque 登る es el verbo básico «subir, escalar».'
+  componentes: [癶, 豆]
+  mnemo_significado: 'Plantas una carpa (癶) en lo alto y comes una legumbre (豆) caliente después de tanto subir.'
+  ejemplos: [[登録, とうろく, registro; inscripción], [登場, とうじょう, aparición; entrada en escena], [登校, とうこう, asistencia a clase]]
+  ejemplos2: [[登る, のぼる, subir; escalar], [山登り, やまのぼり, montañismo]]
+  notas: 'En 登山 (とざん, alpinismo) suena と.'
+  similares: [発, 澄, 祭]
+
+拝:
+  significado: adorar
+  secundarios: [venerar, culto]
+  aceptadas_extra: [rezar, rendir culto]
+  lectura: はい
+  motivo_lectura: 'はい (y ぱい en 参拝) domina claramente; おが(む) aparece en pocas palabras.'
+  componentes: [扌, 一, 丰]
+  semantico: 扌 (mano)
+  mnemo_significado: 'Con la mano (扌) tomas un haz de espigas (丰) y ofreces uno (一) en el templo para adorar.'
+  ejemplos: [[礼拝, れいはい, culto; oración], [崇拝, すうはい, veneración; adoración], [拝見, はいけん, ver (humilde)]]
+  notas: 'Suena ぱい en 参拝 (さんぱい, visita a un santuario). El verbo 拝む se lee おがむ (rezar; venerar). También se usa en fórmulas humildes como 拝見.'
+  similares: [押, 拍, 邦]
+
+除:
+  significado: quitar
+  secundarios: [eliminar, excluir]
+  aceptadas_extra: [retirar, suprimir]
+  lectura: じょ
+  motivo_lectura: 'じょ es la lectura más frecuente (削除, 解除, 除外) y la comparte con 叙 y 徐 a partir del componente fonético 余.'
+  componentes: [⻖, 余]
+  fonetico: 余 (ジョ)
+  mnemo_significado: 'De la colina (⻖) recoges todo lo que parece sobrar (余) para limpiarla y poderlo quitar.'
+  ejemplos: [[削除, さくじょ, eliminación; borrado], [解除, かいじょ, cancelación; levantamiento], [除外, じょがい, exclusión]]
+  notas: 'También se lee じ en 掃除 (そうじ, limpieza) y のぞ(く) en 除く (のぞく, excluir; quitar).'
+  similares: [徐, 叙, 途]
+
+倉:
+  significado: almacén
+  secundarios: [granero, bodega]
+  aceptadas_extra: [depósito, silo]
+  lectura: そう
+  motivo_lectura: 'そう forma la palabra principal 倉庫 y otros compuestos (穀倉, 船倉); くら aparece sobre todo en topónimos o se suele escribir 蔵, así que queda en notas.'
+  componentes: [人, 口]
+  mnemo_significado: 'Un gran techo en forma de persona (人) protege una puerta como una boca (口) llena de sacos en un almacén.'
+  ejemplos: [[倉庫, そうこ, almacén; depósito], [穀倉, こくそう, granero], [船倉, せんそう, bodega de un barco]]
+  notas: 'También se lee くら (倉 くら, almacén tradicional; 鎌倉 かまくら, Kamakura) y ぐら en 米倉 (こめぐら, granero de arroz).'
+  similares: [創, 食, 会]
+
+庭:
+  significado: jardín
+  secundarios: [patio]
+  lectura: てい
+  lectura2: にわ
+  motivo_lectura: 'てい es la más frecuente en compuestos (家庭, 庭園, 校庭) y la predice el componente fonético 廷; にわ es la palabra básica «jardín».'
+  componentes: [广, 廷]
+  semantico: 广 (cobertizo)
+  fonetico: 廷 (テイ)
+  mnemo_significado: 'Junto al cobertizo (广) de la corte (廷) florecen árboles y senderos en un amplio jardín.'
+  ejemplos: [[家庭, かてい, hogar; familia], [庭園, ていえん, jardín; parque], [校庭, こうてい, patio escolar]]
+  ejemplos2: [[庭, にわ, jardín], [中庭, なかにわ, patio interior], [裏庭, うらにわ, jardín trasero]]
+  similares: [廷, 庁, 広]
+
+朽:
+  significado: pudrirse
+  secundarios: [deteriorarse, decaer]
+  aceptadas_extra: [descomponerse, corromperse]
+  lectura: きゅう
+  motivo_lectura: 'きゅう es la única lectura frecuente en compuestos (老朽, 不朽).'
+  componentes: [木, 丂]
+  semantico: 木 (árbol)
+  mnemo_significado: 'Un árbol (木) caído que se dobla como un muelle (丂) viejo bajo la lluvia empieza a pudrirse.'
+  ejemplos: [[老朽, ろうきゅう, deterioro por vejez], [不朽, ふきゅう, inmortal; imperecedero]]
+  notas: 'El verbo 朽ちる se lee くちる (pudrirse; decaer).'
+  similares: [巧, 考, 汚]
+
+届:
+  significado: entregar
+  secundarios: [llegar, notificar]
+  aceptadas_extra: [hacer llegar, enviar]
+  lectura: とど.ける
+  motivo_lectura: 'とど(ける) y sus derivados (とどけ, とどく) cubren todo el uso moderno; la lectura on かい no se emplea.'
+  componentes: [尸, 由]
+  mnemo_significado: 'Llegas hasta el toldo (尸) de la puerta con una buena razón (由): traes un paquete que debes entregar.'
+  mnemo_lectura: 'Entregas todo el paquete en la puerta → とどける.'
+  ejemplos: [[届ける, とどける, entregar; notificar], [届け出, とどけで, notificación; declaración], [届く, とどく, llegar; alcanzar]]
+  notas: 'El sustantivo 届 se lee とどけ (aviso; formulario de notificación). 届く (とどく) es el verbo intransitivo «llegar».'
+  similares: [屈, 展, 居]
+
+統:
+  significado: unificar
+  secundarios: [gobernar, sistema]
+  aceptadas_extra: [integrar, centralizar]
+  lectura: とう
+  motivo_lectura: 'とう es prácticamente la única lectura en uso.'
+  componentes: [糸, 充]
+  semantico: 糸 (hilo)
+  mnemo_significado: 'Usas un hilo (糸) largo para llenar (充) cada hueco y atar las piezas sueltas hasta poderlas unificar.'
+  ejemplos: [[伝統, でんとう, tradición], [統合, とうごう, integración; unificación], [統計, とうけい, estadística]]
+  similares: [銃, 続, 充]
+
+況:
+  significado: situación
+  secundarios: [condición, estado]
+  aceptadas_extra: [coyuntura, circunstancias]
+  lectura: きょう
+  motivo_lectura: 'きょう es prácticamente la única lectura en uso y la predice el componente fonético 兄.'
+  componentes: [氵, 兄]
+  fonetico: 兄 (キョウ)
+  mnemo_significado: 'Tu hermano mayor (兄) mira cómo corre el agua (氵) del río para evaluar la situación.'
+  ejemplos: [[状況, じょうきょう, situación; estado], [不況, ふきょう, recesión económica], [実況, じっきょう, transmisión en vivo; estado real]]
+  similares: [兄, 祝, 呪]
+
+貝:
+  significado: concha
+  secundarios: [molusco, marisco]
+  aceptadas_extra: [caparazón]
+  lectura: かい
+  motivo_lectura: 'かい (y su variante がい) cubre prácticamente todo el uso.'
+  componentes: [目, 八]
+  origen: Pictograma de una concha de cauri, usada antiguamente como moneda.
+  mnemo_significado: 'Un ojo (目) apoyado sobre dos patitas como un ocho (八) es el dibujo de una concha.'
+  mnemo_lectura: 'Me caí en la playa justo sobre una concha → かい.'
+  ejemplos: [[貝, かい, molusco; marisco], [貝殻, かいがら, concha; caparazón], [貝塚, かいづか, conchero prehistórico]]
+  notas: 'En compuestos puede sonorizar a がい: 巻き貝 (まきがい, caracol marino). Como componente suele relacionarse con el dinero o el valor.'
+  similares: [見, 具, 負]
+
+員:
+  significado: miembro
+  secundarios: [empleado, personal]
+  aceptadas_extra: [socio, integrante]
+  lectura: いん
+  motivo_lectura: 'いん es la única lectura.'
+  componentes: [口, 貝]
+  mnemo_significado: 'Una boca (口) que recita la lista y cuenta cada concha (貝) valiosa verifica quién es miembro.'
+  mnemo_lectura: 'Para ser miembro del club tienes que estar inscrito → いん.'
+  ejemplos: [[会員, かいいん, socio; miembro], [委員, いいん, miembro de un comité], [教員, きょういん, docente; profesor]]
+  similares: [負, 買, 貨]
+
+負:
+  significado: derrota
+  secundarios: [perder, cargar]
+  aceptadas_extra: [ser derrotado]
+  lectura: ふ
+  lectura2: ま.ける
+  motivo_lectura: 'ふ es la lectura más frecuente en compuestos (負担, 負傷, 負債); ま(ける) es el verbo básico «perder» que corresponde a «derrota».'
+  componentes: [𠂊, 貝]
+  mnemo_significado: 'Apoyas el codo (𠂊) en la mesa entregando tu última concha (貝) de la apuesta al aceptar la derrota.'
+  ejemplos: [[負担, ふたん, carga; responsabilidad], [負傷, ふしょう, herida; lesión], [負債, ふさい, deuda]]
+  ejemplos2: [[負ける, まける, perder; ser derrotado], [負け, まけ, derrota], [勝ち負け, かちまけ, victoria o derrota]]
+  notas: 'También se lee お(う) «cargar, asumir» (背負う せおう, cargar a la espalda) y ぶ en 勝負 (しょうぶ, combate; partida).'
+  similares: [員, 貝, 貨]
+
+線:
+  significado: línea
+  secundarios: [vía, cable]
+  aceptadas_extra: [raya, trazo]
+  lectura: せん
+  motivo_lectura: 'せん domina casi todo el uso y la predice el componente fonético 泉.'
+  componentes: [糸, 泉]
+  semantico: 糸 (hilo)
+  fonetico: 泉 (セン)
+  mnemo_significado: 'Un hilo (糸) tan largo que llega hasta el manantial (泉) dibuja en el suelo una perfecta línea.'
+  mnemo_lectura: 'Caminas por una senda trazada en línea recta → せん.'
+  ejemplos: [[線, せん, línea; vía], [線路, せんろ, vía férrea], [直線, ちょくせん, línea recta]]
+  similares: [泉, 綿, 緑]
+
+途:
+  significado: trayecto
+  secundarios: [camino, ruta]
+  aceptadas_extra: [recorrido, vía]
+  lectura: と
+  motivo_lectura: 'と es la única lectura frecuente y coincide con 塗 a partir del componente fonético 余.'
+  componentes: [余, ⻌]
+  semantico: ⻌ (carretera)
+  fonetico: 余 (ト)
+  mnemo_significado: 'Aunque parezca sobrar (余) distancia en la carretera (⻌), sigues avanzando paso a paso por el trayecto.'
+  ejemplos: [[途中, とちゅう, de camino; a mitad], [用途, ようと, uso; finalidad], [前途, ぜんと, porvenir; futuro]]
+  similares: [除, 塗, 迷]
+
+渡:
+  significado: cruzar
+  secundarios: [entregar, pasar]
+  aceptadas_extra: [atravesar, vadear]
+  lectura: わた.る
+  motivo_lectura: 'わた(る) y わた(す) triplican a と en frecuencia; la lectura on と (de su componente fonético 度) queda en notas.'
+  componentes: [氵, 度]
+  semantico: 氵 (agua)
+  fonetico: 度 (ト)
+  mnemo_significado: 'Mides el grado (度) de corriente del agua (氵) del río antes de dar el primer paso para cruzar.'
+  ejemplos: [[渡す, わたす, entregar; pasar al otro lado], [綱渡り, つなわたり, equilibrismo; cuerda floja], [橋渡し, はしわたし, mediación; puente]]
+  notas: '渡る (わたる) es «cruzar» (intransitivo) y 渡す (わたす) es «entregar; hacer pasar». La lectura on と aparece en 過渡期 (かとき, periodo de transición) y 渡航 (とこう, viaje al extranjero).'
+  similares: [度, 席, 波]
+
+徒:
+  significado: discípulo
+  secundarios: [seguidor, a pie]
+  aceptadas_extra: [aprendiz, alumno]
+  lectura: と
+  motivo_lectura: 'と cubre prácticamente todo el uso (生徒, 徒歩, 学徒).'
+  componentes: [彳, 走]
+  semantico: 彳 (paso)
+  mnemo_significado: 'Alguien sigue tu paso (彳) e intenta correr (走) detrás de ti para aprender como un buen discípulo.'
+  ejemplos: [[生徒, せいと, alumno; estudiante], [徒歩, とほ, a pie; caminata], [教徒, きょうと, creyente; seguidor]]
+  similares: [従, 走, 往]
+
+砂:
+  significado: arena
+  secundarios: [gravilla]
+  aceptadas_extra: [arenilla]
+  lectura: さ
+  lectura2: すな
+  motivo_lectura: 'さ y すな tienen un uso casi igual: さ aparece en palabras cotidianas (砂糖, 砂漠) y すな es la palabra básica «arena».'
+  componentes: [石, 少]
+  semantico: 石 (piedra)
+  mnemo_significado: 'Cuando una piedra (石) se desmenuza hasta quedar en muy poco (少) tamaño, se convierte en arena.'
+  mnemo_lectura2: 'Al caer en la arena, se llena su nariz de granos → すな.'
+  ejemplos: [[砂糖, さとう, azúcar], [砂漠, さばく, desierto], [砂丘, さきゅう, duna de arena]]
+  ejemplos2: [[砂, すな, arena], [砂浜, すなはま, playa de arena], [砂場, すなば, arenero]]
+  notas: 'También se lee しゃ en 土砂 (どしゃ, tierra y arena) y 土砂降り (どしゃぶり, aguacero).'
+  similares: [抄, 妙, 秒]
+
+則:
+  significado: regla
+  secundarios: [norma, principio]
+  aceptadas_extra: [pauta, reglamento]
+  lectura: そく
+  motivo_lectura: 'そく es prácticamente la única lectura en uso.'
+  componentes: [貝, 刂]
+  mnemo_significado: 'Con una espada (刂) divides cada concha (貝) en partes exactas para que todos cumplan la misma regla.'
+  ejemplos: [[規則, きそく, regla; reglamento], [原則, げんそく, principio; regla general], [反則, はんそく, falta; infracción]]
+  similares: [側, 測, 財]
+
+側:
+  significado: lado
+  secundarios: [costado, flanco]
+  aceptadas_extra: [lateral]
+  lectura: がわ
+  lectura2: そく
+  motivo_lectura: 'がわ es la lectura real de los compuestos cotidianos (右側, 左側, 外側); そく es productiva en compuestos formales (側面, 側近) y la predice el componente fonético 則.'
+  componentes: [亻, 則]
+  semantico: 亻 (persona)
+  fonetico: 則 (ソク)
+  mnemo_significado: 'Una persona (亻) mide con una regla (則) para colocarse exactamente a tu lado.'
+  ejemplos: [[右側, みぎがわ, lado derecho], [左側, ひだりがわ, lado izquierdo], [外側, そとがわ, exterior; lado de fuera]]
+  ejemplos2: [[側面, そくめん, flanco; aspecto], [側近, そっきん, colaborador cercano], [側壁, そくへき, pared lateral]]
+  notas: 'Como palabra suelta 側 se lee そば (al lado; junto a). En compuestos そく puede sonar そっ (側近 そっきん).'
+  similares: [則, 測, 倒]
+
+丼:
+  significado: tazón
+  secundarios: [cuenco, bol]
+  aceptadas_extra: [tazón de arroz]
+  lectura: どんぶり
+  motivo_lectura: 'どんぶり es la lectura real de la palabra «tazón»; en nombres de platos se acorta a どん (牛丼, 天丼) y la lectura on とん no se usa en palabras comunes.'
+  componentes: [井, 丶]
+  mnemo_significado: 'Un punto (丶) de salsa cae justo en el centro de un pozo (井) hondo con forma de tazón.'
+  ejemplos: [[丼, どんぶり, tazón; cuenco]]
+  notas: 'En nombres de platos de arroz servidos en cuenco se abrevia a どん: 牛丼 (ぎゅうどん, arroz con ternera), 天丼 (てんどん, arroz con tempura).'
+  similares: [井, 丹, 舟]
+
+氾:
+  significado: desbordarse
+  secundarios: [inundar, extenderse]
+  aceptadas_extra: [desbordar, rebosar]
+  lectura: はん
+  motivo_lectura: 'はん es la única lectura en uso moderno (氾濫).'
+  componentes: [氵, 卩]
+  semantico: 氵 (agua)
+  mnemo_significado: 'El agua (氵) sube tan rápido junto a alguien arrodillado (卩) en la orilla que el río empieza a desbordarse.'
+  ejemplos: [[氾濫, はんらん, desbordamiento; inundación]]
+  similares: [犯, 汎, 池]
+
+芋:
+  significado: tubérculo
+  secundarios: [papa, batata]
+  aceptadas_extra: [patata, camote, boniato]
+  lectura: いも
+  motivo_lectura: 'いも es la única lectura en uso cotidiano.'
+  componentes: [艹, 于]
+  semantico: 艹 (hierba)
+  mnemo_significado: 'Tiras de la hierba (艹) hacia arriba como si colgara de un perchero (于) y sacas de la tierra un gran tubérculo.'
+  ejemplos: [[芋, いも, tubérculo; papa], [焼き芋, やきいも, batata asada], [じゃが芋, じゃがいも, papa]]
+  notas: 'También aparece en 薩摩芋 (さつまいも, batata o boniato).'
+  similares: [宇, 干, 草]
+
+浅:
+  significado: poco profundo
+  secundarios: [superficial, somero]
+  aceptadas_extra: [poco profunda]
+  lectura: あさ.い
+  motivo_lectura: 'あさ(い) cuadruplica a せん en frecuencia; la lectura on せん (del componente fonético 戋) queda en notas.'
+  componentes: [氵, 戋]
+  semantico: 氵 (agua)
+  fonetico: 戋 (セン)
+  mnemo_significado: 'En el agua (氵) ves brillar un doble filo (戋) apoyado en el fondo porque el río es muy poco profundo.'
+  mnemo_lectura: 'El agua es tan poco profunda que apenas moja el asa del cubo → あさい.'
+  ejemplos: [[浅い, あさい, poco profundo; superficial], [浅瀬, あさせ, bajío; aguas poco profundas], [遠浅, とおあさ, playa de aguas someras]]
+  notas: 'La lectura on せん viene del componente fonético 戋 (como en 銭 y 践) y aparece en 浅見 (せんけん, visión superficial).'
+  similares: [残, 銭, 践]
+
+般:
+  significado: en general
+  secundarios: [general, tipo]
+  aceptadas_extra: [generalmente, por lo general]
+  lectura: はん
+  motivo_lectura: 'はん es la única lectura; en la mayoría de compuestos cotidianos sonoriza a ぱん (一般, 全般).'
+  componentes: [舟, 殳]
+  mnemo_significado: 'Un bote (舟) impulsado por una vara (殳) reparte suministros a todos los puertos en general.'
+  ejemplos: [[一般, いっぱん, en general; común], [全般, ぜんぱん, totalidad; en general], [一般的, いっぱんてき, general; habitual]]
+  notas: 'Tras っ o ん suena ぱん (一般 いっぱん, 全般 ぜんぱん); mantiene はん en 諸般 (しょはん, diversos).'
+  similares: [船, 搬, 盤]
+
+羊:
+  significado: oveja
+  secundarios: [cordero, carnero]
+  aceptadas_extra: [ovino]
+  lectura: ひつじ
+  lectura2: よう
+  motivo_lectura: 'ひつじ es la palabra básica «oveja»; よう se añade porque aparece en compuestos (羊毛, 羊肉) y es la lectura que 羊 aporta como componente fonético (洋, 様, 養).'
+  componentes: [䒑]
+  origen: Pictograma de la cabeza de un carnero con cuernos.
+  mnemo_significado: 'Dos cuernos (䒑) arriba y tres rayas de lana espesa dibujan la cara de una oveja.'
+  ejemplos: [[羊, ひつじ, oveja], [子羊, こひつじ, cordero]]
+  ejemplos2: [[羊毛, ようもう, lana], [羊肉, ようにく, carne de cordero], [羊水, ようすい, líquido amniótico]]
+  similares: [美, 半, 洋]
+
+業:
+  significado: negocio
+  secundarios: [industria, trabajo]
+  aceptadas_extra: [comercio, empresa]
+  lectura: ぎょう
+  motivo_lectura: 'ぎょう domina de manera abrumadora en cientos de compuestos (企業, 営業, 授業).'
+  componentes: [业, 羊, 木]
+  mnemo_significado: 'Tras una valla (业) de madera de árbol (木) crías más de una oveja (羊) para montar tu propio negocio.'
+  ejemplos: [[企業, きぎょう, empresa], [営業, えいぎょう, actividad comercial; negocio], [業界, ぎょうかい, sector; industria]]
+  notas: 'También se lee わざ en 仕業 (しわざ, obra; fechoría) y ごう en 自業自得 (じごうじとく, cosechar lo que se siembra).'
+  similares: [僕, 撲, 羊]
+
+洋:
+  significado: océano
+  secundarios: [occidental]
+  aceptadas_extra: [mar abierto]
+  lectura: よう
+  motivo_lectura: 'よう es la única lectura y la predice el componente fonético 羊.'
+  componentes: [氵, 羊]
+  semantico: 氵 (agua)
+  fonetico: 羊 (ヨウ)
+  mnemo_significado: 'Una oveja (羊) navega rodeada de agua (氵) azul sin fin en medio del océano.'
+  ejemplos: [[海洋, かいよう, océano], [洋服, ようふく, ropa de estilo occidental], [西洋, せいよう, Occidente]]
+  notas: 'En muchos compuestos significa «de estilo occidental», por llegar desde el otro lado del océano (洋服, 洋食, 洋画).'
+  similares: [羊, 様, 詳]
+
+達:
+  significado: conseguir
+  secundarios: [alcanzar, llegar]
+  aceptadas_extra: [lograr]
+  lectura: たつ
+  motivo_lectura: 'たつ (y su variante たっ) domina en compuestos (達成, 配達, 発達); たち/だち funciona como sufijo de plural.'
+  componentes: [土, 羊, ⻌]
+  semantico: ⻌ (carretera)
+  mnemo_significado: 'Guías a una oveja (羊) por la carretera (⻌) de tierra (土) hasta la meta que querías conseguir.'
+  ejemplos: [[達成, たっせい, logro; consecución], [配達, はいたつ, reparto a domicilio], [発達, はったつ, desarrollo; crecimiento]]
+  notas: 'Como sufijo de plural para personas suena たち o だち: 私達 (わたしたち, nosotros), 友達 (ともだち, amigo).'
+  similares: [違, 遠, 運]
+
+着:
+  significado: vestir
+  secundarios: [ponerse, llegar]
+  aceptadas_extra: [llevar puesto, vestirse]
+  lectura: ちゃく
+  lectura2: き.る
+  motivo_lectura: 'ちゃく domina en compuestos (着陸, 先着, 定着); き(る) es el verbo básico «vestir, ponerse ropa» y da origen a 着物 y 下着.'
+  componentes: [羊, 丿, 目]
+  mnemo_significado: 'La lana de oveja (羊) cae por un tobogán (丿) frente a tu ojo (目) mientras eliges qué ropa vestir.'
+  ejemplos: [[着陸, ちゃくりく, aterrizaje], [定着, ていちゃく, arraigo; consolidación], [先着, せんちゃく, llegada primero]]
+  ejemplos2: [[着る, きる, vestir; ponerse], [着物, きもの, kimono; ropa], [下着, したぎ, ropa interior]]
+  notas: 'En compuestos き suele sonorizar a ぎ (水着 みずぎ, traje de baño). También se lee つ(く) «llegar» (着く つく; 落ち着き おちつき, calma).'
+  similares: [差, 看, 首]
+
+差:
+  significado: diferencia
+  secundarios: [distinción, margen]
+  aceptadas_extra: [disparidad, brecha]
+  lectura: さ
+  motivo_lectura: 'さ domina de forma abrumadora (差, 格差, 差別, 時差); さ(す) aparece en menos palabras.'
+  componentes: [羊, 丿, 工]
+  mnemo_significado: 'Una oveja (羊) baja por un tobogán (丿) junto a una construcción (工) moderna y salta a la vista la diferencia.'
+  ejemplos: [[差, さ, diferencia; margen], [時差, じさ, diferencia horaria], [差別, さべつ, discriminación]]
+  notas: 'También se lee さ(す) y ざ(し) en compuestos como 差出人 (さしだしにん, remitente) y 日差し (ひざし, luz del sol).'
+  similares: [着, 羞, 美]
+
+様:
+  significado: manera
+  secundarios: [aspecto, señor]
+  aceptadas_extra: [modo, forma, estilo]
+  lectura: よう
+  lectura2: さま
+  motivo_lectura: 'よう domina en compuestos (様子, 同様, 多様) y la predice el componente fonético 羊; さま es esencial como sufijo de cortesía y en 様々.'
+  componentes: [木, 羊, 氺]
+  fonetico: 羊 (ヨウ)
+  mnemo_significado: 'Junto al árbol (木), la oveja (羊) bebe del manantial (氺) siempre de la misma manera.'
+  ejemplos: [[様子, ようす, aspecto; situación], [同様, どうよう, igual; semejante], [多様, たよう, diverso; variado]]
+  ejemplos2: [[様々, さまざま, variado; diverso], [王様, おうさま, rey], [皆様, みなさま, todos (cortés)]]
+  notas: 'さま se añade a nombres y cargos como trato muy respetuoso (神様 かみさま, dios). En habla cotidiana da origen al sufijo さん.'
+  similares: [洋, 羊, 祥]
