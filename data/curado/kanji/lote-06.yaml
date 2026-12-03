@@ -38,7 +38,7 @@
   significado: pigmento rojo
   lectura: たん
   componentes: [冂, 丶]
-  mnemo_significado: Pintas la portería (冂) y ves un punto (丶) de pintura dentro del marco. La gota que cayó es pigmento rojo.
+  mnemo_significado: 'Pintas una portería (冂) con una barra que la cruza por el centro. Sobre la barra queda un punto (丶) de pintura: es pigmento rojo.'
   ejemplos: [[丹念, たんねん, minucioso; meticuloso], [牡丹, ぼたん, peonía arbórea]]
 
 礼:
@@ -146,8 +146,8 @@
   secundarios: [ausencia, nada]
   lectura: む
   componentes: [丿, 一, 灬]
-  mnemo_significado: El tobogán (丿) número uno (一) queda a oscuras. Mira el fuego (灬) apagado e imagina que las luces se apagan al decir «sin».
-  mnemo_lectura: Te quedas «mudo», sin palabras → む.
+  mnemo_significado: Bajo el tobogán (丿) y el uno (一), cuatro barrotes cierran una chimenea con el fuego (灬) apagado. La sala se queda sin luz y sin calor.
+  mnemo_lectura: Te quedas mudo, sin palabras → む.
   ejemplos: [[無言, むごん, silencio; sin decir nada], [無限, むげん, infinito; sin límite], [無効, むこう, inválido; sin efecto]]
   notas: 無事 (ぶじ, sin novedad; a salvo) usa ぶ. 無い (ない, no haber) suele escribirse en kana.
 
@@ -169,7 +169,7 @@
   lectura: と
   componentes: [者, ⻏]
   mnemo_significado: Alguien (者) pega al lado de la aldea (⻏) un mapa lleno de barrios y torres. Así imagina su aldea convertida en metrópoli.
-  mnemo_lectura: Desde una «torre» ves toda la metrópoli → と.
+  mnemo_lectura: Desde una torre ves toda la metrópoli → と.
   ejemplos: [[首都, しゅと, capital], [都会, とかい, gran ciudad], [大都市, だいとし, metrópoli]]
   notas: En 都合 (つごう, circunstancias) se lee つ. En 東京都 (とうきょうと), 都 designa la entidad administrativa de Tokio.
 
@@ -290,11 +290,13 @@
   significado: cuesta
   secundarios: [pendiente]
   lectura: はん
-  motivo_lectura: はん aparece en nombres como 阪神 y 京阪. Para la palabra corriente さか se usa 坂.
+  lectura2: さか
+  motivo_lectura: はん aparece en nombres como 阪神 y 京阪; さか es la lectura de 大阪, la palabra más conocida con este kanji.
   componentes: [⻖, 反]
   mnemo_significado: Al pie de la colina (⻖) todos bajan. Tú vas en sentido opuesto (反) y subes la cuesta.
   ejemplos: [[阪神, はんしん, zona de Osaka y Kobe], [京阪, けいはん, zona de Kioto y Osaka]]
-  notas: 大阪 (おおさか, Osaka) usa さか. Para escribir «cuesta» como palabra corriente, lo habitual es 坂 (さか).
+  ejemplos2: [[大阪, おおさか, Osaka], [大阪弁, おおさかべん, dialecto de Osaka]]
+  notas: Para escribir «cuesta» como palabra corriente, lo habitual es 坂 (さか).
   similares: [坂]
 
 児:
@@ -472,12 +474,13 @@
   significado: estanque
   secundarios: [depósito de agua]
   lectura: ち
-  motivo_lectura: ち aparece en compuestos como 電池 y 貯水池 y coincide con la lectura de 地, que también contiene 也.
+  lectura2: いけ
+  motivo_lectura: ち aparece en compuestos como 電池 y 貯水池 y coincide con la lectura de 地, que también contiene 也; いけ es la palabra básica «estanque».
   componentes: [氵, 也]
   fonetico: 也 (チ en 地 y 池)
   mnemo_significado: Junto a las gotas de agua (氵) se ve un escorpión (也) con la cola levantada. Se asoma por la orilla del estanque.
   ejemplos: [[電池, でんち, pila; batería], [乾電池, かんでんち, pila seca], [貯水池, ちょすいち, embalse]]
-  notas: La palabra suelta 池 (いけ) significa «estanque».
+  ejemplos2: [[池, いけ, estanque]]
   similares: [地, 他]
 
 奴:
@@ -517,7 +520,7 @@
   lectura2: くび
   motivo_lectura: しゅ es productiva en compuestos como 首都 y 首相. くび es el nombre de la parte del cuerpo.
   componentes: [自]
-  mnemo_significado: Señálate a ti y piensa «uno mismo» (自). Empieza a la altura de la cara y baja el dedo hasta el cuello.
+  mnemo_significado: Sobre «uno mismo» (自) asoman dos mechones y una raya, como el pelo y la frente. Señálate la cara y baja el dedo hasta el cuello.
   ejemplos: [[首都, しゅと, capital], [首相, しゅしょう, primer ministro], [首脳, しゅのう, dirigente]]
   ejemplos2: [[首, くび, cuello], [手首, てくび, muñeca (de la mano)], [足首, あしくび, tobillo]]
   notas: Con しゅ también se cuentan poemas y canciones, como en 一首 (いっしゅ, un poema).

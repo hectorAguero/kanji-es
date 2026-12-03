@@ -233,11 +233,13 @@
   significado: fuerza
   secundarios: [poder, potencia]
   lectura: りょく
-  motivo_lectura: 'りょく es la más productiva (努力, 能力).'
+  lectura2: ちから
+  motivo_lectura: 'りょく es la más productiva en compuestos (努力, 能力); ちから es la palabra básica «fuerza».'
   componentes: []
   mnemo_significado: 'Un brazo doblado que saca músculo: fuerza.'
   ejemplos: [[努力, どりょく, esfuerzo], [能力, のうりょく, capacidad], [協力, きょうりょく, cooperación]]
-  notas: 'La palabra 力 (ちから) significa «fuerza». También りき en 力士 (りきし, luchador de sumo). En 力 el trazo curvo sobresale por encima de la raya, a diferencia de 刀 (espada).'
+  ejemplos2: [[力, ちから, fuerza], [力強い, ちからづよい, vigoroso; enérgico], [力持ち, ちからもち, forzudo]]
+  notas: 'También りき en 力士 (りきし, luchador de sumo). En 力 el trazo curvo sobresale por encima de la raya, a diferencia de 刀 (espada).'
   similares: [刀, 万, 九]
 
 代:
@@ -346,7 +348,7 @@
   motivo_lectura: 'とう es la lectura más productiva en compuestos (本当, 担当, 当時).'
   componentes: [⺌, ⺕]
   mnemo_significado: 'Sobre un peine (⺕) flota algo pequeño (⺌): la punta de una púa rota. Hay un solo hueco al que la punta puede corresponder.'
-  ejemplos: [[本当, ほんとう, verdad], [担当, たんとう, encargado], [当時, とうじ, en aquella época]]
+  ejemplos: [[本当, ほんとう, verdad], [担当, たんとう, estar a cargo; responsabilidad], [当時, とうじ, en aquella época]]
   notas: '当たる (あたる) significa «corresponder a», «acertar» o «tocar un premio». 当てる (あてる) significa «dar en el blanco» o «adivinar». 当〜 significa «este» o «dicho»: 当日 (とうじつ, ese día), 当社 (とうしゃ, nuestra empresa). 本当 también se oye como ほんと.'
 
 文:
@@ -374,7 +376,7 @@
 
 中:
   significado: medio
-  secundarios: [durante]
+  secundarios: [dentro, centro, durante]
   aceptadas_extra: [en medio]
   lectura: ちゅう
   lectura2: なか
@@ -393,7 +395,7 @@
   lectura: じ
   motivo_lectura: 'じ es la más frecuente (食事, 事故); こと/ごと va en las notas.'
   componentes: [口, ⺕, 亅]
-  mnemo_significado: 'Sobre una boca (口), un peine (⺕) y un gancho (亅) se enredan en un mechón. La boca se abre para contar todo el asunto.'
+  mnemo_significado: 'Bajo una raya y una boca (口) cuelga un peine (⺕) atravesado por un gancho (亅), enredado en un mechón. La boca se abre para contar todo el asunto.'
   ejemplos: [[食事, しょくじ, comida], [事故, じこ, accidente], [大事, だいじ, importante]]
   notas: 'La kun こと significa «cosa, asunto» (事 こと) y en compuestos suena ごと: 仕事 (しごと, trabajo), 出来事 (できごと, suceso).'
 
@@ -416,11 +418,13 @@
   secundarios: [idéntico]
   aceptadas_extra: [misma]
   lectura: どう
-  motivo_lectura: 'どう es con mucho la más frecuente; おな(じ) «mismo» va en las notas.'
+  lectura2: おな.じ
+  motivo_lectura: 'どう es con mucho la más frecuente en compuestos (同時, 同意); おな(じ) es la palabra básica «mismo».'
   componentes: [冂, 一, 口]
   mnemo_significado: 'Bajo la portería (冂) hay una raya con forma de uno (一) y una boca (口). El equipo mira la raya y grita lo mismo.'
   ejemplos: [[同時, どうじ, al mismo tiempo], [同意, どうい, acuerdo; conformidad], [同僚, どうりょう, compañero de trabajo]]
-  notas: 'La palabra «mismo» es 同じ (おなじ).'
+  ejemplos2: [[同じ, おなじ, mismo; igual]]
+  notas: 'En 同い年 (おないどし, de la misma edad) se lee おない.'
   similares: [向, 回]
 
 世:
@@ -449,12 +453,14 @@
   significado: hacer
   secundarios: [crear, obra]
   lectura: さく
-  motivo_lectura: 'さく/さっ es la más frecuente (作品, 作家) y la aporta el componente 乍; つく(る) «hacer» y さ (作業) van en las notas.'
+  lectura2: つく.る
+  motivo_lectura: 'さく/さっ es la más frecuente en compuestos (作品, 作家) y la aporta el componente 乍; つく(る) es el verbo básico «hacer».'
   componentes: [亻, 乍]
   fonetico: 乍 (サク)
   mnemo_significado: 'Una persona (亻) toma un serrucho (乍) y mira un tablón. Ya imagina la mesa que quiere hacer.'
   ejemplos: [[作品, さくひん, obra], [作家, さっか, escritor], [作文, さくぶん, redacción]]
-  notas: 'El verbo «hacer, fabricar» es 作る (つくる): 手作り (てづくり, hecho a mano). También さ: 作業 (さぎょう, tarea), 動作 (どうさ, movimiento).'
+  ejemplos2: [[作る, つくる, hacer; fabricar], [手作り, てづくり, hecho a mano]]
+  notas: 'También さ: 作業 (さぎょう, tarea), 動作 (どうさ, movimiento). Detrás de otra palabra つくり puede sonar づくり (手作り).'
   similares: [昨]
 
 成:
@@ -486,12 +492,14 @@
   significado: corazón
   secundarios: [mente]
   lectura: しん
-  motivo_lectura: 'しん es la más productiva (安心, 中心).'
+  lectura2: こころ
+  motivo_lectura: 'しん es la más productiva en compuestos (安心, 中心); こころ es la palabra básica «corazón, mente».'
   componentes: []
   origen: 'Pictograma de un corazón.'
   mnemo_significado: 'De una curva baja y redonda saltan tres gotas. Imagina que siguen el latido del corazón.'
   ejemplos: [[安心, あんしん, tranquilidad], [中心, ちゅうしん, centro], [心配, しんぱい, preocupación]]
-  notas: 'La palabra 心 (こころ) significa «corazón, mente». Suena ごころ en 真心 (まごころ, sinceridad). A la izquierda de otros kanji toma la forma 忄.'
+  ejemplos2: [[心, こころ, corazón; mente], [心から, こころから, de corazón; sinceramente], [真心, まごころ, sinceridad]]
+  notas: 'Detrás de otra palabra こころ puede sonar ごころ (真心). A la izquierda de otros kanji toma la forma 忄.'
   similares: [必]
 
 元:
@@ -527,8 +535,8 @@
   motivo_lectura: 'しょう es la más frecuente en compuestos; すく(ない) y すこ(し) son dos palabras básicas que van en las notas.'
   componentes: [小, 丿]
   mnemo_significado: 'A algo pequeño (小) un tobogán (丿) le quita un trozo: queda poco.'
-  ejemplos: [[少年, しょうねん, chico; muchacho], [少女, しょうじょ, chica; muchacha], [少々, しょうしょう, un poco]]
-  notas: 'Dos palabras básicas: 少し (すこし, un poco) y 少ない (すくない, escaso). Diferénciese de 小 (pequeño), que no lleva el trazo inclinado de abajo.'
+  ejemplos: [[少々, しょうしょう, un poco], [減少, げんしょう, disminución], [少数, しょうすう, minoría]]
+  notas: 'Dos palabras básicas: 少し (すこし, un poco) y 少ない (すくない, escaso). También 少年 (しょうねん, chico) y 少女 (しょうじょ, chica). Diferénciese de 小 (pequeño), que no lleva el trazo inclinado de abajo.'
   similares: [小]
 
 十:
@@ -593,11 +601,13 @@
   significado: este
   secundarios: [oriente]
   lectura: とう
-  motivo_lectura: 'とう es la lectura más productiva en compuestos (東京, 東洋).'
+  lectura2: ひがし
+  motivo_lectura: 'とう es la lectura más productiva en compuestos (東京, 東洋); ひがし es la palabra básica «este».'
   componentes: [木, 日]
   mnemo_significado: 'El día (日) despunta por detrás del árbol (木): por ahí sale el sol, por el este.'
   ejemplos: [[東京, とうきょう, Tokio], [東洋, とうよう, Oriente], [東北, とうほく, noreste; Tōhoku]]
-  notas: 'La palabra 東 se lee ひがし («este»), como en 東口 (ひがしぐち, salida este). En 東 los trazos de abajo se abren como las ramas de un árbol, a diferencia de 車 (vehículo).'
+  ejemplos2: [[東, ひがし, este], [東口, ひがしぐち, salida este], [東側, ひがしがわ, lado este]]
+  notas: 'En 東 los trazos de abajo se abren como las ramas de un árbol, a diferencia de 車 (vehículo).'
   similares: [車, 束]
 
 八:
@@ -620,7 +630,7 @@
   motivo_lectura: 'ぜん es la lectura de los compuestos (午前, 以前); まえ es la palabra «delante, antes».'
   componentes: [八, 月, 刂]
   mnemo_significado: 'Ocho (八) espadas (刂) brillan bajo la luna (月) cuando te acercas a la entrada. Los guardias están delante.'
-  mnemo_lectura2: 'El «maestro» siempre se pone delante de la clase → まえ.'
+  mnemo_lectura2: 'El maestro siempre se pone delante de la clase → まえ.'
   ejemplos: [[午前, ごぜん, mañana (a. m.)], [以前, いぜん, antes], [前回, ぜんかい, la vez anterior]]
   ejemplos2: [[前, まえ, delante; antes], [名前, なまえ, nombre], [駅前, えきまえ, frente a la estación]]
   notas: 'Tras una cantidad de tiempo, 〜前 (まえ) significa «hace…»: 三年前 (さんねんまえ, hace tres años).'
@@ -680,7 +690,7 @@
   componentes: []
   mnemo_significado: 'Una viga con forma de I: dos travesaños unidos por un pilar, la pieza básica de toda construcción.'
   ejemplos: [[工場, こうじょう, fábrica], [工事, こうじ, obras], [工業, こうぎょう, industria]]
-  notas: 'También く: 大工 (だいく, carpintero), 工夫 (くふう, ingenio; idea). Diferénciese de 土 (tierra) y de la katakana エ.'
+  notas: 'También く: 大工 (だいく, carpintero), 工夫 (くふう, ingenio; idea). Diferénciese de 土 (tierra) y del katakana エ.'
   similares: [土, 士]
 
 太:
@@ -725,9 +735,11 @@
 北:
   significado: norte
   lectura: ほく
-  motivo_lectura: 'ほく/ほっ/ぼく es el grupo más productivo en compuestos (北部, 北海道).'
+  lectura2: きた
+  motivo_lectura: 'ほく/ほっ/ぼく es el grupo más productivo en compuestos (北部, 北海道); きた es la palabra básica «norte».'
   componentes: [匕]
   mnemo_significado: 'Dos figuras sentadas espalda contra espalda, como la cuchara (匕) de la derecha y su reflejo: juntas se protegen del viento del norte.'
   ejemplos: [[北部, ほくぶ, la parte norte], [東北, とうほく, noreste; Tōhoku], [北海道, ほっかいどう, Hokkaidō]]
-  notas: 'La palabra 北 se lee きた («norte»), como en 北口 (きたぐち, salida norte). ほっ aparece en 北海道 y 北極 (ほっきょく, Polo Norte). En 敗北 (はいぼく, derrota) suena ぼく.'
+  ejemplos2: [[北, きた, norte], [北口, きたぐち, salida norte], [北側, きたがわ, lado norte]]
+  notas: 'ほっ aparece en 北海道 y 北極 (ほっきょく, Polo Norte). En 敗北 (はいぼく, derrota) suena ぼく.'
   similares: [比, 化]

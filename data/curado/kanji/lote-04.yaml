@@ -31,11 +31,14 @@
 馬:
   significado: caballo
   lectura: ば
+  lectura2: うま
+  motivo_lectura: ば aparece en compuestos como 競馬; うま es la palabra básica «caballo».
   componentes: [灬]
   mnemo_significado: Las cuatro marcas de fuego (灬) de abajo parecen chispas que levantan los cascos. Encima se alzan el lomo y la crin de un caballo.
   mnemo_lectura: Barro hasta en la crin del caballo después de la carrera → ば.
   ejemplos: [[競馬, けいば, carreras de caballos], [競馬場, けいばじょう, hipódromo], [白馬, はくば, caballo blanco]]
-  notas: La palabra suelta 馬 se lee うま. En 馬車 (ばしゃ, carruaje) se lee ば.
+  ejemplos2: [[馬, うま, caballo], [竹馬, たけうま, zancos]]
+  notas: En 馬車 (ばしゃ, carruaje) también se lee ば.
   similares: [鳥]
 
 江:
@@ -176,7 +179,7 @@
   componentes: [九, 丶]
   mnemo_significado: El nueve (九) curva su gancho alrededor de un punto (丶). El punto es el centro de un sello redondo.
   ejemplos: [[丸い, まるい, redondo], [丸み, まるみ, redondez], [丸太, まるた, tronco cortado]]
-  notas: La palabra 丸い se lee まるい. La lectura がん aparece en 一丸 (いちがん, como un solo bloque).
+  notas: La lectura がん aparece en 一丸 (いちがん, como un solo bloque).
   similares: [九]
 
 送:
@@ -270,12 +273,14 @@
   secundarios: [espíritu]
   aceptadas_extra: [deidad, divinidad]
   lectura: しん
-  motivo_lectura: しん es frecuente en compuestos como 神話 y 神道. El componente 申 comparte esa on'yomi.
+  lectura2: かみ
+  motivo_lectura: しん es frecuente en compuestos (神話, 神道) y la comparte 申; かみ es la palabra básica «dios».
   componentes: [礻, 申]
   fonetico: 申 (シン)
   mnemo_significado: Ante el altar (礻), los visitantes se turnan para declarar (申) en voz alta lo que le piden al dios.
   ejemplos: [[神話, しんわ, mito; mitología], [神道, しんとう, sintoísmo], [精神, せいしん, mente; espíritu]]
-  notas: La palabra suelta 神 se lee かみ. En 神社 (じんじゃ, santuario sintoísta) se lee じん.
+  ejemplos2: [[神, かみ, dios], [神様, かみさま, dios; divinidad], [女神, めがみ, diosa]]
+  notas: En 神社 (じんじゃ, santuario sintoísta) se lee じん; detrás de otra palabra かみ puede sonar がみ (女神).
   similares: [伸, 紳]
 
 玉:
@@ -370,7 +375,7 @@
   mnemo_significado: El andamio (开) está justo en el hueco del portón (門). Los operarios ya lo han quitado de en medio y ahora lo pueden abrir.
   ejemplos: [[開始, かいし, inicio], [開店, かいてん, apertura de una tienda], [開催, かいさい, celebración de un evento]]
   ejemplos2: [[開ける, あける, abrir], [幕開け, まくあけ, apertura; comienzo]]
-  notas: 開く también se lee ひらく cuando se abre un libro o se despliega algo.
+  notas: 開く se lee あく («abrirse») y también ひらく cuando se abre un libro o se despliega algo.
   similares: [閉, 間]
 
 命:
@@ -464,7 +469,7 @@
   aceptadas_extra: [aptitud, don]
   lectura: さい
   componentes: [扌]
-  mnemo_significado: La mano (扌) tiene su trazo corto inclinado hacia abajo, como si marcara el compás con un solo dedo. Esa mano tiene talento.
+  mnemo_significado: La mano (扌) baja su último trazo hacia la izquierda en vez de subirlo, como quien marca el compás con un solo dedo. Esa mano tiene talento.
   ejemplos: [[才能, さいのう, talento; aptitud], [天才, てんさい, genio; prodigio], [多才, たさい, polifacético; con muchos talentos]]
   notas: 才 también se escribe en lugar de 歳 al indicar la edad, como en ５才 (ごさい, cinco años).
   similares: [寸, 材]
@@ -577,12 +582,13 @@
   significado: estatura
   secundarios: [longitud, robusto]
   aceptadas_extra: [altura]
-  lectura: たけ
-  motivo_lectura: たけ expresa «estatura» en 背丈. La propuesta じょう aparece en compuestos que expresan resistencia, como 頑丈.
+  lectura: じょう
+  lectura2: たけ
+  motivo_lectura: じょう cubre el uso cotidiano (大丈夫, 丈夫, 頑丈); たけ expresa «estatura» en 背丈.
   componentes: [一, 乂]
   mnemo_significado: El uno (一) queda por encima del aspa (乂) marcada en la pared. Sube o baja la raya hasta que quede a la altura de tu cabeza y mida tu estatura.
-  ejemplos: [[丈, たけ, altura; largo], [背丈, せたけ, estatura], [草丈, くさたけ, altura de una planta]]
-  notas: じょう aparece en 頑丈 (がんじょう, robusto) y 大丈夫 (だいじょうぶ, estar bien; no hay problema).
+  ejemplos: [[大丈夫, だいじょうぶ, estar bien; no hay problema], [丈夫, じょうぶ, robusto; resistente], [頑丈, がんじょう, sólido]]
+  ejemplos2: [[丈, たけ, altura; largo], [背丈, せたけ, estatura], [草丈, くさたけ, altura de una planta]]
   similares: [又, 史]
 
 美:

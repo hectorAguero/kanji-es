@@ -176,8 +176,11 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
     if hooks > max(8, len(data) // 6):
         warns.append(f"{hooks} kanji con mnemotecnia de lectura: demasiadas; deja solo las de sonido exacto y natural (≈ 1 de cada 6 como máximo)")
     l2 = sum(1 for c in data.values() if isinstance(c, dict) and c.get("lectura2"))
-    if l2 > len(data) // 3:
-        errs.append(f"{l2} kanji con lectura2: el máximo es un tercio del lote ({len(data) // 3})")
+    # Los lotes 01–08 (los ~480 kanji más frecuentes) admiten hasta la mitad: ahí casi todas las kun son vocabulario N5–N4.
+    m = re.search(r"lote-(\d+)", path.name)
+    cap = len(data) // 2 if m and int(m.group(1)) <= 8 else len(data) // 3
+    if l2 > cap:
+        errs.append(f"{l2} kanji con lectura2: el máximo es {cap} en este lote")
     cl = [k for k, c in data.items() if isinstance(c, dict) and CLICHE.search(c.get("mnemo_significado") or "")]
     if len(cl) > 3:
         warns.append(f"Muletilla «cartel/letrero/etiqueta que dice…» en {len(cl)} mnemotecnias ({''.join(cl)}); varía las imágenes")

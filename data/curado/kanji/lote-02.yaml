@@ -48,7 +48,7 @@
 止:
   significado: parar
   secundarios: [cesar]
-  aceptadas_extra: [pararse, detener, detenerse]
+  aceptadas_extra: [pararse, detenerse]
   lectura: と.まる
   lectura2: し
   motivo_lectura: 止まる es el verbo básico para detenerse. し se usa en compuestos como 停止 y 中止.
@@ -184,7 +184,7 @@
   secundarios: [dueño, señor]
   lectura: しゅ
   componentes: [亠, 王]
-  mnemo_significado: Sobre el rey (王) se dibuja un gorro (亠) para que destaque en la foto. Es el personaje principal.
+  mnemo_significado: El gorro (亠) comparte su raya con el trazo de arriba del rey (王) y solo asoma un punto sobre la corona. Ese rey es el personaje principal.
   ejemplos: [[主演, しゅえん, papel principal], [主食, しゅしょく, alimento básico], [主催, しゅさい, organización de un evento]]
   notas: "主に (おもに) significa principalmente. En 地主 (じぬし, terrateniente), ぬし indica quién es el dueño."
   similares: [王, 玉]
@@ -224,10 +224,13 @@
   significado: orientarse
   secundarios: [dar hacia, dirigirse a]
   lectura: む.く
+  lectura2: こう
+  motivo_lectura: 向く (むく) es el verbo básico; こう es muy productiva en compuestos como 方向 y 傾向.
   componentes: [丿, 冂, 口]
   mnemo_significado: Bajo el tobogán (丿) hay una portería (冂) con una boca (口) cuadrada en el centro. Quien baja busca esa abertura para orientarse.
   ejemplos: [[向く, むく, mirar hacia; ser apto], [向き, むき, orientación; dirección], [前向き, まえむき, positivo; mirando al frente]]
-  notas: "向ける (むける) es orientar algo; 向こう (むこう) es «el otro lado; allá». En 方向 (ほうこう, dirección) y 傾向 (けいこう, tendencia) se lee こう."
+  ejemplos2: [[方向, ほうこう, dirección], [傾向, けいこう, tendencia], [向上, こうじょう, mejora]]
+  notas: "向ける (むける) es orientar algo; 向こう (むこう) es «el otro lado; allá»."
   similares: [同, 何]
 共:
   significado: juntos
@@ -274,10 +277,13 @@
   significado: esposo
   aceptadas_extra: [marido]
   lectura: ふ
+  lectura2: おっと
+  motivo_lectura: ふ aparece en compuestos como 夫妻; おっと es la palabra básica «esposo».
   componentes: [大]
   mnemo_significado: La figura grande (大) lleva una raya de más, como un sombrero que destaca en la foto de boda. Es el esposo.
   ejemplos: [[夫妻, ふさい, matrimonio; esposos], [夫人, ふじん, señora; esposa]]
-  notas: "夫 (おっと) significa esposo. 夫婦 (ふうふ) es una pareja casada. En 大丈夫 (だいじょうぶ, estar bien) se lee ぶ."
+  ejemplos2: [[夫, おっと, esposo; marido]]
+  notas: "夫婦 (ふうふ) es una pareja casada. En 大丈夫 (だいじょうぶ, estar bien) se lee ぶ."
   similares: [大, 天, 失]
 身:
   significado: cuerpo humano
@@ -374,7 +380,7 @@
   aceptadas_extra: [medio, media]
   lectura: はん
   componentes: [丶, 二, 十]
-  mnemo_significado: El tallo de diez (十) corta por el centro las rayas de dos (二). El punto (丶) de arriba señala el corte por la mitad.
+  mnemo_significado: Un punto (丶) y su pareja inclinada miran desde arriba cómo el tallo del diez (十) corta por el centro las rayas del dos (二), justo por la mitad.
   ejemplos: [[半, はん, mitad; media (hora)], [後半, こうはん, segunda mitad], [前半, ぜんはん, primera mitad]]
   notas: 半ば (なかば) significa «a mitad de» o «en parte».
   similares: [平]
@@ -452,7 +458,7 @@
   aceptadas_extra: [relacionado con, referente a]
   lectura: てき
   componentes: [白, 勺]
-  mnemo_significado: Dibuja un cucharón (勺) en una hoja en blanco (白). Métela en el archivo de todo lo relativo a la cocina y recuerda la expresión «relativo a».
+  mnemo_significado: Dibuja un cucharón (勺) en una hoja en blanco (白) y guárdala en el archivo de todo lo relativo a la cocina.
   ejemplos: [[法的, ほうてき, jurídico; relativo a la ley], [知的, ちてき, intelectual], [劇的, げきてき, dramático; espectacular]]
   notas: "〜的 (てき) forma adjetivos. La palabra 的 (まと) es el blanco al que se apunta."
 信:
@@ -462,7 +468,8 @@
   componentes: [亻, 言]
   mnemo_significado: Una persona (亻) promete devolver la llave. Cumple lo que acaba de decir (言) y se gana tu confianza.
   ejemplos: [[自信, じしん, confianza en uno mismo], [信仰, しんこう, fe religiosa], [信号, しんごう, señal; semáforo]]
-  similares: [計]
+  notas: El verbo 信じる (しんじる) significa «creer» o «confiar».
+  similares: [倍]
 円:
   significado: círculo
   secundarios: [yen]
@@ -510,7 +517,7 @@
   similares: [了, 矛]
 売:
   significado: vender
-  secundarios: [venderse]
+  secundarios: [venta]
   lectura: ばい
   lectura2: う.る
   motivo_lectura: ばい se usa en compuestos como 販売 y 売店. 売る es el verbo básico para «vender».
