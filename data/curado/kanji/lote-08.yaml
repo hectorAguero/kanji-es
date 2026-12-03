@@ -136,7 +136,7 @@
   componentes: [囗, 井]
   mnemo_significado: 'Levantas un recinto (囗) alrededor de un pozo (井) cuyo perímetro quieres rodear.'
   ejemplos: [[周囲, しゅうい, alrededores; entorno], [範囲, はんい, alcance; rango], [雰囲気, ふんいき, ambiente; atmósfera]]
-  ejemplos2: [[囲む, かこむ, rodear; cercar], [囲い, かこい, cercado; valla], [囲う, かこう, cercar; encerrar]]
+  ejemplos2: [[囲む, かこむ, rodear; cercar], [取り囲む, とりかこむ, rodear; cercar], [囲み, かこみ, cerco; recuadro]]
   notas: 'En su forma tradicional (圍) llevaba el componente 韋, que explica la lectura い compartida con 違 y 偉.'
   similares: [困, 固]
 
@@ -184,7 +184,7 @@
   motivo_lectura: 'もど es la única lectura en uso; se elige もど(る) en lugar de もど(す) porque coincide con el sentido principal «volver».'
   componentes: [戸, 大]
   mnemo_significado: 'Atraviesas la puerta (戸) grande (大) de casa cuando te toca volver.'
-  ejemplos: [[戻る, もどる, volver; regresar], [戻す, もどす, devolver; poner en su sitio], [後戻り, あともどり, retroceso; marcha atrás]]
+  ejemplos: [[戻る, もどる, volver; regresar], [戻り, もどり, regreso; vuelta], [後戻り, あともどり, retroceso; marcha atrás]]
   notas: '戻る (もどる) es intransitivo («volver») y 戻す (もどす) es transitivo («devolver»).'
   similares: [涙, 房]
 
@@ -394,8 +394,8 @@
   motivo_lectura: 'あま(い) es el adjetivo básico «dulce» y domina con claridad; かん aparece sobre todo en compuestos formales.'
   componentes: [廿]
   mnemo_significado: 'Una boca en forma de veinte (廿) con una rayita de caramelo en el medio que sabe dulce.'
-  ejemplos: [[甘い, あまい, dulce; indulgente], [甘み, あまみ, dulzor], [甘やかす, あまやかす, mimar; consentir]]
-  notas: 'La lectura on es かん: 甘味料 (かんみりょう, edulcorante), 甘美 (かんび, dulce; delicioso).'
+  ejemplos: [[甘い, あまい, dulce; indulgente], [甘み, あまみ, dulzor], [甘酢, あまず, vinagre dulce]]
+  notas: 'De la misma raíz: 甘やかす (あまやかす, mimar; consentir). La lectura on es かん: 甘味料 (かんみりょう, edulcorante), 甘美 (かんび, dulce; delicioso).'
   similares: [某, 紺, 世]
 
 芝:
@@ -484,8 +484,8 @@
   componentes: [弓, 厶, 虫]
   mnemo_significado: 'Un insecto (虫) con un escudo en triángulo (厶) logra tensar un arco (弓) enorme: es increíblemente fuerte.'
   ejemplos: [[強化, きょうか, fortalecimiento; refuerzo], [強力, きょうりょく, poderoso; potente], [強制, きょうせい, coerción; imposición]]
-  ejemplos2: [[強い, つよい, fuerte; intenso], [強さ, つよさ, fuerza; intensidad], [強める, つよめる, fortalecer]]
-  notas: 'También se lee ごう en 強盗 (ごうとう, asaltante; ladrón) y 強引 (ごういん, a la fuerza), y し(いる) en 強いる (しいる, obligar).'
+  ejemplos2: [[強い, つよい, fuerte; intenso], [強さ, つよさ, fuerza; intensidad], [強み, つよみ, punto fuerte; ventaja]]
+  notas: 'De la misma raíz: 強める (つよめる, fortalecer). También se lee ごう en 強盗 (ごうとう, asaltante; ladrón) y 強引 (ごういん, a la fuerza), y し(いる) en 強いる (しいる, obligar).'
   similares: [弱, 引]
 
 独:
@@ -595,8 +595,8 @@
   componentes: [⻖, 夅]
   mnemo_significado: 'Por la ladera de una colina (⻖) hay unos peldaños (夅) tallados para poder descender.'
   ejemplos: [[以降, いこう, a partir de; en adelante], [下降, かこう, descenso; caída], [降伏, こうふく, rendición]]
-  ejemplos2: [[降りる, おりる, descender; bajarse], [乗り降り, のりおり, subir y bajar de un transporte], [降ろす, おろす, bajar algo; descargar]]
-  notas: 'Otra lectura kun esencial es ふ(る) para lluvia o nieve: 降る (ふる, caer lluvia o nieve), 雨降り (あめふり, tiempo lluvioso).'
+  ejemplos2: [[降りる, おりる, descender; bajarse], [乗り降り, のりおり, subir y bajar de un transporte], [飛び降りる, とびおりる, saltar desde lo alto]]
+  notas: 'La pareja transitiva es 降ろす (おろす, bajar algo; descargar). Otra lectura kun esencial es ふ(る) para lluvia o nieve: 降る (ふる, caer lluvia o nieve), 雨降り (あめふり, tiempo lluvioso).'
   similares: [隆, 除, 陸]
 
 価:
@@ -646,9 +646,10 @@
   motivo_lectura: 'ざん es muy productiva (残業, 残念, 残高) y la comparte con 桟 por el fonético 戋; のこ(る) es un verbo básico.'
   componentes: [歹, 戋]
   fonetico: 戋 (ザン)
-  mnemo_significado: 'Después de pasar un arma de doble filo (戋), solo un esqueleto (歹) logra quedar.'
+  mnemo_significado: 'De una era remota, en el museo solo un esqueleto (歹) de dinosaurio y un arma de doble filo (戋) oxidada logran quedar.'
   ejemplos: [[残業, ざんぎょう, horas extra], [残念, ざんねん, lamentable; qué pena], [残高, ざんだか, saldo bancario]]
-  ejemplos2: [[残る, のこる, quedar; sobrar], [残す, のこす, dejar; guardar], [残り, のこり, resto; sobrante]]
+  ejemplos2: [[残る, のこる, quedar; sobrar], [残り, のこり, resto; sobrante], [生き残り, いきのこり, superviviente]]
+  notas: 'La pareja transitiva es 残す (のこす, dejar; guardar).'
   similares: [浅, 銭, 桟]
 
 刈:
@@ -711,7 +712,7 @@
   fonetico: 令 (レイ)
   mnemo_significado: 'Das la orden (令) de traer hielo (冫) para que todo se ponga bien frío.'
   ejemplos: [[冷蔵庫, れいぞうこ, refrigerador; nevera], [冷静, れいせい, calma; serenidad], [冷凍, れいとう, congelación]]
-  ejemplos2: [[冷たい, つめたい, frío (al tacto); frío (de trato)], [冷たい戦争, つめたいせんそう, guerra fría (= 冷戦)]]
+  ejemplos2: [[冷たい, つめたい, frío (al tacto); frío (de trato)]]
   notas: También se lee ひ(える) en 冷える (ひえる, enfriarse) y 冷やす (ひやす, enfriar), y さ(める) en 冷める (さめる, enfriarse una bebida o el entusiasmo).
   similares: [令, 鈴, 零]
 
@@ -747,8 +748,7 @@
   lectura: の.びる
   motivo_lectura: 'の(びる)/の(ばす) domina claramente en el uso cotidiano; しん aparece sobre todo en compuestos técnicos y financieros.'
   componentes: [亻, 申]
-  fonetico: 申 (シン)
   mnemo_significado: 'Una persona (亻) se levanta de su asiento para declarar (申) con voz alta y aprovecha para estirarse.'
-  ejemplos: [[伸びる, のびる, estirarse; crecer], [伸ばす, のばす, estirar; alargar], [伸び, のび, crecimiento; extensión]]
-  notas: 'La lectura on es しん, igual que su componente fonético 申: 伸縮 (しんしゅく, elasticidad), 急伸 (きゅうしん, subida brusca).'
+  ejemplos: [[伸びる, のびる, estirarse; crecer], [伸び, のび, crecimiento; extensión], [伸び伸び, のびのび, a sus anchas; con soltura]]
+  notas: 'La pareja transitiva es 伸ばす (のばす, estirar; alargar). La lectura on es しん, igual que su componente fonético 申: 伸縮 (しんしゅく, elasticidad), 急伸 (きゅうしん, subida brusca).'
   similares: [申, 神, 仲]

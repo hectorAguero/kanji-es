@@ -11,7 +11,7 @@
   semantico: 重 (pesado) + 力 (fuerza)
   mnemo_significado: Si empujas algo pesado (重) con mucha fuerza (力), por fin logra moverse.
   ejemplos: [[運動, うんどう, ejercicio físico; movimiento], [活動, かつどう, actividad], [移動, いどう, traslado; desplazamiento]]
-  ejemplos2: [[動く, うごく, moverse], [動かす, うごかす, mover (algo)], [動き, うごき, movimiento]]
+  ejemplos2: [[動く, うごく, moverse], [動き, うごき, movimiento], [身動き, みうごき, movimiento (del cuerpo)]]
   notas: 'うご(く) es intransitivo («moverse») y うご(かす) transitivo («mover algo»).'
   similares: [働, 重]
 
@@ -117,7 +117,6 @@
   lectura: かれ
   motivo_lectura: かれ es la palabra básica «él» y la más usada; la on'yomi ひ solo aparece en 彼岸, así que se omite como segunda tarjeta.
   componentes: [彳, 皮]
-  fonetico: 皮 (ヒ)
   mnemo_significado: Ese paso (彳) decidido y esa piel (皮) tostada por el sol pertenecen a él.
   mnemo_lectura: Él se pone una careta para que nadie lo reconozca → かれ.
   ejemplos: [[彼, かれ, él; novio], [彼ら, かれら, ellos], [彼氏, かれし, novio]]
@@ -150,7 +149,6 @@
   componentes: [宀, 元]
   fonetico: 元 (カン)
   mnemo_significado: 'Le pones el tejado (宀) a la casa que levantaste desde su origen (元): por fin la logras completar.'
-  mnemo_lectura: Al completar el trabajo, todos se ponen a cantar → かん.
   ejemplos: [[完成, かんせい, finalización; obra terminada], [完全, かんぜん, completo; perfecto], [完了, かんりょう, conclusión; finalización]]
   similares: [院, 元, 冠]
 
@@ -374,8 +372,8 @@
   componentes: [聿, 廴]
   mnemo_significado: Con una brocha (聿) trazas los planos y das un paso largo (廴) por el terreno para empezar a construir.
   ejemplos: [[建設, けんせつ, construcción], [建築, けんちく, arquitectura; construcción], [再建, さいけん, reconstrucción]]
-  ejemplos2: [[建てる, たてる, construir; edificar], [建つ, たつ, construirse; alzarse]]
-  notas: 'También se usa たて en 建物 (たてもの, edificio) y だて para plantas de un edificio: 二階建て (にかいだて, de dos pisos). En 建立 (こんりゅう, erigir un templo) se lee こん.'
+  ejemplos2: [[建てる, たてる, construir; edificar], [建物, たてもの, edificio], [建て前, たてまえ, postura oficial; fachada]]
+  notas: 'El intransitivo es 建つ (たつ, construirse; alzarse). Como sufijo suena だて para plantas de un edificio: 二階建て (にかいだて, de dos pisos). En 建立 (こんりゅう, erigir un templo) se lee こん.'
   similares: [健, 延, 庭]
 
 抜:
@@ -513,7 +511,8 @@
   semantico: 亻 (persona)
   mnemo_significado: Una persona (亻) de apellido (氏) humilde se agacha hasta tocar el suelo con un uno (一) porque es muy bajo.
   ejemplos: [[最低, さいてい, el mínimo; el peor], [低下, ていか, descenso; caída], [低温, ていおん, baja temperatura]]
-  ejemplos2: [[低い, ひくい, bajo], [低める, ひくめる, bajar; reducir]]
+  ejemplos2: [[低い, ひくい, bajo]]
+  notas: 'De la misma raíz: 低める (ひくめる, bajar; reducir).'
   similares: [底, 抵, 紙]
 
 産:
@@ -538,10 +537,9 @@
   motivo_lectura: きゃく es la lectura más frecuente (客, 観客, 客室); la otra on'yomi かく (de su fonético 各) se detalla en notas.
   componentes: [宀, 各]
   semantico: 宀 (tejado)
-  fonetico: 各 (カク・キャク)
   mnemo_significado: Bajo tu tejado (宀) atiendes con esmero a cada uno (各) que entra, porque es un cliente.
   ejemplos: [[客, きゃく, cliente; invitado], [観客, かんきゃく, espectadores; público], [客室, きゃくしつ, habitación de huéspedes]]
-  notas: 'También se lee かく/かっ en palabras clave: 客観的 (かっかんてき, objetivo) y 旅客機 (りょかっき, avión de pasajeros). En cortesía se dice お客さん (おきゃくさん).'
+  notas: 'También se lee かく/かっ en palabras clave: 客観的 (かっかんてき, objetivo) y 旅客 (りょかく, pasajero). En cortesía se dice お客さん (おきゃくさん).'
   similares: [各, 格, 容]
 
 周:
@@ -604,7 +602,7 @@
   componentes: [今, 口]
   semantico: 口 (boca)
   mnemo_significado: 'Ahora (今) te metes en la boca (口) una cucharada donde cabe de todo: arroz, carne y verduras, sin nada por incluir.'
-  ejemplos: [[含む, ふくむ, incluir; contener], [含める, ふくめる, incluir (en una cuenta)], [含み, ふくみ, matiz; sentido oculto]]
+  ejemplos: [[含む, ふくむ, incluir; contener], [含み, ふくみ, matiz; sentido oculto]]
   ejemplos2: [[含有, がんゆう, contenido (de una sustancia)], [包含, ほうがん, inclusión]]
   notas: '含む (ふくむ) suele usarse para ingredientes o elementos incluidos, y 含める (ふくめる) cuando el sujeto incluye algo conscientemente.'
   similares: [念, 令, 合]

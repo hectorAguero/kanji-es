@@ -206,7 +206,7 @@
   componentes: []
   mnemo_significado: Dos trazos que se cruzan formando una mano abierta que pide algo y, además, otra cosa.
   mnemo_lectura: Una mata de flores y, además, otra más → また.
-  ejemplos: [[又は, または, o; o bien]]
+  ejemplos: [[又, また, otra vez; además], [又は, または, o; o bien]]
   notas: 'La palabra また («otra vez; además») suele escribirse en hiragana, salvo en textos formales como 又は.'
   similares: [文, 友]
 
@@ -257,8 +257,8 @@
   componentes: [丿, 又]
   mnemo_significado: Bajando por un tobogán (丿) estiras además (又) la mano hacia la meta que quieres alcanzar.
   ejemplos: [[普及, ふきゅう, difusión; popularización], [追及, ついきゅう, investigación; persecución], [言及, げんきゅう, mención; referencia]]
-  ejemplos2: [[及ぶ, およぶ, alcanzar; llegar a], [及ぼす, およぼす, ejercer; causar]]
-  notas: 'La conjunción formal 及び (および) significa «y; así como».'
+  ejemplos2: [[及ぶ, およぶ, alcanzar; llegar a], [及び, および, y; así como]]
+  notas: '及び (および) es la conjunción formal «y; así como». La pareja transitiva es 及ぼす (およぼす, ejercer; causar).'
   similares: [吸, 級]
 
 受:
@@ -389,8 +389,8 @@
   componentes: [八, 刀]
   mnemo_significado: Con una espada (刀) cortas algo en ocho (八) trozos para quedarte con cada parte.
   ejemplos: [[自分, じぶん, uno mismo], [十分, じゅうぶん, suficiente], [気分, きぶん, estado de ánimo]]
-  ejemplos2: [[分ける, わける, dividir; repartir], [分かれる, わかれる, dividirse; bifurcarse], [引き分け, ひきわけ, empate]]
-  notas: 'Para minutos se lee ふん/ぷん (五分 ごふん, 十分 じゅっぷん). También ぶ (大分 だいぶ, bastante) y わ(かる) en 分かる (entender).'
+  ejemplos2: [[分ける, わける, dividir; repartir], [引き分け, ひきわけ, empate], [見分ける, みわける, distinguir]]
+  notas: 'El intransitivo es 分かれる (わかれる, dividirse). Para minutos se lee ふん/ぷん (五分 ごふん, 十分 じゅっぷん). También ぶ (大分 だいぶ, bastante) y わ(かる) en 分かる (entender).'
   similares: [公, 切]
 
 初:
@@ -599,7 +599,7 @@
   componentes: [女, 台]
   mnemo_significado: Una mujer (女) sube a una base (台) para dar la señal de salida y hacer que todo vuelva a empezar.
   ejemplos: [[開始, かいし, comienzo; inicio], [年始, ねんし, principio de año], [始発, しはつ, primer tren del día]]
-  ejemplos2: [[始める, はじめる, empezar (algo)], [始まる, はじまる, empezar (por sí solo)], [始まり, はじまり, comienzo; origen]]
+  ejemplos2: [[始める, はじめる, empezar (algo)], [始め, はじめ, comienzo; principio], [手始め, てはじめ, primer paso; inicio]]
   similares: [治, 台]
 
 存:
@@ -678,7 +678,7 @@
   semantico: 夕 + 夕
   mnemo_significado: Un atardecer (夕) tras otro atardecer (夕) que se acumulan sin parar hasta que ya es mucho.
   ejemplos: [[多数, たすう, gran número; mayoría], [多分, たぶん, probablemente], [多様, たよう, diverso; variado]]
-  ejemplos2: [[多い, おおい, numeroso; abundante], [多く, おおく, mucho; gran cantidad], [数多く, かずおおく, en gran número]]
+  ejemplos2: [[多い, おおい, numeroso; abundante], [数多く, かずおおく, en gran número]]
   similares: [夕, 名]
 
 直:
@@ -752,5 +752,5 @@
   componentes: [亻, 主]
   mnemo_significado: Una persona (亻) que es el dueño principal (主) de su casa elige ese lugar para residir.
   ejemplos: [[住所, じゅうしょ, dirección postal], [住民, じゅうみん, residente; habitante], [住宅, じゅうたく, vivienda]]
-  ejemplos2: [[住む, すむ, vivir; residir], [住まい, すまい, vivienda; hogar], [住み心地, すみごこち, comodidad de una vivienda]]
+  ejemplos2: [[住む, すむ, vivir; residir], [住み心地, すみごこち, comodidad de una vivienda], [住み込み, すみこみ, trabajo con alojamiento]]
   similares: [注, 柱, 往]

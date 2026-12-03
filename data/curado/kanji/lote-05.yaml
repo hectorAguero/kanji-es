@@ -130,7 +130,6 @@
   motivo_lectura: じょう domina ampliamente en palabras frecuentes; 青 es su componente fonético (comparte じょう con 静 y せい con la serie de 青).
   componentes: [忄, 青]
   semantico: 忄 (corazón)
-  fonetico: 青 (セイ・ジョウ)
   mnemo_significado: Un corazón (忄) teñido de azul (青) rebosa sentimiento.
   ejemplos:
     - [感情, かんじょう, emoción; sentimiento]
@@ -288,7 +287,6 @@
   motivo_lectura: も(つ)/も(ち) triplica en uso a じ y es un verbo básico; el componente fonético 寺 aporta la lectura on じ en compuestos formales.
   componentes: [扌, 寺]
   semantico: 扌 (mano)
-  fonetico: 寺 (ジ)
   mnemo_significado: Con una sola mano (扌) no puedes levantar un templo (寺), pero sí sostener su linterna.
   ejemplos:
     - [持つ, もつ, sostener; tener; llevar]
@@ -776,7 +774,7 @@
   componentes: [牛, 寺]
   mnemo_significado: 'Una vaca (牛) cuidada dentro de un templo (寺) no es cualquiera: es un animal especial.'
   ejemplos: [[特に, とくに, especialmente; en particular], [特殊, とくしゅ, especial; particular], [特急, とっきゅう, tren expreso]]
-  notas: 'Antes de consonante sorda suena とっ: 特許 (とっきょ, patente), 特権 (とっけん, privilegio), 特訓 (とっくん, entrenamiento intensivo).'
+  notas: 'En varias palabras frecuentes suena とっ: 特許 (とっきょ, patente), 特急 (とっきゅう, tren expreso), 特権 (とっけん, privilegio). No es una regla fija: 特殊 se lee とくしゅ.'
   similares: [持, 時, 待]
 
 欠:
@@ -840,12 +838,12 @@
   ejemplos:
     - [乗る, のる, subir (a un vehículo); montar]
     - [乗り物, のりもの, vehículo; medio de transporte]
-    - [乗せる, のせる, subir (a alguien o algo); llevar]
+    - [乗り換え, のりかえ, transbordo]
   ejemplos2:
     - [乗車, じょうしゃ, subir a un vehículo; abordar]
     - [乗客, じょうきゃく, pasajero]
     - [搭乗, とうじょう, embarque (avión o barco)]
-  notas: '乗る es intransitivo («subirse») y 乗せる transitivo («cargar; llevar a alguien»). También aparece en 乗換 (のりかえ, transbordo).'
+  notas: '乗る es intransitivo («subirse») y 乗せる transitivo («cargar; llevar a alguien»). '
   similares: [剰, 垂, 重]
 
 矢:

@@ -75,7 +75,12 @@ def forms(r: str) -> set[str]:
     r = hira(r).replace("-", "")
     if "." in r:
         a, b = r.split(".", 1)
-        return {a, a + b}
+        out = {a, a + b}
+        # Forma continuativa absorbida en la furigana: 建(たて)物 de た.てる, 話(はなし) de はな.す.
+        u2i = dict(zip("うくぐすつぬぶむる", "いきぎしちにびみり"))
+        if b[-1:] in u2i:
+            out |= {a + b[:-1], a + b[:-1] + u2i[b[-1]]}
+        return out
     return {r}
 
 
