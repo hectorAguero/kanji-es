@@ -4,27 +4,25 @@
 
 上:
   significado: arriba
-  secundarios: [encima]
-  aceptadas_extra: [sobre, parte superior]
+  secundarios: [encima, parte superior]
   lectura: じょう
-  lectura2: あ.げる
-  motivo_lectura: 'じょう es la más productiva en compuestos (以上, 向上); あ(げる)/あ(がる) es la kun más frecuente y forma los verbos básicos de «subir».'
+  lectura2: うえ
+  motivo_lectura: 'じょう es la más productiva en compuestos (以上, 向上). うえ es la palabra básica para «arriba».'
   componentes: [卜, 一]
   mnemo_significado: 'Una varita (卜) clavada encima de la raya de uno (一), que hace de suelo, apunta hacia arriba.'
-  ejemplos: [[以上, いじょう, más de; o más], [向上, こうじょう, mejora; progreso], [屋上, おくじょう, azotea]]
-  ejemplos2: [[上げる, あげる, subir; levantar], [上がる, あがる, subir; elevarse], [値上げ, ねあげ, subida de precios]]
-  notas: 'La palabra suelta 上 se lee うえ (arriba, encima): 年上 (としうえ, mayor que uno). También うわ en 上着 (うわぎ, chaqueta) y のぼ(る) «subir» en 上り坂 (のぼりざか, cuesta arriba). 上手 (じょうず, hábil) tiene lectura especial.'
+  ejemplos: [[以上, いじょう, … o más; como mínimo], [向上, こうじょう, mejora; progreso], [屋上, おくじょう, azotea]]
+  ejemplos2: [[上, うえ, arriba; encima], [真上, まうえ, justo encima], [年上, としうえ, de mayor edad]]
+  notas: 'あ(げる) significa «subir o levantar algo» (上げる) y あ(がる), «subir o elevarse» (上がる). También うわ en 上着 (うわぎ, chaqueta), のぼ(る) en 上り坂 (のぼりざか, cuesta arriba) y la lectura especial じょうず en 上手 (hábil).'
   similares: [下, 止]
 
 行:
   significado: ir
   secundarios: [realizar]
-  aceptadas_extra: [llevar a cabo]
   lectura: こう
   lectura2: い.く
   motivo_lectura: 'こう es la más productiva (銀行, 旅行); い(く) «ir» es uno de los verbos más básicos, así que se añade como segunda tarjeta.'
   componentes: [彳]
-  mnemo_significado: 'A la izquierda, el paso (彳) de alguien; a la derecha, otro paso igual que lo sigue. Paso a paso es como se va a cualquier sitio.'
+  mnemo_significado: 'El paso (彳) de la izquierda se acerca a un poste a la derecha, con dos brazos y un gancho. Es el cartel que señala adónde ir.'
   ejemplos: [[銀行, ぎんこう, banco], [旅行, りょこう, viaje], [行動, こうどう, acción; conducta]]
   ejemplos2: [[行く, いく, ir], [行き先, いきさき, destino]]
   notas: 'También ぎょう: 行事 (ぎょうじ, evento), 行列 (ぎょうれつ, cola; fila). ゆ(く) es una variante de 行く: 行き (ゆき, ida). おこな(う) significa «realizar»: 行う (おこなう).'
@@ -32,7 +30,7 @@
 子:
   significado: niño
   secundarios: [hijo]
-  aceptadas_extra: [niña, hija, criatura]
+  aceptadas_extra: [niña, criatura]
   lectura: し
   lectura2: こ
   motivo_lectura: 'し es la más productiva en compuestos (女子, 原子); こ es la palabra «niño, hijo» y aparece en 子供.'
@@ -48,70 +46,61 @@
   significado: mano
   aceptadas_extra: [manos]
   lectura: て
-  lectura2: しゅ
-  motivo_lectura: 'て es con mucho la más frecuente y es la palabra «mano»; しゅ se añade porque forma muchas palabras comunes (選手, 歌手, 握手).'
+  motivo_lectura: 'て es con mucho la lectura más frecuente y es la palabra «mano».'
   componentes: []
   origen: 'Pictograma de una mano con los dedos extendidos.'
   mnemo_significado: 'El trazo vertical es el brazo y las tres rayas, los dedos abiertos de una mano.'
   mnemo_lectura: 'Te tiendo la mano → て.'
   ejemplos: [[手, て, mano], [右手, みぎて, mano derecha], [苦手, にがて, malo para algo]]
-  ejemplos2: [[選手, せんしゅ, jugador; deportista], [歌手, かしゅ, cantante], [握手, あくしゅ, apretón de manos]]
-  notas: 'En compuestos て puede sonar で: 派手 (はで, llamativo). 上手 (じょうず, hábil) y 下手 (へた, torpe) tienen lecturas especiales.'
+  notas: 'En compuestos て puede sonar で (派手 はで, llamativo). También しゅ en 握手 (あくしゅ, apretón de manos) y 選手 (せんしゅ, deportista). 上手 (じょうず, hábil) y 下手 (へた, torpe) tienen lecturas especiales.'
   similares: [毛]
 
 生:
   significado: vida
-  secundarios: [nacer, vivir]
-  aceptadas_extra: [crudo]
+  secundarios: [nacer, vivir, crudo]
   lectura: せい
-  lectura2: い.きる
-  motivo_lectura: 'せい es la más productiva (学生, 人生); い(きる) «vivir» es un verbo básico, así que se añade como segunda tarjeta. 生 tiene muchísimas lecturas kun; las demás van en las notas.'
+  motivo_lectura: 'せい es la más productiva (学生, 人生).'
   componentes: []
   mnemo_significado: 'Sobre la raya del suelo crece un brote que abre sus hojas al sol: así empieza la vida.'
-  mnemo_lectura: 'Celebras la vida con una tarta de seis velas → せい.'
   ejemplos: [[学生, がくせい, estudiante], [先生, せんせい, profesor], [人生, じんせい, vida (de una persona)]]
-  ejemplos2: [[生きる, いきる, vivir], [生き物, いきもの, ser vivo]]
-  notas: 'Otras lecturas frecuentes: しょう (一生 いっしょう, toda la vida), じょう (誕生日 たんじょうび, cumpleaños), う(まれる) «nacer» (生まれる) y なま «crudo» (生ビール なまビール, cerveza de barril).'
+  notas: 'Lecturas kun básicas: 生きる (いきる, vivir), 生まれる (うまれる, nacer) y 生 (なま, crudo). También しょう en 一生 (いっしょう, toda la vida) y じょう en 誕生日 (たんじょうび, cumpleaños).'
   similares: [牛, 主]
 
 入:
   significado: entrar
-  secundarios: [meter]
-  aceptadas_extra: [introducir]
+  secundarios: [meter, introducir]
   lectura: にゅう
-  lectura2: い.れる
-  motivo_lectura: 'にゅう es la más productiva (入学, 収入). Como segunda tarjeta se prefiere い(れる) «meter» a la propuesta い(る), que casi no se usa sola; comparten raíz (入り口). El verbo «entrar» es はい(る).'
+  lectura2: はい.る
+  motivo_lectura: 'にゅう es la más productiva (入学, 収入). はい(る) es el verbo básico «entrar».'
   componentes: []
-  mnemo_significado: 'Dos trazos que se apoyan el uno en el otro, como la entrada de una tienda de campaña: por ahí se entra.'
-  mnemo_lectura: 'Un ñu entra en casa sin llamar → にゅう.'
+  mnemo_significado: 'Dos trazos se apoyan uno en el otro y forman la abertura de una tienda de campaña. Levanta la lona para entrar.'
   ejemplos: [[入学, にゅうがく, ingreso en la escuela], [収入, しゅうにゅう, ingresos], [輸入, ゆにゅう, importación]]
-  ejemplos2: [[入れる, いれる, meter; poner], [入り口, いりぐち, entrada], [手入れ, ていれ, cuidado; mantenimiento]]
-  notas: '«Entrar» se dice 入る (はいる). Diferénciese de 人 (persona): en 入 el trazo largo es el de la derecha, que arranca desde arriba.'
+  ejemplos2: [[入る, はいる, entrar], [入り込む, はいりこむ, meterse en], [手に入る, てにはいる, llegar a tus manos]]
+  notas: '入れる (いれる) significa «meter». También い(る) en 入り口 (いりぐち, entrada). En 入 el trazo largo es el de la derecha y arranca desde arriba, a diferencia de 人 (persona).'
   similares: [人, 八]
 
 出:
   significado: salir
   secundarios: [sacar]
   lectura: しゅつ
-  lectura2: だ.す
-  motivo_lectura: 'しゅつ/しゅっ es la lectura on más productiva (出発, 出身); だ(す) «sacar» es la kun más frecuente. で(る) «salir», casi igual de frecuente, va en las notas.'
+  lectura2: で.る
+  motivo_lectura: 'しゅつ/しゅっ es la lectura on más productiva (出発, 出身). で(る) es el verbo básico «salir».'
   componentes: [山, 凵]
-  mnemo_significado: 'Una montaña (山) crece dentro de una caja abierta (凵) hasta que sale por arriba.'
+  mnemo_significado: 'Una montaña (山) empuja las paredes de una caja abierta (凵) hasta encontrar por dónde salir.'
   ejemplos: [[出身, しゅっしん, procedencia], [出発, しゅっぱつ, salida; partida], [外出, がいしゅつ, salir de casa]]
-  ejemplos2: [[出す, だす, sacar; enviar], [思い出す, おもいだす, recordar]]
-  notas: 'で(る) «salir» también es muy frecuente: 出る (でる), 出口 (でぐち, salida). Antes de k, p, s o t, しゅつ suena しゅっ.'
+  ejemplos2: [[出る, でる, salir], [出口, でぐち, salida], [出入り, でいり, entradas y salidas]]
+  notas: 'だ(す) significa «sacar» (出す) y aparece en 思い出す (おもいだす, recordar). En compuestos como 出身 (しゅっしん) y 出発 (しゅっぱつ), しゅつ suena しゅっ.'
   similares: [山]
 
 下:
   significado: abajo
-  secundarios: [debajo]
-  aceptadas_extra: [bajo, parte inferior]
+  secundarios: [debajo, parte inferior]
   lectura: か
   lectura2: した
   motivo_lectura: 'か es la lectura más productiva (地下, 以下); した es la palabra «abajo, debajo».'
   componentes: [一, 卜]
   mnemo_significado: 'De la raya de uno (一), que hace de techo, cuelga una varita (卜) que apunta hacia abajo.'
-  ejemplos: [[地下鉄, ちかてつ, metro], [地下, ちか, subsuelo; sótano], [以下, いか, menos de; lo siguiente]]
+  ejemplos: [[地下鉄, ちかてつ, metro], [地下, ちか, subsuelo; sótano], [以下, いか, … o menos; como máximo]]
   ejemplos2: [[下, した, abajo; debajo], [下着, したぎ, ropa interior], [靴下, くつした, calcetines]]
   notas: 'También げ (下車 げしゃ, bajarse de un vehículo), さ(げる) «bajar algo» (下げる), くだ(さる) en ください (por favor) y お(りる) «bajarse».'
   similares: [上, 不]
@@ -119,22 +108,18 @@
 方:
   significado: dirección
   secundarios: [lado, manera]
-  aceptadas_extra: [modo]
   lectura: ほう
-  lectura2: かた
-  motivo_lectura: 'ほう/ぽう es la más productiva (方法, 一方); かた/がた es muy frecuente como sufijo «manera de» y como forma respetuosa de «persona».'
+  motivo_lectura: 'ほう/ぽう es la más productiva (方法, 一方).'
   componentes: [亠]
   mnemo_significado: 'Bajo un gorro (亠), una figura estira el brazo hacia un lado para indicar la dirección.'
-  mnemo_lectura2: '¿En qué dirección queda Catar? Lo señalas con el brazo → かた.'
   ejemplos: [[方法, ほうほう, método], [地方, ちほう, región], [一方, いっぽう, por otra parte]]
-  ejemplos2: [[仕方, しかた, manera; modo], [見方, みかた, punto de vista], [夕方, ゆうがた, atardecer]]
-  notas: 'Como sufijo, 〜方 (かた) significa «manera de»: 読み方 (よみかた, manera de leer). あの方 (あのかた) es una forma respetuosa de decir «esa persona».'
+  notas: '〜方 (かた) significa «manera de»: 読み方 (よみかた, manera de leer). Suena がた en 夕方 (ゆうがた, atardecer). あの方 (あのかた) es una forma respetuosa de decir «esa persona».'
   similares: [万]
 
 会:
   significado: reunión
   secundarios: [encontrarse, asociación]
-  aceptadas_extra: [encuentro, reunirse]
+  aceptadas_extra: [encuentro]
   lectura: かい
   motivo_lectura: 'かい es con mucho la más frecuente (会社, 会議); el verbo あ(う) «verse con alguien» va en las notas.'
   componentes: [人, 云]
@@ -151,7 +136,6 @@
   motivo_lectura: 'Se cambia la propuesta (こ): しょう es casi igual de frecuente y es la lectura de los compuestos (小学校, 小説); ちい(さい) es el adjetivo básico «pequeño», como 大きい para 大. こ funciona como prefijo y va en las notas.'
   componentes: []
   mnemo_significado: 'Un gancho fino en el centro y dos migajas a los lados: todo en este kanji es pequeño.'
-  mnemo_lectura2: 'Algo tan pequeño, tan chiquitito → ちい(さい).'
   ejemplos: [[小学校, しょうがっこう, escuela primaria], [小説, しょうせつ, novela], [最小, さいしょう, mínimo]]
   ejemplos2: [[小さい, ちいさい, pequeño], [小さな, ちいさな, pequeño]]
   notas: 'Como prefijo se lee こ: 小屋 (こや, cabaña), 小麦 (こむぎ, trigo); a veces お: 小川 (おがわ, arroyo).'
@@ -160,7 +144,7 @@
 女:
   significado: mujer
   secundarios: [femenino]
-  aceptadas_extra: [femenina]
+  aceptadas_extra: [mujeres]
   lectura: じょ
   lectura2: おんな
   motivo_lectura: 'じょ es la más productiva (女性, 彼女); おんな es la palabra «mujer» (女の子), así que se añade como segunda tarjeta.'
@@ -173,12 +157,10 @@
 者:
   significado: alguien
   secundarios: [individuo]
-  aceptadas_extra: [sujeto]
   lectura: しゃ
   motivo_lectura: 'しゃ/じゃ es casi la única lectura en uso; もの aparece en unas pocas palabras.'
   componentes: [耂, 日]
-  mnemo_significado: 'Un anciano (耂) sentado al sol de cada día (日) en la plaza: en el pueblo todos saben que es alguien.'
-  mnemo_lectura: 'Ese alguien tan importante es el sha de Persia → しゃ.'
+  mnemo_significado: 'Cada día (日) queda una taza caliente en el banco de la plaza. Al amanecer, un anciano (耂) la ve y piensa: «Por aquí pasó alguien».'
   ejemplos: [[医者, いしゃ, médico], [記者, きしゃ, periodista], [患者, かんじゃ, paciente]]
   notas: 'Como sufijo forma palabras de persona, «el que…»: 学者 (がくしゃ, académico). La kun もの aparece en 若者 (わかもの, joven).'
   similares: [暑, 著]
@@ -191,7 +173,6 @@
   motivo_lectura: 'ない es con mucho la más frecuente (案内, 国内); うち va en las notas.'
   componentes: [冂, 人]
   mnemo_significado: 'Una persona (人) se mete bajo la portería (冂): ya está dentro.'
-  mnemo_lectura: 'Dentro de la caja guardas un naipe → ない.'
   ejemplos: [[案内, あんない, guía; orientación], [内容, ないよう, contenido], [国内, こくない, nacional; dentro del país]]
   notas: 'La kun うち (dentro) aparece en 内側 (うちがわ, lado interior). Diferénciese de 肉 (carne), que lleva dos 人 dentro.'
   similares: [肉, 円]
@@ -199,12 +180,12 @@
 立:
   significado: ponerse de pie
   secundarios: [estar de pie, erigir]
-  aceptadas_extra: [de pie]
+  aceptadas_extra: [pararse, levantarse]
   lectura: た.つ
   lectura2: りつ
   motivo_lectura: 'た(つ) es la lectura más frecuente y el verbo básico; りつ/りっ es la on de los compuestos (国立, 立派).'
   componentes: [亠]
-  mnemo_significado: 'Bajo un gorro (亠), una figura con las piernas bien plantadas sobre el suelo: alguien que se pone de pie.'
+  mnemo_significado: 'El gorro (亠) se eleva sobre dos piernas que se estiran. La raya de abajo es el suelo firme para ponerse de pie.'
   ejemplos: [[立つ, たつ, ponerse de pie], [役に立つ, やくにたつ, ser útil], [目立つ, めだつ, destacar]]
   ejemplos2: [[国立, こくりつ, nacional], [公立, こうりつ, público], [立派, りっぱ, magnífico]]
   notas: '立てる (たてる) significa «levantar, poner de pie algo». En compuestos た puede sonar だ (目立つ).'
@@ -217,7 +198,7 @@
   motivo_lectura: 'め es la más frecuente y es la palabra «ojo»; もく es la on de los compuestos (目的, 注目).'
   componentes: []
   origen: 'Pictograma de un ojo, girado en vertical.'
-  mnemo_significado: 'Un ojo puesto de pie: el marco es el párpado y las dos rayas de dentro, la pupila.'
+  mnemo_significado: 'Imagina un párpado de pie, con dos rayas en el centro que enmarcan el brillo del ojo.'
   mnemo_lectura: '¿Me miras a los ojos? → め.'
   ejemplos: [[目, め, ojo], [目玉, めだま, globo ocular], [役目, やくめ, función; papel]]
   ejemplos2: [[目的, もくてき, objetivo], [注目, ちゅうもく, atención], [科目, かもく, asignatura]]
@@ -228,14 +209,12 @@
   significado: arrozal
   secundarios: [campo de arroz]
   lectura: でん
-  lectura2: た
-  motivo_lectura: 'でん es la lectura de los compuestos (水田, 田園); た/だ es muy frecuente en nombres y apellidos (田中, 山田).'
+  motivo_lectura: 'でん es la lectura más productiva en compuestos (水田, 田園).'
   componentes: []
   origen: 'Pictograma de un campo dividido en parcelas.'
   mnemo_significado: 'Un campo visto desde arriba, dividido en cuatro parcelas por los caminos: un arrozal.'
   ejemplos: [[水田, すいでん, arrozal], [田園, でんえん, campiña], [油田, ゆでん, yacimiento de petróleo]]
-  ejemplos2: [[田んぼ, たんぼ, arrozal], [田植え, たうえ, plantación del arroz]]
-  notas: 'Aparece en muchísimos apellidos: 田中 (たなか), 山田 (やまだ). 田舎 (いなか, el campo; pueblo) tiene una lectura especial.'
+  notas: 'た aparece en 田んぼ (たんぼ, arrozal) y como だ en apellidos como 山田 (やまだ). 田舎 (いなか, el campo) tiene una lectura especial.'
   similares: [由, 申, 甲]
 
 自:
@@ -245,35 +224,32 @@
   lectura: じ
   motivo_lectura: 'じ es con mucho la más frecuente (自分, 自由); し aparece en 自然.'
   componentes: [目]
-  mnemo_significado: 'Un ojo (目) con un trazo encima parece una nariz. En Japón, para decir «yo mismo», uno se señala la nariz.'
+  mnemo_significado: 'Un ojo (目) con un trazo arriba parece una nariz. Señalar esa nariz con el dedo es señalarse a uno mismo.'
   ejemplos: [[自分, じぶん, uno mismo], [自由, じゆう, libertad], [自動車, じどうしゃ, automóvil]]
   notas: 'Con し: 自然 (しぜん, naturaleza). La kun みずか(ら) significa «por uno mismo»: 自ら (みずから).'
   similares: [目, 白, 首]
 
 力:
   significado: fuerza
-  secundarios: [poder]
-  aceptadas_extra: [potencia]
+  secundarios: [poder, potencia]
   lectura: りょく
-  lectura2: ちから
-  motivo_lectura: 'りょく es la más productiva (努力, 能力); ちから es la palabra «fuerza», así que se añade como segunda tarjeta.'
+  motivo_lectura: 'りょく es la más productiva (努力, 能力).'
   componentes: []
   mnemo_significado: 'Un brazo doblado que saca músculo: fuerza.'
   ejemplos: [[努力, どりょく, esfuerzo], [能力, のうりょく, capacidad], [協力, きょうりょく, cooperación]]
-  ejemplos2: [[力, ちから, fuerza], [力強い, ちからづよい, enérgico; vigoroso]]
-  notas: 'También りき: 力士 (りきし, luchador de sumo). Diferénciese de 刀 (espada): en 力 el trazo curvo sobresale por encima de la raya.'
+  notas: 'La palabra 力 (ちから) significa «fuerza». También りき en 力士 (りきし, luchador de sumo). En 力 el trazo curvo sobresale por encima de la raya, a diferencia de 刀 (espada).'
   similares: [刀, 万, 九]
 
 代:
-  significado: sustituir
-  secundarios: [generación, época]
-  aceptadas_extra: [reemplazar, sustituto]
+  significado: época
+  secundarios: [generación, sustituir, costo]
+  aceptadas_extra: [era]
   lectura: だい
   motivo_lectura: 'だい es con mucho la más frecuente (時代, 世代); か(わる) «sustituir» va en las notas.'
   componentes: [亻, 弋]
-  mnemo_significado: 'Una persona (亻) clava una estaca (弋) para marcar su turno de guardia; cuando se cansa, otra la sustituye.'
+  mnemo_significado: 'Una persona (亻) clava una estaca (弋) con una fecha grabada. Al cruzarla, el paisaje cambia como si empezara otra época.'
   ejemplos: [[時代, じだい, época], [世代, せだい, generación], [代表, だいひょう, representante]]
-  notas: 'La kun か(わる) significa «sustituir»: 代わり (かわり, sustituto), 代える (かえる, reemplazar). También たい en 交代 (こうたい, relevo). Como sufijo, 〜代 indica una tarifa (電気代 でんきだい, factura de la luz) o una década de edad (二十代 にじゅうだい, los veinte años).'
+  notas: 'か(わる) significa «sustituir a alguien» (代わる) y か(える), «reemplazar» (代える). たい aparece en 交代 (こうたい, relevo). 〜代 indica un costo (電気代 でんきだい, costo de la electricidad) o un grupo de edad (二十代 にじゅうだい, de 20 a 29 años).'
   similares: [伐, 式]
 
 後:
@@ -292,8 +268,7 @@
 
 学:
   significado: estudio
-  secundarios: [aprendizaje]
-  aceptadas_extra: [estudiar, ciencia]
+  secundarios: [aprendizaje, ciencia]
   lectura: がく
   motivo_lectura: 'がく/がっ es prácticamente la única lectura en uso; まな(ぶ) va en las notas.'
   componentes: [⺍, 冖, 子]
@@ -304,14 +279,12 @@
 
 見:
   significado: ver
-  secundarios: [mirar]
-  aceptadas_extra: [vista, opinión]
+  secundarios: [mirar, opinión, vista]
   lectura: み.る
   lectura2: けん
   motivo_lectura: 'み(る) es la más frecuente y es el verbo «ver»; けん es la on de los compuestos (意見, 発見).'
   componentes: [目, 儿]
-  mnemo_significado: 'Un ojo (目) enorme sobre dos piernas (儿) que va por todas partes para verlo todo.'
-  mnemo_lectura: '¡Mira, mira! → みる.'
+  mnemo_significado: 'Un ojo (目) enorme se pone unas piernas (儿) para acercarse a todo lo que quiere ver.'
   ejemplos: [[見る, みる, ver; mirar], [花見, はなみ, contemplar los cerezos], [見方, みかた, punto de vista]]
   ejemplos2: [[意見, いけん, opinión], [発見, はっけん, descubrimiento], [見学, けんがく, visita de estudio]]
   notas: '見える (みえる) es «verse, ser visible» y 見せる (みせる), «enseñar, mostrar».'
@@ -319,13 +292,12 @@
 
 用:
   significado: uso
-  secundarios: [utilidad]
-  aceptadas_extra: [utilizar, recado]
+  secundarios: [utilidad, recado]
+  aceptadas_extra: [utilización]
   lectura: よう
   motivo_lectura: 'よう es prácticamente la única lectura en uso; もち(いる) aparece solo en 用いる.'
   componentes: []
-  mnemo_significado: 'Un cajón de madera hecho de tablones, con su asa: el recipiente que se usa para todo.'
-  mnemo_lectura: 'Le das tanto uso a tu yoyó que ya está gastado → よう.'
+  mnemo_significado: 'Un cajón de madera con un asa y dos divisiones para guardar herramientas. Los bordes están gastados por el uso.'
   ejemplos: [[利用, りよう, uso; utilización], [用意, ようい, preparación], [用事, ようじ, recado; asunto]]
   notas: '用いる (もちいる) significa «utilizar». Diferénciese de 月 (luna): en 用 el trazo vertical del centro baja hasta abajo.'
   similares: [月, 角]
@@ -333,12 +305,12 @@
 長:
   significado: largo
   secundarios: [jefe]
-  aceptadas_extra: [larga, líder]
+  aceptadas_extra: [larga]
   lectura: ちょう
   lectura2: なが.い
   motivo_lectura: 'ちょう es la más productiva (社長, 成長); なが(い) «largo» es un adjetivo básico, así que se añade como segunda tarjeta.'
   componentes: []
-  mnemo_significado: 'Una figura con una melena larguísima que ondea al viento: es el jefe de la tribu.'
+  mnemo_significado: 'La melena dibuja varias líneas en la nuca y un mechón baja hasta el suelo. ¡Qué pelo tan largo!'
   ejemplos: [[社長, しゃちょう, presidente de empresa], [成長, せいちょう, crecimiento], [校長, こうちょう, director de escuela]]
   ejemplos2: [[長い, ながい, largo], [長さ, ながさ, longitud], [長年, ながねん, muchos años]]
   notas: 'Como sufijo, 〜長 indica el jefe de algo: 部長 (ぶちょう, jefe de departamento), 会長 (かいちょう, presidente).'
@@ -346,11 +318,10 @@
 不:
   significado: 'no'
   secundarios: [negación]
-  aceptadas_extra: [prefijo negativo]
   lectura: ふ
   motivo_lectura: 'ふ es casi la única lectura; ぶ aparece en unas pocas palabras (不気味).'
   componentes: [一, 丿, 丨]
-  mnemo_significado: 'Bajo la raya de uno (一), que hace de barrera, el palo (丨) y el tobogán (丿) están cerrados: no se puede pasar.'
+  mnemo_significado: 'Bajo la raya del uno (一), el palo (丨) y el tobogán (丿) parecen una barrera atravesada en el camino. La barrera dice «no».'
   ejemplos: [[不安, ふあん, inquietud; ansiedad], [不便, ふべん, incómodo; poco práctico], [不思議, ふしぎ, misterioso]]
   notas: 'Funciona como prefijo negativo, igual que «in-» o «des-»: 不可能 (ふかのう, imposible). A veces suena ぶ: 不気味 (ぶきみ, siniestro).'
   similares: [下, 木]
@@ -362,28 +333,25 @@
   lectura: い
   motivo_lectura: 'い es prácticamente la única lectura en uso.'
   componentes: [丶, 人]
-  mnemo_significado: 'Una persona (人) señala un punto (丶) en el suelo: «A partir de aquí empieza la cola».'
-  ejemplos: [[以上, いじょう, más de; o más], [以下, いか, menos de; o menos], [以外, いがい, excepto]]
+  mnemo_significado: 'Una persona (人) deja caer un punto (丶) de pintura en el suelo para marcar dónde empieza el camino. La señal dice «a partir de».'
+  ejemplos: [[以上, いじょう, … o más; como mínimo], [以下, いか, … o menos; como máximo], [以外, いがい, excepto]]
   notas: 'Marca un punto de referencia que se incluye: 十以上 es «10 o más». 以前 (いぜん) significa «antes» y 以後 (いご), «después».'
   similares: [似]
 
 当:
-  significado: acertar
-  secundarios: [dar en el blanco]
-  aceptadas_extra: [atinar]
+  significado: corresponder
+  secundarios: [acertar, tocar]
+  aceptadas_extra: [incumbir]
   lectura: とう
-  lectura2: あ.たる
-  motivo_lectura: 'とう es la más productiva (本当, 担当); あ(たる) «acertar, tocar (un premio)» es la kun más frecuente.'
+  motivo_lectura: 'とう es la lectura más productiva en compuestos (本当, 担当, 当時).'
   componentes: [⺌, ⺕]
-  mnemo_significado: 'Lanzas algo pequeño (⺌) contra un peine (⺕) y aciertas justo entre las púas.'
+  mnemo_significado: 'Sobre un peine (⺕) flota algo pequeño (⺌): la punta de una púa rota. Hay un solo hueco al que la punta puede corresponder.'
   ejemplos: [[本当, ほんとう, verdad], [担当, たんとう, encargado], [当時, とうじ, en aquella época]]
-  ejemplos2: [[当たる, あたる, acertar; tocar (un premio)], [当たり前, あたりまえ, obvio; normal], [目当て, めあて, objetivo]]
-  notas: '当てる (あてる) significa «dar en algo; adivinar». En el habla, 本当 se pronuncia a menudo ほんと.'
+  notas: '当たる (あたる) significa «corresponder a», «acertar» o «tocar un premio». 当てる (あてる) significa «dar en el blanco» o «adivinar». 当〜 significa «este» o «dicho»: 当日 (とうじつ, ese día), 当社 (とうしゃ, nuestra empresa). 本当 también se oye como ほんと.'
 
 文:
   significado: texto
   secundarios: [escritura, frase]
-  aceptadas_extra: [oración, letras]
   lectura: ぶん
   motivo_lectura: 'ぶん es la más frecuente (文化, 文学); もん y も aparecen en palabras concretas (注文, 文字).'
   componentes: [亠, 乂]
@@ -394,14 +362,12 @@
 
 気:
   significado: espíritu
-  secundarios: [energía, aire]
-  aceptadas_extra: [ánimo, ambiente]
+  secundarios: [energía, aire, ánimo]
   lectura: き
   motivo_lectura: 'き es con mucho la más frecuente y la aporta el componente 气; け aparece en palabras como 湿気.'
   componentes: [气, 乂]
   fonetico: 气 (キ)
-  mnemo_significado: 'El aliento (气) que respiras se cruza en aspa (乂) dentro de ti: es tu espíritu, tu energía vital.'
-  mnemo_lectura: 'El ki de las artes marciales es la energía del espíritu → き.'
+  mnemo_significado: 'El aliento (气) cruza el aspa (乂) que llevas en el pecho y la hace girar. Ese soplo le da cuerda a tu espíritu.'
   ejemplos: [[元気, げんき, animado; con salud], [天気, てんき, tiempo (clima)], [病気, びょうき, enfermedad]]
   notas: 'Forma muchas expresiones: 気をつける (きをつける, tener cuidado). También け: 湿気 (しっけ, humedad), 気配 (けはい, indicio).'
   similares: [汽]
@@ -415,7 +381,6 @@
   motivo_lectura: 'ちゅう es la más productiva (中学, 中心); なか «dentro, en medio» es una palabra básica, así que se añade como segunda tarjeta.'
   componentes: [口, 丨]
   mnemo_significado: 'Un palo (丨) atraviesa una boca (口) justo por el medio.'
-  mnemo_lectura: 'Un chupete en medio de la boca → ちゅう.'
   ejemplos: [[中学, ちゅうがく, escuela secundaria], [中心, ちゅうしん, centro], [中国, ちゅうごく, China]]
   ejemplos2: [[中, なか, dentro; interior], [真ん中, まんなか, el centro], [世の中, よのなか, el mundo; la sociedad]]
   notas: 'Como sufijo, 〜中 se lee じゅう «todo el…» (一日中 いちにちじゅう, todo el día) o ちゅう «en pleno…» (会議中 かいぎちゅう, en una reunión).'
@@ -428,23 +393,22 @@
   lectura: じ
   motivo_lectura: 'じ es la más frecuente (食事, 事故); こと/ごと va en las notas.'
   componentes: [口, ⺕, 亅]
-  mnemo_significado: 'Una boca (口) explica el asunto, lo cuelga de un gancho (亅) y lo repasa con un peine (⺕) hasta el último detalle.'
+  mnemo_significado: 'Sobre una boca (口), un peine (⺕) y un gancho (亅) se enredan en un mechón. La boca se abre para contar todo el asunto.'
   ejemplos: [[食事, しょくじ, comida], [事故, じこ, accidente], [大事, だいじ, importante]]
   notas: 'La kun こと significa «cosa, asunto» (事 こと) y en compuestos suena ごと: 仕事 (しごと, trabajo), 出来事 (できごと, suceso).'
 
 合:
   significado: encajar
   secundarios: [juntar, coincidir]
-  aceptadas_extra: [ajustarse, combinar]
+  aceptadas_extra: [ajustarse]
   lectura: あ.う
   lectura2: ごう
   motivo_lectura: 'あ(う) «encajar» es la más frecuente (似合う, 話し合う); ごう es la on de los compuestos (合格, 合計).'
   componentes: [人, 一, 口]
-  mnemo_significado: 'Una persona (人) con los brazos abiertos y una raya de uno (一) forman una tapa que encaja justo sobre la boca (口) del tarro.'
-  mnemo_lectura2: '¡Gol! El balón encaja en la portería → ごう.'
-  ejemplos: [[合う, あう, encajar; coincidir], [似合う, にあう, sentar bien], [話し合う, はなしあう, hablar entre todos; negociar]]
+  mnemo_significado: 'Una persona (人) sostiene una pieza plana con forma de uno (一) sobre la boca (口) del tarro. Es justo la tapa que va a encajar.'
+  ejemplos: [[合う, あう, encajar; coincidir], [似合う, にあう, quedar bien], [話し合う, はなしあう, conversar; debatir]]
   ejemplos2: [[合格, ごうかく, aprobado (examen)], [合計, ごうけい, total], [合意, ごうい, acuerdo]]
-  notas: 'Como sustantivo suena あい: 試合 (しあい, partido), 場合 (ばあい, caso). Antes de k, s o t: がっ (合宿 がっしゅく, concentración deportiva).'
+  notas: 'También あい: 試合 (しあい, partido), 場合 (ばあい, caso). ごう puede sonar がっ (合宿 がっしゅく, campamento de entrenamiento).'
   similares: [会, 今]
 
 同:
@@ -454,15 +418,14 @@
   lectura: どう
   motivo_lectura: 'どう es con mucho la más frecuente; おな(じ) «mismo» va en las notas.'
   componentes: [冂, 一, 口]
-  mnemo_significado: 'Bajo la misma portería (冂), una boca (口) con una raya (一) encima: todo el equipo grita lo mismo.'
-  mnemo_lectura: 'Do, re, mi… Todos cantan la misma nota: do → どう.'
+  mnemo_significado: 'Bajo la portería (冂) hay una raya con forma de uno (一) y una boca (口). El equipo mira la raya y grita lo mismo.'
   ejemplos: [[同時, どうじ, al mismo tiempo], [同意, どうい, acuerdo; conformidad], [同僚, どうりょう, compañero de trabajo]]
   notas: 'La palabra «mismo» es 同じ (おなじ).'
   similares: [向, 回]
 
 世:
   significado: mundo
-  aceptadas_extra: [era]
+  secundarios: [era]
   lectura: せ
   motivo_lectura: 'せ es la más frecuente (世界, 世話); せい, casi igual de usada, va en las notas.'
   componentes: [廿]
@@ -472,12 +435,12 @@
 
 化:
   significado: transformar
-  aceptadas_extra: [transformarse, transformación]
+  secundarios: [transformarse, transformación]
   lectura: か
   motivo_lectura: 'か es con mucho la más frecuente; け y ば(ける) aparecen en pocas palabras.'
   componentes: [亻, 匕]
-  mnemo_significado: 'Una persona (亻) remueve su pócima con una cuchara (匕) y se transforma en otra cosa.'
-  mnemo_lectura: 'Como la carroza de Cenicienta, que se transforma en calabaza → か.'
+  mnemo_significado: 'Una persona (亻) moja una cuchara (匕) en una pócima y la acerca a una calabaza que quiere transformar.'
+  mnemo_lectura: 'Con una gota, la calabaza se convierte en carroza → か.'
   ejemplos: [[文化, ぶんか, cultura], [変化, へんか, cambio], [化学, かがく, química]]
   notas: 'Como sufijo equivale a «-ización»: 近代化 (きんだいか, modernización). ば(ける) aparece en お化け (おばけ, fantasma) y け en 化粧 (けしょう, maquillaje).'
   similares: [北, 比]
@@ -485,37 +448,35 @@
 作:
   significado: hacer
   secundarios: [crear, obra]
-  aceptadas_extra: [fabricar]
   lectura: さく
   motivo_lectura: 'さく/さっ es la más frecuente (作品, 作家) y la aporta el componente 乍; つく(る) «hacer» y さ (作業) van en las notas.'
   componentes: [亻, 乍]
   fonetico: 乍 (サク)
-  mnemo_significado: 'Una persona (亻) coge un serrucho (乍) y se pone a hacer una mesa.'
+  mnemo_significado: 'Una persona (亻) toma un serrucho (乍) y mira un tablón. Ya imagina la mesa que quiere hacer.'
   ejemplos: [[作品, さくひん, obra], [作家, さっか, escritor], [作文, さくぶん, redacción]]
   notas: 'El verbo «hacer, fabricar» es 作る (つくる): 手作り (てづくり, hecho a mano). También さ: 作業 (さぎょう, tarea), 動作 (どうさ, movimiento).'
   similares: [昨]
 
 成:
   significado: lograr
-  secundarios: [convertirse en, llegar a ser]
-  aceptadas_extra: [convertirse]
+  secundarios: [convertirse en]
+  aceptadas_extra: [conseguir]
   lectura: せい
   motivo_lectura: 'せい es con mucho la más frecuente; な(る) «convertirse» va en las notas.'
   componentes: [𠂊, 戈]
-  mnemo_significado: 'Con el codo (𠂊) apoyado en su alabarda (戈), el guerrero celebra que ha logrado la victoria.'
+  mnemo_significado: 'Un guerrero apoya el codo (𠂊) en su alabarda (戈) y tacha de una lista lo que acaba de lograr.'
   ejemplos: [[成功, せいこう, éxito], [完成, かんせい, finalización], [成長, せいちょう, crecimiento]]
   notas: 'La kun な(る) significa «convertirse, llegar a ser»: 成り立つ (なりたつ, estar formado por). 成人 (せいじん) es «adulto».'
   similares: [城, 威]
 
 今:
   significado: ahora
-  secundarios: [actual]
-  aceptadas_extra: [presente]
+  secundarios: [actual, presente]
   lectura: こん
   lectura2: いま
   motivo_lectura: 'こん es la más productiva (今回, 今度); いま es la palabra «ahora».'
   componentes: [人, 一]
-  mnemo_significado: 'Una persona (人) abre los brazos sobre una raya (一) y, debajo, una flecha señala el suelo: ¡aquí y ahora!'
+  mnemo_significado: 'Una persona (人) marca el instante con la raya del uno (一). La punta que cuelga debajo señala el ahora.'
   ejemplos: [[今回, こんかい, esta vez], [今度, こんど, esta vez; la próxima], [今月, こんげつ, este mes]]
   ejemplos2: [[今, いま, ahora], [今まで, いままで, hasta ahora]]
   notas: 'Lecturas especiales: 今日 (きょう, hoy) y 今年 (ことし, este año).'
@@ -525,41 +486,35 @@
   significado: corazón
   secundarios: [mente]
   lectura: しん
-  lectura2: こころ
-  motivo_lectura: 'しん es la más productiva (安心, 中心); こころ es la palabra «corazón», así que se añade como segunda tarjeta.'
+  motivo_lectura: 'しん es la más productiva (安心, 中心).'
   componentes: []
   origen: 'Pictograma de un corazón.'
-  mnemo_significado: 'Una curva como un corazón y tres gotas de sentimiento que saltan a su alrededor.'
-  mnemo_lectura: '«¡Eres un sin corazón!» → しん.'
+  mnemo_significado: 'De una curva baja y redonda saltan tres gotas. Imagina que siguen el latido del corazón.'
   ejemplos: [[安心, あんしん, tranquilidad], [中心, ちゅうしん, centro], [心配, しんぱい, preocupación]]
-  ejemplos2: [[心, こころ, corazón; mente], [真心, まごころ, sinceridad]]
-  notas: 'A la izquierda de otros kanji adopta la forma 忄. En compuestos こころ puede sonar ごころ (真心).'
+  notas: 'La palabra 心 (こころ) significa «corazón, mente». Suena ごころ en 真心 (まごころ, sinceridad). A la izquierda de otros kanji toma la forma 忄.'
   similares: [必]
 
 元:
-  significado: principio
-  aceptadas_extra: [comienzo, inicio]
+  significado: origen
+  secundarios: [base, antiguo]
+  aceptadas_extra: [principio, comienzo, inicio]
   lectura: げん
-  lectura2: もと
-  motivo_lectura: 'げん es la on más frecuente (元気); もと «base, origen» es casi igual de frecuente (地元, 足元). がん va en las notas.'
+  motivo_lectura: 'げん es la lectura más productiva en compuestos como 元気 y 次元.'
   componentes: [二, 儿]
-  mnemo_significado: 'Dos (二) rayas por cabeza sobre unas piernas (儿): alguien que vuelve al principio de todo, a su tierra natal.'
+  mnemo_significado: 'Unas piernas (儿) retroceden por dos (二) rayas dibujadas en el suelo hasta el punto donde nacen las dos. Han vuelto a su origen.'
   ejemplos: [[元気, げんき, animado; con salud], [次元, じげん, dimensión], [紀元前, きげんぜん, antes de Cristo]]
-  ejemplos2: [[地元, じもと, localidad; de la zona], [足元, あしもと, a los pies], [手元, てもと, al alcance de la mano]]
-  notas: 'También がん: 元日 (がんじつ, día de Año Nuevo). Delante de un cargo, 元 indica «ex-»: 元社長 (もとしゃちょう, expresidente de la empresa).'
+  notas: 'もと significa «origen, base» y aparece en 地元 (じもと, localidad). Delante de un cargo indica «ex-» (元社長 もとしゃちょう, expresidente de la empresa). がん aparece en 元日 (がんじつ, día de Año Nuevo).'
   similares: [先, 兄]
 
 通:
   significado: pasar por
   secundarios: [atravesar, ir y venir]
-  aceptadas_extra: [pasar a través, tráfico]
+  aceptadas_extra: [pasar a través de]
   lectura: つう
   lectura2: とお.る
-  motivo_lectura: 'つう es la más productiva (交通, 普通) y la aporta el componente 甬; とお(る) «pasar por» es la kun más frecuente.'
+  motivo_lectura: 'つう es la más productiva (交通, 普通). とお(る) es el verbo básico «pasar por».'
   componentes: [甬, ⻌]
-  fonetico: 甬 (ツウ)
-  mnemo_significado: 'Por dentro de un tubo (甬) pasa una carretera (⻌): los coches pasan por él sin detenerse.'
-  mnemo_lectura2: 'Por la calle pasa un toro → とお(る).'
+  mnemo_significado: 'Un tubo (甬) cubre la carretera (⻌) como un túnel. Para llegar al otro lado, los autos tienen que pasar por el tubo.'
   ejemplos: [[交通, こうつう, tráfico; transporte], [普通, ふつう, normal; corriente], [通学, つうがく, ir a la escuela]]
   ejemplos2: [[通る, とおる, pasar por], [通り, とおり, calle; avenida], [大通り, おおどおり, avenida principal]]
   notas: 'かよ(う) significa «ir y venir con regularidad»: 通う (かよう). Como sufijo, 〜通り (どおり) es «tal como»: 文字通り (もじどおり, literalmente).'
@@ -588,14 +543,14 @@
   similares: [千, 土]
 
 天:
-  significado: firmamento
+  significado: cielo
   secundarios: [paraíso]
-  aceptadas_extra: [cielos, celestial]
+  aceptadas_extra: [cielos, firmamento]
   lectura: てん
   motivo_lectura: 'てん es prácticamente la única lectura en uso.'
   componentes: [一, 大]
-  mnemo_significado: 'Por encima de la persona grande (大) ya solo queda una raya (一): el firmamento.'
-  mnemo_lectura: 'Tendido en la hierba, contemplas el firmamento → てん.'
+  mnemo_significado: 'Una persona grande (大) estira los brazos para tocar la raya del uno (一) que está sobre su cabeza. Esa raya marca el cielo.'
+  mnemo_lectura: 'Tendido en la hierba, contemplas el cielo → てん.'
   ejemplos: [[天気, てんき, tiempo (clima)], [天才, てんさい, genio], [天国, てんごく, paraíso]]
   notas: 'Diferénciese de 夫 (marido), en el que el trazo central sobresale por encima de la raya de arriba. 天井 (てんじょう) es el techo de una habitación.'
   similares: [夫, 大, 太]
@@ -606,10 +561,10 @@
   lectura: まん
   motivo_lectura: 'まん es la más frecuente; ばん, casi igual de usada, va en las notas.'
   componentes: [一]
-  mnemo_significado: 'De una raya (一) cuelga el gancho de una grúa que levanta diez mil ladrillos de una vez.'
-  mnemo_lectura: 'Una caja con diez mil manzanas → まん.'
-  ejemplos: [[一万, いちまん, diez mil], [万一, まんいち, por si acaso], [万年筆, まんねんひつ, pluma estilográfica]]
-  notas: 'También ばん: 万歳 (ばんざい, ¡viva!), 万能 (ばんのう, multiuso). En japonés se cuenta por 万: 十万 (じゅうまん) es «cien mil».'
+  mnemo_significado: 'De la raya del uno (一) cuelga el gancho de una grúa. El contador de ladrillos que levanta acaba de marcar diez mil.'
+  mnemo_lectura: 'Una manta cosida con diez mil hilos → まん.'
+  ejemplos: [[一万, いちまん, diez mil], [万一, まんいち, en el caso improbable de que…], [十万, じゅうまん, cien mil]]
+  notas: 'También ばん: 万歳 (ばんざい, ¡viva!), 万能 (ばんのう, multiuso). En japonés se cuenta por 万: 百万 (ひゃくまん), «un millón», son cien grupos de diez mil.'
   similares: [方]
 
 部:
@@ -618,63 +573,55 @@
   lectura: ぶ
   motivo_lectura: 'ぶ es la única lectura en uso.'
   componentes: [咅, ⻏]
-  mnemo_significado: 'En la aldea (⻏), un orador (咅) reparte el trabajo entre las distintas secciones del pueblo.'
+  mnemo_significado: 'Un orador (咅) traza un círculo en el suelo de la aldea (⻏) para asignar a cada grupo su propia sección.'
   ejemplos: [[全部, ぜんぶ, todo], [部分, ぶぶん, parte], [部長, ぶちょう, jefe de departamento]]
   notas: '部屋 (へや, habitación) tiene una lectura especial. También sirve para contar ejemplares de periódicos y revistas.'
   similares: [倍, 都]
 
 発:
   significado: partir
-  secundarios: [emitir]
-  aceptadas_extra: [partida, salida, disparo]
+  secundarios: [emitir, disparo]
   lectura: はつ
-  motivo_lectura: 'はつ/はっ/ぱつ cubre casi todo el uso y la aporta el componente 癶; ほつ/ほっ aparece en unas pocas palabras.'
+  motivo_lectura: 'はつ/はっ/ぱつ cubre casi todo el uso. ほつ/ほっ aparece en unas pocas palabras.'
   componentes: [癶, 二, 儿]
-  fonetico: 癶 (ハツ)
-  mnemo_significado: 'Dos (二) piernas (儿) salen corriendo de debajo de la carpa (癶): el circo parte hacia la siguiente ciudad.'
+  mnemo_significado: 'Bajo la carpa (癶), dos (二) rayas marcan la salida. Unas piernas (儿) se colocan detrás de ellas, listas para partir.'
   ejemplos: [[出発, しゅっぱつ, salida; partida], [発見, はっけん, descubrimiento], [発表, はっぴょう, anuncio; presentación]]
-  notas: 'Delante de k, p, s o t suena はっ, y detrás de otra sílaba a menudo ぱつ (出発). ほっ aparece en 発作 (ほっさ, ataque; crisis). También cuenta disparos: 一発 (いっぱつ).'
+  notas: 'Suena はっ en compuestos como 発見 (はっけん) y 発表 (はっぴょう). ぱつ solo aparece después de っ o ん (出発 しゅっぱつ, 反発 はんぱつ). ほっ aparece en 発作 (ほっさ, crisis). También cuenta disparos: 一発 (いっぱつ).'
   similares: [登]
 
 東:
   significado: este
   secundarios: [oriente]
   lectura: とう
-  lectura2: ひがし
-  motivo_lectura: 'とう es la lectura de los compuestos (東京, 東洋); ひがし es la palabra «este».'
+  motivo_lectura: 'とう es la lectura más productiva en compuestos (東京, 東洋).'
   componentes: [木, 日]
   mnemo_significado: 'El día (日) despunta por detrás del árbol (木): por ahí sale el sol, por el este.'
   ejemplos: [[東京, とうきょう, Tokio], [東洋, とうよう, Oriente], [東北, とうほく, noreste; Tōhoku]]
-  ejemplos2: [[東, ひがし, este], [東口, ひがしぐち, salida este]]
-  notas: 'Diferénciese de 車 (coche): en 東 los trazos de abajo se abren como las ramas de un árbol.'
+  notas: 'La palabra 東 se lee ひがし («este»), como en 東口 (ひがしぐち, salida este). En 東 los trazos de abajo se abren como las ramas de un árbol, a diferencia de 車 (vehículo).'
   similares: [車, 束]
 
 八:
   significado: ocho
   aceptadas_extra: ["8"]
   lectura: はち
-  lectura2: や.つ
-  motivo_lectura: 'はち/はっ es la más frecuente. Como segunda tarjeta se elige や(つ), de la serie ひとつ, ふたつ… (八つ, やっつ), en vez de la propuesta や sola: es la forma en que más se encuentra.'
+  motivo_lectura: 'はち/はっ es la lectura más frecuente para el número ocho.'
   componentes: []
   mnemo_significado: 'Dos trazos que se separan hacia abajo, como las dos mitades de un 8 partido por la mitad: ocho.'
-  mnemo_lectura: 'Ocho leñadores, ocho hachas → はち.'
   ejemplos: [[八, はち, ocho], [八月, はちがつ, agosto], [八十, はちじゅう, ochenta]]
-  ejemplos2: [[八つ, やっつ, ocho (cosas)], [八つ当たり, やつあたり, desquitarse con otro]]
-  notas: 'Antes de k, p, s o t suena はっ: 八百 (はっぴゃく, ochocientos). 八日 (ようか) es «el día 8».'
+  notas: 'En 八百 (はっぴゃく, ochocientos), はち suena はっ. 八つ (やっつ) cuenta ocho cosas. 八日 (ようか) significa «día 8 del mes» u «ocho días».'
   similares: [人, 入]
 
 前:
   significado: delante
-  secundarios: [antes]
-  aceptadas_extra: [delante de, frente, anterior]
+  secundarios: [antes, anterior]
+  aceptadas_extra: [delante de, enfrente]
   lectura: ぜん
   lectura2: まえ
   motivo_lectura: 'ぜん es la lectura de los compuestos (午前, 以前); まえ es la palabra «delante, antes».'
   componentes: [八, 月, 刂]
-  mnemo_significado: 'Ocho (八) guerreros con espada (刂) avanzan bajo la luna (月) y se plantan delante del castillo.'
-  mnemo_lectura: 'Me siento delante del templo a meditar, muy zen → ぜん.'
-  mnemo_lectura2: 'El maestro siempre se pone delante de la clase → まえ.'
-  ejemplos: [[午前, ごぜん, mañana (a. m.)], [以前, いぜん, antes], [前回, ぜんかい, la última vez]]
+  mnemo_significado: 'Ocho (八) espadas (刂) brillan bajo la luna (月) cuando te acercas a la entrada. Los guardias están delante.'
+  mnemo_lectura2: 'El «maestro» siempre se pone delante de la clase → まえ.'
+  ejemplos: [[午前, ごぜん, mañana (a. m.)], [以前, いぜん, antes], [前回, ぜんかい, la vez anterior]]
   ejemplos2: [[前, まえ, delante; antes], [名前, なまえ, nombre], [駅前, えきまえ, frente a la estación]]
   notas: 'Tras una cantidad de tiempo, 〜前 (まえ) significa «hace…»: 三年前 (さんねんまえ, hace tres años).'
 
@@ -685,7 +632,7 @@
   lectura: こう
   motivo_lectura: 'こう es prácticamente la única lectura en uso.'
   componentes: [八, 厶]
-  mnemo_significado: 'Ocho (八) personas reparten en partes iguales un triángulo (厶) de pastel: lo público es de todos.'
+  mnemo_significado: 'Ocho (八) personas llevan un triángulo (厶) de pastel a un parque. Lo ponen en una mesa compartida en ese espacio público.'
   ejemplos: [[公園, こうえん, parque], [公共, こうきょう, público], [公務員, こうむいん, funcionario]]
   notas: 'La kun おおやけ (公) significa «lo público, lo oficial».'
   similares: [分]
@@ -703,20 +650,20 @@
 
 地:
   significado: terreno
-  aceptadas_extra: [territorio]
+  secundarios: [territorio]
   lectura: ち
   motivo_lectura: 'ち es la más frecuente (地下, 地図); じ, también muy usada, va en las notas.'
   componentes: [土, 也]
   mnemo_significado: 'Un escorpión (也) se esconde bajo la tierra (土) de este terreno.'
-  mnemo_lectura: 'Siembras chiles en tu terreno → ち.'
+  mnemo_lectura: 'Un chico planta pimientos en su terreno → ち.'
   ejemplos: [[地図, ちず, mapa], [地球, ちきゅう, planeta Tierra], [地下鉄, ちかてつ, metro]]
   notas: 'También じ: 地元 (じもと, localidad), 地震 (じしん, terremoto). No es «tierra» (土): 地 lleva además el escorpión.'
   similares: [池, 他]
 
 社:
   significado: empresa
-  secundarios: [santuario]
-  aceptadas_extra: [compañía, sociedad]
+  secundarios: [santuario, sociedad]
+  aceptadas_extra: [compañía]
   lectura: しゃ
   motivo_lectura: 'しゃ es con mucho la más frecuente (会社, 社会).'
   componentes: [礻, 土]
@@ -727,8 +674,7 @@
 
 工:
   significado: construcción
-  secundarios: [artesanía]
-  aceptadas_extra: [ingeniería, industria]
+  secundarios: [artesanía, industria, ingeniería]
   lectura: こう
   motivo_lectura: 'こう es la más frecuente (工場, 工事); く aparece en palabras como 大工.'
   componentes: []
@@ -738,55 +684,50 @@
   similares: [土, 士]
 
 太:
-  significado: gordo
-  secundarios: [grueso]
-  aceptadas_extra: [gorda, engordar]
+  significado: grueso
+  secundarios: [gordo, engordar]
+  aceptadas_extra: [gruesa]
   lectura: たい
   lectura2: ふと.い
   motivo_lectura: 'たい es la lectura de los compuestos (太陽, 太平洋); ふと(い) «grueso» es el adjetivo básico.'
   componentes: [大, 丶]
-  mnemo_significado: 'Algo grande (大) con un punto (丶) extra de relleno: todavía más grueso, gordo.'
-  mnemo_lectura2: 'Un tronco tan grueso que no cabe en la foto → ふと(い).'
+  mnemo_significado: 'Un punto (丶) marca dónde cortar un tronco grande (大). La sierra se atasca a medio camino porque el tronco es demasiado grueso.'
   ejemplos: [[太陽, たいよう, sol], [太平洋, たいへいよう, océano Pacífico], [太鼓, たいこ, tambor japonés]]
   ejemplos2: [[太い, ふとい, grueso; gordo], [太る, ふとる, engordar]]
   notas: 'Diferénciese de 大 (grande) y de 犬 (perro): en 太 el punto va abajo; en 犬, arriba a la derecha.'
   similares: [大, 犬]
 
 車:
-  significado: coche
-  secundarios: [vehículo]
-  aceptadas_extra: [carro, auto, automóvil]
+  significado: vehículo
+  secundarios: [rueda]
+  aceptadas_extra: [auto, coche, carro, automóvil]
   lectura: しゃ
   lectura2: くるま
-  motivo_lectura: 'しゃ es la más productiva (電車, 自転車); くるま es la palabra «coche», así que se añade como segunda tarjeta.'
+  motivo_lectura: 'しゃ es la más productiva (電車, 自転車). くるま es la palabra básica para «vehículo» o «auto».'
   componentes: []
   origen: 'Pictograma de un carro visto desde arriba, con la caja y el eje de las ruedas.'
-  mnemo_significado: 'Un carro visto desde arriba: la caja en el centro y un eje que atraviesa las dos ruedas.'
+  mnemo_significado: 'Ves dos ruedas de canto y, entre ellas, la caja que cruza un eje. Estás mirando desde arriba un vehículo.'
   ejemplos: [[電車, でんしゃ, tren], [自転車, じてんしゃ, bicicleta], [自動車, じどうしゃ, automóvil]]
-  ejemplos2: [[車, くるま, coche], [車椅子, くるまいす, silla de ruedas], [歯車, はぐるま, engranaje]]
+  ejemplos2: [[車, くるま, auto; vehículo], [車椅子, くるまいす, silla de ruedas], [歯車, はぐるま, engranaje]]
   notas: 'En compuestos くるま puede sonar ぐるま (歯車).'
   similares: [東, 軍]
 
 実:
   significado: realidad
   secundarios: [fruto]
-  aceptadas_extra: [real]
   lectura: じつ
   motivo_lectura: 'じつ/じっ es con mucho la más frecuente; み «fruto» va en las notas.'
   componentes: [宀, 𡗗]
   mnemo_significado: 'Bajo el tejado (宀), un espantapájaros (𡗗) guarda la cosecha: los frutos ya son una realidad.'
-  ejemplos: [[実は, じつは, en realidad], [現実, げんじつ, realidad], [実際, じっさい, en la práctica; realmente]]
+  ejemplos: [[実は, じつは, en realidad], [現実, げんじつ, realidad], [実際, じっさい, realidad; práctica]]
   notas: 'Antes de k, s o t suena じっ: 実験 (じっけん, experimento). La kun み es «fruto» (木の実 きのみ, fruto de un árbol) y みの(る), «dar fruto» (実る).'
 
 北:
   significado: norte
   lectura: ほく
-  lectura2: きた
-  motivo_lectura: 'ほく/ほっ/ぼく es la lectura de los compuestos (北部, 北海道); きた es la palabra «norte».'
+  motivo_lectura: 'ほく/ほっ/ぼく es el grupo más productivo en compuestos (北部, 北海道).'
   componentes: [匕]
   mnemo_significado: 'Dos figuras sentadas espalda contra espalda, como la cuchara (匕) de la derecha y su reflejo: juntas se protegen del viento del norte.'
-  mnemo_lectura2: 'En el norte hace tanto frío que nadie se quita el abrigo → きた.'
   ejemplos: [[北部, ほくぶ, la parte norte], [東北, とうほく, noreste; Tōhoku], [北海道, ほっかいどう, Hokkaidō]]
-  ejemplos2: [[北, きた, norte], [北口, きたぐち, salida norte], [北風, きたかぜ, viento del norte]]
-  notas: 'Antes de k suena ほっ (北海道; 北極 ほっきょく, Polo Norte). En 敗北 (はいぼく, derrota) suena ぼく.'
+  notas: 'La palabra 北 se lee きた («norte»), como en 北口 (きたぐち, salida norte). ほっ aparece en 北海道 y 北極 (ほっきょく, Polo Norte). En 敗北 (はいぼく, derrota) suena ぼく.'
   similares: [比, 化]
