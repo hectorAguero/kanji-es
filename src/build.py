@@ -361,7 +361,15 @@ def order_items(items):
     for k in kanji:
         for s in list(sim_of[k]):
             sim_of[s].add(k)
-    before = {k: {s for s in sim_of[k] if kanji[s]["src"]["grado"] < kanji[k]["src"]["grado"]} for k in kanji}
+    # Salvo que uno contenga al otro (味 contiene 未): entonces mandan los componentes.
+    def contains(k, target, seen=None):
+        seen = seen or set()
+        for c in kanji[k]["cur"].get("componentes") or []:
+            if c == target or (c in kanji and c not in seen and (seen.add(c) or contains(c, target, seen))):
+                return True
+        return False
+    before = {k: {s for s in sim_of[k] if kanji[s]["src"]["grado"] < kanji[k]["src"]["grado"] and not contains(s, k)}
+              for k in kanji}
 
     placed: list[str] = []
     placed_set: set[str] = set()
