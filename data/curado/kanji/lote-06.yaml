@@ -39,7 +39,7 @@
   significado: pigmento rojo
   lectura: たん
   componentes: [冂, 丶]
-  mnemo_significado: Una portería (冂) recién pintada deja una mancha con forma de punto (丶). La mancha junto al centro es pigmento rojo.
+  mnemo_significado: Pintas la portería (冂) y ves un punto (丶) de pintura dentro del marco. La gota que cayó es pigmento rojo.
   ejemplos: [[丹念, たんねん, minucioso; meticuloso], [牡丹, ぼたん, peonía arbórea]]
 
 礼:
@@ -58,7 +58,7 @@
   aceptadas_extra: [pedir]
   lectura: きゅう
   componentes: [氺, 丶]
-  mnemo_significado: Un manantial (氺) se seca hasta quedar en un punto (丶) de agua. Hacen falta cubetas de agua y ya sabes qué solicitar.
+  mnemo_significado: Del manantial (氺) queda apenas un punto (丶) de agua. En el formulario anotas los litros que vas a solicitar.
   ejemplos: [[求人, きゅうじん, oferta de empleo], [要求, ようきゅう, exigencia; exigir], [請求, せいきゅう, reclamación; cobro]]
   notas: 求める (もとめる) puede significar «buscar» o «pedir», según el contexto.
 
@@ -104,7 +104,7 @@
   componentes: [广, 付]
   fonetico: 付 (フ)
   mnemo_significado: Bajo un cobertizo (广) hay un mapa con un botón que dice «adjuntar» (付). El sello que se adjunta al mapa dice «prefectura urbana».
-  ejemplos: [[政府, せいふ, gobierno], [府立, ふりつ, de una prefectura urbana], [幕府, ばくふ, gobierno de un shogun]]
+  ejemplos: [[政府, せいふ, gobierno], [府立, ふりつ, a cargo de una prefectura urbana], [幕府, ばくふ, gobierno de un shogun]]
   notas: 大阪府 y 京都府 son las dos prefecturas japonesas que se designan oficialmente con 府.
 
 羽:
@@ -112,7 +112,7 @@
   secundarios: [ala]
   lectura: は
   componentes: [习, 习]
-  mnemo_significado: De las dos alitas (习) cae algo que se mece despacio de un lado al otro. Es una pluma.
+  mnemo_significado: Una alita (习) bate a cada lado y deja caer algo que se mece despacio en el aire. Es una pluma.
   ejemplos: [[羽根, はね, pluma; ala], [羽織, はおり, chaqueta sobre el kimono], [羽ばたく, はばたく, aletear]]
   notas: 羽 también se lee はね como palabra suelta. La on'yomi う aparece en 羽毛 (うもう, plumón). Como contador de aves y conejos se lee habitualmente わ.
 
@@ -386,7 +386,7 @@
   lectura: わか.い
   componentes: [艹, 右]
   mnemo_significado: Un mechón de hierba (艹) asoma sobre la oreja derecha (右) de quien se acaba de levantar del césped. El retrato muestra a alguien joven.
-  ejemplos: [[若い, わかい, joven], [若者, わかもの, persona joven], [若手, わかて, joven promesa]]
+  ejemplos: [[若い, わかい, joven], [若者, わかもの, persona joven], [若手, わかて, joven talento]]
   notas: En 若干 (じゃっかん, algo; un poco) se usa una variante de la on'yomi じゃく.
   similares: [苦]
 
@@ -442,7 +442,7 @@
   motivo_lectura: さつ aparece en compuestos como 札束 y 表札. ふだ es la palabra para una etiqueta o un cartel pequeño.
   componentes: [木, 乙]
   mnemo_significado: En un árbol (木) cuelga una tablilla con el nombre del corredor que quedó en segundo lugar (乙). La tablilla es su etiqueta.
-  ejemplos: [[表札, ひょうさつ, placa con el nombre del residente], [札束, さつたば, fajo de billetes], [改札, かいさつ, control de boletos]]
+  ejemplos: [[表札, ひょうさつ, placa con el nombre del residente], [札束, さつたば, fajo de billetes], [改札, かいさつ, control de acceso en la estación]]
   ejemplos2: [[札, ふだ, etiqueta; ficha], [名札, なふだ, etiqueta con el nombre], [荷札, にふだ, etiqueta de equipaje o carga]]
   notas: 札 (さつ) también significa «billete», como en 千円札 (せんえんさつ, billete de mil yenes).
 
@@ -528,7 +528,7 @@
   lectura: し
   componentes: [士, 心]
   mnemo_significado: Un samurái (士) guarda junto al corazón (心) un papel con la meta que quiere alcanzar. Esa es su aspiración.
-  ejemplos: [[意志, いし, voluntad], [志望, しぼう, aspiración; deseo], [志願, しがん, solicitud para ofrecerse]]
+  ejemplos: [[意志, いし, voluntad], [志望, しぼう, aspiración; deseo], [志願, しがん, ofrecerse como voluntario]]
   notas: 志 (こころざし) es «aspiración» o «propósito». El verbo 志す (こころざす) significa «aspirar a» o «proponerse».
 
 首:
@@ -627,8 +627,9 @@
   lectura: り
   motivo_lectura: り domina en compuestos como 理由 y 理解, y la aporta la serie de 里.
   componentes: [王, 里]
+  componentes_nombres: {王: joya}
   fonetico: 里 (リ)
-  mnemo_significado: El rey (王) compara dos mapas dibujados a escala de una legua japonesa (里) por cuadro. Para decidir qué camino es más corto, usa la lógica.
+  mnemo_significado: El rey (王) coloca una joya en un mapa a escala de una legua japonesa (里) por cuadro. Para calcular qué camino es más corto, cuenta los cuadros y usa la lógica.
   ejemplos: [[理由, りゆう, razón; motivo], [理解, りかい, comprensión; entender], [原理, げんり, principio fundamental]]
   notas: En palabras como 修理 (しゅうり, reparación) aparece la idea de poner algo en orden.
   similares: [埋, 里]
