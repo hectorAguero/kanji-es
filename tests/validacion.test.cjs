@@ -148,16 +148,16 @@ test('significados: sinónimos, mayúsculas, tildes, artículos y espacios', () 
   assert.equal(KZ.evalMeaning('no', d).status, 'wrong');
   const r = meaningData(['río', 'arroyo']);
   assert.equal(KZ.evalMeaning('el río', r).status, 'correct');
-  assert.equal(KZ.evalMeaning('rio', r).status, 'wrong'); // «rio» es el pretérito de «reír»
+  assert.equal(KZ.evalMeaning('rio', r).status, 'warn'); // «rio» es el pretérito de «reír»: avisa, no penaliza
   assert.equal(KZ.evalMeaning('ríos', r).status, 'wrong');
 });
 
 test('significados: tildes que cambian el significado', () => {
   const d = meaningData(['té']);
   assert.equal(KZ.evalMeaning('té', d).status, 'correct');
-  assert.equal(KZ.evalMeaning('te', d).status, 'wrong');
+  assert.equal(KZ.evalMeaning('te', d).status, 'warn');
   const a = meaningData(['año']);
-  assert.equal(KZ.evalMeaning('ano', a).status, 'wrong');
+  assert.equal(KZ.evalMeaning('ano', a).status, 'warn');
   const b = meaningData(['árbol'], { ambig: [] });
   assert.equal(KZ.evalMeaning('arbol', b).status, 'correct');
 });

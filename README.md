@@ -28,13 +28,13 @@ Hay tres tipos de tarjeta por kanji y una por componente:
 3. El reverso muestra en verde o en rojo si has acertado, la respuesta correcta, la mnemotecnia y secciones desplegables con componentes, lecturas, ejemplos, trazos y datos.
 
 Reglas de corrección:
-- **Significados:** acepta todos los sinónimos de la lista. Ignora mayúsculas, artículos («el río»), signos y espacios de más. Acepta respuestas sin tilde, salvo cuando la tilde cambia la palabra (té/te, año/ano). Si parece una errata (una letra de diferencia en palabras de 7 o más letras), avisa y deja corregir; si la envías igualmente, decides tú. No acepta coincidencias parciales: «todavía» no vale por «todavía no».
+- **Significados:** acepta todos los sinónimos de la lista. Ignora mayúsculas, artículos («el río»), signos y espacios de más. Acepta respuestas sin tilde, salvo cuando sin ella es otra palabra (té/te, río/rio): entonces avisa y deja corregir. Si parece una errata (una letra de diferencia en palabras de 7 o más letras), avisa y deja corregir; si la envías igualmente, decides tú. No acepta coincidencias parciales: «todavía» no vale por «todavía no».
 - **Lecturas:** hiragana, katakana y rōmaji son equivalentes. Si escribes otra lectura válida del kanji, como la kun'yomi cuando se pide la on'yomi, o una variante como にっ por にち, la tarjeta **avisa y deja reintentar** sin contarlo como fallo.
 - Si en la tarjeta de significado escribes una lectura, o al revés, también avisa y deja reintentar.
 - Si estás seguro de una respuesta que ha recibido un aviso, pulsa **Enter otra vez** para enviarla igualmente.
 - Cuando un kanji tiene dos tarjetas de lectura, una pide la on'yomi y otra la kun'yomi, y el anverso lo indica. Con una sola tarjeta no hay pista: si escribes otra lectura válida, la tarjeta te avisa.
 - En las kun'yomi con okurigana se pide la palabra completa (やすむ, はれる). Si escribes solo la raíz (やす, は), la tarjeta avisa y deja completar. Las formas con cambio de sonido que solo aparecen en compuestos (ぷた en 真っ二つ) avisan con un mensaje propio.
-- La ñ cuenta como letra, no como tilde: «montana» no vale por «montaña» (avisa como posible errata).
+- La ñ cuenta como letra, no como tilde: «montana» no vale por «montaña»; avisa «Ojo con la ñ» y deja corregir.
 - Si escribes el significado de un kanji parecido (por ejemplo 未 cuando se pide 末), la tarjeta lo marca como fallo y te dice cuál era.
 
 ### Calificación automática

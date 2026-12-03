@@ -204,9 +204,17 @@
       a = normMeaning(acc[i]);
       if (stripAccents(a) === us) {
         if (AMBIG.indexOf(us) >= 0 || (d.ambig || []).indexOf(us) >= 0)
-          return { status: 'wrong', msgBack: 'Ojo con la tilde: se esperaba «' + acc[i] + '».' };
+          return { status: 'warn', msg: 'Ojo con la tilde: sin ella es otra palabra.',
+            msgBack: 'Sin tilde es otra palabra; se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
         return { status: 'correct', msgBack: 'Correcto (sin tildes: «' + acc[i] + '»).' };
       }
+    }
+    // ¿Falta la ñ (montana, ano)? Es otra letra: avisa y deja corregir.
+    var noEnye = function (x) { return x.replace(/ñ/g, 'n'); };
+    for (i = 0; i < acc.length; i++) {
+      a = stripAccents(normMeaning(acc[i]));
+      if (a.indexOf('ñ') >= 0 && noEnye(a) === noEnye(us))
+        return { status: 'warn', msg: 'Ojo con la ñ.', msgBack: 'Falta la ñ; se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
     }
     // ¿Es el significado de un kanji parecido?
     var sim = d.similar || [];

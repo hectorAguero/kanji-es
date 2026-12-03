@@ -308,11 +308,19 @@ def order_items(items):
     def base_cost(it):
         return 0.65 * math.log(freq_rank(it) + 1) / math.log(3000) + 0.35 * it["src"]["trazos"] / 20
 
+    # De dos kanji parecidos, primero el de grado escolar más bajo (土 antes que 士, 本 antes que 末/未).
+    sim_of = {k: set(kanji[k]["cur"].get("similares") or []) & set(kanji) for k in kanji}
+    for k in kanji:
+        for s in list(sim_of[k]):
+            sim_of[s].add(k)
+    before = {k: {s for s in sim_of[k] if kanji[s]["src"]["grado"] < kanji[k]["src"]["grado"]} for k in kanji}
+
     placed: list[str] = []
     placed_set: set[str] = set()
     remaining = set(kanji)
     while remaining:
-        avail = [k for k in remaining if all(c in placed_set or c not in kanji for c in kanji[k]["cur"].get("componentes") or [])]
+        avail = [k for k in remaining if all(c in placed_set or c not in kanji for c in kanji[k]["cur"].get("componentes") or [])
+                 and before[k] <= placed_set]
         if not avail:
             errors.append(f"Dependencias circulares: {sorted(remaining)}")
             break
