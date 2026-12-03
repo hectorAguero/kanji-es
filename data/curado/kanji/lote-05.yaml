@@ -21,7 +21,7 @@
   motivo_lectura: おも(う) es el verbo básico «pensar» y la lectura más usada; し es muy productiva en compuestos abstractos (思考, 思想, 意思).
   componentes: [田, 心]
   semantico: 心 (corazón)
-  mnemo_significado: Cuando ordenas un arrozal (田) dentro del corazón (心), te pones a pensar con calma.
+  mnemo_significado: Cuando ordenas un arrozal (田) entero dentro del corazón (心), te detienes a pensar.
   ejemplos:
     - [思う, おもう, pensar; creer]
     - [思い, おもい, pensamiento; sentimiento]
@@ -34,12 +34,12 @@
 
 状:
   significado: condición
-  secundarios: [estado, situación]
-  aceptadas_extra: [circunstancia, circunstancias]
+  secundarios: [estado, situación, circunstancia]
+  aceptadas_extra: [condiciones]
   lectura: じょう
   motivo_lectura: じょう es la única lectura en uso.
   componentes: [⺦, 犬]
-  mnemo_significado: Si un perro (犬) aparece subido a un tablón (⺦), conviene revisar en qué condición está.
+  mnemo_significado: Si un perro (犬) aparece subido a un tablón (⺦), revisas enseguida su condición.
   ejemplos:
     - [状態, じょうたい, estado; condición]
     - [状況, じょうきょう, situación; circunstancias]
@@ -53,7 +53,7 @@
   lectura: なん
   motivo_lectura: なん es la lectura más frecuente en compuestos y preguntas; なに es de la misma familia kun y va en las notas. La on か apenas aparece (幾何).
   componentes: [亻, 可]
-  mnemo_significado: Una persona (亻) pregunta si algo es posible (可), y tú le contestas «¿qué?».
+  mnemo_significado: 'Una persona (亻) pregunta si algo es posible (可) y tú, sorprendido, le respondes: «¿qué?».'
   ejemplos:
     - [何度, なんど, cuántas veces; cuántos grados]
     - [何で, なんで, por qué]
@@ -64,12 +64,11 @@
 呼:
   significado: llamar
   secundarios: [convocar, invitar]
-  aceptadas_extra: [gritar]
   lectura: よ.ぶ
   motivo_lectura: よ(ぶ) es el verbo básico «llamar» y duplica en uso a こ, que aparece sobre todo en 呼吸 (respiración).
   componentes: [口, 乎]
   semantico: 口 (boca)
-  mnemo_significado: Cuando abres la boca (口) y lanzas un eco (乎) hacia el valle, estás intentando llamar a alguien.
+  mnemo_significado: Cuando abres la boca (口) y lanzas un eco (乎) hacia el valle, logras llamar.
   ejemplos:
     - [呼ぶ, よぶ, llamar]
     - [呼び掛ける, よびかける, hacer un llamado; dirigirse a]
@@ -80,12 +79,12 @@
 応:
   significado: responder
   secundarios: [corresponder, aceptar]
-  aceptadas_extra: [contestar, aplicar]
+  aceptadas_extra: [contestar]
   lectura: おう
   motivo_lectura: おう domina claramente en compuestos; のう aparece tras ん (反応) y la kun こた(える) es mucho menos frecuente.
   componentes: [广, 心]
   semantico: 心 (corazón)
-  mnemo_significado: Bajo un cobertizo (广) abres el corazón (心) para responder a quien pide ayuda.
+  mnemo_significado: Bajo un cobertizo (广) abres el corazón (心) para responder.
   ejemplos:
     - [応援, おうえん, apoyo; aliento]
     - [応対, おうたい, atención (al cliente); trato]
@@ -95,8 +94,8 @@
 
 司:
   significado: dirigir
-  secundarios: [administrar, oficial]
-  aceptadas_extra: [jefe, cargo]
+  secundarios: [administrar, dirección]
+  aceptadas_extra: [gobernar]
   lectura: し
   motivo_lectura: し cubre casi todo el uso moderno; la kun つかさど(る) es literaria y poco frecuente.
   componentes: [一, 口]
@@ -115,7 +114,7 @@
   lectura: れつ
   motivo_lectura: れつ (y su variante れっ) es la única lectura productiva.
   componentes: [歹, 刂]
-  mnemo_significado: Un esqueleto (歹) con una espada (刂) ordena a todos los soldados en una fila recta.
+  mnemo_significado: Un esqueleto (歹) con una espada (刂) ordena a todos los soldados en una fila.
   ejemplos:
     - [列, れつ, fila; hilera]
     - [行列, ぎょうれつ, fila; cola (de gente)]
@@ -125,8 +124,8 @@
 
 情:
   significado: sentimiento
-  secundarios: [emoción, circunstancia]
-  aceptadas_extra: [sentimientos, afecto, compasión]
+  secundarios: [emoción, compasión]
+  aceptadas_extra: [sentimientos, afecto]
   lectura: じょう
   motivo_lectura: じょう domina ampliamente en palabras frecuentes; 青 es su componente fonético (comparte じょう con 静 y せい con la serie de 青).
   componentes: [忄, 青]
@@ -142,7 +141,7 @@
 
 旧:
   significado: anterior
-  secundarios: [antiguo, viejo]
+  secundarios: [antiguo, pasado]
   aceptadas_extra: [previo, ex]
   lectura: きゅう
   motivo_lectura: きゅう es la única lectura usada en palabras frecuentes.
@@ -157,12 +156,11 @@
 
 寸:
   significado: dimensión
-  secundarios: [medida, un poco]
-  aceptadas_extra: [pulgada]
+  secundarios: [medida, pulgada, un poco]
   lectura: すん
   motivo_lectura: すん es la única lectura del kanji.
   componentes: []
-  mnemo_significado: Una cruz con un gancho y un punto abajo, como la marca exacta en una regla que señala una dimensión precisa.
+  mnemo_significado: Una cruz con gancho y un punto abajo, como la marca en una regla que fija una dimensión.
   ejemplos:
     - [寸法, すんぽう, medida; dimensiones]
     - [寸前, すんぜん, justo antes; al borde de]
@@ -177,7 +175,7 @@
   lectura: たい
   motivo_lectura: たい cubre casi todo el uso; つい solo aparece en unas pocas palabras con sentido de «par».
   componentes: [文, 寸]
-  mnemo_significado: Un texto (文) medido con precisión por su dimensión (寸) se coloca frente a otro para compararlos.
+  mnemo_significado: Un texto (文) medido por su dimensión (寸) señala lo que está frente a ti.
   ejemplos:
     - [対応, たいおう, respuesta; correspondencia]
     - [絶対, ぜったい, absolutamente; sin falta]
@@ -188,21 +186,21 @@
 付:
   significado: adjuntar
   secundarios: [pegar, añadir]
-  aceptadas_extra: [adherir, anexar, unir]
+  aceptadas_extra: [adherir, anexar]
   lectura: つ.ける
   lectura2: ふ
   motivo_lectura: つ(ける)/つ(く) (y su variante づ) es la lectura más frecuente y el verbo básico; ふ es muy productiva en compuestos (付近, 寄付, 交付).
   componentes: [亻, 寸]
-  mnemo_significado: Una persona (亻) mide con cuidado la dimensión (寸) de una etiqueta antes de adjuntar el papel al paquete.
+  mnemo_significado: Una persona (亻) mide la dimensión (寸) exacta de una etiqueta que va a adjuntar.
   ejemplos:
     - [付き合い, つきあい, trato; relación social]
     - [気付く, きづく, darse cuenta; notar]
-    - [日付, ひづけ, fecha]
+    - [裏付け, うらづけ, respaldo; prueba]
   ejemplos2:
     - [付近, ふきん, alrededores; cercanías]
     - [寄付, きふ, donación; contribución]
     - [付加, ふか, adición; añadido]
-  notas: 'En compuestos つ(く)/つ(ける) suele sonar づ(く)/づ(ける) (気付く きづく, 日付 ひづけ). El verbo 付ける (つける) significa «adjuntar; poner» y 付く (つく) «quedar pegado; venir incluido».'
+  notas: 'En compuestos つ(く)/つ(ける) suele sonar づ(く)/づ(ける) (気付く きづく, 日付 ひづけ «fecha»). El verbo 付ける (つける) significa «adjuntar; poner» y 付く (つく) «quedar pegado; venir incluido».'
   similares: [対, 村, 符]
 
 村:
@@ -262,8 +260,7 @@
 
 時:
   significado: tiempo
-  secundarios: [hora, momento]
-  aceptadas_extra: [ocasión, época]
+  secundarios: [hora, momento, época]
   lectura: じ
   lectura2: とき
   motivo_lectura: じ es con mucho la más productiva (時間, 時期, horas del día) y la predice el fonético 寺; とき es la palabra básica N5 «tiempo; momento».
@@ -286,7 +283,7 @@
 持:
   significado: sostener
   secundarios: [tener, llevar]
-  aceptadas_extra: [sujetar, mantener, poseer]
+  aceptadas_extra: [sujetar, aguantar]
   lectura: も.つ
   motivo_lectura: も(つ)/も(ち) triplica en uso a じ y es un verbo básico; el componente fonético 寺 aporta la lectura on じ en compuestos formales.
   componentes: [扌, 寺]
@@ -302,14 +299,14 @@
 
 守:
   significado: proteger
-  secundarios: [defender, guardar]
-  aceptadas_extra: [cuidar, cumplir]
+  secundarios: [defender, guardar, cumplir]
+  aceptadas_extra: [cuidar, resguardar]
   lectura: しゅ
   motivo_lectura: しゅ es la lectura más productiva en compuestos (保守, 守備); la kun まも(る) se usa como verbo y va en las notas.
   componentes: [宀, 寸]
-  mnemo_significado: Bajo un tejado (宀) vigilas cada dimensión (寸) de la casa para proteger a los tuyos.
+  mnemo_significado: Bajo un tejado (宀) vigilas cada dimensión (寸) del hogar que quieres proteger.
   ejemplos:
-    - [守備, しゅび, defensa (deporte, militar)]
+    - [守備, しゅび, defensa]
     - [保守, ほしゅ, conservación; conservadurismo]
     - [厳守, げんしゅ, estricto cumplimiento]
   notas: 'La kun まも(る) «proteger; cumplir» es muy frecuente: 守る (まもる), お守り (おまもり, amuleto). También se lee す en 留守 (るす, ausencia de casa) y もり en 子守 (こもり, cuidado de niños).'
@@ -324,7 +321,7 @@
   componentes: [亻, 共]
   semantico: 亻 (persona)
   fonetico: 共 (キョウ)
-  mnemo_significado: Una persona (亻) reúne lo que tienen juntos (共) para poder ofrecer su parte a los demás.
+  mnemo_significado: Una persona (亻) reúne lo que tienen juntos (共) para tener algo que ofrecer.
   mnemo_lectura: El componente 共 (juntos) ya te da la lectura → きょう.
   ejemplos:
     - [提供, ていきょう, oferta; suministro]
@@ -356,7 +353,6 @@
 牛:
   significado: vaca
   secundarios: [ganado, res]
-  aceptadas_extra: [buey, toro]
   lectura: ぎゅう
   lectura2: うし
   motivo_lectura: ぎゅう es la más frecuente en compuestos cotidianos (牛肉, 牛乳); うし es la palabra básica «vaca».
@@ -381,7 +377,7 @@
   lectura2: ぶつ
   motivo_lectura: もの es la lectura más frecuente y la palabra básica «cosa»; ぶつ (y ぶっ) es esencial en cientos de compuestos (動物, 物質, 物価).
   componentes: [牛, 勿]
-  mnemo_significado: Una vaca (牛) adornada con banderines (勿) en la feria lleva cargada toda clase de cosas, empezando por esta cosa.
+  mnemo_significado: Una vaca (牛) adornada con banderines (勿) en la feria carga con más de una cosa.
   ejemplos:
     - [建物, たてもの, edificio]
     - [品物, しなもの, artículo; mercancía]
@@ -396,7 +392,6 @@
 件:
   significado: caso
   secundarios: [asunto, cuestión]
-  aceptadas_extra: [incidente]
   lectura: けん
   motivo_lectura: けん es prácticamente la única lectura en uso.
   componentes: [亻, 牛]
@@ -416,7 +411,7 @@
   motivo_lectura: こく cubre casi todo el uso (広告, 警告, 告訴); la kun つ(げる) aparece en pocas palabras.
   componentes: [牛, 口]
   semantico: 口 (boca)
-  mnemo_significado: Una vaca (牛) abre bien la boca (口) y muge con fuerza para anunciar una noticia.
+  mnemo_significado: Una vaca (牛) abre la boca (口) y muge bien fuerte cuando tiene algo que anunciar.
   ejemplos:
     - [広告, こうこく, publicidad; anuncio]
     - [警告, けいこく, advertencia; aviso]
@@ -426,13 +421,13 @@
 
 念:
   significado: noción
-  secundarios: [deseo, pensamiento]
-  aceptadas_extra: [idea, recuerdo, cuidado]
+  secundarios: [deseo, recuerdo]
+  aceptadas_extra: [idea, concepto]
   lectura: ねん
   motivo_lectura: ねん es la única lectura del kanji.
   componentes: [今, 心]
   semantico: 心 (corazón)
-  mnemo_significado: Lo que guardas ahora (今) en el corazón (心) se convierte en una noción fija.
+  mnemo_significado: Lo que guardas ahora (今) en el corazón (心) se vuelve una clara noción.
   ejemplos:
     - [概念, がいねん, concepto; noción]
     - [記念, きねん, conmemoración; recuerdo]
@@ -442,8 +437,8 @@
 
 能:
   significado: capacidad
-  secundarios: [habilidad, talento]
-  aceptadas_extra: [aptitud, poder, facultad]
+  secundarios: [talento, facultad]
+  aceptadas_extra: [aptitud]
   lectura: のう
   motivo_lectura: のう cubre prácticamente todo el uso del kanji.
   componentes: [䏍, 匕, 匕]
@@ -468,12 +463,12 @@
     - [凡人, ぼんじん, persona común]
     - [凡, ぼん, ordinario; mediocre]
   notas: 'Con la lectura およ(そ) significa «aproximadamente» (凡そ およそ, habitualmente en hiragana).'
-  similares: [几, 帆, 汎]
+  similares: [帆, 汎, 風]
 
 干:
   significado: secar
   secundarios: [intervenir]
-  aceptadas_extra: [secarse, airear, tender]
+  aceptadas_extra: [secarse, airear]
   lectura: かん
   lectura2: ほ.す
   motivo_lectura: かん es la más frecuente en compuestos (干渉, 若干); ほ(す) es el verbo que expresa directamente el significado principal «secar».
@@ -488,7 +483,7 @@
     - [物干し, ものほし, tendedero]
     - [飲み干す, のみほす, beberse hasta la última gota]
   notas: 'También se lee ひ(る) «secarse; bajar la marea» (干上がる ひあがる, secarse por completo) y ぼし en alimentos secos (梅干し うめぼし, ciruela encurtida seca).'
-  similares: [千, 于, 平]
+  similares: [千, 平, 王]
 
 年:
   significado: año
@@ -513,7 +508,7 @@
 平:
   significado: plano
   secundarios: [llano, paz]
-  aceptadas_extra: [plana, liso, igual, tranquilo]
+  aceptadas_extra: [plana, liso]
   lectura: へい
   motivo_lectura: へい domina ampliamente en compuestos (公平, 水平, 平常); ひら, びょう y たい(ら) son mucho menos frecuentes.
   componentes: [干]
@@ -562,7 +557,7 @@
 官:
   significado: funcionario
   secundarios: [gobierno, órgano]
-  aceptadas_extra: [oficial, burócrata]
+  aceptadas_extra: [burócrata]
   lectura: かん
   motivo_lectura: かん es prácticamente la única lectura en uso.
   componentes: [宀, 口]
@@ -581,7 +576,7 @@
   lectura2: おと
   motivo_lectura: おん es la lectura más productiva (音楽, 音声, 騒音); おと es la palabra básica N4 «sonido».
   componentes: [立, 日]
-  mnemo_significado: Si te animas a ponerse de pie (立) en pleno día (日) y aplaudir, el aire se llena de sonido.
+  mnemo_significado: Al ponerse de pie (立) en pleno día (日) y aplaudir, el aire se llena de sonido.
   mnemo_lectura: Una onda de sonido → おん.
   mnemo_lectura2: En otoño se escucha el sonido de las hojas → おと.
   ejemplos:
@@ -598,14 +593,14 @@
 食:
   significado: comer
   secundarios: [comida, alimento]
-  aceptadas_extra: [alimentación, alimentarse]
+  aceptadas_extra: [alimentarse]
   lectura: しょく
   lectura2: た.べる
   motivo_lectura: しょく (y しょっ) domina en compuestos (食事, 外食, 主食); た(べる) es uno de los verbos más básicos (N5).
   componentes: []
   mnemo_significado: Un techo protector cubre un cuenco humeante apoyado sobre dos patas, listo para sentarse a comer.
   ejemplos:
-    - [食事, しょくじ, comida (desayuno, cena)]
+    - [食事, しょくじ, comida; dieta]
     - [外食, がいしょく, comer fuera de casa]
     - [食器, しょっき, vajilla]
   ejemplos2:
@@ -636,12 +631,12 @@
 計:
   significado: calcular
   secundarios: [medir, plan]
-  aceptadas_extra: [cuenta, medidor, planear]
+  aceptadas_extra: [contar, computar]
   lectura: けい
   motivo_lectura: けい domina claramente en compuestos (計画, 会計, 家計); la kun はか(る) es mucho menos frecuente.
   componentes: [言, 十]
   semantico: 言 (decir)
-  mnemo_significado: Al decir (言) cifras de diez (十) en diez, empiezas a calcular el presupuesto.
+  mnemo_significado: Al decir (言) cifras de diez (十) en diez, empiezas a calcular.
   ejemplos:
     - [計画, けいかく, plan; proyecto]
     - [会計, かいけい, contabilidad; cuenta]
@@ -651,24 +646,24 @@
 
 流:
   significado: fluir
-  secundarios: [corriente, estilo]
-  aceptadas_extra: [flujo, fluir, derramar]
+  secundarios: [flujo, estilo]
+  aceptadas_extra: [derramar]
   lectura: りゅう
   motivo_lectura: りゅう domina ampliamente en compuestos (交流, 一流, 上流); la kun なが(れる) es útil y se recoge en las notas.
   componentes: [氵, 㐬]
   semantico: 氵 (agua)
   mnemo_significado: El agua (氵) cae por una cascada (㐬) sin parar de fluir.
   ejemplos:
-    - [交流, こうりゅう, intercambio (cultural, etc.)]
+    - [交流, こうりゅう, intercambio]
     - [一流, いちりゅう, de primera clase]
     - [上流, じょうりゅう, río arriba; curso alto]
   notas: 'La kun なが(れる)/なが(す) es muy frecuente: 流れる (ながれる, fluir), 流れ (ながれ, corriente; flujo), 流す (ながす, dejar correr; verter). También se lee る en 流布 (るふ, difusión).'
-  similares: [琉, 硫, 統]
+  similares: [硫, 統, 充]
 
 弁:
   significado: alegato
-  secundarios: [discurso, válvula]
-  aceptadas_extra: [defensa, dialecto, pétalo]
+  secundarios: [discurso, válvula, dialecto]
+  aceptadas_extra: [defensa]
   lectura: べん
   motivo_lectura: べん cubre prácticamente todo el uso moderno del kanji.
   componentes: [厶, 廾]
@@ -683,7 +678,7 @@
 
 岡:
   significado: colina
-  secundarios: [loma, monte]
+  secundarios: [loma]
   aceptadas_extra: [cerro]
   lectura: おか
   motivo_lectura: おか es la única lectura frecuente en el uso actual, sobre todo en topónimos y apellidos.
@@ -716,12 +711,12 @@
     - [赤外線, せきがいせん, rayos infrarrojos]
     - [赤血球, せっけっきゅう, glóbulo rojo]
   notas: 'Antes de consonante sorda せき puede sonar せっ (赤血球 せっけっきゅう). En 赤ん坊 y 赤ちゃん (あかちゃん, bebé) evoca el tono rojizo de un recién nacido.'
-  similares: [走, 赦, 赫]
+  similares: [走, 赦]
 
 関:
   significado: relación
   secundarios: [barrera, incumbir]
-  aceptadas_extra: [conexión, vínculo, relativo a]
+  aceptadas_extra: [conexión, vínculo]
   lectura: かん
   motivo_lectura: かん domina claramente en compuestos (関係, 関心, 関節); せき y かか(わる) son mucho menos frecuentes.
   componentes: [門, 关]
@@ -735,13 +730,13 @@
 
 得:
   significado: obtener
-  secundarios: [beneficio, poder]
-  aceptadas_extra: [conseguir, ganar, ventaja, provecho]
+  secundarios: [beneficio, ventaja]
+  aceptadas_extra: [conseguir, ganar]
   lectura: とく
   motivo_lectura: とく domina en compuestos (獲得, 取得, 所得); la kun え(る) es útil como verbo y se explica en las notas.
   componentes: [彳, 㝵]
   semantico: 彳 (paso)
-  mnemo_significado: Si das un paso (彳) decidido hacia el tesoro (㝵), logras obtener tu recompensa.
+  mnemo_significado: Si das un paso (彳) decidido hacia el tesoro (㝵), ves todo lo que puedes obtener.
   ejemplos:
     - [獲得, かくとく, obtención; adquisición]
     - [所得, しょとく, ingresos; renta]
@@ -769,13 +764,13 @@
 
 返:
   significado: devolver
-  secundarios: [responder, regresar]
-  aceptadas_extra: [retornar, contestar]
+  secundarios: [regresar, respuesta]
+  aceptadas_extra: [retornar, reembolsar]
   lectura: かえ.す
   lectura2: へん
   motivo_lectura: かえ(す)/かえ(る) (y su variante がえ) es la lectura más frecuente y el verbo básico; へん es muy productiva en compuestos (返事, 返済, 返還).
   componentes: [反, ⻌]
-  mnemo_significado: Tomas la carretera (⻌) en sentido opuesto (反) para volver y devolver lo que te prestaron.
+  mnemo_significado: Tomas la carretera (⻌) en sentido opuesto (反) con el paquete que debes devolver.
   ejemplos:
     - [返す, かえす, devolver (algo)]
     - [繰り返す, くりかえす, repetir]
@@ -790,7 +785,6 @@
 特:
   significado: especial
   secundarios: [particular]
-  aceptadas_extra: [especialidad]
   lectura: とく
   motivo_lectura: とく (y su variante とっ) es la única lectura del kanji.
   componentes: [牛, 寺]
@@ -805,11 +799,11 @@
 欠:
   significado: faltar
   secundarios: [carecer, defecto]
-  aceptadas_extra: [falta, carencia, ausentarse]
+  aceptadas_extra: [falta, carencia]
   lectura: けつ
   motivo_lectura: けつ (y su variante けっ) cubre casi todo el uso (欠席, 欠点, 不可欠); la kun か(ける)/か(く) es menos frecuente.
   componentes: []
-  mnemo_significado: Una figura inclinada con la boca muy abierta bostezando sobre dos piernas porque le empieza a faltar el aire.
+  mnemo_significado: Una figura inclinada con la boca abierta bostezando sobre dos piernas porque el aire empieza a faltar.
   ejemplos:
     - [不可欠, ふかけつ, indispensable; imprescindible]
     - [欠席, けっせき, ausencia; inasistencia]
@@ -819,8 +813,8 @@
 
 次:
   significado: siguiente
-  secundarios: [seguir, orden]
-  aceptadas_extra: [próximo, próxima, suceder]
+  secundarios: [orden, sucesivo]
+  aceptadas_extra: [próximo, próxima]
   lectura: じ
   lectura2: つぎ
   motivo_lectura: じ es la más productiva en compuestos (次回, 次元, 次期); つぎ es la palabra básica N5–N4 «siguiente».
@@ -840,7 +834,6 @@
 老:
   significado: envejecer
   secundarios: [anciano, vejez]
-  aceptadas_extra: [viejo, mayor]
   lectura: ろう
   motivo_lectura: ろう domina ampliamente en compuestos (老人, 老化, 老後); las kun お(いる) y ふ(ける) aparecen en pocas palabras.
   componentes: [耂, 匕]
@@ -855,7 +848,7 @@
 乗:
   significado: montar
   secundarios: [subir, abordar]
-  aceptadas_extra: [subirse, viajar en, multiplicar]
+  aceptadas_extra: [subirse, montarse]
   lectura: の.る
   lectura2: じょう
   motivo_lectura: の(る)/の(せる) es la lectura más frecuente y el verbo básico «subir a un vehículo»; じょう es muy productiva en compuestos (乗車, 乗客, 搭乗).
@@ -877,7 +870,7 @@
   lectura: や
   motivo_lectura: や es la lectura principal y la palabra «flecha»; la on し apenas aparece (一矢).
   componentes: [天]
-  mnemo_significado: Una pequeña pluma diagonal en la esquina superior izquierda del firmamento (天) convierte el trazo en una flecha que cruza el cielo.
+  mnemo_significado: Una pequeña pluma diagonal en la esquina del firmamento (天) lo transforma en una flecha.
   mnemo_lectura: ¡Ya salió disparada la flecha! → や.
   ejemplos:
     - [矢, や, flecha]
@@ -889,12 +882,11 @@
 知:
   significado: saber
   secundarios: [conocer, sabiduría]
-  aceptadas_extra: [conocimiento]
   lectura: ち
   lectura2: し.る
   motivo_lectura: ち es la lectura más productiva en compuestos (知識, 知恵, 承知); し(る) es el verbo básico N5–N4 «saber; conocer».
   componentes: [矢, 口]
-  mnemo_significado: Cuando las palabras salen de tu boca (口) certeras como una flecha (矢), se nota que puedes saber la respuesta.
+  mnemo_significado: Cuando las palabras salen de tu boca (口) certeras como una flecha (矢), demuestras saber.
   mnemo_lectura: Quien dice saber la verdad no chista → ち.
   ejemplos:
     - [知識, ちしき, conocimiento]
@@ -910,7 +902,7 @@
 犯:
   significado: delito
   secundarios: [crimen, cometer]
-  aceptadas_extra: [delincuente, infringir, violar]
+  aceptadas_extra: [infracción]
   lectura: はん
   motivo_lectura: はん (y su variante ぱん) domina ampliamente en compuestos (犯罪, 犯人, 犯行); la kun おか(す) aparece en pocas palabras.
   componentes: [⺨, 㔾]
@@ -925,7 +917,6 @@
 味:
   significado: sabor
   secundarios: [gusto, matiz]
-  aceptadas_extra: [saborear]
   lectura: み
   lectura2: あじ
   motivo_lectura: み es la lectura más productiva (意味, 興味, 趣味) y la predice el fonético 未; あじ es la palabra básica N4 «sabor».
@@ -961,8 +952,8 @@
 
 芸:
   significado: arte
-  secundarios: [actuación, técnica]
-  aceptadas_extra: [oficio, espectáculo]
+  secundarios: [actuación, oficio]
+  aceptadas_extra: [espectáculo]
   lectura: げい
   motivo_lectura: げい es la única lectura usada en el japonés moderno.
   componentes: [艹, 云]
@@ -976,7 +967,7 @@
 技:
   significado: técnica
   secundarios: [habilidad, destreza]
-  aceptadas_extra: [arte, maestría]
+  aceptadas_extra: [maestría]
   lectura: ぎ
   motivo_lectura: ぎ domina ampliamente en compuestos (技術, 演技, 技師); la kun わざ se usa sobre todo como palabra suelta y en artes marciales.
   componentes: [扌, 支]
@@ -991,23 +982,23 @@
 
 保:
   significado: conservar
-  secundarios: [proteger, garantizar]
-  aceptadas_extra: [mantener, preservar, asegurar]
+  secundarios: [garantizar, preservar]
+  aceptadas_extra: [mantener, asegurar]
   lectura: ほ
   motivo_lectura: ほ (y su variante ぽ) domina ampliamente en compuestos (保険, 確保, 保管); la kun たも(つ) aparece en pocas palabras.
   componentes: [亻, 呆]
-  mnemo_significado: Una persona (亻) se queda pasmada —pasmado (呆)— cuidando un objeto frágil para lograr conservar su estado intacto.
+  mnemo_significado: Una persona (亻) se queda como pasmado (呆) vigilando el objeto que debe conservar.
   ejemplos:
-    - [保険, ほけん, seguro (médico, de vida)]
+    - [保険, ほけん, seguro; garantía]
     - [確保, かくほ, aseguramiento; obtención]
     - [保管, ほかん, custodia; almacenamiento]
   notas: 'Tras ん suena ぽ: 担保 (たんぽ, garantía; aval), 安保 (あんぽ, seguridad nacional). El verbo 保つ se lee たもつ («conservar; mantener»).'
-  similares: [休, 体, 呆]
+  similares: [休, 体, 係]
 
 功:
   significado: logro
   secundarios: [mérito, éxito]
-  aceptadas_extra: [hazaña, servicio]
+  aceptadas_extra: [hazaña]
   lectura: こう
   motivo_lectura: こう es prácticamente la única lectura en uso y la predice el componente fonético 工.
   componentes: [工, 力]
