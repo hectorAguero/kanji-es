@@ -1,0 +1,75 @@
+# Lote 36 del mazo completo (6 kanji), en el orden del paquete build/paquetes/lote-36.json.
+# Contenido original de Kanji ES (CC BY-SA 4.0); los datos de lecturas, componentes y vocabulario
+# proceden de KANJIDIC2, KanjiVG y JMdict.
+
+騰:
+  significado: subir bruscamente
+  secundarios: [dispararse]
+  aceptadas_extra: [subir de golpe, subir de repente]
+  lectura: とう
+  motivo_lectura: 'とう es la única lectura usada en palabras frecuentes (沸騰, 高騰).'
+  componentes: [月, 駦]
+  mnemo_significado: 'Bajo la luna (月), un caballo encabritado (駦) se alza sobre las patas traseras y parece subir bruscamente.'
+  ejemplos: [[沸騰, ふっとう, ebullición; acaloramiento], [高騰, こうとう, subida brusca (de precios)], [急騰, きゅうとう, alza repentina]]
+  notas: 'Se usa sobre todo con precios: 高騰 y 急騰 aparecen a menudo en noticias económicas.'
+  similares: [謄, 藤]
+
+韻:
+  significado: rima
+  secundarios: [resonancia]
+  aceptadas_extra: [rimas]
+  lectura: いん
+  motivo_lectura: 'いん es la única lectura del kanji.'
+  componentes: [音, 員]
+  fonetico: 員 (イン)
+  semantico: 音 (sonido)
+  mnemo_significado: 'Cada miembro (員) del coro repite el mismo sonido (音) al final del verso: así nace la rima.'
+  ejemplos: [[韻, いん, rima], [余韻, よいん, resonancia; eco que perdura], [韻律, いんりつ, métrica; ritmo (de un poema)]]
+
+醸:
+  significado: elaborar bebidas
+  secundarios: [fermentar]
+  aceptadas_extra: [elaborar bebida]
+  lectura: じょう
+  motivo_lectura: 'じょう es la lectura de casi todas las palabras; かも(す) solo aparece en 醸し出す.'
+  componentes: [酉, 㐮]
+  fonetico: 㐮 (ジョウ)
+  semantico: 酉 (tinaja)
+  mnemo_significado: 'En una tinaja (酉) vestida de gala (㐮), el maestro deja fermentar el arroz para elaborar bebidas.'
+  ejemplos: [[醸造, じょうぞう, elaboración (de sake o cerveza)], [醸成, じょうせい, fermentación; creación (de un ambiente)], [吟醸酒, ぎんじょうしゅ, sake ginjō (de alta calidad)]]
+  notas: 'La lectura kun かも(す) se ve en 醸し出す (かもしだす, crear un ambiente o una sensación).'
+  similares: [譲, 嬢, 壌]
+
+璽:
+  significado: sello imperial
+  aceptadas_extra: [sello del emperador]
+  lectura: じ
+  motivo_lectura: 'じ es la única lectura del kanji.'
+  componentes: [爾, 玉]
+  mnemo_significado: 'Bajo una celosía (爾) de madera labrada se guarda una bola (玉) de jade tallada: es el sello imperial.'
+  ejemplos: [[国璽, こくじ, sello del Estado], [御璽, ぎょじ, sello imperial]]
+  notas: 'Es un kanji muy poco frecuente; casi solo aparece en 国璽 y 御璽, los sellos oficiales del Estado y del emperador de Japón.'
+
+鑑:
+  significado: tasar
+  secundarios: [modelo, apreciar]
+  aceptadas_extra: [valorar, evaluar]
+  lectura: かん
+  motivo_lectura: 'かん es la lectura de prácticamente todas las palabras (鑑定, 図鑑, 印鑑).'
+  componentes: [金, 監]
+  fonetico: 監 (カン)
+  semantico: 金 (dinero)
+  mnemo_significado: 'Cuando hay dinero (金) en juego, el experto somete la pieza a una estrecha vigilancia (監) antes de tasarla.'
+  ejemplos: [[鑑定, かんてい, tasación; peritaje], [図鑑, ずかん, enciclopedia ilustrada], [鑑賞, かんしょう, apreciación (de arte o música)], [印鑑, いんかん, sello personal]]
+  notas: 'El verbo formal 鑑みる (かんがみる) significa «tomar en consideración».'
+  similares: [監, 艦, 濫]
+
+鬱:
+  significado: depresión
+  secundarios: [melancolía, abatimiento]
+  lectura: うつ
+  motivo_lectura: 'うつ (a veces うっ) es la única lectura usada en palabras frecuentes.'
+  componentes: [缶, 木, 木, 冖, 鬯, 彡]
+  mnemo_significado: 'Entre dos árboles (木) hay una lata (缶) olvidada; bajo una cubierta (冖), un licor (鬯) y tres pelos (彡) caídos: un rincón gris que transmite depresión.'
+  ejemplos: [[鬱, うつ, depresión; abatimiento], [憂鬱, ゆううつ, melancolía; desánimo], [鬱陶しい, うっとうしい, molesto; sombrío]]
+  notas: 'Con 29 trazos es el kanji Jōyō con más trazos. En algunas palabras suena うっ: 鬱陶しい (うっとうしい), 鬱蒼 (うっそう, frondoso).'
