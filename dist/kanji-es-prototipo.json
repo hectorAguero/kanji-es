@@ -1094,7 +1094,7 @@
    "Fuentes": "Lecturas, trazos, grado y frecuencia: KANJIDIC2 (EDRDG, CC BY-SA 4.0). Descomposición y diagrama de trazos: KanjiVG (CC BY-SA 3.0). Ejemplos verificados en JMdict (EDRDG, CC BY-SA 4.0) y JmdictFurigana (CC BY-SA 4.0). Frecuencia en corpus: scriptin/kanji-frequency (CC BY 4.0). JLPT orientativo: listas de Jonathan Waller (tanos.co.uk, CC BY). Significados, mnemotecnias y selección de lecturas: Kanji ES (original).",
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Revisado (prototipo)",
-   "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"がた\"],\"sim\":[{\"k\":\"言\",\"acc\":[\"decir\",\"dicho\"]},{\"k\":\"話\",\"acc\":[\"hablar\",\"conversación\",\"charla\",\"conversar\",\"relato\",\"historia\"]}],\"ambig\":[]}",
+   "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"がた\",\"がたり\"],\"sim\":[{\"k\":\"言\",\"acc\":[\"decir\",\"dicho\"]},{\"k\":\"話\",\"acc\":[\"hablar\",\"conversación\",\"charla\",\"conversar\",\"relato\",\"historia\"]}],\"ambig\":[]}",
    "_orden": 32
   },
   {
