@@ -10,7 +10,7 @@
   motivo_lectura: 'はん (y sus variantes ぱん y ばん) es la única lectura; la predice el componente fonético 反.'
   componentes: [片, 反]
   fonetico: 反 (ハン)
-  mnemo_significado: 'Un fragmento (片) tallado al revés, en sentido opuesto (反), sirve de molde para imprimir una edición.'
+  mnemo_significado: 'Tallas un solo lado (片) de una tabla con las letras al revés, en sentido opuesto (反): sirve de molde para imprimir una edición.'
   ejemplos: [[版, はん, edición; versión], [版画, はんが, grabado en madera], [初版, しょはん, primera edición]]
   notas: 'En compuestos suena también ぱん en 出版 (しゅっぱん, publicación) y ばん en 改訂版 (かいていばん, edición revisada).'
   similares: [板, 販]
@@ -730,15 +730,15 @@
   similares: [財, 村, 林]
 
 伏:
-  significado: agacharse
-  secundarios: [ocultarse, boca abajo]
-  aceptadas_extra: [inclinarse, postrarse]
+  significado: postrarse
+  secundarios: [ocultarse, ponerse boca abajo]
+  aceptadas_extra: [agacharse]
   lectura: ふく
   motivo_lectura: 'ふく (y ぷく en 潜伏) domina en compuestos frecuentes (降伏, 起伏, 伏線).'
   componentes: [亻, 犬]
-  mnemo_significado: 'Una persona (亻) se pone a la altura de su perro (犬) para acariciarlo y tiene que agacharse.'
-  ejemplos: [[降伏, こうふく, rendición], [起伏, きふく, altibajos; ondulaciones], [伏線, ふくせん, presagio; pista en una trama]]
-  notas: 'La lectura kun es ふ(せる) en 伏せる (ふせる, poner boca abajo) y 待ち伏せ (まちぶせ, emboscada). En 潜伏 (せんぷく, ocultamiento) suena ぷく.'
+  mnemo_significado: 'Una persona (亻) se tiende junto a su perro (犬) con la frente en el suelo, igual que él: así aprende a postrarse.'
+  ejemplos: [[降伏, こうふく, rendición], [潜伏, せんぷく, ocultamiento; incubación], [起伏, きふく, altibajos; ondulaciones]]
+  notas: 'La lectura kun es ふ(せる) en 伏せる (ふせる, poner boca abajo; echarse boca abajo) y 待ち伏せ (まちぶせ, emboscada). 伏線 (ふくせん) es una pista que anticipa algo en una trama.'
   similares: [犬, 休, 伐]
 
 伸:

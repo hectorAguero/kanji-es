@@ -94,14 +94,14 @@
   notas: 今朝 suele leerse けさ («esta mañana»). Para «mañana» en el sentido de «el día siguiente» se usa 明日 (あした).
 
 府:
-  significado: prefectura urbana
-  secundarios: [gobierno]
+  significado: gobierno
+  secundarios: [prefectura urbana]
   lectura: ふ
   motivo_lectura: ふ predomina en compuestos como 政府 y también se lee así el componente 付.
   componentes: [广, 付]
   fonetico: 付 (フ)
-  mnemo_significado: Bajo el cobertizo (广), ves a un funcionario adjuntar (付) un mapa a la carpeta de su prefectura urbana.
-  ejemplos: [[政府, せいふ, gobierno], [府立, ふりつ, a cargo de una prefectura urbana], [幕府, ばくふ, gobierno de un shogun]]
+  mnemo_significado: Bajo el cobertizo (广), un funcionario no para de adjuntar (付) documentos a las carpetas. Así trabaja el gobierno.
+  ejemplos: [[政府, せいふ, gobierno], [幕府, ばくふ, shogunato], [府立, ふりつ, a cargo de una prefectura urbana]]
   notas: 大阪府 y 京都府 son las dos prefecturas japonesas que se designan oficialmente con 府.
 
 羽:
@@ -408,14 +408,14 @@
   similares: [臣]
 
 仲:
-  significado: trato
-  secundarios: [relación, mediación]
+  significado: relación personal
+  secundarios: [relación, trato, mediación]
   lectura: なか
   motivo_lectura: なか nombra la relación entre personas. En 仲介, la lectura ちゅう coincide con la de 中.
   componentes: [亻, 中]
-  mnemo_significado: Una persona (亻) se pone en el medio (中) y ayuda a los dos vecinos a escucharse. Así mejoran su trato.
-  ejemplos: [[仲, なか, trato; relación], [仲間, なかま, compañero; grupo], [仲良し, なかよし, amigos íntimos]]
-  notas: Se lee ちゅう en 仲介 (ちゅうかい, mediación) y 仲裁 (ちゅうさい, arbitraje).
+  mnemo_significado: Una persona (亻) se pone en el medio (中) y ayuda a los dos vecinos a escucharse. Así mejora su relación personal.
+  ejemplos: [[仲, なか, relación (entre personas)], [仲間, なかま, compañero; grupo], [仲直り, なかなおり, reconciliación]]
+  notas: 仲がいい (なかがいい) es «llevarse bien». Se lee ちゅう en 仲介 (ちゅうかい, mediación) y 仲裁 (ちゅうさい, arbitraje).
   similares: [中, 沖]
 
 札:

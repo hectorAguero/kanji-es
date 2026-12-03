@@ -510,13 +510,14 @@
   similares: [救, 求]
 
 席:
-  significado: plaza
-  aceptadas_extra: [asiento, lugar asignado]
+  significado: puesto
+  secundarios: [asiento]
+  aceptadas_extra: [plaza, lugar asignado]
   lectura: せき
   componentes: [广, 廿, 巾]
-  mnemo_significado: Para el teatro del cobertizo (广) extienden veinte (廿) cuadrados de paño (巾) en el piso. Cada uno reserva una plaza.
-  ejemplos: [[席, せき, asiento; lugar], [座席, ざせき, asiento], [出席, しゅっせき, asistencia; presencia]]
-  notas: 指定席 (していせき) es un asiento asignado. 自由席 (じゆうせき) es una plaza sin asiento asignado.
+  mnemo_significado: Para el teatro del cobertizo (广) extienden veinte (廿) cuadrados de paño (巾) en el piso. Cada uno es el puesto de un espectador.
+  ejemplos: [[席, せき, asiento; puesto], [座席, ざせき, asiento], [出席, しゅっせき, asistencia; presencia]]
+  notas: 指定席 (していせき) es un asiento asignado. 自由席 (じゆうせき) es un asiento sin reserva.
   similares: [度, 帯]
 
 妃:

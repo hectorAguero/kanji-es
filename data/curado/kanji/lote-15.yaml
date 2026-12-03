@@ -8,13 +8,14 @@
   ejemplos: [[積雪, せきせつ, nieve acumulada], [降雪, こうせつ, nevada]]
   ejemplos2: [[雪, ゆき, nieve], [大雪, おおゆき, nevada intensa], [雪解け, ゆきどけ, deshielo]]
 階:
-  significado: planta
-  secundarios: [piso, peldaño]
+  significado: piso de edificio
+  secundarios: [planta, peldaño]
+  aceptadas_extra: [piso]
   lectura: かい
   motivo_lectura: かい se usa para numerar los pisos y es la lectura que comparte con 皆.
   componentes: [⻖, 皆]
   fonetico: 皆 (カイ)
-  mnemo_significado: La colina (⻖) tiene una escalera en la ladera. Al subirla, todos (皆) llegan a la misma planta.
+  mnemo_significado: Junto a la colina (⻖) se alza una torre. Todos (皆) suben juntos la escalera y cuentan cada piso de edificio.
   ejemplos: [[二階, にかい, segundo piso], [階段, かいだん, escalera], [段階, だんかい, etapa]]
   notas: Se usa como contador de pisos; en Japón el nivel de la calle es 一階 (いっかい, primer piso o planta baja).
 但:
@@ -137,12 +138,13 @@
   ejemplos: [[鹿, しか, ciervo], [子鹿, こじか, cervatillo]]
   notas: En 馬鹿 (ばか, tonto) el carácter se lee か.
 掛:
-  significado: suspender
+  significado: colgar algo
+  secundarios: [poner encima, multiplicar]
   aceptadas_extra: [colgar]
   lectura: か.ける
   componentes: [扌, 卦]
-  mnemo_significado: Una mano (扌) alza la tablilla del oráculo (卦) hasta el gancho del que la va a suspender.
-  ejemplos: [[掛ける, かける, colgar; poner], [掛け軸, かけじく, rollo decorativo colgante], [呼び掛ける, よびかける, llamar en voz alta; apelar]]
+  mnemo_significado: Una mano (扌) alza la tablilla del oráculo (卦) hasta el gancho de la pared. Va a colgar algo.
+  ejemplos: [[掛ける, かける, colgar; poner encima; multiplicar], [掛け軸, かけじく, rollo decorativo colgante], [呼び掛ける, よびかける, llamar en voz alta; apelar]]
   notas: 掛ける (かける) es transitivo cuando significa colgar algo de un gancho. 掛かる (かかる) puede significar estar colgado, requerir tiempo o costar dinero.
   similares: [挟]
 致:
@@ -305,13 +307,13 @@
   ejemplos: [[準備, じゅんび, preparación], [設備, せつび, equipo; instalaciones], [予備, よび, reserva; repuesto]]
   notas: 備える (そなえる) puede significar equipar algo o prepararse para una situación.
 覚:
-  significado: recordar
-  secundarios: [memorizar, despertar]
+  significado: memorizar
+  secundarios: [recordar, despertar, sentir]
   lectura: かく
   lectura2: おぼ.える
   motivo_lectura: かく es productiva en compuestos como 感覚. 覚える es el verbo básico para memorizar o recordar algo aprendido.
   componentes: [⺍, 冖, 見]
-  mnemo_significado: Las tres chispas (⺍) te hacen levantar la cubierta (冖) para ver (見) el dibujo que acabas de recordar.
+  mnemo_significado: Las tres chispas (⺍) te hacen levantar la cubierta (冖) para ver (見) el dibujo y memorizar cada detalle.
   ejemplos: [[感覚, かんかく, sensación; sentido], [錯覚, さっかく, ilusión perceptiva], [自覚, じかく, conciencia de uno mismo]]
   ejemplos2: [[覚える, おぼえる, aprender; memorizar], [見覚え, みおぼえ, recuerdo de haber visto algo]]
   notas: 覚えている (おぼえている) es «recordar» (tener algo en la memoria). En 目が覚める (めがさめる) significa despertar. 目覚まし (めざまし) es un despertador.

@@ -196,7 +196,7 @@
   motivo_lectura: 'けい es la lectura de los compuestos (参詣, 造詣); もう(でる) se ve sobre todo en 初詣 y va en notas.'
   componentes: [言, 旨]
   semantico: 言 (decir)
-  mnemo_significado: 'Decir (言) tus deseos con todo sentido (旨) ante el altar: eso es visitar un santuario.'
+  mnemo_significado: 'Decir (言) ante el altar la idea principal (旨) de tus deseos: eso es visitar un santuario.'
   ejemplos: [[参詣, さんけい, visita a un templo o santuario], [造詣, ぞうけい, conocimiento profundo]]
   notas: 'La palabra más conocida es 初詣 (はつもうで, primera visita del año a un santuario), con la kun もう(でる).'
   similares: [指, 脂, 旨]
@@ -481,7 +481,7 @@
   componentes: [府, 肉]
   fonetico: 府 (フ)
   semantico: 肉 (carne)
-  mnemo_significado: 'La carne (肉) olvidada en un cajón de la oficina de la prefectura urbana (府) empieza a descomponerse.'
+  mnemo_significado: 'La carne (肉) olvidada en un cajón de una oficina del gobierno (府) empieza a descomponerse.'
   ejemplos: [[腐敗, ふはい, descomposición; corrupción], [豆腐, とうふ, tofu], [腐食, ふしょく, corrosión]]
   notas: 'El verbo es 腐る (くさる, pudrirse). En 陳腐 (ちんぷ, trillado) suena ぷ.'
   similares: [府, 附]

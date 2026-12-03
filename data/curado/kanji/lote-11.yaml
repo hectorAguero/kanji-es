@@ -28,12 +28,12 @@
   similares: [場, 湯]
 
 旨:
-  significado: sentido
-  secundarios: [idea principal, intención]
+  significado: idea principal
+  secundarios: [sentido, intención]
   lectura: し
   motivo_lectura: 'し es la lectura de casi todos los compuestos (趣旨, 要旨).'
   componentes: [匕, 日]
-  mnemo_significado: 'Cada día (日) pruebas la sopa con la cuchara (匕) para captar su sabor, su verdadero sentido.'
+  mnemo_significado: 'Cada día (日) pruebas con la cuchara (匕) un poco de sopa: un sorbo basta para captar su idea principal.'
   ejemplos: [[趣旨, しゅし, propósito; idea principal], [要旨, ようし, resumen; puntos principales], [論旨, ろんし, argumento central]]
   notas: 'La palabra suelta 旨 se lee むね: «el contenido, lo esencial» (その旨, eso mismo). También うま(い) «sabroso; hábil», que suele escribirse en kana.'
   similares: [指, 脂]
@@ -46,7 +46,7 @@
   motivo_lectura: 'し es la más productiva en compuestos (指示, 指定); ゆび es la palabra «dedo». Su sonido し lo anticipa 旨, igual que en 脂.'
   componentes: [扌, 旨]
   fonetico: 旨 (シ)
-  mnemo_significado: 'La mano (扌) señala en el libro el sentido (旨) de la frase con un dedo.'
+  mnemo_significado: 'La mano (扌) señala en el libro la idea principal (旨) de la frase con un dedo.'
   ejemplos: [[指示, しじ, instrucción; indicación], [指定, してい, designación; reserva (asiento)], [指導, しどう, orientación; enseñanza]]
   ejemplos2: [[指, ゆび, dedo], [親指, おやゆび, pulgar], [指輪, ゆびわ, anillo]]
   notas: 'さ(す) significa «señalar; apuntar»: 指す (さす). Con sonorización: 目指す (めざす, aspirar a).'
@@ -133,7 +133,7 @@
   motivo_lectura: 'そく es la más productiva (速度, 高速); はや(い) es el adjetivo básico «rápido». Su sonido そく lo anticipa 束.'
   componentes: [束, ⻌]
   fonetico: 束 (ソク)
-  mnemo_significado: 'Un ramo (束) de flores viaja por la carretera (⻌) para llegar fresco: tiene que ir rápido.'
+  mnemo_significado: 'Un manojo (束) de flores viaja por la carretera (⻌) para llegar fresco: tiene que ir rápido.'
   ejemplos: [[速度, そくど, velocidad], [高速, こうそく, alta velocidad; autopista], [時速, じそく, velocidad por hora]]
   ejemplos2: [[速い, はやい, rápido], [速さ, はやさ, velocidad; rapidez]]
   notas: 'Antes de k suena そっ: 速攻 (そっこう, ataque rápido). 速い es «rápido» de velocidad; 早い (はやい) es «temprano».'

@@ -675,16 +675,15 @@
   similares: [古, 舎, 活]
 
 活:
-  significado: vitalidad
-  secundarios: [actividad, vida]
-  aceptadas_extra: [energía, vigor]
+  significado: actividad
+  secundarios: [vida, vitalidad]
   lectura: かつ
   motivo_lectura: 'かつ (y かっ) es la única lectura frecuente en el uso actual y comparte serie fonética con 括.'
   componentes: [氵, 舌]
   fonetico: 舌 (カツ)
-  mnemo_significado: 'Un sorbo de agua (氵) fresca sobre la lengua (舌) seca te devuelve al instante la vitalidad.'
-  ejemplos: [[活動, かつどう, actividad; acción], [活用, かつよう, aprovechamiento; conjugación], [活力, かつりょく, vitalidad; energía]]
-  notas: 'En compuestos suele sonar かっ: 活気 (かっき, dinamismo), 活発 (かっぱつ, activo; enérgico), 活性 (かっせい, actividad química o biológica).'
+  mnemo_significado: 'Un sorbo de agua (氵) fresca sobre la lengua (舌) seca te despierta de golpe y vuelves a la actividad.'
+  ejemplos: [[活動, かつどう, actividad; acción], [生活, せいかつ, vida; vida diaria], [活躍, かつやく, actuación destacada; participación activa]]
+  notas: 'En compuestos suele sonar かっ: 活気 (かっき, dinamismo), 活発 (かっぱつ, activo; enérgico), 活力 (かつりょく, vitalidad; energía).'
   similares: [話, 括, 舌]
 
 乱:

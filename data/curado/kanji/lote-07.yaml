@@ -745,15 +745,15 @@
   similares: [板, 版, 仮]
 
 匹:
-  significado: animal pequeño
-  secundarios: [contador de animales, rivalizar]
-  aceptadas_extra: [animales pequeños]
+  significado: contador de animales
+  secundarios: [rivalizar]
+  aceptadas_extra: [contador de animales pequeños]
   lectura: ひき
-  motivo_lectura: ひき/ぴき es el contador básico que expresa «animal pequeño»; la on'yomi ひつ solo destaca en 匹敵, por lo que va en notas.
+  motivo_lectura: ひき/ぴき es el contador básico de animales; la on'yomi ひつ solo destaca en 匹敵, por lo que va en notas.
   componentes: [匸, 儿]
-  mnemo_significado: En un escondite (匸) asoman unas piernas (儿) diminutas de un animal pequeño.
-  ejemplos: [[匹, ひき, contador de animales pequeños], [一匹, いっぴき, un animal pequeño]]
-  notas: 'Cambia de sonido al contar: 一匹 (いっぴき), 三匹 (さんびき), 六匹 (ろっぴき). En 匹敵 (ひってき, igualar; rivalizar) se lee ひっ.'
+  mnemo_significado: En un escondite (匸) asoman muchas piernas (儿) diminutas; para saber cuántos bichos hay usas el contador de animales.
+  ejemplos: [[匹, ひき, contador de animales pequeños], [一匹, いっぴき, un animal (pequeño)]]
+  notas: 'Cambia de sonido al contar: 一匹 (いっぴき), 三匹 (さんびき), 六匹 (ろっぴき). Cuenta animales pequeños y medianos (perros, gatos, peces, insectos). En 匹敵 (ひってき, igualar; rivalizar) se lee ひっ.'
   similares: [区, 医, 四]
 
 乏:

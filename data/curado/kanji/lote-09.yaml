@@ -138,14 +138,14 @@
   similares: [曲]
 
 房:
-  significado: cámara
+  significado: cuarto
   secundarios: [racimo, mechón]
-  aceptadas_extra: [habitación, aposento]
+  aceptadas_extra: [habitación, aposento, cámara]
   lectura: ぼう
   motivo_lectura: ぼう domina en compuestos y la comparte con 防 y 坊, que también llevan 方.
   componentes: [戸, 方]
   fonetico: 方 (ボウ)
-  mnemo_significado: La dirección (方) que marca el último giro del pasillo te lleva hasta la puerta (戸) de una pequeña cámara.
+  mnemo_significado: La dirección (方) que marca el último giro del pasillo te lleva hasta la puerta (戸) de un pequeño cuarto.
   ejemplos: [[暖房, だんぼう, calefacción], [冷房, れいぼう, aire acondicionado], [工房, こうぼう, taller]]
   notas: 房 (ふさ) puede ser un racimo de uvas, un mechón de pelo o una borla.
   similares: [坊, 防]
@@ -194,7 +194,7 @@
   lectura2: かん
   motivo_lectura: まく es el verbo «enrollar». かん aparece al contar volúmenes y en compuestos como 巻末.
   componentes: [𠔉, 己]
-  mnemo_significado: Arriba hay un manojo (𠔉) de tiras sueltas. Tu propio yo (己) del dibujo tiene forma de gancho y ya las empieza a enrollar.
+  mnemo_significado: Arriba hay un fajo (𠔉) de tiras de papel. Tu propio yo (己) del dibujo tiene forma de gancho y ya las empieza a enrollar.
   ejemplos: [[巻く, まく, enrollar], [巻き込む, まきこむ, arrastrar consigo], [渦巻き, うずまき, remolino]]
   ejemplos2: [[一巻, いっかん, un volumen], [全巻, ぜんかん, todos los volúmenes], [巻末, かんまつ, final de un libro]]
   notas: También se lee けん en 席巻 (せっけん, dominio arrollador).
@@ -247,12 +247,11 @@
   notas: Su pareja intransitiva es 並ぶ (ならぶ, ponerse en fila; alinearse), como en 立ち並ぶ (たちならぶ, estar en hilera). 並み (なみ) indica lo corriente o habitual. En compuestos se lee へい, como en 並行 (へいこう, marcha en paralelo).
 
 束:
-  significado: ramo
-  secundarios: [haz, atado]
-  aceptadas_extra: [manojo]
+  significado: manojo
+  secundarios: [ramo, haz, atado]
   lectura: そく
   componentes: [木, 口]
-  mnemo_significado: Bajo el árbol (木), atas unas flores y metes los tallos por la boca (口) de un jarrón. Ya tienes un ramo.
+  mnemo_significado: Juntas unas ramas del árbol (木) y las atas por el medio con un lazo redondo como una boca (口). Ya tienes un manojo.
   ejemplos: [[約束, やくそく, promesa], [結束, けっそく, unión], [束縛, そくばく, restricción]]
   notas: 束 (たば) es un haz o atado. 花束 (はなたば) es un ramo de flores.
   similares: [東]

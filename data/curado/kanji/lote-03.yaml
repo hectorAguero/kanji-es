@@ -463,16 +463,16 @@
   similares: [穴, 交]
 
 面:
-  significado: cara
-  secundarios: [superficie, máscara]
-  aceptadas_extra: [rostro, caras]
+  significado: superficie
+  secundarios: [cara, máscara, aspecto]
+  aceptadas_extra: [superficies]
   lectura: めん
   motivo_lectura: めん es con mucho la lectura más productiva en compuestos.
   componentes: []
   origen: Pictograma de un rostro enmarcado.
-  mnemo_significado: Un recuadro con una línea arriba como frente y divisiones dentro como rasgos dibuja una cara.
+  mnemo_significado: 'Una raya arriba y un recuadro con rasgos dentro: una máscara vista de frente, la cara que muestras en la superficie.'
   mnemo_lectura: Tiene una cara de mentiroso que no puede con ella → めん.
-  ejemplos: [[画面, がめん, pantalla], [仮面, かめん, máscara], [一面, いちめん, una superficie; toda la página]]
+  ejemplos: [[画面, がめん, pantalla], [表面, ひょうめん, superficie], [仮面, かめん, máscara]]
   notas: 'En kun''yomi aparece en 面白い (おもしろい, interesante; divertido), 面影 (おもかげ, semblante) y つら (cara, coloquial).'
   similares: [画, 直]
 

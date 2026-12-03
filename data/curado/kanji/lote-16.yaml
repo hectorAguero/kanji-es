@@ -10,7 +10,7 @@
   motivo_lectura: 'けん es la única lectura del kanji y coincide con el componente fonético 𠔉 (como en 巻).'
   componentes: [𠔉, 刀]
   fonetico: 𠔉 (ケン)
-  mnemo_significado: 'De un manojo (𠔉) de papeles se corta una tira limpia con una espada (刀) para entregar un billete.'
+  mnemo_significado: 'De un fajo (𠔉) de papeles se corta una tira limpia con una espada (刀) para entregar un billete.'
   ejemplos: [[入場券, にゅうじょうけん, entrada; boleto de acceso], [定期券, ていきけん, abono de transporte], [旅券, りょけん, pasaporte]]
   notas: 'También se usa suelto como 券 (けん, boleto; cupón) y en compuestos financieros como 証券 (しょうけん, valor bursátil).'
   similares: [巻, 圏]
@@ -774,15 +774,15 @@
   similares: [治, 始]
 
 剣:
-  significado: sable
-  secundarios: [espada, hoja]
-  aceptadas_extra: [sables, arma blanca]
+  significado: espada recta
+  secundarios: [espada, esgrima]
+  aceptadas_extra: [espada de doble filo, arma blanca]
   lectura: けん
   motivo_lectura: 'けん es la lectura habitual (剣道, 真剣, 剣士) y la predice el componente fonético 㑒 (como en 検, 険 y 験).'
   componentes: [㑒, 刂]
   semantico: 刂 (espada)
   fonetico: 㑒 (ケン)
-  mnemo_significado: 'En una asamblea (㑒) de esgrima, cada deportista alza su espada (刂) curva, un sable.'
+  mnemo_significado: 'En una asamblea (㑒) de esgrima, cada deportista alza su espada (刂) de hoja larga y sin curva: una espada recta.'
   ejemplos: [[剣道, けんどう, kendo; esgrima japonesa], [真剣, しんけん, serio; espada real], [剣士, けんし, esgrimista; espadachín]]
   notas: 'La lectura kun es つるぎ (espada antigua de doble filo).'
   similares: [検, 険]

@@ -658,6 +658,7 @@
   lectura: じん
   motivo_lectura: 'じん es la on de los compuestos (甚大, 激甚); はなは(だ) se deja en notas porque solo hay un ejemplo de esa palabra.'
   componentes: [甘, 匹]
+  componentes_nombres: {匹: animal pequeño}
   mnemo_significado: 'Un animal pequeño (匹) que prueba algo dulce (甘) por primera vez se pone sumamente feliz.'
   ejemplos: [[甚大, じんだい, enorme; muy grave], [激甚, げきじん, intenso; devastador]]
   notas: 'El adverbio 甚だ (はなはだ) es «sumamente», y 甚だしい (はなはだしい) «excesivo».'

@@ -174,7 +174,7 @@
 失: perder
 仕: servir
 六: seis
-面: cara
+面: superficie
 書: escribir
 声: voz
 原: original
@@ -217,7 +217,7 @@
 丸: redondo
 送: enviar
 未: todavía no
-片: fragmento
+片: un solo lado
 辺: alrededores
 変: cambiar
 足: pie
@@ -332,7 +332,7 @@
 引: tirar de
 朝: mañana
 休: descansar
-府: prefectura urbana
+府: gobierno
 羽: pluma
 払: pagar
 図: esquema
@@ -363,7 +363,7 @@
 角: ángulo
 河: gran río
 巨: gigantesco
-仲: trato
+仲: relación personal
 札: etiqueta
 室: habitación
 殺: matar
@@ -438,7 +438,7 @@
 制: sistema
 布: tela
 坂: pendiente
-匹: animal pequeño
+匹: contador de animales
 乏: escaso
 孔: orificio
 秀: sobresalir
@@ -501,7 +501,7 @@
 料: tarifa
 冷: frío
 材: material
-伏: agacharse
+伏: postrarse
 伸: estirarse
 集: reunir
 岸: orilla
@@ -516,7 +516,7 @@
 津: embarcadero
 否: negar
 冊: tomo
-房: cámara
+房: cuarto
 巧: hábil
 困: estar en apuros
 冗: superfluo
@@ -525,7 +525,7 @@
 具: herramienta
 真: verdadero
 並: alinear
-束: ramo
+束: manojo
 段: escalón
 板: tabla
 迎: dar la bienvenida
@@ -616,7 +616,7 @@
 狂: enloquecer
 背: espalda
 舌: lengua
-活: vitalidad
+活: actividad
 話: hablar
 乱: desorden
 案: plan
@@ -627,7 +627,7 @@
 弟: hermano menor
 振: sacudir
 易: fácil
-旨: sentido
+旨: idea principal
 指: dedo
 牙: colmillo
 頃: alrededor de
@@ -731,7 +731,7 @@
 茂: frondoso
 愛: amor
 球: esfera
-席: plaza
+席: puesto
 妃: princesa consorte
 視: observar
 拡: ampliar
@@ -817,7 +817,7 @@
 屈: doblegarse
 皆: todos
 臼: mortero
-恋: enamorarse
+恋: amor romántico
 紅: rojo oscuro
 侍: guerrero samurái
 鳥: pájaro
@@ -849,7 +849,7 @@
 炎: llama
 抵: oponer resistencia
 射: disparar
-厚: espeso
+厚: grosor
 怒: enojarse
 福: dicha
 妨: estorbar
@@ -867,7 +867,7 @@
 許: permitir
 著: autor
 雪: nieve
-階: planta
+階: piso de edificio
 但: sin embargo
 郡: condado
 垂: colgar
@@ -881,7 +881,7 @@
 歌: cantar
 威: autoridad
 鹿: ciervo
-掛: suspender
+掛: colgar algo
 致: ocasionar
 祈: rezar
 違: diferir
@@ -898,7 +898,7 @@
 汰: depurar
 婚: matrimonio
 備: preparar
-覚: recordar
+覚: memorizar
 浦: bahía
 呈: presentar
 程: medida
@@ -986,7 +986,7 @@
 極: extremo
 拍: palmada
 冶: fundir metales
-剣: sable
+剣: espada recta
 柱: columna
 陣: formación militar
 荷: carga

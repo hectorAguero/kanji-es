@@ -322,7 +322,7 @@
   lectura: めん
   motivo_lectura: 'めん es la única lectura en uso.'
   componentes: [麦, 面]
-  mnemo_significado: 'El cereal (麦) amasado se estira delante de tu cara (面) hasta formar un largo fideo.'
+  mnemo_significado: 'El cereal (麦) amasado se estira sobre la superficie (面) de la mesa hasta formar un largo fideo.'
   ejemplos: [[麺, めん, fideos], [麺類, めんるい, fideos (en general)]]
   similares: [麦, 面]
 

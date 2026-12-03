@@ -171,14 +171,14 @@
   similares: [旧, 白]
 
 恋:
-  significado: enamorarse
-  secundarios: [amor, amor romántico]
-  aceptadas_extra: [enamorado]
+  significado: amor romántico
+  secundarios: [enamorarse]
+  aceptadas_extra: [amor, enamorado]
   lectura: こい
   lectura2: れん
   motivo_lectura: こい es la palabra «amor (romántico)» y la lectura más frecuente; れん es la de los compuestos (恋愛, 失恋).
   componentes: [亦, 心]
-  mnemo_significado: Un acróbata (亦) da volteretas sobre tu corazón (心); así se siente enamorarse.
+  mnemo_significado: Un acróbata (亦) da volteretas sobre tu corazón (心); así se siente el amor romántico.
   ejemplos:
     - [恋, こい, amor (romántico)]
     - [恋人, こいびと, novio; novia; pareja]
@@ -670,14 +670,14 @@
   similares: [謝, 身]
 
 厚:
-  significado: espeso
+  significado: grosor
   secundarios: [grueso, cordial]
-  aceptadas_extra: [gruesa, espesa]
+  aceptadas_extra: [espesor, gruesa]
   lectura: こう
   lectura2: あつ.い
-  motivo_lectura: こう es la lectura de los compuestos (厚生, 濃厚); あつ(い) es el adjetivo básico «grueso, espeso».
+  motivo_lectura: こう es la lectura de los compuestos (厚生, 濃厚); あつ(い) es el adjetivo básico «grueso».
   componentes: [厂, 日, 子]
-  mnemo_significado: Bajo el acantilado (厂), día (日) tras día el niño (子) apila capas de arena hasta formar un muro espeso.
+  mnemo_significado: Bajo el acantilado (厂), día (日) tras día el niño (子) apila capas de arena y el muro va ganando grosor.
   ejemplos:
     - [厚生, こうせい, bienestar social]
     - [濃厚, のうこう, denso; espeso]
