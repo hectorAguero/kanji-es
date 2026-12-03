@@ -206,6 +206,8 @@
         if (AMBIG.indexOf(us) >= 0 || (d.ambig || []).indexOf(us) >= 0)
           return { status: 'warn', msg: 'Ojo con la tilde: sin ella es otra palabra.',
             msgBack: 'Sin tilde es otra palabra; se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
+        if (u !== us)
+          return { status: 'warn', msg: 'Revisa la tilde.', msgBack: 'Tilde en otro sitio; se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
         return { status: 'correct', msgBack: 'Correcto (sin tildes: «' + acc[i] + '»).' };
       }
     }
@@ -271,9 +273,13 @@
     if (other && anyIn(cands, other.forms))
       return { status: 'warn', msg: 'Es correcta, pero en esta tarjeta se pide la ' + label + '.',
         msgBack: 'Es la otra lectura objetivo; aquí se pedía la ' + label + '.' };
+    var stems = target.forms.filter(function (f) { return full.indexOf(f) < 0; });
+    if (stems.length && cands.some(function (c) { return stems.some(function (s) { return c.indexOf(s) === 0; }) && d.validReadings[c]; }))
+      return { status: 'warn', msg: 'Es otra forma de la misma palabra. Aquí se pide «' + full.join(' / ') + '».',
+        msgBack: 'Otra forma de la misma palabra; se pedía «' + full.join(' / ') + '».' };
     if (!anyKey(cands, d.baseReadings || d.validReadings) && anyIn(cands, d.variants || []))
-      return { status: 'warn', msg: 'Esa forma, con cambio de sonido, solo aparece en compuestos. Aquí se pide la lectura base (' + label + ').',
-        msgBack: 'Es una forma con cambio de sonido de una lectura de este kanji, no la que se pedía.' };
+      return { status: 'warn', msg: 'Esa forma solo aparece en compuestos o derivados. Aquí se pide la lectura base (' + label + ').',
+        msgBack: 'Es una forma de compuesto o derivado de una lectura de este kanji, no la que se pedía.' };
     if (anyKey(cands, d.validReadings))
       return { status: 'warn', msg: 'Es una lectura válida de este kanji, pero aquí se pide otra (' + label + ').',
         msgBack: 'Es una lectura válida, pero no la que se pedía.' };

@@ -34,13 +34,13 @@ componentes:
     nombre: yo
     aceptadas: [yo]
     descripcion: Kanji antiguo para «yo» (cinco 五 sobre boca 口). Fuera del Jōyō, pero aporta la lectura ゴ en 語 y 悟.
-    mnemotecnia: Cinco (五) veces abro la boca (口) para decir «yo, yo, yo…».
+    mnemotecnia: Arriba, el número cinco (五); abajo, una boca (口). Cinco veces abro la boca para decir «yo, yo, yo…».
     svg_de: 語
   舌:
     nombre: lengua
     aceptadas: [lengua]
     descripcion: Lengua (el órgano). También es un kanji Jōyō (した); en el mazo completo se estudia como kanji.
-    mnemotecnia: Mil (千) palabras salen de la boca (口) gracias a la lengua.
+    mnemotecnia: Arriba, el número mil (千); abajo, una boca (口). Mil palabras salen de la boca gracias a la lengua.
     svg_de: 話
   氵:
     nombre: agua
@@ -189,7 +189,7 @@ kanji:
     mnemo_significado: Un chorro en el centro con salpicaduras a los lados.
     mnemo_lectura: El agua de Suiza es la más pura → すい.
     ejemplos: [[水曜日, すいようび, miércoles], [水道, すいどう, agua corriente], [香水, こうすい, perfume]]
-    ejemplos2: [[水, みず, agua], [水着, みずぎ, bañador]]
+    ejemplos2: [[水, みず, agua], [水着, みずぎ, traje de baño]]
   火:
     significado: fuego
     lectura: か
@@ -288,7 +288,7 @@ kanji:
     secundarios: [bosquecillo]
     lectura: りん
     motivo_lectura: りん es la más productiva (森林, 林業); はやし es sobre todo la palabra suelta y apellido.
-    componentes: [木]
+    componentes: [木, 木]
     semantico: 木 + 木
     mnemo_significado: Dos árboles (木木) juntos ya forman una arboleda.
     mnemo_lectura: Una arboleda es un rincón con árboles → りん.

@@ -16,11 +16,11 @@ Se ejecutan en cada construcción. Si alguna falla, el mazo no se genera.
 | Ningún kanji antes que sus componentes | `build.py` | ✔ |
 | De dos kanji parecidos, primero el de grado escolar más bajo | `build.py` (orden) | ✔ 土 antes que 士; 本 antes que 末 y 未 |
 | JS y CSS sin `{{` (Anki los tomaría como marcadores) | `build.py` | ✔ (se encontró y corrigió un comentario que rompía todas las plantillas) |
-| Lógica de validación: rōmaji, kana, normalización, tildes, erratas, avisos, kanji parecidos, lectura de la comparación nativa | `node --test tests/` | ✔ 17 pruebas |
+| Lógica de validación: rōmaji, kana, normalización, tildes, erratas, avisos, kanji parecidos, lectura de la comparación nativa | `node --test tests/` | ✔ 18 pruebas |
 | Importación con la biblioteca oficial de Anki 26.09.5 en una colección nueva | `tests/test_mazo.py` | ✔ 36 notas, 81 tarjetas, 42 archivos multimedia presentes |
 | Todas las tarjetas se renderizan sin errores de plantilla | `tests/test_mazo.py` | ✔ 81/81 |
 | El anverso no muestra la respuesta | `tests/test_mazo.py` | ✔ (los datos de validación van en un bloque oculto) |
-| Flujo completo en Chrome (simulador del revisor): Enter vacío, aviso y reintento, «Enter otra vez» para enviar un aviso, errata → «decide tú», acierto → Bien, fallo → Otra vez (también tras abrir secciones), corrección manual, rōmaji en vivo, significado escrito en la tarjeta de lectura, una tarjeta de otro mazo sin interferencias, Enter mantenido, Ctrl+1 (bandera) sin calificar, guiones de afijo, AnkiDroid (también en modo clásico), AnkiMobile, AnkiWeb sin caja nativa, modo oscuro, móvil sin desplazamiento horizontal, sin errores JS en las 82 tarjetas | `tests/e2e.mjs` | ✔ 52 comprobaciones |
+| Flujo completo en Chrome (simulador del revisor): Enter vacío, aviso y reintento, «Enter otra vez» para enviar un aviso, errata → «decide tú», acierto → Bien, fallo → Otra vez (también tras abrir secciones), corrección manual, rōmaji en vivo, significado escrito en la tarjeta de lectura, una tarjeta de otro mazo sin interferencias, Enter mantenido, Ctrl+1 (bandera) sin calificar, guiones de afijo, AnkiDroid (también en modo clásico), AnkiMobile, AnkiWeb sin caja nativa, modo oscuro, móvil sin desplazamiento horizontal, sin errores JS en las 82 tarjetas | `tests/e2e.mjs` | ✔ 55 comprobaciones |
 
 ## Revisión lingüística manual (prototipo)
 
@@ -72,3 +72,26 @@ Ronda 2, aplazado al mazo completo: en el borrador automático, una raíz kun id
 Rechazado, con motivo:
 - **Mnemotecnia de lectura para las 45 lecturas:** la especificación pide priorizar mnemotecnias útiles sobre artificiales. Las lecturas muy frecuentes (いち, に, ひ…) se aprenden con el vocabulario.
 - **Aceptar «bosque» en 林:** la especificación pide distinguir kanji parecidos. 林 arboleda / 森 bosque se mantiene; «bosque» en 林 cuenta como fallo y explica que es 森.
+
+## Comparación ciega con otro prototipo (GPT Sol, Gemini 4 Neon, Claude Fable 5.2)
+
+Se compararon dos `.apkg` del mismo encargo sin decir a los revisores cuál era cuál: este mazo (mazo-2) y otro prototipo de 30 kanji (mazo-1). Los revisores puntuaron la versión de `109ca00`.
+
+| Revisor | mazo-1 | este mazo | Ganador |
+| --- | --- | --- | --- |
+| GPT Sol | 8,4 | 8,2 | mazo-1 |
+| Gemini 4 Neon | 6,6 | 8,4 | este mazo |
+| Claude Fable 5.2 | 6,5 | 8,0 | este mazo |
+
+Adoptado después de la comparación (`9df9e62`, `c07d0be` y siguiente):
+- Kun'yomi con okurigana: se pide la palabra completa; la raíz sola (やす, は) u otra forma de la misma palabra (はれ) avisa.
+- La ñ es una letra: «montana» avisa («Ojo con la ñ»). Una tilde en otro sitio («arból») avisa. Las palabras que sin tilde son otras (té/te, río/rio) avisan en vez de penalizar.
+- Sin etiqueta on/kun en el anverso cuando el kanji tiene una sola tarjeta de lectura (la etiqueta va en la plantilla, no depende del JS).
+- Formas de compuestos o derivados (ぷた en 真っ二つ, がた en 物語る, やすみ) avisan con su propio mensaje.
+- De dos kanji parecidos, primero el de grado escolar más bajo (土 antes que 士; 本 antes que 末 y 未).
+- 林 muestra 木 + 木; las mnemotecnias de 吾 y 舌 explican 五 y 千 sin depender de ellos; «traje de baño» en vez de «bañador»; notas sin entidades HTML.
+
+No adoptado, con motivo:
+- **Segundas tarjetas para 体 (からだ) y 土 (つち):** no llegan al umbral de uso en compuestos; la palabra suelta se explica en las notas y se aprende como vocabulario.
+- **Formulario propio con botón «Comprobar» en todas las plataformas (idea de mazo-1):** duplicaría la caja de respuesta en AnkiDroid y AnkiMobile. Se mantiene la caja nativa; en el móvil, la tecla Intro del teclado da el mismo aviso con reintento.
+- **Preset de opciones propio y formato `.anki21`:** genanki no los genera. El orden ya funciona con las opciones por defecto (orden de recogida «Mazo»). Se revisará al construir el mazo completo.

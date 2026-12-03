@@ -115,8 +115,16 @@ test('lecturas: variantes con cambio de sonido tienen su propio aviso', () => {
   d.variants = ['ぷた'];
   const r = KZ.evalReading('ぷた', d, 1);
   assert.equal(r.status, 'warn');
-  assert.match(r.msg, /cambio de sonido/);
-  assert.doesNotMatch(KZ.evalReading('ふた', d, 1).msg, /cambio de sonido/);
+  assert.match(r.msg, /compuestos/);
+  assert.doesNotMatch(KZ.evalReading('ふた', d, 1).msg, /compuestos/);
+});
+
+test('lecturas: otra forma de la misma palabra (はれ por はれる)', () => {
+  const d = readingData({ on: ['セイ'], kun: ['は(れる)', 'は(れ)', 'は(らす)'], r1: 'は(れる)', types: ['kun'] });
+  assert.equal(KZ.evalReading('hareru', d, 1).status, 'correct');
+  const r = KZ.evalReading('はれ', d, 1);
+  assert.equal(r.status, 'warn');
+  assert.match(r.msg, /misma palabra/);
 });
 
 test('lecturas: macrones', () => {
@@ -160,6 +168,8 @@ test('significados: tildes que cambian el significado', () => {
   assert.equal(KZ.evalMeaning('ano', a).status, 'warn');
   const b = meaningData(['árbol'], { ambig: [] });
   assert.equal(KZ.evalMeaning('arbol', b).status, 'correct');
+  assert.equal(KZ.evalMeaning('arból', b).status, 'warn'); // tilde en otro sitio
+  assert.equal(KZ.evalMeaning('ÁRBOL', b).status, 'correct');
 });
 
 test('significados: una posible errata avisa (no se da por buena)', () => {

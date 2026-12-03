@@ -460,7 +460,7 @@ def kanji_record(items, k, level, ambig):
         "Ejemplos de vocabulario 2": ex_html(it["ex2"]),
         "Kanji similares": " · ".join(f'{ja(x)} {html.escape(name_of(items, x))}' for x in sims),
         "Origen": html.escape(c.get("origen", "")),
-        "Notas": html.escape(c.get("notas", "")),
+        "Notas": html.escape(c.get("notas", ""), quote=False),
         "Notas personales": "",
         "Sinónimos personales": "",
         "Fuentes": SOURCES_KANJI,
