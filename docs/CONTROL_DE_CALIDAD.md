@@ -15,7 +15,7 @@ Se ejecutan en cada construcción. Si alguna falla, el mazo no se genera.
 | IDs y caracteres únicos | `build.py` | ✔ |
 | Ningún kanji antes que sus componentes | `build.py` | ✔ |
 | JS y CSS sin `{{` (Anki los tomaría como marcadores) | `build.py` | ✔ (se encontró y corrigió un comentario que rompía todas las plantillas) |
-| Lógica de validación: rōmaji, kana, normalización, tildes, erratas, avisos, kanji parecidos, lectura de la comparación nativa | `node --test tests/` | ✔ 15 pruebas |
+| Lógica de validación: rōmaji, kana, normalización, tildes, erratas, avisos, kanji parecidos, lectura de la comparación nativa | `node --test tests/` | ✔ 16 pruebas |
 | Importación con la biblioteca oficial de Anki 26.09.5 en una colección nueva | `tests/test_mazo.py` | ✔ 36 notas, 81 tarjetas, 42 archivos multimedia presentes |
 | Todas las tarjetas se renderizan sin errores de plantilla | `tests/test_mazo.py` | ✔ 81/81 |
 | El anverso no muestra la respuesta | `tests/test_mazo.py` | ✔ (los datos de validación van en un bloque oculto) |

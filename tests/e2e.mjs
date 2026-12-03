@@ -156,7 +156,7 @@ await page.keyboard.press('Backspace');
 await page.type('#typeans', '-bi');
 await page.keyboard.press('Enter');
 await new Promise((r) => setTimeout(r, 120));
-ok(await state() === 'question' && (await text('#kz-msg')).length > 0, '日: «-bi» escrito en vivo (ーび) avisa como lectura válida no objetivo');
+ok(await state() === 'question' && (await text('#kz-msg')).length > 0, '日: «-bi» escrito en vivo (-び) avisa como lectura válida no objetivo');
 await typeAndEnter('ジツ');
 ok(await state() === 'question', '日: «ジツ» (lectura válida no objetivo) avisa');
 await typeAndEnter('にちx');

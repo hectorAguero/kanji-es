@@ -86,6 +86,8 @@
   // final=true: una «n» o «nn» al final se convierte en ん (al comprobar la respuesta).
   // final=false (mientras se escribe): se dejan sin convertir porque pueden empezar una sílaba.
   function romajiToKana(input, final) {
+    var edges = /^(-*)([\s\S]*?)(-*)$/.exec(input);
+    if (edges[1] || edges[3]) return edges[1] + romajiToKana(edges[2], final) + edges[3];
     var s = input.toLowerCase();
     var out = '', i = 0;
     while (i < s.length) {
@@ -143,16 +145,14 @@
 
   // Todas las lecturas posibles de lo tecleado (normalmente una sola).
   function readingCandidates(s, final) {
+    // Guiones de afijo en los extremos (-bi, ao-) fuera; un ー final es vocal larga (カー ≠ か).
     s = nfkc(s).toLowerCase().replace(/\s+/g, '').replace(/[.()（）・‐‑‒–—]/g, '').replace(/^[-ー]+|-+$/g, '');
-    // «ao-» se convierte en vivo en «あおー»: además de alargar la vocal, prueba sin el ー final.
-    var trail = /ー$/.test(s) ? s.replace(/ー+$/, '') : null;
     var list = [s];
     for (var guard = 0; guard < 6 && /[āīūēōâîûêô]/.test(list[0]); guard++)
       list = expand(list, /[āīūēōâîûêô]/, function (m) { return MACRON[m[0]]; });
     list = list.map(function (x) { return kataToHira(romajiToKana(x, final !== false)); });
     for (guard = 0; guard < 6 && /.ー/.test(list[0]); guard++)
       list = expand(list, /(.)ー/, function (m) { return (ROW[m[1]] || ['ー']).map(function (v) { return m[1] + v; }); });
-    if (trail) list = list.concat(readingCandidates(trail, final));
     var seen = {};
     return list.filter(function (x) { if (seen[x]) return false; seen[x] = 1; return true; }).slice(0, 16);
   }

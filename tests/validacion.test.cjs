@@ -24,7 +24,7 @@ test('rōmaji → kana', () => {
     kyuu: 'きゅう', yasumu: 'やすむ', shinbun: 'しんぶん', gakkou: 'がっこう', kon: 'こん',
     "kon'ya": 'こんや', konnichiha: 'こんにちは', kann: 'かん', shinnen: 'しんねん', chotto: 'ちょっと', tsuki: 'つき', jin: 'じん', nin: 'にん',
     hito: 'ひと', fuji: 'ふじ', matcha: 'まっちゃ', ou: 'おう',
-    nanni: 'なんに', sen: 'せん', zyu: 'じゅ', 'ichi-': 'いちー', dzuki: 'づき', la: 'ぁ', ltsu: 'っ', nla: 'んぁ',
+    nanni: 'なんに', sen: 'せん', zyu: 'じゅ', 'ichi-': 'いち-', 'to-kyo-': 'とーきょ-', '-bi': '-び', dzuki: 'づき', la: 'ぁ', ltsu: 'っ', nla: 'んぁ',
   };
   for (const [r, k] of Object.entries(cases)) assert.equal(romajiToKana(r, true), k, r);
   // Mientras se escribe, una «n» final no se convierte todavía (podría ser «na», «ni»…)
@@ -40,10 +40,9 @@ test('vocales largas ambiguas y guiones de afijo', () => {
   const { readingCandidates } = KZ._;
   assert.ok(readingCandidates('ōkii').includes('おおきい'));
   assert.ok(readingCandidates('ōkii').includes('おうきい'));
-  assert.deepEqual(readingCandidates('コー').sort(), ['こ', 'こう', 'こお']);
-  // guiones de afijo ya convertidos en vivo a ー
+  assert.deepEqual(readingCandidates('コー').sort(), ['こう', 'こお']);
   assert.ok(readingCandidates('ーび').includes('び'));
-  assert.ok(readingCandidates('あおー').includes('あお'));
+  assert.deepEqual(readingCandidates('ao-'), ['あお']);
   assert.ok(readingCandidates('kyō').includes('きょう'));
   assert.equal(normReading('-bi'), 'び');
   assert.equal(normReading('あお-'), 'あお');
@@ -100,6 +99,14 @@ test('lecturas: significado escrito en la tarjeta de lectura (aunque se conviert
   assert.equal(KZ.evalReading('Árbol', k, 1).status, 'warn');
   const y = readingData({ on: ['サン'], kun: ['やま'], r1: 'やま', types: ['kun'], accepted: ['montaña'] });
   assert.equal(KZ.evalReading('もんたñあ', y, 1).status, 'warn');
+});
+
+test('lecturas: una vocal larga no vale por una corta', () => {
+  const d = readingData({ on: ['カ'], kun: ['ひ', '-び', 'ほ-'], r1: 'か', types: ['on'] });
+  assert.equal(KZ.evalReading('か', d, 1).status, 'correct');
+  assert.equal(KZ.evalReading('カー', d, 1).status, 'wrong');
+  assert.equal(KZ.evalReading('kaa', d, 1).status, 'wrong');
+  assert.equal(KZ.evalReading('-bi', d, 1).status, 'warn'); // afijo válido, no objetivo
 });
 
 test('lecturas: macrones', () => {
