@@ -16,13 +16,13 @@
   similares: [伝, 軽]
 
 伯:
-  significado: tío mayor
-  secundarios: [conde, maestro]
+  significado: conde
+  secundarios: [tío mayor, maestro]
   lectura: はく
   motivo_lectura: 'はく es la única lectura on en uso y la predice el componente fonético 白.'
   componentes: [亻, 白]
   fonetico: 白 (ハク)
-  mnemo_significado: 'Una persona (亻) ya con el pelo blanco (白) en las reuniones familiares: es tu tío mayor.'
+  mnemo_significado: 'Una persona (亻) de guantes y traje blanco (白) impecable preside el salón: es el conde.'
   ejemplos: [[伯爵, はくしゃく, conde], [画伯, がはく, maestro pintor], [伯仲, はくちゅう, empate; igualación]]
   notas: 'En 伯父 (おじ, tío mayor que los padres) y 伯母 (おば, tía mayor que los padres) se lee con lectura irregular de palabra entera.'
   similares: [泊, 拍, 迫]
@@ -36,7 +36,7 @@
   componentes: []
   origen: Pictograma de una barca estrecha con un remo atravesado.
   mnemo_significado: 'Un casco estrecho con un trazo horizontal en medio como un remo: es un bote.'
-  ejemplos: [[小舟, こぶね, bote pequeño; barca], [助け舟, たすけぶね, bote salvavidas; ayuda oportuna]]
+  ejemplos: [[小舟, こぶね, bote pequeño; barca], [助け舟, たすけぶね, ayuda oportuna]]
   notas: 'En compuestos ふね suele sonar ぶね (小舟 こぶね) o ふな (舟橋 ふなばし, puente de pontones). La lectura on しゅう aparece en 舟艇 (しゅうてい, embarcación).'
   similares: [船, 丹]
 
@@ -83,7 +83,6 @@
   motivo_lectura: 'とん es la lectura en uso moderno (駐屯).'
   componentes: [丿, 屮]
   mnemo_significado: 'Un brote de germen (屮) crece bajo un tobogán (丿) de lona tensada: allí montan la tienda para acampar.'
-  mnemo_lectura: 'Llevan una tonelada de equipo para acampar → とん.'
   ejemplos: [[駐屯, ちゅうとん, acantonamiento; despliegue]]
   notas: 'También puede verse como kanji tradicional de la tonelada (トン), hoy escrita en katakana.'
   similares: [電, 純]
@@ -96,11 +95,10 @@
   motivo_lectura: 'き(く) es el verbo básico «escuchar; preguntar» (nivel N5); ぶん es muy productiva en compuestos como 新聞.'
   componentes: [門, 耳]
   semantico: 耳 (oreja)
-  fonetico: 門 (モン)
   mnemo_significado: 'Pegas la oreja (耳) al portón (門) entreabierto para escuchar lo que ocurre al otro lado.'
-  ejemplos: [[聞く, きく, escuchar; preguntar], [聞こえる, きこえる, oírse; escucharse], [聞き取り, ききとり, comprensión auditiva]]
+  ejemplos: [[聞く, きく, escuchar; preguntar], [聞き手, ききて, oyente; entrevistador], [聞き取り, ききとり, comprensión auditiva]]
   ejemplos2: [[新聞, しんぶん, periódico; diario], [見聞, けんぶん, experiencia; conocimientos], [新聞社, しんぶんしゃ, empresa periodística]]
-  notas: 'También se lee もん por su componente fonético 門 en palabras formales como 聴聞 (ちょうもん, audiencia) o 前代未聞 (ぜんだいみもん, inaudito).'
+  notas: 'El verbo intransitivo es 聞こえる (きこえる, oírse; escucharse). También se lee もん por su componente fonético 門 en 聴聞 (ちょうもん, audiencia) y 前代未聞 (ぜんだいみもん, inaudito).'
   similares: [問, 間, 開]
 
 害:
@@ -116,16 +114,16 @@
 
 落:
   significado: caer
-  secundarios: [dejar caer, aldea]
-  aceptadas_extra: [caerse, caída]
+  secundarios: [caída, aldea]
+  aceptadas_extra: [caerse]
   lectura: らく
   lectura2: お.ちる
   motivo_lectura: 'らく (y らっ) es muy frecuente en compuestos; お(ちる) es un verbo básico que expresa directamente «caer».'
   componentes: [艹, 洛]
   mnemo_significado: 'Las hojas de hierba (艹) se sueltan con el viento sobre un charco (洛) al caer.'
   ejemplos: [[墜落, ついらく, caída; accidente aéreo], [暴落, ぼうらく, desplome (de precios)], [集落, しゅうらく, aldea; asentamiento]]
-  ejemplos2: [[落ちる, おちる, caer; suspender], [落ち葉, おちば, hojas caídas], [落とす, おとす, dejar caer; perder]]
-  notas: 'Antes de k suena らっ: 落下 (らっか, caída). 落ち着く (おちつく) significa calmarse.'
+  ejemplos2: [[落ちる, おちる, caer; reprobar], [落ち葉, おちば, hojas caídas], [落ち込む, おちこむ, desplomarse; deprimirse]]
+  notas: 'El verbo transitivo es 落とす (おとす, dejar caer; perder). En compuestos puede sonar らっ: 落下 (らっか, caída). 落ち着く (おちつく) significa calmarse.'
   similares: [絡, 格]
 
 刻:
@@ -211,7 +209,6 @@
   componentes: [广, 氐]
   fonetico: 氐 (テイ)
   mnemo_significado: 'Bajo el cobertizo (广), excavas hasta llegar al cimiento (氐) más profundo: has tocado fondo.'
-  mnemo_lectura2: '¡Socorro, llegué hasta el fondo de la piscina! → そこ.'
   ejemplos: [[海底, かいてい, fondo marino], [徹底, てってい, rigor; minuciosidad], [根底, こんてい, base; raíz]]
   ejemplos2: [[底, そこ, fondo; suela], [底値, そこね, precio mínimo], [底力, そこぢから, fuerza oculta; reserva de energía]]
   notas: 'En compuestos そこ puede sonorizar a ぞこ: 川底 (かわぞこ, lecho del río), 谷底 (たにぞこ, fondo de un valle).'
@@ -233,14 +230,14 @@
   secundarios: [alargar, aplazar]
   aceptadas_extra: [extender]
   lectura: えん
-  lectura2: の.びる
-  motivo_lectura: 'えん es muy frecuente en compuestos (延期, 延長); の(びる) y の(ばす) son verbos habituales con el sentido de prolongar o extender.'
+  lectura2: の.ばす
+  motivo_lectura: 'えん es muy frecuente en compuestos (延期, 延長); の(ばす) es el verbo transitivo habitual que expresa «prolongar».'
   componentes: [正, 廴]
   mnemo_significado: 'Con paso largo (廴) sigues el camino correcto (正) sin detenerte para prolongar el recorrido.'
   mnemo_lectura: 'En vez de terminar hoy, deciden prolongar el plazo → えん.'
   ejemplos: [[延期, えんき, aplazamiento], [延長, えんちょう, prolongación; prórroga], [延滞, えんたい, retraso; demora en el pago]]
-  ejemplos2: [[延びる, のびる, alargarse; aplazarse], [延ばす, のばす, prolongar; posponer], [延べ, のべ, total acumulado]]
-  notas: 'Diferénciese de 伸 (のびる, estirarse físicamente): 延 se usa más para plazos, distancias o recorridos.'
+  ejemplos2: [[延ばす, のばす, prolongar; posponer], [引き延ばす, ひきのばす, alargar; dilatar], [引き延ばし, ひきのばし, ampliación; demora]]
+  notas: 'El intransitivo es 延びる (のびる, alargarse; aplazarse) y 延べ (のべ) significa «total acumulado». A diferencia de 伸 (estirarse físicamente), 延 se usa más para plazos o distancias.'
   similares: [廷, 建, 庭]
 
 勾:
@@ -274,7 +271,7 @@
   lectura: お
   motivo_lectura: 'お domina en compuestos de uso frecuente (汚染, 汚職, 汚水); las lecturas kun son varias y se recogen en las notas.'
   componentes: [氵, 二]
-  mnemo_significado: 'Agua (氵) estancada junto a dos (二) tablas dobladas en gancho: el charco queda sucio.'
+  mnemo_significado: 'El agua (氵) que corre por dos (二) tuberías retorcidas en un codo oxidado sale turbia y deja todo sucio.'
   ejemplos: [[汚染, おせん, contaminación], [汚職, おしょく, corrupción (de funcionarios)], [汚水, おすい, aguas residuales]]
   notas: 'En lectura kun tiene el adjetivo básico 汚い (きたない, sucio) y los verbos 汚れる (よごれる, ensuciarse) y 汚す (よごす, ensuciar).'
   similares: [汗, 朽, 号]
@@ -321,7 +318,6 @@
 沈:
   significado: hundirse
   secundarios: [sumergirse, deprimirse]
-  aceptadas_extra: [hundir, sumergir]
   lectura: ちん
   motivo_lectura: 'ちん domina con claridad en compuestos (沈没, 沈下, 沈着).'
   componentes: [氵, 冘]
@@ -384,7 +380,6 @@
   componentes: [糸, 氏]
   fonetico: 氏 (シ)
   mnemo_significado: 'Con fibras de hilo (糸) prensadas en el taller de un antiguo apellido (氏) se fabrica el papel.'
-  mnemo_lectura2: 'Por el camino vas anotando pistas en una hoja de papel → かみ.'
   ejemplos: [[表紙, ひょうし, portada; cubierta], [白紙, はくし, papel en blanco], [紙幣, しへい, billete de banco]]
   ejemplos2: [[紙, かみ, papel], [手紙, てがみ, carta], [折り紙, おりがみ, origami; papiroflexia]]
   notas: 'En compuestos かみ suele sonorizar a がみ: 手紙 (てがみ, carta), 壁紙 (かべがみ, papel tapiz).'
@@ -398,7 +393,6 @@
   motivo_lectura: 'おき es prácticamente la única lectura en uso corriente (沖, 沖縄, 沖合).'
   componentes: [氵, 中]
   semantico: 氵 (agua)
-  fonetico: 中 (チュウ)
   mnemo_significado: 'Cuando navegas en medio (中) del agua (氵) lejos de toda costa, estás en mar abierto.'
   ejemplos: [[沖, おき, mar abierto; alta mar], [沖縄, おきなわ, Okinawa], [沖合, おきあい, mar adentro; frente a la costa]]
   notas: 'La lectura on ちゅう viene de su componente fonético 中, pero apenas se usa hoy.'
@@ -437,8 +431,8 @@
   componentes: [糸, 売]
   mnemo_significado: 'Un hilo (糸) largo sale del carrete que acabas de vender (売) y parece no acabar nunca: vuelve a continuar.'
   ejemplos: [[連続, れんぞく, sucesión; continuidad], [継続, けいぞく, continuación; permanencia], [接続, せつぞく, conexión]]
-  ejemplos2: [[続く, つづく, continuar; durar], [続ける, つづける, continuar (algo); seguir], [手続き, てつづき, trámite; procedimiento]]
-  notas: 'Antes de k suena ぞっ: 続行 (ぞっこう, prosecución), 続刊 (ぞっかん, continuación de una publicación).'
+  ejemplos2: [[続く, つづく, continuar; durar], [続き, つづき, continuación; secuela], [手続き, てつづき, trámite; procedimiento]]
+  notas: 'El verbo transitivo es 続ける (つづける, continuar algo; proseguir). En compuestos puede sonar ぞっ: 続行 (ぞっこう, prosecución), 続刊 (ぞっかん, continuación de una publicación).'
   similares: [読, 売, 統]
 
 皿:
@@ -465,7 +459,7 @@
   mnemo_significado: 'Una pequeña gota roja arriba cae sobre un plato (皿) de laboratorio: es una muestra de sangre.'
   ejemplos: [[血液, けつえき, sangre], [血圧, けつあつ, presión arterial], [献血, けんけつ, donación de sangre]]
   ejemplos2: [[血, ち, sangre], [鼻血, はなぢ, hemorragia nasal], [血筋, ちすじ, linaje; ascendencia]]
-  notas: 'Antes de k o s suena けっ: 血管 (けっかん, vaso sanguíneo), 血清 (けっせい, suero sanguíneo). En 鼻血 suena ぢ.'
+  notas: 'En compuestos puede sonar けっ: 血管 (けっかん, vaso sanguíneo), 血清 (けっせい, suero sanguíneo). En 鼻血 suena ぢ.'
   similares: [皿, 衆]
 
 併:
@@ -524,7 +518,6 @@
   motivo_lectura: 'は(く) es el verbo habitual para «vomitar; escupir»; と aparece en pocos compuestos formales y queda en notas.'
   componentes: [口, 土]
   semantico: 口 (boca)
-  fonetico: 土 (ト)
   mnemo_significado: 'Si te entra tierra (土) en la boca (口), enseguida te dan ganas de vomitar.'
   ejemplos: [[吐く, はく, vomitar; escupir], [吐き気, はきけ, náuseas], [吐き出す, はきだす, escupir; vomitar; desahogarse]]
   notas: 'La lectura on と viene del componente fonético 土: 吐露 (とろ, confesión sincera), 青息吐息 (あおいきといき, angustia). En ため息を吐く (つく) significa exhalar un suspiro.'
@@ -567,9 +560,9 @@
   semantico: 扌 (mano)
   fonetico: 包 (ホウ)
   mnemo_significado: 'Extiendes la mano (扌) para envolver (包) a alguien con cariño al abrazar.'
-  ejemplos: [[抱く, だく, abrazar; tomar en brazos], [抱き合う, だきあう, abrazarse mutuamente], [抱きしめる, だきしめる, abrazar fuerte]]
+  ejemplos: [[抱く, だく, abrazar; tomar en brazos], [抱き合う, だきあう, abrazarse mutuamente], [抱き上げる, だきあげる, levantar en brazos]]
   ejemplos2: [[抱負, ほうふ, aspiración; ambición], [抱擁, ほうよう, abrazo], [辛抱, しんぼう, paciencia; aguante]]
-  notas: 'Otras lecturas kun frecuentes: 抱える (かかえる, sostener en brazos; cargar con un problema) e 抱く (いだく, albergar un sentimiento).'
+  notas: 'También 抱きしめる (だきしめる, abrazar con fuerza). Otras lecturas kun: 抱える (かかえる, sostener en brazos; cargar con un problema) e 抱く (いだく, albergar un sentimiento).'
   similares: [泡, 砲, 胞]
 
 担:
@@ -582,7 +575,6 @@
   semantico: 扌 (mano)
   fonetico: 旦 (タン)
   mnemo_significado: 'Desde el amanecer (旦), una mano (扌) firme se pone a la obra para hacerse cargo de la tarea del día.'
-  mnemo_lectura: 'Es tanta la responsabilidad que cuesta hacerse cargo → たん.'
   ejemplos: [[担当, たんとう, encargado; a cargo de], [負担, ふたん, carga; peso], [担任, たんにん, tutor o profesor titular]]
   notas: 'En lectura kun, 担ぐ (かつぐ) significa llevar al hombro y 担う (になう) significa asumir un papel o responsabilidad.'
   similares: [但, 胆, 拍]
@@ -629,13 +621,15 @@
 姉:
   significado: hermana mayor
   lectura: し
-  motivo_lectura: 'し es la lectura de los compuestos (姉妹, 義姉, 実姉) con el componente fonético 市; あね solo tiene un ejemplo frecuente, así que va en notas.'
+  lectura2: あね
+  motivo_lectura: 'し es la lectura de los compuestos (姉妹, 義姉, 実姉) con el componente fonético 市; あね se enseña como segunda lectura porque es la palabra N5 básica «hermana mayor».'
   componentes: [女, 市]
   semantico: 女 (mujer)
   fonetico: 市 (シ)
   mnemo_significado: 'La mujer (女) que mejor conoce cada rincón de la ciudad (市) y te guía por ella es tu hermana mayor.'
   ejemplos: [[姉妹, しまい, hermanas], [義姉, ぎし, cuñada (mayor)], [実姉, じっし, hermana mayor biológica]]
-  notas: 'La palabra suelta 姉 se lee あね (hermana mayor propia). En trato respetuoso o familiar se dice お姉さん (おねえさん) o 姉さん (ねえさん).'
+  ejemplos2: [[姉, あね, hermana mayor (propia)]]
+  notas: 'En trato respetuoso o familiar se dice お姉さん (おねえさん) o 姉さん (ねえさん).'
   similares: [妹, 始, 柿]
 
 狂:
@@ -686,7 +680,7 @@
   fonetico: 舌 (カツ)
   mnemo_significado: 'Un sorbo de agua (氵) fresca sobre la lengua (舌) seca te devuelve al instante la vitalidad.'
   ejemplos: [[活動, かつどう, actividad; acción], [活用, かつよう, aprovechamiento; conjugación], [活力, かつりょく, vitalidad; energía]]
-  notas: 'Antes de k, p o s suena かっ: 活気 (かっき, dinamismo), 活発 (かっぱつ, activo; enérgico), 活性 (かっせい, actividad química o biológica).'
+  notas: 'En compuestos suele sonar かっ: 活気 (かっき, dinamismo), 活発 (かっぱつ, activo; enérgico), 活性 (かっせい, actividad química o biológica).'
   similares: [話, 括, 舌]
 
 乱:
@@ -711,7 +705,6 @@
   componentes: [安, 木]
   fonetico: 安 (アン)
   mnemo_significado: 'Sobre una mesa de madera de árbol (木) y en un lugar barato (安), trazan con calma su nuevo plan.'
-  mnemo_lectura: 'Antes de empezar el viaje, revisan juntos el plan → あん.'
   ejemplos: [[提案, ていあん, propuesta], [案内, あんない, guía; orientación], [案外, あんがい, inesperadamente]]
   similares: [安, 桜, 宴]
 
@@ -758,7 +751,7 @@
   lectura: だい
   motivo_lectura: 'だい es la única lectura frecuente en el uso moderno (第一, 次第, 第三者).'
   componentes: [竹, 弔, 丿]
-  mnemo_significado: 'En tablillas de bambú (竹) alineadas junto a unas condolencias (弔) y un tobogán (丿) se numera cada puesto con un ordinal.'
+  mnemo_significado: 'Bajo unas cañas de bambú (竹), los peldaños curvos de condolencias (弔) bajan como un tobogán (丿) escalonado: primero, segundo, tercero… el orden ordinal.'
   ejemplos: [[第一, だいいち, primero; número uno], [次第に, しだいに, gradualmente; poco a poco], [第三者, だいさんしゃ, tercera persona; tercero]]
   notas: 'Se antepone a los números para formar ordinales: 第一 (primero), 第二 (segundo), 第三 (tercero).'
   similares: [弟, 弔]
@@ -768,9 +761,11 @@
   secundarios: [discípulo]
   aceptadas_extra: [hermanito]
   lectura: てい
-  motivo_lectura: 'てい es la lectura más productiva en compuestos (実弟, 義弟, 師弟); おとうと tiene un solo ejemplo frecuente y se detalla en notas.'
+  lectura2: おとうと
+  motivo_lectura: 'てい es la lectura más productiva en compuestos (実弟, 義弟, 師弟); おとうと se enseña como segunda lectura porque es la palabra N5 básica «hermano menor».'
   componentes: [八, 弔, 丿]
-  mnemo_significado: 'Con ocho (八) años, te acompaña en unas condolencias (弔) y luego en el parque baja por el tobogán (丿) tu hermano menor.'
+  mnemo_significado: 'Con dos mechones en forma de ocho (八) arriba, se esconde tras el arco de condolencias (弔) y asoma una pierna en tobogán (丿) por la izquierda: es tu hermano menor.'
   ejemplos: [[実弟, じってい, hermano menor biológico], [義弟, ぎてい, cuñado menor], [師弟, してい, maestro y discípulo]]
-  notas: 'La palabra suelta 弟 se lee おとうと (hermano menor). También se lee だい en 兄弟 (きょうだい, hermanos) y で en 弟子 (でし, discípulo; aprendiz).'
+  ejemplos2: [[弟, おとうと, hermano menor (propio)]]
+  notas: 'También se lee だい en 兄弟 (きょうだい, hermanos) y で en 弟子 (でし, discípulo; aprendiz).'
   similares: [第, 弔, 妹]

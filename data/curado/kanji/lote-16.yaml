@@ -53,7 +53,7 @@
   fonetico: 永 (エイ)
   mnemo_significado: 'En el agua (氵) que parece un camino eterno (永), solo queda avanzar y nadar.'
   ejemplos: [[水泳, すいえい, natación], [競泳, きょうえい, natación competitiva], [遠泳, えんえい, natación de larga distancia]]
-  ejemplos2: [[泳ぐ, およぐ, nadar], [泳ぎ, およぎ, nado; forma de nadar], [平泳ぎ, ひらおよぎ, estilo braza]]
+  ejemplos2: [[泳ぐ, およぐ, nadar], [泳ぎ, およぎ, nado; forma de nadar], [平泳ぎ, ひらおよぎ, estilo pecho]]
   similares: [永, 詠]
 
 狙:
@@ -92,7 +92,7 @@
   mnemo_lectura: 'La ciruela madura al aire húmedo del verano → うめ.'
   ejemplos: [[梅, うめ, ciruela japonesa; ciruelo], [梅干し, うめぼし, ciruela encurtida], [梅酒, うめしゅ, licor de ciruela]]
   ejemplos2: [[紅梅, こうばい, ciruelo de flor roja], [梅花, ばいか, flor de ciruelo], [入梅, にゅうばい, inicio de la estación de lluvias]]
-  notas: '梅雨 (estación de lluvias) se lee つゆ por lectura especial, pero en 梅雨前線 (ばいうぜんせん, frente lluvioso) se lee ばい.'
+  notas: '梅雨 (estación de lluvias) admite tanto la lectura especial つゆ como la on ばいう (y 梅雨前線 se lee ばいうぜんせん, frente lluvioso).'
   similares: [海, 悔]
 
 弄:
@@ -202,7 +202,7 @@
   componentes: [宀, 畐]
   mnemo_significado: 'Bajo un tejado (宀) se guarda un cántaro (畐) rebosante de monedas, símbolo de riqueza.'
   ejemplos: [[豊富, ほうふ, abundante; rico en], [富豪, ふごう, millonario; persona acaudalada], [富裕, ふゆう, adinerado; próspero]]
-  notas: 'También aparece en 富士山 (ふじさん, monte Fuji) y sonoriza a ぷ en 貧富 (ひんぷ, riqueza y pobreza). En kun: 富 (とみ, fortuna) y 富む (とむ, abundar en).'
+  notas: 'También aparece en 富士山 (ふじさん, monte Fuji) y tras ん pasa a ぷ en 貧富 (ひんぷ, riqueza y pobreza). En kun: 富 (とみ, fortuna) y 富む (とむ, abundar en).'
   similares: [福, 副]
 
 試:
@@ -239,8 +239,8 @@
   aceptadas_extra: [sección, composición, emblema]
   lectura: しょう
   motivo_lectura: 'しょう es la única lectura del kanji.'
-  componentes: [音, 早]
-  mnemo_significado: 'Al escuchar el sonido (音) de la campana temprano (早), abres el libro y lees un nuevo capítulo.'
+  componentes: [音, 十]
+  mnemo_significado: 'El sonido (音) arriba y el diez (十) abajo anuncian diez golpes de gong al abrir un nuevo capítulo.'
   ejemplos: [[章, しょう, capítulo], [文章, ぶんしょう, texto; redacción; frase], [勲章, くんしょう, condecoración; medalla]]
   similares: [童, 障]
 
@@ -263,23 +263,23 @@
   secundarios: [hechizo, maldecir]
   aceptadas_extra: [conjuro, embrujo]
   lectura: じゅ
-  lectura2: のろ.い
-  motivo_lectura: 'じゅ aparece en compuestos clave (呪文, 呪術); のろ(い) y のろ(う) son las palabras cotidianas para «maldición» y «maldecir».'
+  lectura2: のろ.う
+  motivo_lectura: 'じゅ aparece en compuestos clave (呪文, 呪術); のろ(う) y su sustantivo のろい son las palabras cotidianas para «maldecir» y «maldición».'
   componentes: [口, 兄]
   semantico: 口 (boca)
   mnemo_significado: 'Con la boca (口), el hermano mayor (兄) susurra un conjuro del libro antiguo y lanza una maldición.'
   ejemplos: [[呪文, じゅもん, conjuro; hechizo], [呪術, じゅじゅつ, hechicería; brujería], [呪縛, じゅばく, hechizo; atadura]]
-  ejemplos2: [[呪い, のろい, maldición], [呪う, のろう, maldecir]]
+  ejemplos2: [[呪う, のろう, maldecir], [呪い, のろい, maldición]]
   similares: [祝, 兄]
 
 丙:
-  significado: tercero
+  significado: tercer lugar
   secundarios: [tercera clase, tercer rango]
-  aceptadas_extra: [tercer grado, tercera categoría]
+  aceptadas_extra: [tercero, tercer grado, tercera categoría]
   lectura: へい
   motivo_lectura: 'へい es la única lectura usada en clasificaciones (甲・乙・丙). Se descarta ひのえ como segunda tarjeta por ser un término del calendario tradicional sin compuestos frecuentes.'
   componentes: [一, 内]
-  mnemo_significado: 'La raya de uno (一) cubre lo que va dentro (内) y marca en la lista quién ocupa el puesto tercero.'
+  mnemo_significado: 'La raya de uno (一) cubre lo que va dentro (内) y marca en la lista quién ocupa el tercer lugar.'
   ejemplos: [[丙, へい, tercera clase; tercer rango], [甲乙丙, こうおつへい, 'A, B y C; primero, segundo y tercero']]
   notas: 'Se usa en clasificaciones y contratos como equivalente de «C» (tras 甲 y 乙). En el calendario tradicional se lee ひのえ (丙午 ひのえうま).'
   similares: [内, 両]
@@ -292,23 +292,22 @@
   motivo_lectura: 'びょう domina abrumadoramente (病院, 病気, 病室).'
   componentes: [疒, 丙]
   semantico: 疒 (enfermedad)
-  mnemo_significado: 'Cuando el tercero (丙) del equipo muestra el signo de enfermedad (疒), queda claro que se contagió la enfermedad.'
+  mnemo_significado: 'Al cruzar la meta en tercer lugar (丙), notas el signo de enfermedad (疒) por la fiebre: te venció la enfermedad.'
   ejemplos: [[病院, びょういん, hospital], [病気, びょうき, enfermedad], [病室, びょうしつ, habitación de hospital]]
   notas: 'También se lee ぺい en 疾病 (しっぺい, enfermedad; dolencia) y en kun や(む) «enfermar» (病む) y やまい «enfermedad» (病).'
   similares: [痛, 疲]
 
 柄:
-  significado: carácter
-  secundarios: [patrón, diseño, mango]
-  aceptadas_extra: [personalidad, índole]
+  significado: estampado
+  secundarios: [carácter, diseño, mango]
+  aceptadas_extra: [patrón, dibujo, índole]
   lectura: がら
-  motivo_lectura: 'がら domina claramente (人柄, 事柄, 柄) y cubre el sentido de «carácter» y «patrón». Su componente fonético 丙 aporta la lectura on へい.'
+  motivo_lectura: 'がら domina claramente (柄, 人柄, 事柄) y cubre tanto «estampado» como «carácter».'
   componentes: [木, 丙]
-  fonetico: 丙 (ヘイ)
-  mnemo_significado: 'Un árbol (木) tallado como el tercero (丙) de la fila tiene vetas únicas que muestran su carácter.'
-  mnemo_lectura: 'Su carácter se nota hasta en un simple garabato → がら.'
-  ejemplos: [[人柄, ひとがら, personalidad; carácter], [事柄, ことがら, asunto; cuestión], [柄, がら, estampado; diseño; índole]]
-  notas: 'Leído え significa «mango, asa» (柄 え) o «virtud» en 取り柄 (とりえ). La on へい aparece en 横柄 (おうへい, arrogante).'
+  mnemo_significado: 'La madera del árbol (木) que ganó el tercer lugar (丙) en el concurso luce vetas tan bonitas que sirven de estampado.'
+  mnemo_lectura: 'Un simple garabato repetido en la tela ya forma un estampado → がら.'
+  ejemplos: [[柄, がら, estampado; diseño], [花柄, はながら, estampado floral], [人柄, ひとがら, carácter; personalidad]]
+  notas: 'Leído え significa «mango, asa» (柄 え) o «virtud» en 取り柄 (とりえ). La lectura on へい (del componente 丙) aparece en 横柄 (おうへい, arrogante).'
   similares: [病, 丙]
 
 眼:
@@ -334,7 +333,7 @@
   componentes: [宓, 山]
   mnemo_significado: 'Una caja fuerte (宓) escondida en lo alto de una montaña (山) guarda un bosque tan cerrado y denso.'
   ejemplos: [[密度, みつど, densidad], [秘密, ひみつ, secreto], [精密, せいみつ, precisión; exactitud]]
-  notas: 'Ante consonante sorda suena みっ: 密集 (みっしゅう, aglomeración), 密接 (みっせつ, estrecho; íntimo). En kun: 密か (ひそか, secreto; discreto).'
+  notas: 'En compuestos puede sonar みっ: 密集 (みっしゅう, aglomeración), 密接 (みっせつ, estrecho; íntimo). En kun: 密か (ひそか, secreto; discreto).'
   similares: [蜜, 窓]
 
 婦:
@@ -398,7 +397,7 @@
   lectura: てつ
   motivo_lectura: 'てつ es la única lectura de uso habitual.'
   componentes: [折, 口]
-  mnemo_significado: 'Quien logra plegar (折) las ideas más complejas y explicarlas con la boca (口) practica la filosofía.'
+  mnemo_significado: 'Quien logra doblar (折) las ideas más complejas para verlas desde otro ángulo y explicarlas con la boca (口) practica la filosofía.'
   ejemplos: [[哲学, てつがく, filosofía], [哲学的, てつがくてき, filosófico], [哲人, てつじん, sabio; filósofo]]
   notas: 'Aparece también en la expresión 何の変哲もない (なんのへんてつもない, nada fuera de lo común).'
   similares: [折, 誓]
@@ -439,7 +438,7 @@
   mnemo_significado: 'Frente al altar (礻), el hermano mayor (兄) brinda con toda la familia para celebrar.'
   ejemplos: [[祝日, しゅくじつ, día festivo nacional], [祝福, しゅくふく, bendición; felicitación], [祝賀, しゅくが, celebración; festejo]]
   ejemplos2: [[祝う, いわう, celebrar; felicitar], [祝い, いわい, celebración; regalo], [お祝い, おいわい, celebración; felicitación]]
-  notas: 'También se lee しゅう en 祝儀 (しゅうぎ, propina festiva; ceremonia).'
+  notas: 'También se lee しゅう en 祝儀 (しゅうぎ, regalo de felicitación; ceremonia festiva).'
   similares: [呪, 視]
 
 復:
@@ -453,7 +452,7 @@
   fonetico: 复 (フク)
   mnemo_significado: 'Con cada paso (彳) firme de regreso (复) al estado original, todo se logra restaurar.'
   ejemplos: [[回復, かいふく, recuperación; mejora], [往復, おうふく, ida y vuelta], [修復, しゅうふく, reparación; restauración]]
-  notas: 'Ante k, s, t o p suena ふっ: 復活 (ふっかつ, resurrección), 復興 (ふっこう, reconstrucción). Tras ん puede sonar ぷく: 反復 (はんぷく, repetición).'
+  notas: 'En muchos compuestos con k suena ふっ: 復活 (ふっかつ, resurrección), 復興 (ふっこう, reconstrucción), 復帰 (ふっき, regreso). Tras ん suena ぷく en 反復 (はんぷく, repetición).'
   similares: [複, 腹]
 
 亭:
