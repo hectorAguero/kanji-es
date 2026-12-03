@@ -1,0 +1,204 @@
+/* Kanji ES · estilos de tarjeta. Licencia MIT.
+   Para desactivar las animaciones, cambia --kz-motion a 0. */
+.card {
+  --kz-motion: 1;
+  --kz-bg: #f6f6f4;
+  --kz-fg: #1d1d1f;
+  --kz-muted: #6b6b70;
+  --kz-panel: #ffffff;
+  --kz-line: #e3e3e0;
+  --kz-kanji: #c2185b;
+  --kz-comp: #1565c0;
+  --kz-meaning-bar: #ececea;
+  --kz-meaning-fg: #1d1d1f;
+  --kz-reading-bar: #2b2b30;
+  --kz-reading-fg: #ffffff;
+  --kz-ok: #2e7d32;
+  --kz-ok-bg: #e7f4e8;
+  --kz-bad: #c62828;
+  --kz-bad-bg: #fbe9e9;
+  --kz-warn: #a86b00;
+  --kz-warn-bg: #fff4dc;
+  --kz-ja: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", YuGothic, Meiryo,
+    "Noto Sans CJK JP", "Noto Sans JP", "Source Han Sans JP", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, var(--kz-ja);
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: left;
+  color: var(--kz-fg);
+  background: var(--kz-bg);
+  margin: 0;
+  padding: 0;
+}
+.card.nightMode, .card.night_mode, .nightMode .card, .night_mode .card {
+  --kz-bg: #161618;
+  --kz-fg: #ececee;
+  --kz-muted: #9d9da3;
+  --kz-panel: #202024;
+  --kz-line: #34343a;
+  --kz-kanji: #d81b60;
+  --kz-comp: #1e88e5;
+  --kz-meaning-bar: #2a2a2f;
+  --kz-meaning-fg: #ececee;
+  --kz-reading-bar: #050506;
+  --kz-ok: #66bb6a;
+  --kz-ok-bg: #16301a;
+  --kz-bad: #ef5350;
+  --kz-bad-bg: #3a1717;
+  --kz-warn: #ffca28;
+  --kz-warn-bg: #3a2f12;
+}
+@media (prefers-reduced-motion: reduce) { .card { --kz-motion: 0; } }
+
+.kz { max-width: 720px; margin: 0 auto; padding: 0 0 24px; }
+.kz [hidden], .kz .kz-data { display: none !important; }
+
+/* Cabecera con el carácter */
+.kz-hero {
+  background: var(--kz-kanji);
+  color: #fff;
+  text-align: center;
+  padding: 18px 16px 14px;
+  border-radius: 0 0 14px 14px;
+}
+.kz-comp .kz-hero { background: var(--kz-comp); }
+.kz-char {
+  font-family: var(--kz-ja);
+  font-size: clamp(96px, 26vw, 160px);
+  line-height: 1.1;
+  font-weight: 400;
+  display: inline-block;
+}
+.kz-char img { height: 1em; width: auto; vertical-align: -0.1em; }
+.kz-kind { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+
+/* Barra de pregunta: significado (claro) y lectura (oscuro) */
+.kz-prompt {
+  margin: 12px 16px 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  background: var(--kz-meaning-bar);
+  color: var(--kz-meaning-fg);
+}
+.kz-reading .kz-prompt { background: var(--kz-reading-bar); color: var(--kz-reading-fg); }
+
+/* Caja de respuesta nativa de Anki */
+.kz-input { margin: 12px 16px 0; }
+.kz #typeans, .kz input#typeans {
+  box-sizing: border-box;
+  width: 100% !important;
+  font-size: 24px !important;
+  padding: 12px 14px !important;
+  text-align: center;
+  border: 2px solid var(--kz-line) !important;
+  border-radius: 12px !important;
+  background: var(--kz-panel) !important;
+  color: var(--kz-fg) !important;
+  font-family: inherit;
+  outline: none;
+}
+.kz.kz-reading input#typeans { font-family: var(--kz-ja); }
+.kz input#typeans:focus { border-color: var(--kz-fg) !important; }
+.kz-js.kz-back .kz-typeans { display: none; }
+.kz-noeval .kz-typeans { display: block !important; }
+.kz-typeans { margin: 12px 16px 0; text-align: center; }
+.kz-typeans code#typeans { display: block; white-space: normal; }
+
+.kz-msg { min-height: 1.4em; margin: 6px 16px 0; text-align: center; font-size: 15px; color: var(--kz-muted); }
+.kz-msg-warn { color: var(--kz-warn); font-weight: 600; }
+.kz-shake { animation: kzShake calc(.35s * var(--kz-motion)) ease-in-out; }
+@keyframes kzShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
+/* Resultado */
+.kz-result { margin: 12px 16px 0; }
+.kz-result:empty { display: none; }
+.kz-typed {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 12px 14px; border-radius: 12px; font-size: 24px; font-weight: 600; color: #fff;
+}
+.kz-correct .kz-typed { background: var(--kz-ok); }
+.kz-wrong .kz-typed { background: var(--kz-bad); }
+.kz-warn .kz-typed, .kz-empty .kz-typed { background: var(--kz-warn); color: #1d1d1f; }
+.kz-icon { font-size: 22px; }
+.kz-verdict { text-align: center; font-size: 15px; margin-top: 6px; color: var(--kz-muted); }
+.kz-correct .kz-verdict { color: var(--kz-ok); }
+.kz-wrong .kz-verdict { color: var(--kz-bad); }
+.kz-warn .kz-verdict { color: var(--kz-warn); }
+.kz-result { animation: kzIn calc(.18s * var(--kz-motion)) ease-out; }
+@keyframes kzIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+/* Respuesta */
+.kz-answer {
+  margin: 14px 16px 0; padding: 14px 16px; border-radius: 12px;
+  background: var(--kz-panel); border: 1px solid var(--kz-line); text-align: center;
+}
+.kz-main { font-size: 28px; font-weight: 700; }
+.kz-reading .kz-main { font-family: var(--kz-ja); }
+.kz-sub { color: var(--kz-muted); font-size: 16px; margin-top: 2px; }
+.kz-tag {
+  display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 99px;
+  background: var(--kz-meaning-bar); color: var(--kz-meaning-fg); vertical-align: middle;
+}
+
+/* Calificación */
+.kz-grade { margin: 12px 16px 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
+.kz-grade:empty { display: none; }
+.kz-btn {
+  font: inherit; font-size: 16px; border-radius: 10px; padding: 8px 16px; cursor: pointer;
+  border: 1px solid var(--kz-line); background: var(--kz-panel); color: var(--kz-fg);
+}
+.kz-go { font-weight: 700; color: #fff; border: none; }
+.kz-go-good { background: var(--kz-ok); }
+.kz-go-again { background: var(--kz-bad); }
+.kz-override { font-size: 14px; color: var(--kz-muted); }
+.kz-hint { color: var(--kz-muted); font-size: 15px; }
+kbd {
+  font-family: inherit; font-size: .85em; padding: 0 5px; border-radius: 5px;
+  border: 1px solid currentColor; opacity: .85;
+}
+.kz-trap { position: fixed; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; border: 0; padding: 0; pointer-events: none; }
+
+/* Secciones desplegables */
+.kz-sections { margin: 14px 16px 0; }
+.kz details {
+  background: var(--kz-panel); border: 1px solid var(--kz-line); border-radius: 12px;
+  margin-bottom: 8px; overflow: hidden;
+}
+.kz summary {
+  cursor: pointer; padding: 10px 14px; font-weight: 600; list-style: none; user-select: none;
+}
+.kz summary::-webkit-details-marker { display: none; }
+.kz summary::before { content: "▸"; display: inline-block; width: 1.1em; color: var(--kz-muted); transition: transform calc(.15s * var(--kz-motion)); }
+.kz details[open] > summary::before { transform: rotate(90deg); }
+.kz summary:focus-visible { outline: 2px solid var(--kz-fg); outline-offset: -2px; }
+.kz-body { padding: 0 14px 12px; font-size: 16px; }
+.kz-body p { margin: 6px 0; }
+.kz-label { color: var(--kz-muted); font-size: 14px; }
+.kz-ja { font-family: var(--kz-ja); }
+.kz-mnemo { border-left: 3px solid var(--kz-kanji); padding-left: 10px; }
+.kz-comp .kz-mnemo { border-left-color: var(--kz-comp); }
+.kz-c { display: inline-block; margin: 2px 6px 2px 0; padding: 2px 10px; border-radius: 8px; background: var(--kz-meaning-bar); }
+.kz-c .kz-ja { font-size: 20px; }
+.kz-c-comp { box-shadow: inset 3px 0 0 var(--kz-comp); }
+.kz-c-kanji { box-shadow: inset 3px 0 0 var(--kz-kanji); }
+.kz-ex { list-style: none; padding: 0; margin: 4px 0; }
+.kz-ex li { padding: 4px 0; border-bottom: 1px solid var(--kz-line); }
+.kz-ex li:last-child { border-bottom: 0; }
+.kz-ex .kz-w { font-family: var(--kz-ja); font-size: 20px; margin-right: 6px; }
+.kz-ex .kz-r { font-family: var(--kz-ja); color: var(--kz-muted); margin-right: 6px; }
+.kz-strokes img { width: 100%; max-width: 260px; background: #fff; border-radius: 10px; display: block; margin: 0 auto; }
+.kz-grid { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; }
+.kz-grid dt { color: var(--kz-muted); font-size: 14px; }
+.kz-grid dd { margin: 0; }
+.kz-small { font-size: 13px; color: var(--kz-muted); }
+
+@media (max-width: 480px) {
+  .card { font-size: 17px; }
+  .kz-hero { border-radius: 0; }
+}

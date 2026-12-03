@@ -1,0 +1,166 @@
+// Pruebas de extremo a extremo en Chrome (headless) sobre build/sim/index.html,
+// que reproduce cómo el revisor de Anki inserta la caja de respuesta y la comparación.
+// Requiere: python tests/test_mazo.py (genera el simulador) y Google Chrome instalado.
+import puppeteer from 'puppeteer-core';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import fs from 'node:fs';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const sim = 'file://' + path.join(root, 'build/sim/index.html');
+const shots = path.join(root, 'build/capturas');
+fs.mkdirSync(shots, { recursive: true });
+const chrome = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+
+const browser = await puppeteer.launch({ executablePath: chrome, headless: true, args: ['--allow-file-access-from-files'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 720, height: 1100 });
+const errors = [];
+page.on('pageerror', (e) => errors.push(String(e)));
+page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+await page.goto(sim);
+
+let failed = 0;
+function ok(cond, msg) { console.log((cond ? '  ✔ ' : '  ✖ ') + msg); if (!cond) failed++; }
+
+const cardIndex = async (label) => page.evaluate((l) => CARDS.findIndex((c) => c.label === l), label);
+async function open(label, platform = 'desktop') {
+  await page.select('#sim-plat', platform);
+  const i = await cardIndex(label);
+  if (i < 0) throw new Error('No existe la tarjeta ' + label);
+  await page.select('#sim-card', String(i));
+  await page.waitForSelector('#typeans');
+}
+async function typeAndEnter(text) {
+  await page.click('#typeans', { clickCount: 3 });
+  await page.keyboard.press('Backspace');
+  if (text) await page.type('#typeans', text);
+  await page.keyboard.press('Enter');
+  await new Promise((r) => setTimeout(r, 120));
+}
+const state = () => page.evaluate(() => state);
+const lastEase = () => page.evaluate(() => window.__lastEase);
+const text = (sel) => page.$eval(sel, (e) => e.textContent).catch(() => '');
+const resetEase = () => page.evaluate(() => { window.__lastEase = undefined; });
+
+console.log('Significado (Desktop)');
+await open('人 · 1 · Significado');
+await page.screenshot({ path: path.join(shots, '01-anverso-significado.png') });
+await typeAndEnter('');
+ok(await state() === 'question', 'Enter con la caja vacía no muestra la respuesta');
+ok((await text('#kz-msg')).length > 0, 'muestra un aviso: ' + (await text('#kz-msg')));
+await typeAndEnter('Persona');
+ok(await state() === 'answer', 'Enter con respuesta muestra el reverso');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), 'evalúa «Persona» como correcta');
+await page.screenshot({ path: path.join(shots, '02-reverso-correcto.png'), fullPage: true });
+await resetEase();
+await page.keyboard.press('Enter');
+ok(await lastEase() === 3, 'Enter en el reverso registra «Bien» (nativo)');
+
+await open('人 · 1 · Significado');
+await typeAndEnter('gente');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), 'acepta el sinónimo «gente»');
+
+await open('末 · 1 · Significado');
+await typeAndEnter('todavia no');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-wrong'), '末: «todavia no» es incorrecta');
+ok((await text('#kz-result')).includes('未'), 'explica que es el significado de 未');
+await page.screenshot({ path: path.join(shots, '03-reverso-incorrecto.png'), fullPage: true });
+ok(await page.evaluate(() => document.activeElement && document.activeElement.id === 'kz-trap'), 'el foco está en el campo invisible');
+await resetEase();
+await page.keyboard.press('Enter');
+ok(await lastEase() === 1, 'Enter en el reverso registra «Otra vez» tras un fallo');
+
+await open('末 · 1 · Significado');
+await typeAndEnter('perro');
+await resetEase();
+await page.keyboard.press('3');
+ok(await lastEase() === 3, 'tras un fallo, la tecla 3 sigue registrando «Bien» (corrección manual)');
+
+await open('末 · 1 · Significado');
+await typeAndEnter('xyz');
+await resetEase();
+await page.click('.kz-override');
+ok(await lastEase() === 3, 'botón «Contar como acierto» registra «Bien»');
+
+await open('木 · 1 · Significado');
+await typeAndEnter('ki');
+ok(await state() === 'question', '木: escribir una lectura en la tarjeta de significado avisa y deja reintentar');
+ok((await text('#kz-msg')).includes('lectura'), 'mensaje: ' + (await text('#kz-msg')));
+
+console.log('Lectura (Desktop)');
+await open('人 · 2 · Lectura');
+await page.screenshot({ path: path.join(shots, '04-anverso-lectura.png') });
+ok((await text('#kz-rtype')).includes("on'yomi"), 'el anverso indica que se pide la on\'yomi');
+await page.click('#typeans');
+await page.type('#typeans', 'ni');
+ok(await page.$eval('#typeans', (e) => e.value) === 'に', 'convierte rōmaji a kana mientras se escribe');
+await page.type('#typeans', 'n');
+await page.keyboard.press('Enter');
+await new Promise((r) => setTimeout(r, 120));
+ok(await state() === 'question', '人: «にん» (otra lectura objetivo) avisa y deja reintentar');
+await page.screenshot({ path: path.join(shots, '05-aviso-lectura.png') });
+await typeAndEnter('jin');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«jin» → じん es correcta');
+await page.screenshot({ path: path.join(shots, '06-reverso-lectura.png'), fullPage: true });
+
+await open('休 · 3 · Segunda lectura');
+ok((await text('#kz-rtype')).includes("kun'yomi"), 'la segunda tarjeta de 休 pide la kun\'yomi');
+await typeAndEnter('やすむ');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«やすむ» es correcta para やす(む)');
+
+await open('日 · 2 · Lectura');
+await typeAndEnter('ジツ');
+ok(await state() === 'question', '日: «ジツ» (lectura válida no objetivo) avisa');
+await typeAndEnter('にちx');
+ok(await state() === 'question', 'texto no convertible a kana avisa');
+await typeAndEnter('ni');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-wrong'), '«に» para 日 es incorrecta');
+
+console.log('Componente');
+await open('亻 · Componente · Nombre');
+await page.screenshot({ path: path.join(shots, '07-anverso-componente.png') });
+await typeAndEnter('persona');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), 'componente 亻: «persona» correcta');
+
+console.log('AnkiDroid y AnkiMobile');
+await open('山 · 1 · Significado', 'android');
+await typeAndEnter('monte');
+await resetEase();
+ok(await page.$('.kz-go') !== null, 'AnkiDroid: botón de calificación automática');
+await page.click('.kz-go');
+ok(await lastEase() === 3, 'AnkiDroid: el botón llama a buttonAnswerEase3()');
+await open('山 · 1 · Significado', 'ios');
+await typeAndEnter('lago');
+ok(await page.$('.kz-go') === null && (await text('#kz-grade')).includes('Otra vez'), 'AnkiMobile: indica qué botón pulsar');
+ok(await page.evaluate(() => !document.getElementById('kz-trap')), 'AnkiMobile: sin campo invisible (no abre el teclado)');
+
+console.log('Visual');
+await page.select('#sim-plat', 'desktop');
+await page.click('#sim-night');
+await open('青 · 1 · Significado');
+await page.screenshot({ path: path.join(shots, '08-oscuro-anverso.png') });
+await typeAndEnter('azul');
+await page.screenshot({ path: path.join(shots, '09-oscuro-reverso.png'), fullPage: true });
+await page.click('#sim-night');
+await page.setViewport({ width: 390, height: 844, isMobile: true, deviceScaleFactor: 2 });
+await open('語 · 2 · Lectura');
+await page.screenshot({ path: path.join(shots, '10-movil-anverso.png') });
+await typeAndEnter('go');
+await page.screenshot({ path: path.join(shots, '11-movil-reverso.png'), fullPage: true });
+const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+ok(!overflow, 'sin desplazamiento horizontal en móvil');
+
+// Recorrer todas las tarjetas: ninguna debe producir errores de JavaScript
+await page.setViewport({ width: 720, height: 1100 });
+const n = await page.evaluate(() => CARDS.length);
+for (let i = 0; i < n; i++) {
+  await page.select('#sim-card', String(i));
+  await page.waitForSelector('#typeans');
+  await typeAndEnter('a');
+}
+ok(errors.length === 0, `sin errores de JavaScript en las ${n} tarjetas` + (errors.length ? ': ' + errors.slice(0, 3).join(' | ') : ''));
+
+await browser.close();
+console.log(failed ? `\n${failed} comprobaciones fallidas` : '\nTodas las comprobaciones E2E superadas');
+process.exit(failed ? 1 : 0);

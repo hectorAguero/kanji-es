@@ -1,0 +1,91 @@
+# Kanji ES · Mazo de kanji en español para Anki
+
+Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el inglés. Escribes la respuesta y la tarjeta la corrige al estilo de WaniKani. No necesita complementos.
+
+> **Estado: prototipo 0.1.** Incluye 30 kanji representativos, sus 6 componentes y 81 tarjetas, todo revisado. El sistema ya procesa los 2.136 kanji Jōyō en un borrador automático (`dist/base-completa-borrador.*`). Ese contenido completo todavía **no** está revisado.
+
+## Instalación (3 pasos)
+
+1. Descarga `dist/kanji-es-prototipo.apkg`.
+2. Ábrelo con Anki (doble clic, o **Archivo → Importar**).
+3. Estudia el mazo **Kanji ES › Jōyō**.
+
+No hace falta instalar complementos, Python ni fuentes, ni configurar nada. Las imágenes de trazos van dentro del archivo.
+
+## Cómo se estudia
+
+Hay tres tipos de tarjeta por kanji y una por componente:
+
+| Tarjeta | Anverso | Escribes |
+| --- | --- | --- |
+| **Componente** (azul) | componente | su nombre en español |
+| **1 · Significado** (rosa, barra clara) | kanji | el significado en español |
+| **2 · Lectura** (rosa, barra oscura) | kanji y «on'yomi» o «kun'yomi» | la lectura objetivo |
+| **3 · Segunda lectura** | solo si el kanji tiene dos lecturas imprescindibles | la segunda lectura |
+
+1. Escribe la respuesta y pulsa **Enter**.
+2. Para las lecturas puedes escribir en kana o en rōmaji. `kyuu` se convierte en `きゅう` mientras escribes.
+3. El reverso muestra en verde o en rojo si has acertado, la respuesta correcta, la mnemotecnia y secciones desplegables con componentes, lecturas, ejemplos, trazos y datos.
+
+Reglas de corrección:
+- **Significados:** acepta todos los sinónimos de la lista. Ignora mayúsculas, artículos («el río»), signos y espacios de más. Acepta respuestas sin tilde, salvo cuando la tilde cambia la palabra (té/te, año/ano). Tolera una errata en palabras de 7 o más letras. No acepta coincidencias parciales: «todavía» no vale por «todavía no».
+- **Lecturas:** hiragana, katakana y rōmaji son equivalentes. Si escribes otra lectura válida del kanji, como la kun'yomi cuando se pide la on'yomi, o una variante como にっ por にち, la tarjeta **avisa y deja reintentar** sin contarlo como fallo.
+- Si en la tarjeta de significado escribes una lectura, o al revés, también avisa y deja reintentar.
+- Si escribes el significado de un kanji parecido (por ejemplo 未 cuando se pide 末), la tarjeta lo marca como fallo y te dice cuál era.
+
+### Calificación automática
+
+| Plataforma | Acierto | Fallo |
+| --- | --- | --- |
+| **Anki Desktop** | Enter registra **Bien** | Enter registra **Otra vez** |
+| **AnkiDroid** | botón grande **Bien** | botón grande **Otra vez** |
+| **AnkiMobile (iOS)** y **AnkiWeb** | la tarjeta indica qué botón pulsar | la tarjeta indica qué botón pulsar |
+
+Los botones nativos de Anki (1-4) siguen funcionando siempre. Si la evaluación no te convence, pulsa «Contar como acierto» o «Contar como fallo», o usa directamente el botón que prefieras.
+
+### Sinónimos y notas personales
+
+Edita la nota (tecla **E** en Desktop) y escribe tus propios sinónimos en **Sinónimos personales**, separados por comas. Se aceptan desde ese momento y no tocan los datos originales. Tus apuntes van en **Notas personales**.
+
+### Opcional
+
+- **Animaciones:** se desactivan solas si el sistema pide reducir el movimiento. También puedes poner `--kz-motion: 0` al principio del estilo del tipo de nota.
+- **Orden:** las tarjetas nuevas siguen el orden pedagógico del mazo (componentes antes que los kanji que los usan). Con las opciones por defecto de Anki ya funciona. Si cambiaste el «orden de recogida» de tarjetas nuevas, vuelve a «Mazo».
+- **FSRS:** compatible. El mazo no toca el programador.
+
+## Actualizaciones sin perder progreso
+
+Cada nota tiene un identificador estable (`K-xxxxx` para kanji, `C-xxxxx` para componentes). Al importar una versión nueva del `.apkg`, Anki actualiza las notas existentes y conserva tu historial de repasos. Limitación: si Anki actualiza una nota, sobrescribe también **Sinónimos personales** y **Notas personales**. Antes de actualizar, exporta tus notas, o elige en el diálogo de importación no actualizar las notas existentes. Ver `docs/ARQUITECTURA.md`.
+
+## Contenido del proyecto
+
+| Ruta | Qué es |
+| --- | --- |
+| `dist/kanji-es-prototipo.apkg` | Mazo listo para importar |
+| `dist/kanji-es-prototipo.json`, `*-kanji.csv`, `*-componentes.csv` | Base de datos del prototipo |
+| `dist/base-completa-borrador.json` / `.csv` | Borrador automático de los 2.136 kanji (sin revisar) |
+| `dist/plantillas/` | Plantillas HTML, CSS y JS exportadas (idénticas a las del mazo) |
+| `data/curado/` | Contenido curado: significados, mnemotecnias, lecturas, ejemplos |
+| `src/` | Código para regenerar el mazo |
+| `tests/` | Pruebas: lógica de validación, importación en Anki y pruebas en navegador |
+| `docs/` | Investigación, arquitectura, fuentes y licencias, control de calidad |
+
+## Regenerar el mazo (solo para desarrollo)
+
+Requiere Python 3.11+, Node 20+ y, para las pruebas en navegador, Google Chrome.
+
+```bash
+uv venv .venv && uv pip install --python .venv/bin/python genanki anki pyyaml
+bash src/descargar_fuentes.sh             # descarga KANJIDIC2, KanjiVG, JMdict…
+.venv/bin/python src/extract.py           # une las fuentes → build/kanji_fuentes.json
+.venv/bin/python src/build.py             # valida, ordena y genera dist/*.apkg
+.venv/bin/python src/borrador_completo.py # borrador de los 2.136 kanji
+.venv/bin/python tests/test_mazo.py       # importa en Anki y genera el simulador
+npm install && npm test                   # lógica de validación + pruebas en Chrome
+```
+
+`build/sim/index.html` es un simulador del revisor de Anki para probar las tarjetas en el navegador.
+
+## Licencia
+
+Contenido: **CC BY-SA 4.0**, obligatoria por KANJIDIC2, JMdict y KanjiVG. Código (plantillas, JS, scripts): **MIT**. Detalles en `docs/FUENTES_Y_LICENCIAS.md`.

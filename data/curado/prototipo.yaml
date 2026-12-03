@@ -1,0 +1,414 @@
+# Contenido curado del prototipo (30 kanji + 6 componentes).
+# Todo lo que hay aquí es original de este proyecto (CC BY-SA 4.0) salvo los datos que el
+# script de construcción toma de KANJIDIC2/KanjiVG/JMdict, que se citan en el campo Fuentes.
+#
+# Convenciones:
+#   lectura / lectura2: hiragana; el punto separa la raíz del okurigana (やす.む).
+#     lectura2 genera una tercera tarjeta (segunda lectura objetivo).
+#   ejemplos / ejemplos2: [palabra, lectura, significado]; el build comprueba que la palabra
+#     existe en JMdict con marca de uso frecuente y que usa esa lectura del kanji.
+#   motivo_lectura: por qué se eligió esa lectura (se apoya en build/kanji_fuentes.json).
+#   Las mnemotecnias son recursos de memoria, no etimologías. Lo histórico va en «origen»
+#   y solo cuando es una explicación aceptada.
+
+componentes:
+  亻:
+    nombre: persona
+    aceptadas: [persona]
+    descripcion: Forma lateral de 人 (persona). Se coloca a la izquierda del kanji.
+    mnemotecnia: Una persona vista de perfil, de pie a la izquierda del kanji.
+    svg_de: 休
+  丶:
+    nombre: punto
+    aceptadas: [punto, gota]
+    descripcion: Trazo corto en forma de punto o gota.
+    mnemotecnia: Una gota que cae sobre el kanji.
+    svg_de: 犬
+  龶:
+    nombre: brote
+    aceptadas: [brote, retoño]
+    descripcion: Forma compacta de 生 (nacer, vida) en la parte superior de 青.
+    mnemotecnia: Un brote con hojas horizontales que sale de la tierra.
+    svg_de: 青
+  吾:
+    nombre: yo
+    aceptadas: [yo]
+    descripcion: Kanji antiguo para «yo» (cinco 五 sobre boca 口). Fuera del Jōyō, pero aporta la lectura ゴ en 語 y 悟.
+    mnemotecnia: Cinco (五) veces abro la boca (口) para decir «yo, yo, yo…».
+    svg_de: 語
+  舌:
+    nombre: lengua
+    aceptadas: [lengua]
+    descripcion: Lengua (el órgano). También es un kanji Jōyō (した); en el mazo completo se estudia como kanji.
+    mnemotecnia: Mil (千) palabras salen de la boca (口) gracias a la lengua.
+    svg_de: 話
+  氵:
+    nombre: agua
+    aceptadas: [agua, gotas, tres gotas]
+    descripcion: Forma lateral de 水 (agua), tres gotas a la izquierda del kanji.
+    mnemotecnia: Tres gotas de agua resbalan por la izquierda.
+    svg_de: 清
+
+kanji:
+  一:
+    significado: uno
+    secundarios: []
+    aceptadas_extra: ["1", un, una]
+    lectura: いち
+    motivo_lectura: いち/いっ domina claramente; ひと(つ) se aprende con el contador 〜つ.
+    componentes: []
+    mnemo_significado: Una sola raya horizontal = uno.
+    ejemplos: [[一番, いちばん, el primero; el mejor], [一月, いちがつ, enero]]
+    notas: 'Antes de k, s, t o p suele sonar いっ: 一回 (いっかい, una vez), 一緒 (いっしょ, juntos).'
+  二:
+    significado: dos
+    aceptadas_extra: ["2"]
+    lectura: に
+    motivo_lectura: に es la lectura de casi todas las palabras; ふた(つ) va con el contador 〜つ.
+    componentes: [一]
+    mnemo_significado: Dos rayas = dos.
+    mnemo_lectura: «Ni uno ni dos» → に.
+    ejemplos: [[二月, にがつ, febrero], [二十, にじゅう, veinte]]
+  三:
+    significado: tres
+    aceptadas_extra: ["3"]
+    lectura: さん
+    motivo_lectura: さん domina; み(っつ) va con el contador 〜つ.
+    componentes: [一]
+    mnemo_significado: Tres rayas = tres.
+    ejemplos: [[三月, さんがつ, marzo], [三角, さんかく, triángulo]]
+  口:
+    significado: boca
+    secundarios: [abertura]
+    aceptadas_extra: [orificio]
+    lectura: くち
+    lectura2: こう
+    motivo_lectura: くち/ぐち es la más frecuente (出口, 入り口); こう es muy productiva en compuestos (人口, 口座).
+    componentes: []
+    origen: Pictograma de una boca abierta.
+    mnemo_significado: Un cuadrado abierto, como una boca que dice «¡oh!».
+    mnemo_lectura: Pones la boca para dar un beso y dices «¡cuchi-cuchi!» → くち.
+    ejemplos: [[口, くち, boca], [出口, でぐち, salida], [入り口, いりぐち, entrada]]
+    ejemplos2: [[人口, じんこう, población], [口座, こうざ, cuenta bancaria]]
+    notas: En compuestos くち suele sonar ぐち (出口 でぐち).
+  日:
+    significado: día
+    secundarios: [sol]
+    lectura: にち
+    lectura2: ひ
+    motivo_lectura: にち/にっ es la lectura más productiva; ひ/び es la palabra «sol, día». じつ y か aparecen en palabras concretas.
+    componentes: []
+    origen: Pictograma del sol.
+    mnemo_significado: Una ventana con el sol dentro; cada vez que sale el sol empieza un día.
+    ejemplos: [[毎日, まいにち, todos los días], [日曜日, にちようび, domingo], [日常, にちじょう, vida cotidiana]]
+    ejemplos2: [[日, ひ, sol; día], [日の出, ひので, amanecer]]
+    notas: 'Otras lecturas frecuentes: じつ (休日 きゅうじつ), か (二日 ふつか). 日本 se lee にほん.'
+    similares: [月, 明]
+  月:
+    significado: luna
+    secundarios: [mes]
+    lectura: げつ
+    lectura2: がつ
+    motivo_lectura: げつ (lunes, meses relativos) y がつ (nombres de los meses) son las dos lecturas más frecuentes; つき es la palabra «luna».
+    componentes: []
+    origen: Pictograma de una luna creciente.
+    mnemo_significado: Una luna creciente cruzada por dos nubes; cada luna nueva marca un mes.
+    ejemplos: [[月曜日, げつようび, lunes], [今月, こんげつ, este mes], [先月, せんげつ, el mes pasado]]
+    ejemplos2: [[一月, いちがつ, enero], [正月, しょうがつ, Año Nuevo]]
+    notas: 'がつ solo se usa en los nombres de los meses (一月 a 十二月). La palabra suelta 月 se lee つき (luna).'
+    similares: [日]
+  木:
+    significado: árbol
+    secundarios: [madera]
+    lectura: き
+    lectura2: もく
+    motivo_lectura: き/ぎ es la más frecuente y es la palabra «árbol»; もく es la lectura on más productiva (木曜日, 木材).
+    componentes: []
+    origen: Pictograma de un árbol con ramas y raíces.
+    mnemo_significado: Un tronco vertical, ramas horizontales y raíces hacia abajo.
+    ejemplos: [[木, き, árbol], [並木, なみき, hilera de árboles]]
+    ejemplos2: [[木曜日, もくようび, jueves], [木材, もくざい, madera (material)]]
+    similares: [本, 休]
+  人:
+    significado: persona
+    secundarios: [gente]
+    aceptadas_extra: [ser humano, humano]
+    lectura: じん
+    lectura2: にん
+    motivo_lectura: じん (nacionalidades, 人口) y にん (contar personas, 人気) son las dos lecturas más productivas.
+    componentes: []
+    origen: Pictograma de una persona de perfil.
+    mnemo_significado: Dos piernas que caminan, una persona.
+    mnemo_lectura: Cada persona con su gin-tonic → じん.
+    ejemplos: [[日本人, にほんじん, japonés (persona)], [外国人, がいこくじん, extranjero], [人口, じんこう, población]]
+    ejemplos2: [[人気, にんき, popularidad], [人間, にんげん, ser humano], [三人, さんにん, tres personas]]
+    notas: La palabra suelta 人 se lee ひと («persona»).
+  大:
+    significado: grande
+    secundarios: [gran]
+    lectura: だい
+    lectura2: おお.きい
+    motivo_lectura: だい es la más frecuente; para la segunda tarjeta se prefiere おお (kun, 大きい) sobre たい porque たい se parece a だい y おお da más cobertura.
+    componentes: [人]
+    mnemo_significado: Una persona (人) con los brazos abiertos de par en par, mostrando lo grande que es algo.
+    mnemo_lectura: «¡Dale, que es grande!» → だい.
+    ejemplos: [[大学, だいがく, universidad], [大事, だいじ, importante], [大好き, だいすき, encantar]]
+    ejemplos2: [[大きい, おおきい, grande], [大雨, おおあめ, lluvia intensa]]
+    notas: 'También たい: 大切 (たいせつ, importante), 大変 (たいへん, muy; terrible).'
+    similares: [犬]
+  山:
+    significado: montaña
+    secundarios: [monte]
+    lectura: さん
+    lectura2: やま
+    motivo_lectura: さん/ざん es la más productiva (富士山, 火山); やま es la palabra «montaña».
+    componentes: []
+    origen: Pictograma de tres picos.
+    mnemo_significado: Tres picos, el del centro más alto, forman una montaña.
+    mnemo_lectura: En la cima de la montaña vive un santo, San… → さん.
+    ejemplos: [[富士山, ふじさん, monte Fuji], [山脈, さんみゃく, cordillera]]
+    ejemplos2: [[山, やま, montaña], [山道, やまみち, camino de montaña]]
+    notas: En compuestos さん suele sonar ざん (火山 かざん, 登山 とざん).
+  川:
+    significado: río
+    secundarios: [arroyo]
+    lectura: かわ
+    motivo_lectura: かわ/がわ triplica a せん, que aparece sobre todo en palabras técnicas (河川).
+    componentes: []
+    origen: Pictograma de agua que fluye.
+    mnemo_significado: Tres líneas de agua que corren hacia abajo, un río.
+    ejemplos: [[川, かわ, río], [小川, おがわ, arroyo]]
+    notas: En compuestos suele sonar がわ (小川 おがわ).
+  水:
+    significado: agua
+    lectura: すい
+    lectura2: みず
+    motivo_lectura: すい es la más productiva (水曜日, 水道); みず es la palabra «agua».
+    componentes: []
+    origen: Pictograma de una corriente de agua.
+    mnemo_significado: Un chorro en el centro con salpicaduras a los lados.
+    mnemo_lectura: El agua de Suiza es la más pura → すい.
+    ejemplos: [[水曜日, すいようび, miércoles], [水道, すいどう, agua corriente], [香水, こうすい, perfume]]
+    ejemplos2: [[水, みず, agua], [水着, みずぎ, bañador]]
+  火:
+    significado: fuego
+    lectura: か
+    lectura2: ひ
+    motivo_lectura: か es la más productiva (火曜日, 火山); ひ/び es la palabra «fuego».
+    componentes: []
+    origen: Pictograma de una llama.
+    mnemo_significado: Una hoguera con dos chispas saltando a los lados.
+    mnemo_lectura: «¡Ca-liente!» → か.
+    ejemplos: [[火曜日, かようび, martes], [火山, かざん, volcán], [火事, かじ, incendio]]
+    ejemplos2: [[火, ひ, fuego], [花火, はなび, fuegos artificiales]]
+  土:
+    significado: tierra
+    secundarios: [suelo]
+    lectura: ど
+    motivo_lectura: ど aparece en la mayoría de palabras; つち (la palabra «tierra») es mucho menos frecuente en compuestos.
+    componentes: []
+    mnemo_significado: Una cruz clavada en el suelo; la raya larga de abajo es la tierra.
+    ejemplos: [[土曜日, どようび, sábado], [粘土, ねんど, arcilla], [土木, どぼく, ingeniería civil]]
+    notas: 'La palabra suelta 土 se lee つち. En 土地 (とち, terreno) se lee と.'
+    similares: [士]
+  士:
+    significado: samurái
+    secundarios: [caballero]
+    aceptadas_extra: [samurai, guerrero]
+    lectura: し
+    motivo_lectura: し es prácticamente la única lectura en uso.
+    componentes: []
+    mnemo_significado: Como tierra (土), pero la raya de arriba es la larga, como los hombros anchos de un samurái.
+    mnemo_lectura: «¡Sí, señor!», responde el samurái → し.
+    ejemplos: [[弁護士, べんごし, abogado], [武士, ぶし, guerrero samurái], [紳士, しんし, caballero]]
+    notas: Hoy se usa sobre todo como sufijo de profesiones cualificadas (弁護士, 消防士).
+    similares: [土]
+  本:
+    significado: libro
+    secundarios: [origen, base]
+    aceptadas_extra: [raíz]
+    lectura: ほん
+    motivo_lectura: ほん/ぽん/ぼん cubre casi todo el uso; もと es poco frecuente.
+    componentes: [木, 一]
+    origen: Un árbol (木) con una marca en la raíz para señalar el origen.
+    mnemo_significado: La raya marca la raíz del árbol (木). De las raíces sale todo, también el papel de los libros.
+    mnemo_lectura: ほん suena como «Jon»; Jon siempre lleva un libro bajo el brazo.
+    ejemplos: [[本, ほん, libro], [本屋, ほんや, librería], [本当, ほんとう, verdad]]
+    notas: 'También es contador de objetos largos (一本 いっぽん). En 日本 (にほん, Japón) suena ほん.'
+    similares: [木, 末, 未]
+  末:
+    significado: final
+    secundarios: [fin, extremo]
+    aceptadas_extra: [punta]
+    lectura: まつ
+    motivo_lectura: まつ/まっ es la más frecuente; すえ aparece en menos palabras.
+    componentes: [木, 一]
+    origen: Un árbol (木) con una marca en la copa que señala el extremo.
+    mnemo_significado: La raya de arriba es larga y llega hasta la punta del árbol, el final.
+    ejemplos: [[週末, しゅうまつ, fin de semana], [年末, ねんまつ, fin de año]]
+    notas: 'Diferénciese de 未: en 末 la raya de arriba es más larga que la de abajo.'
+    similares: [未, 本]
+  未:
+    significado: todavía no
+    secundarios: [aún no]
+    lectura: み
+    motivo_lectura: み es prácticamente la única lectura en uso.
+    componentes: [木, 一]
+    mnemo_significado: La raya de arriba es corta porque el árbol todavía no ha crecido.
+    mnemo_lectura: «Todavía no es mío» → み.
+    ejemplos: [[未来, みらい, futuro], [未満, みまん, menos de], [未成年, みせいねん, menor de edad]]
+    notas: 'Diferénciese de 末: en 未 la raya de arriba es más corta que la de abajo.'
+    similares: [末, 本]
+  休:
+    significado: descansar
+    secundarios: [descanso]
+    aceptadas_extra: [reposo, reposar]
+    lectura: きゅう
+    lectura2: やす.む
+    motivo_lectura: きゅう es la más productiva (休日, 休憩); やす(む) es un verbo básico, así que se añade como segunda tarjeta.
+    componentes: [亻, 木]
+    semantico: 亻 (persona) + 木 (árbol)
+    mnemo_significado: Una persona (亻) apoyada en un árbol (木), descansando a la sombra.
+    ejemplos: [[休日, きゅうじつ, día festivo], [休憩, きゅうけい, pausa; descanso]]
+    ejemplos2: [[休む, やすむ, descansar; faltar], [休み, やすみ, descanso; vacaciones]]
+    similares: [体, 木]
+  体:
+    significado: cuerpo
+    lectura: たい
+    motivo_lectura: たい es casi la única lectura productiva; からだ es la palabra «cuerpo».
+    componentes: [亻, 本]
+    mnemo_significado: Lo que es el origen (本) de una persona (亻) es su propio cuerpo.
+    mnemo_lectura: Un cuerpo entrenado en boxeo tailandés (muay thai) → たい.
+    ejemplos: [[体育, たいいく, educación física], [体重, たいじゅう, peso corporal], [全体, ぜんたい, totalidad]]
+    notas: La palabra suelta 体 se lee からだ.
+    similares: [休, 本]
+  林:
+    significado: arboleda
+    secundarios: [bosquecillo]
+    lectura: りん
+    motivo_lectura: りん es la más productiva (森林, 林業); はやし es sobre todo la palabra suelta y apellido.
+    componentes: [木]
+    semantico: 木 + 木
+    mnemo_significado: Dos árboles (木木) juntos ya forman una arboleda.
+    mnemo_lectura: Una arboleda es un rincón con árboles → りん.
+    ejemplos: [[森林, しんりん, bosque; selva], [林業, りんぎょう, silvicultura]]
+    notas: 'No es «bosque» (森): 林 tiene dos árboles y 森 tres.'
+    similares: [森, 木]
+  森:
+    significado: bosque
+    lectura: もり
+    motivo_lectura: もり y しん tienen un uso parecido en palabras comunes; もり es la palabra «bosque».
+    componentes: [木, 林]
+    semantico: 木 + 林
+    mnemo_significado: Tres árboles, un bosque entero.
+    mnemo_lectura: Si te pierdes de noche en el bosque, ¡te mueres de miedo! → もり.
+    ejemplos: [[森, もり, bosque]]
+    notas: 'También しん, sobre todo en 森林 (しんりん, bosque; selva).'
+    similares: [林]
+  明:
+    significado: brillante
+    secundarios: [luminoso, claro]
+    aceptadas_extra: [claridad]
+    lectura: めい
+    lectura2: あか.るい
+    motivo_lectura: めい es la más productiva (説明, 発明); あか(るい) es un adjetivo básico.
+    componentes: [日, 月]
+    semantico: 日 (sol) + 月 (luna)
+    mnemo_significado: El sol (日) y la luna (月) a la vez; todo está brillante.
+    ejemplos: [[説明, せつめい, explicación], [発明, はつめい, invento], [明確, めいかく, claro; preciso]]
+    ejemplos2: [[明るい, あかるい, luminoso; alegre]]
+    notas: 'Tiene muchas lecturas kun: あ(ける) amanecer, あき(らか) evidente. みょう aparece en 明日 (みょうにち).'
+    similares: [日]
+  青:
+    significado: azul
+    lectura: あお
+    lectura2: せい
+    motivo_lectura: あお (palabra «azul») es la más frecuente; せい se añade porque es la lectura que 青 aporta como componente fonético (晴, 清, 精, 静).
+    componentes: [龶, 月]
+    origen: 'La forma antigua combinaba 生 (brotar) y 丹 (pigmento); el 月 actual no viene de «luna».'
+    mnemo_significado: Un brote (龶) bajo la luz de la luna (月) se ve azulado.
+    mnemo_lectura2: Pinta seis cielos azules → せい.
+    ejemplos: [[青い, あおい, azul], [青空, あおぞら, cielo azul]]
+    ejemplos2: [[青年, せいねん, joven], [青春, せいしゅん, juventud]]
+    notas: 'En japonés 青 también cubre algunos verdes: el semáforo «verde» es 青信号.'
+    similares: [晴, 清]
+  晴:
+    significado: despejado
+    secundarios: [buen tiempo]
+    aceptadas_extra: [soleado, cielo despejado]
+    lectura: は.れる
+    motivo_lectura: は(れる)/ば(れ) es más frecuente que せい en palabras comunes; せい aparece en 快晴 y 晴天.
+    componentes: [日, 青]
+    semantico: 日 (sol)
+    fonetico: 青 (セイ)
+    mnemo_significado: Sol (日) y cielo azul (青), un día despejado.
+    ejemplos: [[晴れ, はれ, buen tiempo; despejado], [晴れる, はれる, despejarse]]
+    notas: La lectura on セイ viene de su componente fonético 青.
+    similares: [青, 清]
+  清:
+    significado: puro
+    secundarios: [limpio]
+    aceptadas_extra: [pureza]
+    lectura: せい
+    motivo_lectura: せい es claramente la más frecuente y la predice el componente fonético 青.
+    componentes: [氵, 青]
+    semantico: 氵 (agua)
+    fonetico: 青 (セイ)
+    mnemo_significado: Agua (氵) tan clara que se ve azul (青), agua pura.
+    mnemo_lectura: 青 ya te da la lectura せい.
+    ejemplos: [[清潔, せいけつ, limpio; higiénico], [清掃, せいそう, limpieza]]
+    notas: La palabra 清い se lee きよい (puro, limpio).
+    similares: [青, 晴]
+  言:
+    significado: decir
+    secundarios: [dicho]
+    lectura: げん
+    lectura2: い.う
+    motivo_lectura: げん es la más productiva en compuestos (言語, 方言); い(う) «decir» es un verbo básico.
+    componentes: [口]
+    mnemo_significado: Una boca (口) con líneas de palabras que salen por encima.
+    mnemo_lectura: Lo que dices está en tus genes → げん.
+    ejemplos: [[言語, げんご, lenguaje], [方言, ほうげん, dialecto], [発言, はつげん, declaración]]
+    ejemplos2: [[言う, いう, decir]]
+    notas: 'También ごん (伝言 でんごん, recado) y こと (言葉 ことば, palabra).'
+    similares: [語, 話]
+  語:
+    significado: idioma
+    secundarios: [lengua, lenguaje, palabra]
+    lectura: ご
+    motivo_lectura: ご es con mucho la más frecuente y la predice el componente fonético 吾.
+    componentes: [言, 吾]
+    semantico: 言 (decir)
+    fonetico: 吾 (ゴ)
+    mnemo_significado: Lo que digo (言) yo (吾) está en mi idioma.
+    mnemo_lectura: El componente 吾 ya se lee ご.
+    ejemplos: [[日本語, にほんご, idioma japonés], [英語, えいご, inglés], [単語, たんご, palabra]]
+    similares: [言, 話]
+  話:
+    significado: hablar
+    secundarios: [conversación, charla]
+    aceptadas_extra: [conversar, relato, historia]
+    lectura: わ
+    lectura2: はな.す
+    motivo_lectura: わ es la más productiva (会話, 電話); はな(す) «hablar» es un verbo básico.
+    componentes: [言, 舌]
+    semantico: 言 (decir)
+    mnemo_significado: Decir (言) cosas moviendo la lengua (舌), hablar.
+    mnemo_lectura: Hablas tanto que todos dicen «¡guau!» → わ.
+    ejemplos: [[会話, かいわ, conversación], [電話, でんわ, teléfono]]
+    ejemplos2: [[話す, はなす, hablar], [話し合い, はなしあい, conversación; debate]]
+    notas: 'El sustantivo 話 se lee はなし (charla, historia). La parte derecha tiene la forma de 舌, pero no aporta la lectura: la forma antigua era otra.'
+    similares: [言, 語]
+  犬:
+    significado: perro
+    secundarios: [can]
+    lectura: いぬ
+    lectura2: けん
+    motivo_lectura: いぬ es la palabra «perro», la más útil al empezar; けん aparece en compuestos (愛犬, 番犬). Su uso en palabras comunes es parecido.
+    componentes: [大, 丶]
+    mnemo_significado: Un animal grande (大) con una oreja (丶) levantada, un perro.
+    mnemo_lectura2: Ken saca a pasear al perro cada mañana → けん.
+    ejemplos: [[犬, いぬ, perro], [子犬, こいぬ, cachorro]]
+    ejemplos2: [[愛犬, あいけん, perro querido], [番犬, ばんけん, perro guardián]]
+    notas: 'Diferénciese de 大 (grande): 犬 lleva un punto arriba a la derecha.'
+    similares: [大]

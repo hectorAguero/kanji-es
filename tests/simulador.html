@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador Kanji ES</title>
+<style>/*CSS*/</style>
+<style>
+#sim-bar{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px;background:#222;color:#eee;font:14px system-ui}
+#sim-bar select,#sim-bar button{font:inherit}
+#sim-bottom{display:flex;gap:8px;justify-content:center;padding:12px;font:15px system-ui}
+#sim-log{font:12px ui-monospace,monospace;padding:6px 10px;color:#888}
+</style></head>
+<body class="card card1">
+<div id="sim-bar">
+ <select id="sim-card"></select>
+ <button id="sim-prev">◀</button><button id="sim-next">▶</button>
+ <label><input type="checkbox" id="sim-night"> Modo oscuro</label>
+ <select id="sim-plat"><option value="desktop">Anki Desktop (pycmd)</option><option value="android">AnkiDroid (buttonAnswerEase)</option><option value="ios">AnkiMobile (sin API)</option></select>
+</div>
+<div id="qa"></div>
+<div id="sim-bottom"></div>
+<div id="sim-log"></div>
+<script>
+var CARDS = /*CARDS*/;
+var cur = 0, state = 'question';
+function log(m){ document.getElementById('sim-log').textContent = m + '\n' + document.getElementById('sim-log').textContent; }
+function esc(s){ return s.replace(/[&<>]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]; }); }
+function compare(exp, typed){
+  var o;
+  if (!typed) o = '<code id=typeans>' + esc(exp) + '</code>';
+  else if (typed === exp) o = '<code id=typeans><span class=typeGood>' + esc(exp) + '</span></code>';
+  else o = '<code id=typeans><span class=typeBad>' + esc(typed) + '</span><br><span id=typearrow>&darr;</span><br><span class=typeMissed>' + esc(exp) + '</span></code>';
+  return '<div style="font-family: \'Arial\'; font-size: 20px">' + o + '</div>';
+}
+function setQA(h){
+  var qa = document.getElementById('qa'); qa.innerHTML = h;
+  qa.querySelectorAll('script').forEach(function(old){ var s = document.createElement('script'); s.textContent = old.textContent; old.replaceWith(s); });
+}
+function platform(){
+  var p = document.getElementById('sim-plat').value;
+  delete window.pycmd; delete window.buttonAnswerEase1; delete window.buttonAnswerEase2; delete window.buttonAnswerEase3; delete window.buttonAnswerEase4;
+  document.documentElement.className = p === 'ios' ? 'iphone' : p === 'android' ? 'android' : 'mac';
+  if (p === 'desktop') window.pycmd = function(c){ log('pycmd(' + c + ')'); if (c === 'ans') showAnswer(); else if (c.indexOf('ease') === 0) answered(+c.slice(4)); };
+  if (p === 'android') [1,2,3,4].forEach(function(n){ window['buttonAnswerEase' + n] = function(){ log('buttonAnswerEase' + n + '()'); answered(n); }; });
+}
+var typed = '';
+function showQuestion(){
+  state = 'question'; platform();
+  var c = CARDS[cur]; setQA(c.q);
+  var i = document.getElementById('typeans'); if (i) i.focus();
+  document.getElementById('sim-bottom').innerHTML = '<button onclick="showAnswer()">Mostrar respuesta</button>';
+  document.getElementById('sim-card').value = cur;
+}
+function showAnswer(){
+  if (state !== 'question') return;
+  var i = document.getElementById('typeans'); typed = i ? i.value : '';
+  state = 'answer';
+  var c = CARDS[cur];
+  setQA(c.a.replace(/\[\[type:.+?\]\]/, compare(c.expected, typed)));
+  var names = ['Otra vez','Difícil','Bien','Fácil'];
+  document.getElementById('sim-bottom').innerHTML = names.map(function(n,k){ return '<button onclick="answered(' + (k+1) + ')">' + n + '</button>'; }).join('');
+}
+var NAMES = {1:'Otra vez',2:'Difícil',3:'Bien',4:'Fácil'};
+function answered(n){ if (state !== 'answer') return; log('Calificada: ' + NAMES[n] + ' (' + CARDS[cur].label + ')'); window.__lastEase = n; cur = (cur + 1) % CARDS.length; showQuestion(); }
+function _typeAnsPress(){ if (window.event.key === 'Enter') { if (window.pycmd) pycmd('ans'); else showAnswer(); } }
+// Atajos nativos de Anki Desktop (solo cuando el foco NO está en un campo de texto)
+document.addEventListener('keydown', function(e){
+  if (e.defaultPrevented) return;
+  var t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT')) return;
+  if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (state === 'question') showAnswer(); else answered(3); }
+  else if (state === 'answer' && /^[1-4]$/.test(e.key)) answered(+e.key);
+});
+var sel = document.getElementById('sim-card');
+CARDS.forEach(function(c,i){ var o = document.createElement('option'); o.value = i; o.textContent = (i+1) + '. ' + c.label; sel.appendChild(o); });
+sel.onchange = function(){ cur = +sel.value; showQuestion(); };
+document.getElementById('sim-prev').onclick = function(){ cur = (cur + CARDS.length - 1) % CARDS.length; showQuestion(); };
+document.getElementById('sim-next').onclick = function(){ cur = (cur + 1) % CARDS.length; showQuestion(); };
+document.getElementById('sim-night').onchange = function(e){ document.body.classList.toggle('nightMode', e.target.checked); };
+document.getElementById('sim-plat').onchange = showQuestion;
+var m = location.hash.match(/c=(\d+)/); if (m) cur = +m[1];
+showQuestion();
+</script>
+</body></html>

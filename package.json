@@ -1,0 +1,11 @@
+{
+  "name": "kanji-es",
+  "private": true,
+  "description": "Herramientas de prueba del mazo Kanji ES (no hacen falta para usar el mazo)",
+  "scripts": {
+    "test": "node --test tests/ && node tests/e2e.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.43.1"
+  }
+}

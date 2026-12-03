@@ -1,0 +1,757 @@
+"""Paso 2: une datos de fuentes + contenido curado, valida, ordena y genera el mazo.
+
+Uso:  python src/build.py            (prototipo de 30 kanji)
+Salida en dist/: .apkg, base de datos JSON/CSV, plantillas exportadas e informe de control de calidad.
+"""
+from __future__ import annotations
+
+import csv
+import hashlib
+import html
+import json
+import math
+import re
+import shutil
+import sys
+import unicodedata
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+import genanki
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+BUILD = ROOT / "build"
+DIST = ROOT / "dist"
+TPL = ROOT / "src" / "templates"
+KVG = ROOT / "sources" / "kvg" / "kanji"
+VERSION = "0.1.0-prototipo"
+
+# Identificadores estables: no cambiarlos nunca o se perdería la correspondencia con el progreso.
+MODEL_KANJI_ID = 1764219001
+MODEL_COMP_ID = 1764219002
+DECK_ID = 1764219100
+DECK_NAME = "Kanji ES::Jōyō"
+GUID_NS = "kanji-es"
+
+KATA_TO_HIRA = {chr(c): chr(c - 0x60) for c in range(0x30A1, 0x30F7)}
+HIRA_TO_KATA = {v: k for k, v in KATA_TO_HIRA.items()}
+VOICE = dict(zip("かきくけこさしすせそたちつてとはひふへほ", "がぎぐげござじずぜぞだぢづでどばびぶべぼ"))
+VOICE_P = dict(zip("はひふへほ", "ぱぴぷぺぽ"))
+
+errors: list[str] = []
+warnings: list[str] = []
+checks: list[str] = []
+
+
+def hira(s: str) -> str:
+    return "".join(KATA_TO_HIRA.get(c, c) for c in s)
+
+
+def kata(s: str) -> str:
+    return "".join(HIRA_TO_KATA.get(c, c) for c in s)
+
+
+def pretty_kun(r: str) -> str:
+    """やす.む -> やす(む); conserva los guiones de afijo."""
+    if "." in r:
+        a, b = r.split(".", 1)
+        return f"{a}({b})"
+    return r
+
+
+def forms(r: str) -> set[str]:
+    r = hira(r).replace("-", "")
+    if "." in r:
+        a, b = r.split(".", 1)
+        return {a, a + b}
+    return {r}
+
+
+def strip_accents(s: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def norm_meaning(s: str) -> str:
+    s = unicodedata.normalize("NFKC", s).lower()
+    s = re.sub(r"[.,;:!?¡¿\"'«»()\[\]{}…]", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"^(el|la|los|las|un|una|unos|unas|lo)\s+", "", s)
+
+
+def variants_of(base: set[str]) -> set[str]:
+    out = set()
+    for b in base:
+        if not b:
+            continue
+        cands = {b}
+        if b[-1] in "つちくき" and len(b) > 1:
+            cands.add(b[:-1] + "っ")
+        for c in list(cands):
+            if c[0] in VOICE:
+                out.add(VOICE[c[0]] + c[1:])
+            if c[0] in VOICE_P:
+                out.add(VOICE_P[c[0]] + c[1:])
+        out |= cands
+    return out - base
+
+
+# ---------------------------------------------------------------- SVG
+
+def kvg_svg(lit: str) -> Path | None:
+    p = KVG / f"{ord(lit):05x}.svg"
+    return p if p.exists() else None
+
+
+def path_bbox(d: str) -> tuple[float, float, float, float]:
+    """Caja aproximada (incluye puntos de control) de un path de KanjiVG."""
+    toks = re.findall(r"[MmCcSsLlHhVvZz]|-?\d*\.?\d+(?:e-?\d+)?", d)
+    x = y = 0.0
+    xs, ys = [], []
+    cmd = None
+    i = 0
+    nums: list[float] = []
+
+    def flush():
+        nonlocal x, y
+        if cmd is None:
+            return
+        rel = cmd.islower()
+        c = cmd.upper()
+        step = {"M": 2, "L": 2, "C": 6, "S": 4, "H": 1, "V": 1}.get(c, 0)
+        if step == 0:
+            return
+        for k in range(0, len(nums) - step + 1, step):
+            grp = nums[k:k + step]
+            if c == "H":
+                x = x + grp[0] if rel else grp[0]
+                xs.append(x); ys.append(y)
+                continue
+            if c == "V":
+                y = y + grp[0] if rel else grp[0]
+                xs.append(x); ys.append(y)
+                continue
+            pts = [(grp[j], grp[j + 1]) for j in range(0, step, 2)]
+            for px, py in pts:
+                ax, ay = (x + px, y + py) if rel else (px, py)
+                xs.append(ax); ys.append(ay)
+            ex, ey = pts[-1]
+            x, y = (x + ex, y + ey) if rel else (ex, ey)
+
+    while i < len(toks):
+        t = toks[i]
+        if re.match(r"[A-Za-z]", t):
+            flush()
+            cmd, nums = t, []
+        else:
+            nums.append(float(t))
+        i += 1
+    flush()
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def component_svg(comp: str, parent: str, out: Path) -> bool:
+    """Extrae el grupo `comp` del SVG de KanjiVG de `parent` y lo recorta (trazos en blanco)."""
+    src = kvg_svg(parent)
+    if not src:
+        return False
+    text = re.sub(r"<!DOCTYPE.*?\]>", "", src.read_text(encoding="utf-8"), flags=re.S).replace("kvg:", "kvg_")
+    root = ET.fromstring(text)
+    ns = "{http://www.w3.org/2000/svg}"
+    grp = None
+    for g in root.iter(ns + "g"):
+        if g.get("kvg_element") == comp or g.get("kvg_original") == comp and g.get("kvg_element"):
+            if g.get("kvg_element") == comp:
+                grp = g
+                break
+    if grp is None:
+        return False
+    ds = [p.get("d") for p in grp.iter(ns + "path")]
+    boxes = [path_bbox(d) for d in ds]
+    x0, y0 = min(b[0] for b in boxes), min(b[1] for b in boxes)
+    x1, y1 = max(b[2] for b in boxes), max(b[3] for b in boxes)
+    size = max(x1 - x0, y1 - y0) + 12
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    vb = f"{cx - size / 2:.1f} {cy - size / 2:.1f} {size:.1f} {size:.1f}"
+    paths = "".join(f'<path d="{d}"/>' for d in ds)
+    out.write_text(
+        "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
+        "<!-- Derivado de KanjiVG (Ulrich Apel, CC BY-SA 3.0, https://kanjivg.tagaini.net) -->\n"
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="109" height="109">'
+        f'<g style="fill:none;stroke:#ffffff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;">{paths}</g></svg>\n',
+        encoding="utf-8")
+    return True
+
+
+# ---------------------------------------------------------------- Carga
+
+def load():
+    src = json.loads((BUILD / "kanji_fuentes.json").read_text(encoding="utf-8"))
+    vocab = json.loads((BUILD / "vocab_index.json").read_text(encoding="utf-8"))
+    cur = yaml.safe_load((ROOT / "data" / "curado" / "prototipo.yaml").read_text(encoding="utf-8"))
+    rad = yaml.safe_load((ROOT / "data" / "curado" / "radicales.yaml").read_text(encoding="utf-8"))
+    return src, vocab, cur, rad
+
+
+# ---------------------------------------------------------------- Validación del contenido curado
+
+def check_example(k: str, ex: list, target: str, vocab: dict, label: str) -> dict:
+    word, reading, meaning = ex[0], ex[1], ex[2]
+    entry = vocab.get(f"{word}|{reading}")
+    if not entry:
+        errors.append(f"{k}: el ejemplo {word} ({reading}) no está en JMdict")
+        return {"palabra": word, "lectura": reading, "es": meaning, "jmdict": None, "frecuente": False}
+    score, segs, _spa, jid = entry
+    if score == 0:
+        warnings.append(f"{k}: el ejemplo {word} ({reading}) no tiene marca de uso frecuente en JMdict")
+    used = [hira(rt) for ruby, rt in segs if ruby == k]
+    ok_forms = forms(target)
+    base_stems = {f for f in ok_forms}
+    allowed = base_stems | variants_of(base_stems)
+    if not used:
+        errors.append(f"{k}: el ejemplo {word} no contiene el kanji")
+    elif not any(u in allowed for u in used):
+        errors.append(f"{k}: en {word} ({reading}) el kanji se lee {used}, no {label} {target}")
+    return {"palabra": word, "lectura": reading, "es": meaning, "jmdict": jid, "frecuente": score > 0}
+
+
+def build_items(src, vocab, cur, rad):
+    kd = src["kanji"]
+    comps = cur["componentes"]
+    kanji_cur = cur["kanji"]
+    items = {}
+    # Significados aceptados de cada elemento, para detectar choques y kanji parecidos.
+    for k, c in kanji_cur.items():
+        if k not in kd:
+            errors.append(f"{k}: no es un kanji Jōyō según KANJIDIC2")
+            continue
+        s = kd[k]
+        on_h = [hira(r) for r in s["on"]]
+        kun_h = s["kun"]
+        all_forms = set(on_h)
+        for r in kun_h:
+            all_forms |= forms(r)
+        targets = [c["lectura"]] + ([c["lectura2"]] if c.get("lectura2") else [])
+        types = []
+        for t in targets:
+            f = forms(t)
+            in_on = hira(t) in on_h
+            in_kun = any(hira(r).replace("-", "") == hira(t) or forms(r) & f == f for r in kun_h)
+            if not (in_on or in_kun):
+                errors.append(f"{k}: la lectura objetivo {t} no figura en KANJIDIC2 ({s['on']} / {s['kun']})")
+            types.append("on" if in_on else "kun")
+        # Variantes fonéticas observadas en palabras frecuentes (rendaku, geminación).
+        observed = set(s["uso_lecturas"])
+        variants = sorted((variants_of(all_forms) & observed))
+        acc = [c["significado"]] + list(c.get("secundarios") or []) + list(c.get("aceptadas_extra") or [])
+        if len({norm_meaning(a) for a in acc}) != len(acc):
+            errors.append(f"{k}: respuestas aceptadas duplicadas {acc}")
+        ex1 = [check_example(k, e, targets[0], vocab, "lectura") for e in c.get("ejemplos") or []]
+        ex2 = [check_example(k, e, targets[1], vocab, "lectura 2") for e in c.get("ejemplos2") or []] if len(targets) > 1 else []
+        if not ex1:
+            warnings.append(f"{k}: sin ejemplos de vocabulario para la lectura objetivo")
+        if len(targets) > 1 and not ex2:
+            warnings.append(f"{k}: sin ejemplos para la segunda lectura objetivo")
+        r = rad.get(s["radical_clasico"])
+        if not r:
+            errors.append(f"{k}: falta el nombre del radical nº {s['radical_clasico']}")
+        for comp in c.get("componentes") or []:
+            if comp not in kanji_cur and comp not in comps:
+                errors.append(f"{k}: el componente {comp} no está definido")
+        for sk in c.get("similares") or []:
+            if sk not in kanji_cur:
+                errors.append(f"{k}: el kanji similar {sk} no está en el mazo")
+        items[k] = {"tipo": "kanji", "k": k, "cur": c, "src": s, "acc": acc, "targets": targets, "types": types,
+                    "variants": variants, "ex1": ex1, "ex2": ex2, "rad": r}
+    for ch, c in comps.items():
+        items[ch] = {"tipo": "componente", "k": ch, "cur": c, "acc": [c["nombre"]] + [a for a in c["aceptadas"] if a != c["nombre"]]}
+    # Dependencias: cada componente usado debe existir; el orden se calcula después.
+    return items
+
+
+def collisions(items):
+    seen: dict[str, list[str]] = {}
+    for it in items.values():
+        for a in it["acc"]:
+            seen.setdefault(norm_meaning(a), []).append(f"{it['k']}({it['tipo'][0]})")
+    for a, ks in seen.items():
+        kanji_only = [x for x in ks if x.endswith("(k)")]
+        if len(kanji_only) > 1:
+            errors.append(f"Respuesta aceptada compartida por varios kanji: «{a}» → {kanji_only}")
+        elif len(ks) > 1:
+            warnings.append(f"Respuesta compartida entre kanji y componente (tarjetas distintas, sin conflicto): «{a}» → {ks}")
+    # Formas sin tilde que coinciden con otra respuesta aceptada de otro elemento.
+    ambig = {}
+    plain = {norm_meaning(a): it["k"] for it in items.values() for a in it["acc"]}
+    for it in items.values():
+        for a in it["acc"]:
+            n = norm_meaning(a)
+            s = strip_accents(n)
+            if s != n and s in plain and plain[s] != it["k"]:
+                ambig.setdefault(it["k"], []).append(s)
+    return ambig
+
+
+# ---------------------------------------------------------------- Orden pedagógico
+
+def order_items(items):
+    """Orden híbrido: dependencias de componentes primero; entre los disponibles, se prioriza la
+    frecuencia y la sencillez visual, y se penaliza introducir seguidos kanji parecidos."""
+    kanji = {k: it for k, it in items.items() if it["tipo"] == "kanji"}
+
+    def freq_rank(it):
+        f = it["src"]["frecuencia_corpus"]
+        ranks = [f[x] for x in ("news", "wikipedia", "aozora") if x in f]
+        return sum(ranks) / len(ranks) if ranks else 3000
+
+    def base_cost(it):
+        return 0.65 * math.log(freq_rank(it) + 1) / math.log(3000) + 0.35 * it["src"]["trazos"] / 20
+
+    placed: list[str] = []
+    placed_set: set[str] = set()
+    remaining = set(kanji)
+    while remaining:
+        avail = [k for k in remaining if all(c in placed_set or c not in kanji for c in kanji[k]["cur"].get("componentes") or [])]
+        if not avail:
+            errors.append(f"Dependencias circulares: {sorted(remaining)}")
+            break
+
+        def cost(k):
+            c = base_cost(kanji[k])
+            recent = placed[-6:]
+            sims = set(kanji[k]["cur"].get("similares") or [])
+            if sims & set(recent):
+                c += 0.5  # separar kanji visualmente parecidos
+            return c
+
+        k = min(sorted(avail), key=cost)
+        for comp in kanji[k]["cur"].get("componentes") or []:
+            if comp not in kanji and comp not in placed_set:
+                placed.append(comp)
+                placed_set.add(comp)
+        placed.append(k)
+        placed_set.add(k)
+        remaining.remove(k)
+    return placed
+
+
+# ---------------------------------------------------------------- Campos
+
+def ja(s: str) -> str:
+    return f'<span class="kz-ja" lang="ja">{html.escape(s)}</span>'
+
+
+def name_of(items, ch):
+    it = items.get(ch)
+    if not it:
+        return ""
+    return it["cur"]["significado"] if it["tipo"] == "kanji" else it["cur"]["nombre"]
+
+
+def comp_html(items, k):
+    parts = []
+    for c in items[k]["cur"].get("componentes") or []:
+        kind = "kanji" if items.get(c, {}).get("tipo") == "kanji" else "comp"
+        parts.append(f'<span class="kz-c kz-c-{kind}">{ja(c)} {html.escape(name_of(items, c))}</span>')
+    return " + ".join(parts) if parts else '<span class="kz-small">Carácter básico (no se descompone en este mazo).</span>'
+
+
+def ex_html(exs):
+    if not exs:
+        return ""
+    lis = "".join(f'<li><span class="kz-w" lang="ja">{html.escape(e["palabra"])}</span>'
+                  f'<span class="kz-r" lang="ja">{html.escape(e["lectura"])}</span>{html.escape(e["es"])}</li>' for e in exs)
+    return f'<ul class="kz-ex">{lis}</ul>'
+
+
+def grade_text(g):
+    return {1: "1.º de primaria", 2: "2.º de primaria", 3: "3.º de primaria", 4: "4.º de primaria",
+            5: "5.º de primaria", 6: "6.º de primaria", 8: "Secundaria (resto del Jōyō)"}.get(g, "")
+
+
+def freq_text(s):
+    f = s["frecuencia_corpus"]
+    parts = []
+    for key, label in (("news", "prensa"), ("wikipedia", "Wikipedia"), ("aozora", "literatura")):
+        if key in f:
+            parts.append(f"nº {f[key]} en {label}")
+    if s["freq_kanjidic"]:
+        parts.append(f"nº {s['freq_kanjidic']} en KANJIDIC2 (prensa, años 90)")
+    return " · ".join(parts)
+
+
+SOURCES_KANJI = ("Lecturas, trazos, grado y frecuencia: KANJIDIC2 (EDRDG, CC BY-SA 4.0). "
+                 "Descomposición y diagrama de trazos: KanjiVG (CC BY-SA 3.0). "
+                 "Ejemplos verificados en JMdict (EDRDG, CC BY-SA 4.0) y JmdictFurigana (CC BY-SA 4.0). "
+                 "Frecuencia en corpus: scriptin/kanji-frequency (CC BY 4.0). "
+                 "JLPT orientativo: listas de Jonathan Waller (tanos.co.uk, CC BY). "
+                 "Significados, mnemotecnias y selección de lecturas: Kanji ES (original).")
+LICENSE = "CC BY-SA 4.0 · Kanji ES"
+
+KANJI_FIELDS = [
+    "Kanji", "ID", "Significado principal", "Significados secundarios", "Respuestas aceptadas",
+    "Lectura objetivo", "Lectura objetivo 2", "On'yomi", "Kun'yomi",
+    "Mnemotecnia de significado", "Mnemotecnia de lectura", "Mnemotecnia de lectura 2",
+    "Radicales", "Componentes", "Componente fonético", "Componente semántico",
+    "Número de trazos", "Diagrama de trazos", "Frecuencia", "JLPT orientativo", "Grado escolar",
+    "Nivel de aprendizaje", "Ejemplos de vocabulario", "Ejemplos de vocabulario 2", "Kanji similares",
+    "Origen", "Notas", "Notas personales", "Sinónimos personales", "Fuentes", "Licencia",
+    "Estado de revisión", "Datos de validación",
+]
+COMP_FIELDS = [
+    "Componente", "ID", "Nombre", "Respuestas aceptadas", "Imagen", "Descripción", "Mnemotecnia",
+    "Aparece en", "Nivel de aprendizaje", "Notas personales", "Sinónimos personales", "Fuentes", "Licencia",
+    "Datos de validación",
+]
+
+
+def safe_json(obj) -> str:
+    return (json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+            .replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e"))
+
+
+def kanji_record(items, k, level, ambig):
+    it = items[k]
+    c, s = it["cur"], it["src"]
+    sims = c.get("similares") or []
+    r = it["rad"] or {}
+    rad_html = f'{ja(r.get("forma", ""))} {html.escape(r.get("nombre", ""))} <span class="kz-small">(radical nº {s["radical_clasico"]})</span>' if r else ""
+    val = {"types": it["types"], "variants": it["variants"],
+           "sim": [{"k": x, "acc": items[x]["acc"]} for x in sims if x in items],
+           "ambig": sorted(set(ambig.get(k, [])))}
+    rec = {
+        "Kanji": k,
+        "ID": f"K-{ord(k):05x}",
+        "Significado principal": c["significado"],
+        "Significados secundarios": ", ".join(c.get("secundarios") or []),
+        "Respuestas aceptadas": "; ".join(it["acc"]),
+        "Lectura objetivo": pretty_kun(it["targets"][0]),
+        "Lectura objetivo 2": pretty_kun(it["targets"][1]) if len(it["targets"]) > 1 else "",
+        "On'yomi": "、".join(s["on"]),
+        "Kun'yomi": "、".join(pretty_kun(x) for x in s["kun"]),
+        "Mnemotecnia de significado": html.escape(c.get("mnemo_significado", "")),
+        "Mnemotecnia de lectura": html.escape(c.get("mnemo_lectura", "")),
+        "Mnemotecnia de lectura 2": html.escape(c.get("mnemo_lectura2", "")),
+        "Radicales": rad_html,
+        "Componentes": comp_html(items, k),
+        "Componente fonético": html.escape(c.get("fonetico", "")),
+        "Componente semántico": html.escape(c.get("semantico", "")),
+        "Número de trazos": str(s["trazos"]),
+        "Diagrama de trazos": f'<img src="kvg-{ord(k):05x}.svg" alt="Orden de trazos de {k}">' if kvg_svg(k) else "",
+        "Frecuencia": freq_text(s),
+        "JLPT orientativo": f"N{s['jlpt_waller']}" if s["jlpt_waller"] else "",
+        "Grado escolar": grade_text(s["grado"]),
+        "Nivel de aprendizaje": str(level),
+        "Ejemplos de vocabulario": ex_html(it["ex1"]),
+        "Ejemplos de vocabulario 2": ex_html(it["ex2"]),
+        "Kanji similares": " · ".join(f'{ja(x)} {html.escape(name_of(items, x))}' for x in sims),
+        "Origen": html.escape(c.get("origen", "")),
+        "Notas": html.escape(c.get("notas", "")),
+        "Notas personales": "",
+        "Sinónimos personales": "",
+        "Fuentes": SOURCES_KANJI,
+        "Licencia": LICENSE,
+        "Estado de revisión": "Revisado (prototipo)",
+        "Datos de validación": safe_json(val),
+    }
+    return rec
+
+
+def comp_record(items, ch, level, users, img):
+    c = items[ch]["cur"]
+    return {
+        "Componente": ch,
+        "ID": f"C-{ord(ch):05x}",
+        "Nombre": c["nombre"],
+        "Respuestas aceptadas": "; ".join(items[ch]["acc"]),
+        "Imagen": f'<img src="{img}" alt="{ch}">' if img else "",
+        "Descripción": html.escape(c.get("descripcion", "")),
+        "Mnemotecnia": html.escape(c.get("mnemotecnia", "")),
+        "Aparece en": " · ".join(f'{ja(u)} {html.escape(name_of(items, u))}' for u in users),
+        "Nivel de aprendizaje": str(level),
+        "Notas personales": "",
+        "Sinónimos personales": "",
+        "Fuentes": "Forma del componente: KanjiVG (CC BY-SA 3.0). Nombre y mnemotecnia: Kanji ES (original).",
+        "Licencia": LICENSE,
+        "Datos de validación": safe_json({"types": [], "variants": [], "sim": [], "ambig": []}),
+    }
+
+
+# ---------------------------------------------------------------- Plantillas
+
+def tpl(name: str) -> str:
+    text = (TPL / name).read_text(encoding="utf-8")
+    if "{{" in text or "}}" in text:
+        raise SystemExit(f"{name} contiene llaves dobles: Anki las interpretaría como marcadores de plantilla")
+    return text
+
+
+def script(call: str) -> str:
+    return f"<script>\n{tpl('kanji.js')}\nKanjiES.{call}();\n</script>"
+
+
+DATA_KANJI = """<div class="kz-data" hidden aria-hidden="true">
+<div id="kz-acc">{{Respuestas aceptadas}}</div><div id="kz-pers">{{Sinónimos personales}}</div>
+<div id="kz-on">{{On'yomi}}</div><div id="kz-kun">{{Kun'yomi}}</div>
+<div id="kz-r1">{{Lectura objetivo}}</div><div id="kz-r2">{{Lectura objetivo 2}}</div>
+<div id="kz-val">{{Datos de validación}}</div>
+</div>"""
+
+DATA_COMP = """<div class="kz-data" hidden aria-hidden="true">
+<div id="kz-acc">{{Respuestas aceptadas}}</div><div id="kz-pers">{{Sinónimos personales}}</div>
+<div id="kz-val">{{Datos de validación}}</div>
+</div>"""
+
+HERO_KANJI = '<div class="kz-hero"><div class="kz-kind">Kanji</div><div class="kz-char" lang="ja">{{Kanji}}</div></div>'
+HERO_COMP = ('<div class="kz-hero"><div class="kz-kind">Componente</div><div class="kz-char" lang="ja">'
+             '{{#Imagen}}{{Imagen}}{{/Imagen}}{{^Imagen}}{{Componente}}{{/Imagen}}</div></div>')
+
+
+def details(sec, title, body, open_=False, cond=None):
+    d = f'<details data-sec="{sec}"{" open" if open_ else ""}><summary>{title}</summary><div class="kz-body">{body}</div></details>'
+    return f"{{{{#{cond}}}}}{d}{{{{/{cond}}}}}" if cond else d
+
+
+READINGS_BODY = ("<p><span class=\"kz-label\">On'yomi:</span> <span class=\"kz-ja\" lang=\"ja\">{{On'yomi}}</span></p>"
+                 "<p><span class=\"kz-label\">Kun'yomi:</span> <span class=\"kz-ja\" lang=\"ja\">{{Kun'yomi}}</span></p>"
+                 "<p><span class=\"kz-label\">Lecturas objetivo:</span> <span class=\"kz-ja\" lang=\"ja\">{{Lectura objetivo}}"
+                 "{{#Lectura objetivo 2}} · {{Lectura objetivo 2}}{{/Lectura objetivo 2}}</span></p>")
+COMP_BODY = ("{{Componentes}}"
+             "{{#Componente semántico}}<p><span class=\"kz-label\">Semántico:</span> <span class=\"kz-ja\" lang=\"ja\">{{Componente semántico}}</span></p>{{/Componente semántico}}"
+             "{{#Componente fonético}}<p><span class=\"kz-label\">Fonético:</span> <span class=\"kz-ja\" lang=\"ja\">{{Componente fonético}}</span></p>{{/Componente fonético}}"
+             "{{#Radicales}}<p><span class=\"kz-label\">Radical:</span> {{Radicales}}</p>{{/Radicales}}")
+INFO_BODY = ("<dl class=\"kz-grid\">"
+             "<dt>Trazos</dt><dd>{{Número de trazos}}</dd>"
+             "{{#JLPT orientativo}}<dt>JLPT</dt><dd>{{JLPT orientativo}} <span class=\"kz-small\">(orientativo)</span></dd>{{/JLPT orientativo}}"
+             "{{#Grado escolar}}<dt>Escuela</dt><dd>{{Grado escolar}}</dd>{{/Grado escolar}}"
+             "{{#Frecuencia}}<dt>Frecuencia</dt><dd>{{Frecuencia}}</dd>{{/Frecuencia}}"
+             "<dt>Nivel</dt><dd>{{Nivel de aprendizaje}}</dd>"
+             "<dt>Revisión</dt><dd>{{Estado de revisión}}</dd>"
+             "</dl><p class=\"kz-small\">{{Fuentes}} · {{Licencia}}</p>")
+NOTES_BODY = ("{{#Origen}}<p><span class=\"kz-label\">Origen:</span> {{Origen}}</p>{{/Origen}}"
+              "{{#Notas}}<p>{{Notas}}</p>{{/Notas}}"
+              "{{#Notas personales}}<p><span class=\"kz-label\">Mis notas:</span> {{Notas personales}}</p>{{/Notas personales}}")
+
+
+def kanji_templates():
+    def front(kind, slot, typed, prompt):
+        cls = "kz-meaning" if kind == "meaning" else "kz-reading"
+        key = f"{{{{ID}}}}-{kind[0]}{slot}"
+        return (f'<div id="kz" class="kz kz-kanji kz-front {cls}" data-card="{kind}" data-slot="{slot}" data-key="{key}">'
+                f'{HERO_KANJI}<div class="kz-prompt">{prompt}</div>'
+                f'<div class="kz-input">{{{{type:{typed}}}}}</div><div id="kz-msg" class="kz-msg" aria-live="polite"></div>'
+                f'{DATA_KANJI}</div>{script("front")}')
+
+    def back(kind, slot, typed, prompt, answer, sections):
+        cls = "kz-meaning" if kind == "meaning" else "kz-reading"
+        key = f"{{{{ID}}}}-{kind[0]}{slot}"
+        return (f'<div id="kz" class="kz kz-kanji kz-back {cls}" data-card="{kind}" data-slot="{slot}" data-key="{key}">'
+                f'{HERO_KANJI}<div class="kz-prompt">{prompt}</div>'
+                f'<div class="kz-typeans">{{{{type:{typed}}}}}</div><div id="kz-result" class="kz-result" aria-live="polite"></div>'
+                f'<div class="kz-answer" id="answer">{answer}</div><div id="kz-grade" class="kz-grade"></div>'
+                f'<div class="kz-sections">{sections}</div>{DATA_KANJI}</div>{script("back")}')
+
+    strokes = details("strokes", "Orden de trazos", '<div class="kz-strokes">{{Diagrama de trazos}}</div>', cond="Diagrama de trazos")
+    similar = details("similar", "Kanji parecidos", "{{Kanji similares}}", cond="Kanji similares")
+    info = details("info", "Más información", INFO_BODY)
+    notes = ("{{#Origen}}" + details("notes", "Notas", NOTES_BODY) + "{{/Origen}}"
+             "{{^Origen}}{{#Notas}}" + details("notes", "Notas", NOTES_BODY) + "{{/Notas}}{{/Origen}}"
+             "{{^Origen}}{{^Notas}}{{#Notas personales}}" + details("notes", "Notas", NOTES_BODY) + "{{/Notas personales}}{{/Notas}}{{/Origen}}")
+    examples_all = details("ex-all", "Palabras de ejemplo",
+                           "{{Ejemplos de vocabulario}}{{Ejemplos de vocabulario 2}}", cond="Ejemplos de vocabulario")
+
+    m_answer = ('<div class="kz-main">{{Significado principal}}</div>'
+                '{{#Significados secundarios}}<div class="kz-sub">También: {{Significados secundarios}}</div>{{/Significados secundarios}}'
+                '{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}')
+    m_sections = (details("comp", "Componentes", COMP_BODY, open_=True)
+                  + details("m-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia de significado}}</div>', open_=True, cond="Mnemotecnia de significado")
+                  + similar + details("readings", "Lecturas", READINGS_BODY) + examples_all + strokes + notes + info)
+
+    def r_answer(field):
+        return (f'<div class="kz-main" lang="ja">{{{{{field}}}}}</div>'
+                '<div class="kz-sub"><span class="kz-tag" id="kz-rtype">lectura</span> · {{Significado principal}}</div>')
+
+    def r_sections(mnemo, exfield):
+        return (details(f"r-mnemo", "Mnemotecnia de lectura", f'<div class="kz-mnemo">{{{{{mnemo}}}}}</div>', open_=True, cond=mnemo)
+                + details("r-ex", "Palabras con esta lectura", f"{{{{{exfield}}}}}", open_=True, cond=exfield)
+                + details("readings", "Todas las lecturas", READINGS_BODY, open_=True)
+                + details("comp", "Componentes", COMP_BODY) + strokes + notes + info)
+
+    p_read = 'Lectura <span id="kz-rtype-q"></span>'
+    return [
+        {"name": "1 · Significado",
+         "qfmt": front("meaning", 1, "Significado principal", "Significado"),
+         "afmt": back("meaning", 1, "Significado principal", "Significado", m_answer, m_sections)},
+        {"name": "2 · Lectura",
+         "qfmt": front("reading", 1, "Lectura objetivo", 'Lectura <span class="kz-tag" id="kz-rtype">…</span>'),
+         "afmt": back("reading", 1, "Lectura objetivo", 'Lectura', r_answer("Lectura objetivo"),
+                      r_sections("Mnemotecnia de lectura", "Ejemplos de vocabulario"))},
+        {"name": "3 · Segunda lectura",
+         "qfmt": "{{#Lectura objetivo 2}}" + front("reading", 2, "Lectura objetivo 2", 'Lectura <span class="kz-tag" id="kz-rtype">…</span>') + "{{/Lectura objetivo 2}}",
+         "afmt": back("reading", 2, "Lectura objetivo 2", 'Lectura', r_answer("Lectura objetivo 2"),
+                      r_sections("Mnemotecnia de lectura 2", "Ejemplos de vocabulario 2"))},
+    ]
+
+
+def comp_templates():
+    front = ('<div id="kz" class="kz kz-comp kz-front kz-meaning" data-card="meaning" data-slot="1" data-key="{{ID}}-c">'
+             f'{HERO_COMP}<div class="kz-prompt">Nombre del componente</div>'
+             '<div class="kz-input">{{type:Nombre}}</div><div id="kz-msg" class="kz-msg" aria-live="polite"></div>'
+             f'{DATA_COMP}</div>{script("front")}')
+    back = ('<div id="kz" class="kz kz-comp kz-back kz-meaning" data-card="meaning" data-slot="1" data-key="{{ID}}-c">'
+            f'{HERO_COMP}<div class="kz-prompt">Nombre del componente</div>'
+            '<div class="kz-typeans">{{type:Nombre}}</div><div id="kz-result" class="kz-result" aria-live="polite"></div>'
+            '<div class="kz-answer" id="answer"><div class="kz-main">{{Nombre}}</div>'
+            '<div class="kz-sub"><span class="kz-ja" lang="ja">{{Componente}}</span> · {{Descripción}}</div>'
+            '{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}</div>'
+            '<div id="kz-grade" class="kz-grade"></div><div class="kz-sections">'
+            + details("c-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia}}</div>', open_=True, cond="Mnemotecnia")
+            + details("c-used", "Aparece en", "{{Aparece en}}", open_=True, cond="Aparece en")
+            + details("c-notes", "Mis notas", "{{Notas personales}}", cond="Notas personales")
+            + details("c-info", "Fuentes", '<p class="kz-small">{{Fuentes}} · {{Licencia}}</p>')
+            + f'</div>{DATA_COMP}</div>{script("back")}')
+    return [{"name": "Componente · Nombre", "qfmt": front, "afmt": back}]
+
+
+# ---------------------------------------------------------------- Principal
+
+def stable_guid(id_: str) -> str:
+    return genanki.guid_for(GUID_NS, id_)
+
+
+def main() -> int:
+    src, vocab, cur, rad = load()
+    items = build_items(src, vocab, cur, rad)
+    ambig = collisions(items)
+    order = order_items(items)
+    # Componentes usados por cada uno
+    users: dict[str, list[str]] = {}
+    for k, it in items.items():
+        if it["tipo"] == "kanji":
+            for c in it["cur"].get("componentes") or []:
+                users.setdefault(c, []).append(k)
+    for ch, it in items.items():
+        if it["tipo"] == "componente" and ch not in users:
+            warnings.append(f"Componente {ch} definido pero no usado")
+
+    # Niveles: bloques de 15 kanji (los componentes van en el nivel del primer kanji que los usa)
+    level_of: dict[str, int] = {}
+    n_kanji = 0
+    for x in order:
+        if items[x]["tipo"] == "kanji":
+            n_kanji += 1
+        level_of[x] = (max(n_kanji, 1) - 1) // 15 + 1
+
+    # Medios
+    media_dir = BUILD / "media"
+    if media_dir.exists():
+        shutil.rmtree(media_dir)
+    media_dir.mkdir(parents=True)
+    media = []
+    for k, it in items.items():
+        if it["tipo"] == "kanji" and kvg_svg(k):
+            dst = media_dir / f"kvg-{ord(k):05x}.svg"
+            shutil.copy(kvg_svg(k), dst)
+            media.append(dst)
+    comp_img = {}
+    for ch, it in items.items():
+        if it["tipo"] == "componente":
+            dst = media_dir / f"kvgc-{ord(ch):05x}.svg"
+            if component_svg(ch, it["cur"]["svg_de"], dst):
+                media.append(dst)
+                comp_img[ch] = dst.name
+            else:
+                errors.append(f"No se pudo extraer el componente {ch} del SVG de {it['cur']['svg_de']}")
+
+    css = tpl("style.css")
+    m_kanji = genanki.Model(MODEL_KANJI_ID, "Kanji ES · Kanji", fields=[{"name": f} for f in KANJI_FIELDS],
+                            templates=kanji_templates(), css=css, sort_field_index=0)
+    m_comp = genanki.Model(MODEL_COMP_ID, "Kanji ES · Componente", fields=[{"name": f} for f in COMP_FIELDS],
+                           templates=comp_templates(), css=css, sort_field_index=0)
+    deck = genanki.Deck(DECK_ID, DECK_NAME, description=(
+        "Kanji en español, con respuestas escritas. Prototipo de 30 kanji y 6 componentes. "
+        "Escribe la respuesta y pulsa Enter. Más información en el README del proyecto."))
+
+    records = []
+    for pos, x in enumerate(order, start=1):
+        it = items[x]
+        if it["tipo"] == "kanji":
+            rec = kanji_record(items, x, level_of[x], ambig)
+            model, fields = m_kanji, KANJI_FIELDS
+            tags = ["kanji-es", f"nivel::{level_of[x]:02d}", "kanji", f"jlpt::N{it['src']['jlpt_waller'] or 0}"]
+        else:
+            rec = comp_record(items, x, level_of[x], users.get(x, []), comp_img.get(x))
+            model, fields = m_comp, COMP_FIELDS
+            tags = ["kanji-es", f"nivel::{level_of[x]:02d}", "componente"]
+        rec["_orden"] = pos
+        records.append(rec)
+        note = genanki.Note(model=model, fields=[rec[f] for f in fields], guid=stable_guid(rec["ID"]), tags=tags, due=pos)
+        deck.add_note(note)
+
+    # Comprobaciones finales
+    ids = [r["ID"] for r in records]
+    if len(ids) != len(set(ids)):
+        errors.append("IDs duplicados")
+    chars = [r.get("Kanji") or r.get("Componente") for r in records]
+    if len(chars) != len(set(chars)):
+        errors.append("Caracteres duplicados")
+    for r in records:
+        if "Kanji" in r:
+            for f in ("Significado principal", "Respuestas aceptadas", "Lectura objetivo", "Diagrama de trazos"):
+                if not r[f]:
+                    errors.append(f"{r['Kanji']}: campo vacío «{f}»")
+    pos_of = {x: i for i, x in enumerate(order)}
+    for k, it in items.items():
+        if it["tipo"] == "kanji":
+            for c in it["cur"].get("componentes") or []:
+                if pos_of.get(c, 10**9) > pos_of[k]:
+                    errors.append(f"Orden: {k} aparece antes que su componente {c}")
+    checks.append(f"{sum(1 for r in records if 'Kanji' in r)} kanji y {sum(1 for r in records if 'Componente' in r)} componentes")
+    checks.append(f"{sum(1 + (1 if r.get('Lectura objetivo 2') else 0) + 1 for r in records if 'Kanji' in r) + sum(1 for r in records if 'Componente' in r)} tarjetas")
+    checks.append(f"{len(media)} archivos multimedia")
+
+    if errors:
+        print("ERRORES:", *errors, sep="\n  ", file=sys.stderr)
+        return 1
+
+    DIST.mkdir(exist_ok=True)
+    out = DIST / "kanji-es-prototipo.apkg"
+    genanki.Package(deck, media_files=[str(m) for m in media]).write_to_file(str(out))
+
+    # Base de datos
+    db = {"version": VERSION, "kanjidic2": src["meta"]["kanjidic2_version"], "orden": order, "elementos": records}
+    (DIST / "kanji-es-prototipo.json").write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
+    with open(DIST / "kanji-es-prototipo-kanji.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["_orden"] + KANJI_FIELDS)
+        w.writeheader()
+        w.writerows([r for r in records if "Kanji" in r])
+    with open(DIST / "kanji-es-prototipo-componentes.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["_orden"] + COMP_FIELDS)
+        w.writeheader()
+        w.writerows([r for r in records if "Componente" in r])
+
+    # Plantillas exportadas (las mismas que van dentro del .apkg)
+    tdir = DIST / "plantillas"
+    if tdir.exists():
+        shutil.rmtree(tdir)
+    tdir.mkdir()
+    (tdir / "estilo.css").write_text(css, encoding="utf-8")
+    shutil.copy(TPL / "kanji.js", tdir / "kanji.js")
+    for model in (m_kanji, m_comp):
+        for t in model.templates:
+            base = re.sub(r"[^a-z0-9]+", "-", strip_accents(f"{model.name} {t['name']}").lower()).strip("-")
+            (tdir / f"{base}.anverso.html").write_text(t["qfmt"], encoding="utf-8")
+            (tdir / f"{base}.reverso.html").write_text(t["afmt"], encoding="utf-8")
+
+    report = {"errores": errors, "avisos": warnings, "comprobaciones": checks, "orden": order,
+              "niveles": {x: level_of[x] for x in order}, "apkg_sha256": hashlib.sha256(out.read_bytes()).hexdigest()}
+    (BUILD / "qa_build.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("OK", out, *checks, sep="\n  ")
+    if warnings:
+        print("Avisos:", *warnings, sep="\n  ")
+    print("Orden:", " ".join(order))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

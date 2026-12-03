@@ -1,0 +1,110 @@
+"""Importa el .apkg en una colección nueva con la biblioteca oficial de Anki y comprueba el resultado.
+
+También genera build/sim/index.html: un simulador del revisor de Anki para probar las tarjetas en
+un navegador (misma inserción de la caja de respuesta y del formato de comparación que Anki).
+Uso:  python tests/test_mazo.py
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+import sys
+import tempfile
+from pathlib import Path
+
+from anki.collection import Collection, ImportAnkiPackageOptions, ImportAnkiPackageRequest
+
+ROOT = Path(__file__).resolve().parents[1]
+APKG = ROOT / "dist" / "kanji-es-prototipo.apkg"
+TYPE_PAT = re.compile(r"\[\[type:(.+?)\]\]")
+INPUT_HTML = ('<center><input type=text id=typeans onkeypress="_typeAnsPress();" '
+              'style="font-family: \'Arial\'; font-size: 20px;"></center>')
+
+fails: list[str] = []
+
+
+def check(cond: bool, msg: str) -> None:
+    if not cond:
+        fails.append(msg)
+
+
+def visible_text(h: str) -> str:
+    h = re.sub(r"<script.*?</script>", " ", h, flags=re.S)
+    h = re.sub(r'<div class="kz-data".*?</div>\s*</div>', " ", h, flags=re.S)
+    h = re.sub(r"<style.*?</style>", " ", h, flags=re.S)
+    return html.unescape(re.sub(r"<[^>]+>", " ", h))
+
+
+def main() -> int:
+    tmp = Path(tempfile.mkdtemp())
+    col = Collection(str(tmp / "prueba.anki2"))
+    req = ImportAnkiPackageRequest(package_path=str(APKG), options=ImportAnkiPackageOptions(with_scheduling=False))
+    col.import_anki_package(req)
+
+    nids = col.find_notes("")
+    cids = col.find_cards("")
+    print(f"Importado: {len(nids)} notas, {len(cids)} tarjetas")
+    check(len(nids) == 36, f"se esperaban 36 notas, hay {len(nids)}")
+    check(len(cids) == 81, f"se esperaban 81 tarjetas, hay {len(cids)}")
+    names = sorted(m["name"] for m in col.models.all())
+    check("Kanji ES · Kanji" in names and "Kanji ES · Componente" in names, f"tipos de nota: {names}")
+    check(any(d.name == "Kanji ES::Jōyō" for d in col.decks.all_names_and_ids()), "falta el mazo Kanji ES::Jōyō")
+
+    media_dir = Path(col.media.dir())
+    referenced = set()
+    sim_cards = []
+    # Orden de estudio = orden de las tarjetas nuevas
+    cards = sorted((col.get_card(c) for c in cids), key=lambda c: (c.due, c.ord))
+    for card in cards:
+        note = card.note()
+        q = card.question()
+        a = card.answer()
+        for h, side in ((q, "anverso"), (a, "reverso")):
+            check("{{" not in visible_text(h), f"{note.fields[0]} {card.template()['name']}: marcador sin resolver en {side}")
+            for src in re.findall(r'src="([^"]+)"', h):
+                referenced.add(src)
+                check((media_dir / src).exists(), f"falta el archivo multimedia {src}")
+        m = TYPE_PAT.search(q)
+        check(m is not None, f"{note.fields[0]} {card.template()['name']}: falta la caja de respuesta")
+        field = m.group(1) if m else ""
+        expected = note[field] if field in note else ""
+        # El anverso no debe mostrar la respuesta (pistas involuntarias)
+        vis = visible_text(TYPE_PAT.sub("", q))
+        for leak in [note[f] for f in ("Significado principal", "Lectura objetivo", "Lectura objetivo 2", "Nombre") if f in note]:
+            if leak:
+                check(leak not in vis, f"{note.fields[0]} {card.template()['name']}: el anverso muestra «{leak}»")
+        sim_cards.append({
+            "label": f"{note.fields[0]} · {card.template()['name']}",
+            "q": TYPE_PAT.sub(INPUT_HTML, q),
+            "a": a,
+            "expected": expected,
+            "due": card.due,
+        })
+    check(len(referenced) == 36, f"se esperaban 36 archivos referenciados, hay {len(referenced)}")
+    check(all(c.due > 0 for c in cards), "hay tarjetas sin posición de estudio")
+
+    # Primera tarjeta en el orden de estudio debe ser de un elemento sin dependencias
+    first = cards[0].note().fields[0]
+    print("Primeras tarjetas:", " ".join(f"{c.note().fields[0]}{c.ord + 1}" for c in cards[:12]))
+
+    sim_dir = ROOT / "build" / "sim"
+    sim_dir.mkdir(parents=True, exist_ok=True)
+    for f in media_dir.iterdir():
+        (sim_dir / f.name).write_bytes(f.read_bytes())
+    css = col.models.by_name("Kanji ES · Kanji")["css"]
+    page = (ROOT / "tests" / "simulador.html").read_text(encoding="utf-8")
+    page = page.replace("/*CSS*/", css).replace("/*CARDS*/", json.dumps(sim_cards, ensure_ascii=False).replace("</", "<\\/"))
+    (sim_dir / "index.html").write_text(page, encoding="utf-8")
+    col.close()
+
+    if fails:
+        print("FALLOS:", *fails, sep="\n  ")
+        return 1
+    print("OK: importación, plantillas, multimedia y ausencia de pistas en el anverso. Primer elemento:", first)
+    print("Simulador:", sim_dir / "index.html")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

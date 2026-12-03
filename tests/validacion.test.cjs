@@ -1,0 +1,144 @@
+// Pruebas de la lógica de validación (node --test tests/)
+const test = require('node:test');
+const assert = require('node:assert/strict');
+
+global.window = global;
+global.document = { addEventListener() {}, documentElement: { className: '' }, body: { className: '' } };
+global.navigator = { userAgent: 'node' };
+const KZ = require('../src/templates/kanji.js');
+const { normReading, romajiToKana, readingForms } = KZ._;
+
+function readingData({ on, kun, r1, r2, types, variants = [], accepted = [] }) {
+  const valid = {};
+  [...on, ...kun].forEach((r) => readingForms(r).forEach((f) => { valid[f] = 1; }));
+  variants.forEach((v) => { valid[v] = 1; });
+  return {
+    accepted, personal: [], similar: [], ambig: [], validReadings: valid,
+    r1: { forms: readingForms(r1, kun), type: types[0] },
+    r2: r2 ? { forms: readingForms(r2, kun), type: types[1] } : undefined,
+  };
+}
+
+test('rōmaji → kana', () => {
+  const cases = {
+    kyuu: 'きゅう', yasumu: 'やすむ', shinbun: 'しんぶん', gakkou: 'がっこう', kon: 'こん',
+    "kon'ya": 'こんや', konnichiha: 'こんにちは', kann: 'かん', shinnen: 'しんねん', chotto: 'ちょっと', tsuki: 'つき', jin: 'じん', nin: 'にん',
+    hito: 'ひと', fuji: 'ふじ', matcha: 'まっちゃ', 'kyō': 'きょう', ou: 'おう', 'ō': 'おう',
+    nanni: 'なんに', sen: 'せん', zyu: 'じゅ', 'ichi-': 'いちー',
+  };
+  for (const [r, k] of Object.entries(cases)) assert.equal(romajiToKana(r, true), k, r);
+  // Mientras se escribe, una «n» final no se convierte todavía (podría ser «na», «ni»…)
+  assert.equal(romajiToKana('kan', false), 'かn');
+  assert.equal(romajiToKana('kana', false), 'かな');
+});
+
+test('normalización de lecturas', () => {
+  assert.equal(normReading('キュウ'), 'きゅう');
+  assert.equal(normReading(' Kyuu '), 'きゅう');
+  assert.equal(normReading('ｷｭｳ'), 'きゅう'); // ancho medio
+  assert.equal(normReading('コー'), 'こう');
+  assert.equal(normReading('やす.む'), 'やすむ');
+  assert.equal(normReading('やす(む)'), 'やすむ');
+});
+
+test('formas de una lectura objetivo', () => {
+  assert.deepEqual(readingForms('やす(む)').sort(), ['やす', 'やすむ']);
+  assert.deepEqual(readingForms('あお', ['あお', 'あお-', 'あお(い)']).sort(), ['あお', 'あおい']);
+  assert.deepEqual(readingForms('キュウ'), ['きゅう']);
+});
+
+test('lecturas: 休 (きゅう / やす(む))', () => {
+  const d = readingData({ on: ['キュウ'], kun: ['やす(む)', 'やす(まる)', 'やす(める)'], r1: 'きゅう', r2: 'やす(む)',
+    types: ['on', 'kun'], accepted: ['descansar', 'descanso'] });
+  assert.equal(KZ.evalReading('kyuu', d, 1).status, 'correct');
+  assert.equal(KZ.evalReading('キュウ', d, 1).status, 'correct');
+  assert.equal(KZ.evalReading('きゅう', d, 1).status, 'correct');
+  assert.equal(KZ.evalReading('yasumu', d, 1).status, 'warn'); // es la otra lectura objetivo
+  assert.equal(KZ.evalReading('やすめる', d, 1).status, 'warn'); // válida pero no objetivo
+  assert.equal(KZ.evalReading('きゅ', d, 1).status, 'wrong');
+  assert.equal(KZ.evalReading('kyu', d, 1).status, 'wrong'); // vocal larga obligatoria
+  assert.equal(KZ.evalReading('やす', d, 2).status, 'correct');
+  assert.equal(KZ.evalReading('yasumu', d, 2).status, 'correct');
+  assert.equal(KZ.evalReading('kyuu', d, 2).status, 'warn');
+  assert.equal(KZ.evalReading('descansar', d, 1).status, 'warn'); // escribió el significado
+  assert.equal(KZ.evalReading('', d, 1).status, 'empty');
+  assert.equal(KZ.evalReading('xyz', d, 1).status, 'warn'); // no es kana
+});
+
+test('lecturas: variantes fonéticas avisan, no se aceptan', () => {
+  const d = readingData({ on: ['ニチ', 'ジツ'], kun: ['ひ', '-び', '-か'], r1: 'にち', r2: 'ひ', types: ['on', 'kun'],
+    variants: ['にっ'] });
+  assert.equal(KZ.evalReading('nichi', d, 1).status, 'correct');
+  assert.equal(KZ.evalReading('にっ', d, 1).status, 'warn');
+  assert.equal(KZ.evalReading('jitsu', d, 1).status, 'warn');
+  assert.equal(KZ.evalReading('hi', d, 2).status, 'correct');
+  assert.equal(KZ.evalReading('bi', d, 2).status, 'warn');
+  assert.equal(KZ.evalReading('ni', d, 1).status, 'wrong');
+});
+
+function meaningData(accepted, extra = {}) {
+  return { accepted, personal: [], similar: [], ambig: [], validReadings: {}, ...extra };
+}
+
+test('significados: sinónimos, mayúsculas, tildes, artículos y espacios', () => {
+  const d = meaningData(['todavía no', 'aún no']);
+  for (const a of ['todavía no', 'Todavía No', 'todavia no', '  aun   no ', 'aún no.']) assert.equal(KZ.evalMeaning(a, d).status, 'correct', a);
+  assert.equal(KZ.evalMeaning('todavía', d).status, 'wrong'); // sin coincidencias parciales
+  assert.equal(KZ.evalMeaning('no', d).status, 'wrong');
+  const r = meaningData(['río', 'arroyo']);
+  assert.equal(KZ.evalMeaning('el río', r).status, 'correct');
+  assert.equal(KZ.evalMeaning('rio', r).status, 'correct');
+  assert.equal(KZ.evalMeaning('ríos', r).status, 'wrong');
+});
+
+test('significados: tildes que cambian el significado', () => {
+  const d = meaningData(['té']);
+  assert.equal(KZ.evalMeaning('té', d).status, 'correct');
+  assert.equal(KZ.evalMeaning('te', d).status, 'wrong');
+  const a = meaningData(['año']);
+  assert.equal(KZ.evalMeaning('ano', a).status, 'wrong');
+  const b = meaningData(['árbol'], { ambig: [] });
+  assert.equal(KZ.evalMeaning('arbol', b).status, 'correct');
+});
+
+test('significados: erratas solo en palabras largas', () => {
+  const d = meaningData(['descansar']);
+  const r = KZ.evalMeaning('descanasr', d);
+  assert.equal(r.status, 'correct');
+  assert.ok(r.typo);
+  assert.equal(KZ.evalMeaning('descansa', d).status, 'correct'); // 1 letra menos en palabra de 9
+  const s = meaningData(['boca']);
+  assert.equal(KZ.evalMeaning('bica', s).status, 'wrong'); // palabra corta: sin tolerancia
+  assert.equal(KZ.evalMeaning('bocas', s).status, 'wrong');
+});
+
+test('significados: kanji parecidos y lecturas escritas por error', () => {
+  const d = meaningData(['final', 'fin', 'extremo', 'punta'], {
+    similar: [{ k: '未', acc: ['todavía no', 'aún no'] }],
+    validReadings: { まつ: 1, すえ: 1 },
+  });
+  const r = KZ.evalMeaning('todavia no', d);
+  assert.equal(r.status, 'wrong');
+  assert.match(r.msg, /未/);
+  assert.equal(KZ.evalMeaning('matsu', d).status, 'warn');
+  assert.equal(KZ.evalMeaning('すえ', d).status, 'warn');
+});
+
+test('significados: sinónimos personales', () => {
+  const d = meaningData(['perro'], { personal: ['chucho'] });
+  assert.equal(KZ.evalMeaning('chucho', d).status, 'correct');
+  assert.equal(KZ.evalMeaning('', d).status, 'empty');
+});
+
+test('respuesta tecleada desde la comparación nativa de Anki', () => {
+  const span = (cls, t) => ({ nodeType: 1, id: '', classList: { contains: (c) => c === cls }, textContent: t });
+  const arrow = { nodeType: 1, id: 'typearrow', classList: { contains: () => false }, textContent: '↓' };
+  const br = { nodeType: 1, id: '', classList: { contains: () => false }, textContent: '' };
+  const el = (nodes) => ({ childNodes: nodes });
+  // <code id=typeans><span class=typeMissed>---</span><span class=typeGood>a</span><span class=typeBad>bertura</span><br>↓<br>…
+  assert.equal(KZ.parseTypeans(el([span('typeMissed', '---'), span('typeGood', 'a'), span('typeBad', 'bertura'), br, arrow,
+    br, span('typeMissed', 'boc'), span('typeGood', 'a')])), 'abertura');
+  assert.equal(KZ.parseTypeans(el([span('typeGood', 'boca')])), 'boca');
+  assert.equal(KZ.parseTypeans(el([{ nodeType: 3, textContent: 'boca' }])), ''); // respuesta vacía
+  assert.equal(KZ.parseTypeans(null), null);
+});
