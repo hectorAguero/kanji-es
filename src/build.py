@@ -378,8 +378,9 @@ def order_items(items):
     placed_set: set[str] = set()
     remaining = set(kanji)
     while remaining:
-        avail = [k for k in remaining if all(c in placed_set or c not in kanji for c in kanji[k]["cur"].get("componentes") or [])
-                 and before[k] <= placed_set]
+        ready = [k for k in remaining if all(c in placed_set or c not in kanji for c in kanji[k]["cur"].get("componentes") or [])]
+        # La regla de parecidos es una preferencia: si bloquea (cadenas 庭→廷, 延→廷, 庭→延), mandan los componentes.
+        avail = [k for k in ready if before[k] <= placed_set] or ready
         if not avail:
             errors.append(f"Dependencias circulares: {sorted(remaining)}")
             break
