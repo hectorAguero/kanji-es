@@ -17,8 +17,7 @@
 
 幻:
   significado: ilusión
-  secundarios: [espejismo, fantasma]
-  aceptadas_extra: [visión, alucinación]
+  secundarios: [espejismo, fantasma, visión]
   lectura: げん
   lectura2: まぼろし
   motivo_lectura: げん es la lectura más productiva (幻想, 幻覚); まぼろし es la palabra suelta «ilusión, fantasma».
@@ -58,7 +57,7 @@
 
 包:
   significado: envolver
-  secundarios: [paquete, incluir]
+  secundarios: [paquete, cubrir]
   aceptadas_extra: [empaquetar, arropar]
   lectura: ほう
   lectura2: つつ.む
@@ -67,7 +66,7 @@
   semantico: 勹 (envoltorio)
   mnemo_significado: Un envoltorio (勹) rodea por completo a tu propio yo (己) para envolver.
   ejemplos: [[包装, ほうそう, embalaje; envoltura], [包丁, ほうちょう, cuchillo de cocina], [包囲, ほうい, cerco; asedio]]
-  ejemplos2: [[包む, つつむ, envolver], [包み, つつみ, paquete; envoltorio], [小包, こづつみ, paquete postal]]
+  ejemplos2: [[包む, つつむ, envolver], [包み, つつみ, paquete; envoltorio], [包み紙, つつみがみ, papel para envolver]]
   notas: 'En compuestos ほう puede sonar ぽう (梱包 こんぽう, embalar) y つつみ puede sonar づつみ (小包 こづつみ).'
   similares: [句, 抱]
 
@@ -102,7 +101,7 @@
 皮:
   significado: piel
   secundarios: [cáscara, cuero]
-  aceptadas_extra: [pellejo, corteza]
+  aceptadas_extra: [pellejo]
   lectura: ひ
   lectura2: かわ
   motivo_lectura: ひ es la más frecuente en compuestos (皮膚, 皮肉); かわ es la palabra básica «piel, cáscara».
@@ -116,7 +115,6 @@
 彼:
   significado: él
   secundarios: [novio]
-  aceptadas_extra: [el]
   lectura: かれ
   motivo_lectura: かれ es la palabra básica «él» y la más usada; la on'yomi ひ solo aparece en 彼岸, así que se omite como segunda tarjeta.
   componentes: [彳, 皮]
@@ -138,7 +136,6 @@
   semantico: 氵 (agua)
   fonetico: 皮 (ハ)
   mnemo_significado: El agua (氵) que se pliega como la piel (皮) del mar forma una ola.
-  mnemo_lectura: «¡Ja, ja!, qué divertida es esta ola» → は (suena «ja»).
   mnemo_lectura2: En el tsunami llega una ola enorme → なみ.
   ejemplos: [[波長, はちょう, longitud de onda], [波紋, はもん, ondas en el agua; repercusión], [電波, でんぱ, onda de radio]]
   ejemplos2: [[波, なみ, ola], [津波, つなみ, tsunami; maremoto], [大波, おおなみ, ola grande]]
@@ -161,7 +158,6 @@
 院:
   significado: institución
   secundarios: [hospital, templo]
-  aceptadas_extra: [centro]
   lectura: いん
   motivo_lectura: いん es la única lectura del kanji.
   componentes: [⻖, 完]
@@ -199,14 +195,12 @@
 
 意:
   significado: idea
-  secundarios: [intención, significado]
-  aceptadas_extra: [pensamiento, voluntad]
+  secundarios: [intención, significado, voluntad]
   lectura: い
   motivo_lectura: い es la única lectura del kanji.
   componentes: [音, 心]
   semantico: 音 (sonido) + 心 (corazón)
   mnemo_significado: El sonido (音) que resuena dentro de tu corazón (心) es una idea.
-  mnemo_lectura: La palabra idea ya empieza por i → い.
   ejemplos: [[意見, いけん, opinión], [意識, いしき, conciencia], [意外, いがい, inesperado; sorprendente]]
   notas: 'También aparece en palabras muy básicas como 意味 (いみ, significado) y 注意 (ちゅうい, atención; cuidado).'
   similares: [音, 億, 憶]
@@ -214,7 +208,7 @@
 労:
   significado: esfuerzo
   secundarios: [trabajo duro, fatiga]
-  aceptadas_extra: [labor, fatiga laboral]
+  aceptadas_extra: [esfuerzos]
   lectura: ろう
   motivo_lectura: ろう cubre casi todo el uso del kanji (労働, 苦労, 疲労).
   componentes: [⺍, 冖, 力]
@@ -227,7 +221,7 @@
 進:
   significado: avanzar
   secundarios: [progresar, adelantar]
-  aceptadas_extra: [avance, progreso]
+  aceptadas_extra: [avance]
   lectura: しん
   motivo_lectura: しん domina ampliamente en compuestos (進化, 進学, 進行).
   componentes: [隹, ⻌]
@@ -240,7 +234,7 @@
 如:
   significado: semejante
   secundarios: [como, tal como]
-  aceptadas_extra: [parecido, igual]
+  aceptadas_extra: [parecido, parecida, análogo]
   lectura: じょ
   motivo_lectura: じょ es la lectura más frecuente en compuestos modernos (欠如, 突如) y la comparte con su componente fonético 女.
   componentes: [女, 口]
@@ -267,7 +261,7 @@
 数:
   significado: cantidad
   secundarios: [número, cifra, contar]
-  aceptadas_extra: [números, cifras]
+  aceptadas_extra: [cantidades]
   lectura: すう
   motivo_lectura: すう es con mucho la lectura más productiva (数学, 数字, 回数).
   componentes: [娄, 攵]
@@ -278,8 +272,8 @@
 
 我:
   significado: propio
-  secundarios: [yo, ego]
-  aceptadas_extra: [uno mismo, nuestro]
+  secundarios: [yo, ego, uno mismo]
+  aceptadas_extra: [propia]
   lectura: わ
   lectura2: が
   motivo_lectura: わ aparece en las expresiones muy frecuentes con 我が (我が家, 我が国) y expresa «propio»; が es habitual en compuestos (我慢, 自我).
@@ -289,12 +283,12 @@
   ejemplos: [[我が, わが, propio; mi; nuestro], [我が家, わがや, mi hogar; nuestra casa], [我が国, わがくに, nuestro país]]
   ejemplos2: [[我慢, がまん, paciencia; aguante], [自我, じが, ego; el yo], [無我, むが, desinterés; abstracción]]
   notas: 'También se lee われ en 我々 (われわれ, nosotros) y 我 (われ, yo). En 怪我 (けが, herida) es ateji (uso puramente fonético).'
-  similares: [找, 義, 議]
+  similares: [義, 議, 成]
 
 衣:
   significado: prenda
   secundarios: [ropa, vestimenta]
-  aceptadas_extra: [vestido, prendas]
+  aceptadas_extra: [prendas]
   lectura: い
   motivo_lectura: い domina en compuestos frecuentes (衣服, 衣装, 衣類).
   componentes: [亠]
@@ -306,7 +300,7 @@
 表:
   significado: expresar
   secundarios: [superficie, tabla, mostrar]
-  aceptadas_extra: [manifestar, cara exterior]
+  aceptadas_extra: [manifestar]
   lectura: ひょう
   motivo_lectura: ひょう/ぴょう domina ampliamente en compuestos (表現, 代表, 発表).
   componentes: [二, 丨, 衣]
@@ -318,7 +312,7 @@
 防:
   significado: prevenir
   secundarios: [defender, proteger]
-  aceptadas_extra: [impedir, resguardar]
+  aceptadas_extra: [evitar, impedir]
   lectura: ぼう
   motivo_lectura: ぼう cubre casi todo el uso del kanji (防衛, 消防, 防災) y lo comparte con 房, 坊 y 妨 mediante el fonético 方.
   componentes: [⻖, 方]
@@ -346,8 +340,8 @@
 
 点:
   significado: punto
-  secundarios: [puntuación, marca]
-  aceptadas_extra: [puntos, nota]
+  secundarios: [puntuación, aspecto]
+  aceptadas_extra: [puntos]
   lectura: てん
   motivo_lectura: てん cubre casi todo el uso del kanji (点, 欠点, 採点) y coincide con 店 mediante el fonético 占.
   componentes: [占, 灬]
@@ -385,8 +379,8 @@
   componentes: [聿, 廴]
   mnemo_significado: Con una brocha (聿) trazas los planos y das un paso largo (廴) por el terreno para empezar a construir.
   ejemplos: [[建設, けんせつ, construcción], [建築, けんちく, arquitectura; construcción], [再建, さいけん, reconstrucción]]
-  ejemplos2: [[建てる, たてる, construir; edificar], [建物, たてもの, edificio], [建つ, たつ, construirse; alzarse]]
-  notas: 'En compuestos para plantas o tipos de casa suena だて: 二階建て (にかいだて, de dos pisos). En 建立 (こんりゅう, erigir un templo) se lee こん.'
+  ejemplos2: [[建てる, たてる, construir; edificar], [建つ, たつ, construirse; alzarse]]
+  notas: 'También se usa たて en 建物 (たてもの, edificio) y だて para plantas de un edificio: 二階建て (にかいだて, de dos pisos). En 建立 (こんりゅう, erigir un templo) se lee こん.'
   similares: [健, 延, 庭]
 
 抜:
@@ -407,7 +401,7 @@
 玄:
   significado: misterioso
   secundarios: [profundo, oscuro]
-  aceptadas_extra: [oculto]
+  aceptadas_extra: [misteriosa, oculto]
   lectura: げん
   motivo_lectura: げん es la lectura útil en palabras frecuentes (玄関, 玄米); くろ apenas se usa fuera de 玄人 y confunde con 黒, así que va en notas.
   componentes: [亠, 幺]
@@ -435,7 +429,7 @@
 穴:
   significado: agujero
   secundarios: [hueco, cueva]
-  aceptadas_extra: [hoyo, orificio]
+  aceptadas_extra: [hoyo]
   lectura: あな
   motivo_lectura: あな es la palabra suelta «agujero» y cuadruplica en uso a la on'yomi けつ.
   componentes: [宀, 八]
@@ -448,7 +442,7 @@
 空:
   significado: vacío
   secundarios: [cielo, aire, libre]
-  aceptadas_extra: [vacía, hueco]
+  aceptadas_extra: [vacía]
   lectura: くう
   motivo_lectura: くう domina ampliamente en compuestos (空気, 空港, 空間); las lecturas kun se reparten entre そら, あ(く) y から, por lo que se explican en notas.
   componentes: [穴, 工]
@@ -539,7 +533,7 @@
   mnemo_lectura: Esta tierra consigue producir una sandía enorme → さん.
   ejemplos: [[産業, さんぎょう, industria], [国産, こくさん, producto nacional], [財産, ざいさん, patrimonio; bienes]]
   notas: 'En compuestos sobre partos suele sonar ざん: 安産 (あんざん, parto fácil). El verbo suelto «dar a luz» es 産む (うむ).'
-  similares: [彦, 顔, 生]
+  similares: [顔, 生]
 
 客:
   significado: cliente
@@ -582,7 +576,6 @@
 容:
   significado: contener
   secundarios: [contenido, apariencia, fácil]
-  aceptadas_extra: [capacidad]
   lectura: よう
   motivo_lectura: よう es prácticamente la única lectura en uso y la comparte con 溶 mediante el fonético 谷.
   componentes: [宀, 谷]
@@ -595,8 +588,8 @@
 
 退:
   significado: retirarse
-  secundarios: [retroceder, abandonar]
-  aceptadas_extra: [retiro, renunciar]
+  secundarios: [retroceder, abandonar, renunciar]
+  aceptadas_extra: [retiro]
   lectura: たい
   motivo_lectura: たい domina de forma abrumadora en compuestos frecuentes (退院, 引退, 退職).
   componentes: [艮, ⻌]
@@ -667,7 +660,7 @@
 
 研:
   significado: pulir
-  secundarios: [afilar, estudiar, investigar]
+  secundarios: [afilar, estudiar]
   aceptadas_extra: [bruñir]
   lectura: けん
   motivo_lectura: けん cubre casi todo el uso del kanji (研究, 研修, 研究室).
@@ -681,7 +674,7 @@
 述:
   significado: exponer
   secundarios: [declarar, relatar, mencionar]
-  aceptadas_extra: [manifestar, expresar]
+  aceptadas_extra: [enunciar]
   lectura: じゅつ
   motivo_lectura: じゅつ es claramente la más frecuente (記述, 供述, 陳述) y la comparte con 術 mediante el fonético 朮.
   componentes: [朮, ⻌]
@@ -694,7 +687,7 @@
 巾:
   significado: paño
   secundarios: [toalla, trapo]
-  aceptadas_extra: [pañuelo, tela]
+  aceptadas_extra: [paños]
   lectura: きん
   motivo_lectura: きん es la única lectura usada en palabras frecuentes (雑巾, 布巾, 頭巾).
   componentes: []
@@ -702,7 +695,7 @@
   mnemo_lectura: Doblo quince paños limpios → きん.
   ejemplos: [[雑巾, ぞうきん, trapo de limpieza], [布巾, ふきん, paño de cocina], [頭巾, ずきん, capucha; pañoleta]]
   notas: Es además el radical de telas y prendas (aparece en 市, 布, 帯, 席).
-  similares: [市, 布, 吊]
+  similares: [市, 布, 帯]
 
 市:
   significado: ciudad
@@ -719,7 +712,6 @@
 制:
   significado: sistema
   secundarios: [control, régimen, norma]
-  aceptadas_extra: [regulación, control]
   lectura: せい
   motivo_lectura: せい es prácticamente la única lectura en uso (制限, 規制, 強制).
   componentes: [牛, 巾, 刂]
@@ -732,7 +724,7 @@
 
 布:
   significado: tela
-  secundarios: [paño, distribuir]
+  secundarios: [distribuir, extender]
   aceptadas_extra: [tejido]
   lectura: ふ
   motivo_lectura: ふ/ぶ/ぷ domina en compuestos frecuentes (財布, 布団, 分布, 毛布).
@@ -747,7 +739,7 @@
 坂:
   significado: pendiente
   secundarios: [cuesta, colina]
-  aceptadas_extra: [rampa, subida, bajada]
+  aceptadas_extra: [rampa]
   lectura: さか
   motivo_lectura: さか/ざか cubre todo el uso habitual del kanji; la on'yomi はん no aparece en vocabulario común.
   componentes: [土, 反]
@@ -785,7 +777,7 @@
 孔:
   significado: orificio
   secundarios: [cavidad, agujero]
-  aceptadas_extra: [hueco]
+  aceptadas_extra: [orificios, poro]
   lectura: こう
   motivo_lectura: こう es la lectura principal en compuestos técnicos e históricos (瞳孔, 孔子).
   componentes: [子, 乙]
@@ -809,7 +801,7 @@
 番:
   significado: turno
   secundarios: [número de orden, guardia]
-  aceptadas_extra: [orden, vez]
+  aceptadas_extra: [turnos, vez]
   lectura: ばん
   motivo_lectura: ばん es prácticamente la única lectura en uso (一番, 番号, 順番, 番組).
   componentes: [釆, 田]
@@ -817,4 +809,4 @@
   mnemo_lectura: Espera tu turno sentado en el banco → ばん.
   ejemplos: [[一番, いちばん, el número uno; el mejor], [番号, ばんごう, número (de serie o teléfono)], [順番, じゅんばん, orden; turno]]
   notas: 'También aparece en 番組 (ばんぐみ, programa de televisión) y 留守番 (るすばん, cuidar la casa).'
-  similares: [審, 翻, 播]
+  similares: [審, 翻]
