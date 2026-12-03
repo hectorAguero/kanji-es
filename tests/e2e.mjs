@@ -245,6 +245,7 @@ await typeAndEnter('go');
 await page.screenshot({ path: path.join(shots, '11-movil-reverso.png'), fullPage: true });
 const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
 ok(!overflow, 'sin desplazamiento horizontal en móvil');
+ok(await page.$$eval('#kz details', (d) => d.length) === 1, 'reverso: un único desplegable «Más»; el resto, fijo');
 ok(await page.$('#answer') === null, 'el reverso no tiene ancla #answer (Anki no lo desplaza y el ✓/✗ queda a la vista)');
 ok(await page.$eval('#kz-result', (e) => e.getBoundingClientRect().bottom <= window.innerHeight), 'móvil: el resultado ✓/✗ se ve sin desplazar');
 

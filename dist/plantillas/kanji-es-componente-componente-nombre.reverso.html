@@ -1,4 +1,4 @@
-<div id="kz" class="kz kz-comp kz-back kz-meaning" data-card="meaning" data-slot="1" data-key="{{ID}}-c"><div class="kz-hero"><div class="kz-kind">Componente</div><div class="kz-char" lang="ja">{{#Imagen}}{{Imagen}}{{/Imagen}}{{^Imagen}}{{Componente}}{{/Imagen}}</div></div><div class="kz-prompt">Nombre del componente</div><div class="kz-typeans">{{type:Nombre}}</div><div id="kz-result" class="kz-result" aria-live="polite"></div><div class="kz-answer"><div class="kz-main">{{Nombre}}</div>{{#Descripción}}<div class="kz-sub">{{Descripción}}</div>{{/Descripción}}{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}</div><div id="kz-grade" class="kz-grade"></div><div class="kz-sections">{{#Mnemotecnia}}<details data-sec="c-mnemo" open><summary>Mnemotecnia</summary><div class="kz-body"><div class="kz-mnemo">{{Mnemotecnia}}</div></div></details>{{/Mnemotecnia}}{{#Aparece en}}<details data-sec="c-used" open><summary>Aparece en</summary><div class="kz-body">{{Aparece en}}</div></details>{{/Aparece en}}{{#Notas personales}}<details data-sec="c-notes"><summary>Mis notas</summary><div class="kz-body">{{Notas personales}}</div></details>{{/Notas personales}}<details data-sec="c-info"><summary>Fuentes</summary><div class="kz-body"><p class="kz-small">{{Fuentes}} · {{Licencia}}</p></div></details></div><div class="kz-data" hidden aria-hidden="true">
+<div id="kz" class="kz kz-comp kz-back kz-meaning" data-card="meaning" data-slot="1" data-key="{{ID}}-c"><div class="kz-hero"><div class="kz-kind">Componente</div><div class="kz-char" lang="ja">{{#Imagen}}{{Imagen}}{{/Imagen}}{{^Imagen}}{{Componente}}{{/Imagen}}</div></div><div class="kz-prompt">Nombre del componente</div><div class="kz-typeans">{{type:Nombre}}</div><div id="kz-result" class="kz-result" aria-live="polite"></div><div class="kz-answer"><div class="kz-main">{{Nombre}}</div>{{#Descripción}}<div class="kz-sub">{{Descripción}}</div>{{/Descripción}}{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}</div><div id="kz-grade" class="kz-grade"></div><div class="kz-sections">{{#Mnemotecnia}}<div class="kz-sec" data-sec="c-mnemo"><div class="kz-h">Mnemotecnia</div><div class="kz-body"><div class="kz-mnemo">{{Mnemotecnia}}</div></div></div>{{/Mnemotecnia}}{{#Aparece en}}<div class="kz-sec" data-sec="c-used"><div class="kz-h">Aparece en</div><div class="kz-body">{{Aparece en}}</div></div>{{/Aparece en}}<details class="kz-more" data-sec="c-more"><summary>Más <span class="kz-more-hint">· notas y fuentes</span></summary><div class="kz-body">{{#Notas personales}}<div class="kz-subsec"><div class="kz-h">Mis notas</div>{{Notas personales}}</div>{{/Notas personales}}<div class="kz-subsec"><div class="kz-h">Fuentes</div><p class="kz-small">{{Fuentes}} · {{Licencia}}</p></div></div></details></div><div class="kz-data" hidden aria-hidden="true">
 <div id="kz-acc">{{Respuestas aceptadas}}</div><div id="kz-pers">{{Sinónimos personales}}</div>
 <div id="kz-val">{{Datos de validación}}</div>
 </div></div><script>
@@ -536,9 +536,19 @@
     var title = { correct: 'Correcto', wrong: 'Incorrecto', warn: 'Revisa', empty: 'Sin respuesta' }[r.status];
     var note = r.msgBack || '';
     box.className = 'kz-result kz-' + r.status;
-    box.innerHTML = '<div class="kz-typed"><span class="kz-icon">' + icon + '</span>' +
-      '<span class="kz-typed-text" lang="' + (isReading ? 'ja' : 'es') + '">' + (shown ? esc(shown) : '&nbsp;') + '</span></div>' +
-      '<div class="kz-verdict">' + title + (note ? ' · ' + esc(note) : '') + '</div>';
+    if (r.status === 'correct') {
+      // Acierto: tira «✓ Correcto»; lo escrito solo se repite si no es la respuesta principal (sinónimo, variante).
+      var mainEl = root.querySelector('.kz-answer .kz-main');
+      var flat = function (s) { return kataToHira(stripAccents((s || '').toLowerCase())).replace(/[\s()（）・.\-]/g, ''); };
+      var same = mainEl && flat(mainEl.textContent) === flat(shown);
+      box.innerHTML = '<div class="kz-typed"><span class="kz-icon">✓</span><span>Correcto</span>' +
+        (same ? '' : '<span class="kz-typed-text" lang="' + (isReading ? 'ja' : 'es') + '">· ' + esc(shown) + '</span>') + '</div>' +
+        '<div class="kz-verdict">' + (note ? esc(note) : '') + '</div>';
+    } else {
+      box.innerHTML = '<div class="kz-typed"><span class="kz-icon">' + icon + '</span>' +
+        '<span class="kz-typed-text" lang="' + (isReading ? 'ja' : 'es') + '">' + (shown ? esc(shown) : '&nbsp;') + '</span></div>' +
+        '<div class="kz-verdict">' + title + (note ? ' · ' + esc(note) : '') + '</div>';
+    }
     root.classList.add('kz-st-' + r.status);
 
     // Calificación
@@ -606,7 +616,8 @@
 
   function openSections(root) {
     var store = {};
-    try { store = JSON.parse(localStorage.getItem('kanjiES.sections') || '{}'); } catch (e) { store = {}; }
+    // v2: las secciones fijas ya no se pliegan; el estado antiguo se descarta.
+    try { store = JSON.parse(localStorage.getItem('kanjiES.sections.v2') || '{}'); } catch (e) { store = {}; }
     var ds = root.querySelectorAll('details[data-sec]');
     var i;
     for (i = 0; i < ds.length; i++) {
@@ -619,7 +630,7 @@
         ds[j].addEventListener('toggle', function (e) {
           var el = e.currentTarget;
           store[el.getAttribute('data-sec')] = el.open;
-          try { localStorage.setItem('kanjiES.sections', JSON.stringify(store)); } catch (err) { /* opcional */ }
+          try { localStorage.setItem('kanjiES.sections.v2', JSON.stringify(store)); } catch (err) { /* opcional */ }
         });
       }
     }, 0);

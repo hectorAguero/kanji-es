@@ -521,6 +521,24 @@ HERO_COMP = ('<div class="kz-hero"><div class="kz-kind">Componente</div><div cla
              '{{#Imagen}}{{Imagen}}{{/Imagen}}{{^Imagen}}{{Componente}}{{/Imagen}}</div></div>')
 
 
+def section(sec, title, body, cond=None):
+    """Sección siempre visible (sin desplegable): lo que se repasa en cada tarjeta."""
+    d = f'<div class="kz-sec" data-sec="{sec}"><div class="kz-h">{title}</div><div class="kz-body">{body}</div></div>'
+    return f"{{{{#{cond}}}}}{d}{{{{/{cond}}}}}" if cond else d
+
+
+def sub(title, body, cond=None):
+    """Apartado dentro del desplegable «Más»."""
+    d = f'<div class="kz-subsec"><div class="kz-h">{title}</div>{body}</div>'
+    return f"{{{{#{cond}}}}}{d}{{{{/{cond}}}}}" if cond else d
+
+
+def more(sec, hint, body):
+    """Un único desplegable al final con la consulta secundaria."""
+    return (f'<details class="kz-more" data-sec="{sec}"><summary>Más <span class="kz-more-hint">· {hint}</span></summary>'
+            f'<div class="kz-body">{body}</div></details>')
+
+
 def details(sec, title, body, open_=False, cond=None):
     d = f'<details data-sec="{sec}"{" open" if open_ else ""}><summary>{title}</summary><div class="kz-body">{body}</div></details>'
     return f"{{{{#{cond}}}}}{d}{{{{/{cond}}}}}" if cond else d
@@ -565,21 +583,21 @@ def kanji_templates():
                 f'<div class="kz-answer">{answer}</div><div id="kz-grade" class="kz-grade"></div>'
                 f'<div class="kz-sections">{sections}</div>{DATA_KANJI}</div>{script("back")}')
 
-    strokes = details("strokes", "Orden de trazos", '<div class="kz-strokes">{{Diagrama de trazos}}</div>', cond="Diagrama de trazos")
-    similar = details("similar", "Kanji parecidos", "{{Kanji similares}}", cond="Kanji similares")
-    info = details("info", "Más información", INFO_BODY)
-    notes = ("{{#Origen}}" + details("notes", "Notas", NOTES_BODY) + "{{/Origen}}"
-             "{{^Origen}}{{#Notas}}" + details("notes", "Notas", NOTES_BODY) + "{{/Notas}}{{/Origen}}"
-             "{{^Origen}}{{^Notas}}{{#Notas personales}}" + details("notes", "Notas", NOTES_BODY) + "{{/Notas personales}}{{/Notas}}{{/Origen}}")
-    examples_all = details("ex-all", "Palabras de ejemplo",
-                           "{{Ejemplos de vocabulario}}{{Ejemplos de vocabulario 2}}", cond="Ejemplos de vocabulario")
+    strokes = sub("Orden de trazos", '<div class="kz-strokes">{{Diagrama de trazos}}</div>', cond="Diagrama de trazos")
+    similar = sub("Kanji parecidos", "{{Kanji similares}}", cond="Kanji similares")
+    info = sub("Datos", INFO_BODY)
+    notes = ("{{#Origen}}" + sub("Notas", NOTES_BODY) + "{{/Origen}}"
+             "{{^Origen}}{{#Notas}}" + sub("Notas", NOTES_BODY) + "{{/Notas}}{{/Origen}}"
+             "{{^Origen}}{{^Notas}}{{#Notas personales}}" + sub("Notas", NOTES_BODY) + "{{/Notas personales}}{{/Notas}}{{/Origen}}")
+    examples_all = sub("Palabras de ejemplo", "{{Ejemplos de vocabulario}}{{Ejemplos de vocabulario 2}}", cond="Ejemplos de vocabulario")
 
     m_answer = ('<div class="kz-main">{{Significado principal}}</div>'
                 '{{#Significados secundarios}}<div class="kz-sub">También: {{Significados secundarios}}</div>{{/Significados secundarios}}'
                 '{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}')
-    m_sections = (details("m-comp", "Componentes", COMP_BODY, open_=True)
-                  + details("m-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia de significado}}</div>', open_=True, cond="Mnemotecnia de significado")
-                  + similar + details("m-readings", "Lecturas", READINGS_BODY) + examples_all + strokes + notes + info)
+    m_sections = (section("m-comp", "Componentes", COMP_BODY)
+                  + section("m-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia de significado}}</div>', cond="Mnemotecnia de significado")
+                  + more("m-more", "lecturas, ejemplos, trazos",
+                         similar + sub("Lecturas", READINGS_BODY) + examples_all + strokes + notes + info))
 
     def r_answer(field):
         return (f'<div class="kz-main" lang="ja">{{{{{field}}}}}</div>'
@@ -587,10 +605,10 @@ def kanji_templates():
                 '<div class="kz-rhint kz-small"></div>')
 
     def r_sections(mnemo, exfield):
-        return (details(f"r-mnemo", "Mnemotecnia de lectura", f'<div class="kz-mnemo">{{{{{mnemo}}}}}</div>', open_=True, cond=mnemo)
-                + details("r-ex", "Palabras con esta lectura", f"{{{{{exfield}}}}}", open_=True, cond=exfield)
-                + details("r-readings", "Todas las lecturas", READINGS_BODY)
-                + details("r-comp", "Componentes", COMP_BODY) + strokes + notes + info)
+        return (section("r-mnemo", "Mnemotecnia de lectura", f'<div class="kz-mnemo">{{{{{mnemo}}}}}</div>', cond=mnemo)
+                + section("r-ex", "Palabras con esta lectura", f"{{{{{exfield}}}}}", cond=exfield)
+                + more("r-more", "todas las lecturas, componentes, trazos",
+                       sub("Todas las lecturas", READINGS_BODY) + sub("Componentes", COMP_BODY) + strokes + notes + info))
 
     return [
         {"name": "1 · Significado",
@@ -620,10 +638,11 @@ def comp_templates():
             '{{#Descripción}}<div class="kz-sub">{{Descripción}}</div>{{/Descripción}}'
             '{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}</div>'
             '<div id="kz-grade" class="kz-grade"></div><div class="kz-sections">'
-            + details("c-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia}}</div>', open_=True, cond="Mnemotecnia")
-            + details("c-used", "Aparece en", "{{Aparece en}}", open_=True, cond="Aparece en")
-            + details("c-notes", "Mis notas", "{{Notas personales}}", cond="Notas personales")
-            + details("c-info", "Fuentes", '<p class="kz-small">{{Fuentes}} · {{Licencia}}</p>')
+            + section("c-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia}}</div>', cond="Mnemotecnia")
+            + section("c-used", "Aparece en", "{{Aparece en}}", cond="Aparece en")
+            + more("c-more", "notas y fuentes",
+                   sub("Mis notas", "{{Notas personales}}", cond="Notas personales")
+                   + sub("Fuentes", '<p class="kz-small">{{Fuentes}} · {{Licencia}}</p>'))
             + f'</div>{DATA_COMP}</div>{script("back")}')
     return [{"name": "Componente · Nombre", "qfmt": front, "afmt": back}]
 

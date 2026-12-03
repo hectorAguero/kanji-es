@@ -123,3 +123,21 @@ Contraste comprobado con script para todos los pares nuevos: todos ≥ 4,5:1. Si
 ## AnkiMobile (captura del usuario en iOS)
 
 El reverso se abría desplazado: Anki y AnkiMobile desplazan hasta el elemento `id="answer"`, y el kanji y el resultado ✓/✗ quedaban bajo la barra superior. Se quitó el ancla y el kanji del reverso es más compacto en móvil; E2E comprueba que el resultado se ve sin desplazar a 390 px. Pendiente de confirmar en el iPhone.
+
+## Council de secciones del reverso en móvil (GPT Sol 7 · Gemini 4 Neon 6 · Claude Fable 5.2 6)
+
+A partir de la grabación del usuario en AnkiMobile (build/video-ios/).
+
+| Punto | GPT | Neon | Fable | Decisión |
+|---|---|---|---|---|
+| Significado: Componentes y Mnemotecnia fijas | Sí | Sí | Sí | **Adoptado** |
+| Lectura: Mnemotecnia de lectura y Palabras con esta lectura fijas | Sí | Sí | Sí | **Adoptado** |
+| Lista plana en vez de tarjetas con borde | Sí | Sí | Sí | **Adoptado** (encabezados de 12 px, separadores finos) |
+| Cabecera del reverso más compacta en móvil | Sí | Sí | Sí | **Adoptado** (kanji 56–72 px, sin rótulo, barra fina) |
+| Estado guardado de secciones | Conservar donde siga plegable | Claves nuevas | Clave v2 | **Adoptado**: `kanjiES.sections.v2` |
+| Un único «Más» frente a filas plegables separadas | Único | Único | Separadas | **Único «Más»** (2 de 3), con pista de su contenido |
+| Ejemplos en el reverso de Significado | En «Más» | Plegados | Fijos | **En «Más»** (2 de 3) |
+| No repetir la respuesta al acertar | Una sola vez | Ocultar la caja | Tira fina | **Tira «✓ Correcto»**; lo escrito solo se repite si es un sinónimo o variante; la caja de respuesta se queda (muestra los secundarios) |
+| Kanji parecidos fijos | No | Sí | No | En «Más» (el fallo por parecido ya lo explica el resultado) |
+
+Pendiente: «An image is missing: kvg-04e09.svg» en el iPhone. El SVG está en el .apkg (42 archivos multimedia); probablemente la sincronización de medios no había terminado. Verificar con «Comprobar multimedia» en AnkiMobile.

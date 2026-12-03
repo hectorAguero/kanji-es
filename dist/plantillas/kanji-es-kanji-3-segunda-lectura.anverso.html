@@ -538,9 +538,19 @@
     var title = { correct: 'Correcto', wrong: 'Incorrecto', warn: 'Revisa', empty: 'Sin respuesta' }[r.status];
     var note = r.msgBack || '';
     box.className = 'kz-result kz-' + r.status;
-    box.innerHTML = '<div class="kz-typed"><span class="kz-icon">' + icon + '</span>' +
-      '<span class="kz-typed-text" lang="' + (isReading ? 'ja' : 'es') + '">' + (shown ? esc(shown) : '&nbsp;') + '</span></div>' +
-      '<div class="kz-verdict">' + title + (note ? ' · ' + esc(note) : '') + '</div>';
+    if (r.status === 'correct') {
+      // Acierto: tira «✓ Correcto»; lo escrito solo se repite si no es la respuesta principal (sinónimo, variante).
+      var mainEl = root.querySelector('.kz-answer .kz-main');
+      var flat = function (s) { return kataToHira(stripAccents((s || '').toLowerCase())).replace(/[\s()（）・.\-]/g, ''); };
+      var same = mainEl && flat(mainEl.textContent) === flat(shown);
+      box.innerHTML = '<div class="kz-typed"><span class="kz-icon">✓</span><span>Correcto</span>' +
+        (same ? '' : '<span class="kz-typed-text" lang="' + (isReading ? 'ja' : 'es') + '">· ' + esc(shown) + '</span>') + '</div>' +
+        '<div class="kz-verdict">' + (note ? esc(note) : '') + '</div>';
+    } else {
+      box.innerHTML = '<div class="kz-typed"><span class="kz-icon">' + icon + '</span>' +
+        '<span class="kz-typed-text" lang="' + (isReading ? 'ja' : 'es') + '">' + (shown ? esc(shown) : '&nbsp;') + '</span></div>' +
+        '<div class="kz-verdict">' + title + (note ? ' · ' + esc(note) : '') + '</div>';
+    }
     root.classList.add('kz-st-' + r.status);
 
     // Calificación
@@ -608,7 +618,8 @@
 
   function openSections(root) {
     var store = {};
-    try { store = JSON.parse(localStorage.getItem('kanjiES.sections') || '{}'); } catch (e) { store = {}; }
+    // v2: las secciones fijas ya no se pliegan; el estado antiguo se descarta.
+    try { store = JSON.parse(localStorage.getItem('kanjiES.sections.v2') || '{}'); } catch (e) { store = {}; }
     var ds = root.querySelectorAll('details[data-sec]');
     var i;
     for (i = 0; i < ds.length; i++) {
@@ -621,7 +632,7 @@
         ds[j].addEventListener('toggle', function (e) {
           var el = e.currentTarget;
           store[el.getAttribute('data-sec')] = el.open;
-          try { localStorage.setItem('kanjiES.sections', JSON.stringify(store)); } catch (err) { /* opcional */ }
+          try { localStorage.setItem('kanjiES.sections.v2', JSON.stringify(store)); } catch (err) { /* opcional */ }
         });
       }
     }, 0);

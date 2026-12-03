@@ -149,6 +149,10 @@
 .kz-warn .kz-typed { background: var(--kz-warn); color: var(--kz-warn-on); }
 .kz-empty .kz-typed { background: var(--kz-muted); color: var(--kz-panel); }
 .kz-icon { font-size: 22px; }
+.kz-result.kz-correct { padding: 4px; }
+.kz-correct .kz-typed { font-size: 18px; padding: 6px 12px; border-radius: 10px; }
+.kz-correct .kz-icon { font-size: 18px; }
+.kz-correct .kz-verdict:empty { display: none; }
 .kz-verdict { text-align: center; font-size: 15px; margin-top: 6px; color: var(--kz-muted); }
 .kz-correct .kz-verdict { color: var(--kz-ok-text); }
 .kz-wrong .kz-verdict { color: var(--kz-bad-text); }
@@ -198,33 +202,41 @@ kbd {
 .kz-native-box span#typeans { display: none; }
 .kz-trap { position: fixed; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; border: 0; padding: 0; pointer-events: none; }
 
-/* Secciones desplegables */
-.kz-sections { margin: 14px 16px 0; }
-.kz details {
-  background: var(--kz-panel); border: 1px solid var(--kz-line); border-radius: 12px;
-  margin-bottom: 8px; overflow: hidden;
-}
+/* Secciones: lista plana. Fijas (.kz-sec) y un único desplegable «Más» al final. */
+.kz-sections { margin: 10px 16px 0; }
+.kz-sec { padding: 8px 0; border-top: 1px solid var(--kz-line); }
+.kz-h { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--kz-muted); margin: 0 0 4px; }
+.kz-sec .kz-body { padding: 0; }
+.kz-subsec { padding: 8px 0 4px; }
+.kz-subsec + .kz-subsec { border-top: 1px dashed var(--kz-line); }
+.kz details { border-top: 1px solid var(--kz-line); border-bottom: 1px solid var(--kz-line); }
 .kz summary {
-  cursor: pointer; padding: 10px 14px; font-weight: 600; list-style: none; user-select: none;
+  cursor: pointer; padding: 11px 0; min-height: 22px; font-weight: 600; list-style: none; user-select: none;
+  display: flex; align-items: center;
 }
+.kz-more-hint { font-weight: 400; color: var(--kz-muted); font-size: 14px; margin-left: 4px; }
 .kz summary::-webkit-details-marker { display: none; }
-.kz summary::before { content: "▸"; display: inline-block; width: 1.1em; color: var(--kz-muted); transition: transform calc(.15s * var(--kz-motion)); }
-.kz details[open] > summary::before { transform: rotate(90deg); }
+.kz summary::before {
+  content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 12px 0 2px; flex: none;
+  border-right: 2px solid var(--kz-muted); border-bottom: 2px solid var(--kz-muted);
+  transform: rotate(-45deg); transition: transform calc(.15s * var(--kz-motion));
+}
+.kz details[open] > summary::before { transform: rotate(45deg); }
 .kz summary:focus-visible { outline: 2px solid var(--kz-fg); outline-offset: -2px; }
-.kz-body { padding: 0 14px 12px; font-size: 16px; }
-.kz-body p { margin: 6px 0; }
+.kz-body { padding: 0 0 8px; font-size: 16px; line-height: 1.4; }
+.kz-body p { margin: 4px 0; }
 .kz-label { color: var(--kz-muted); font-size: 14px; }
 .kz-ja { font-family: var(--kz-ja); }
 .kz-mnemo { border-left: 3px solid var(--kz-kanji); padding-left: 10px; }
 .kz-comp .kz-mnemo { border-left-color: var(--kz-comp); }
-.kz-c { display: inline-block; margin: 2px 6px 2px 0; padding: 2px 10px; border-radius: 8px; background: var(--kz-chip); }
+.kz-c { display: inline-block; margin: 2px 6px 2px 0; padding: 1px 8px; border-radius: 8px; background: var(--kz-chip); }
 .kz-c .kz-ja { font-size: 20px; }
 .kz-cimg { height: 1.2em; width: auto; vertical-align: -0.25em; }
 .nightMode .kz-cimg, .night_mode .kz-cimg { filter: invert(1); }
 .kz-c-comp { box-shadow: inset 3px 0 0 var(--kz-comp); }
 .kz-c-kanji { box-shadow: inset 3px 0 0 var(--kz-kanji); }
 .kz-ex { list-style: none; padding: 0; margin: 4px 0; }
-.kz-ex li { padding: 4px 0; border-bottom: 1px solid var(--kz-line); }
+.kz-ex li { padding: 3px 0; border-bottom: 1px solid var(--kz-line); }
 .kz-ex li:last-child { border-bottom: 0; }
 .kz-ex .kz-w { font-family: var(--kz-ja); font-size: 20px; margin-right: 6px; }
 .kz-ex .kz-r { font-family: var(--kz-ja); color: var(--kz-muted); margin-right: 6px; }
@@ -238,6 +250,10 @@ kbd {
   .card { font-size: 17px; }
   .kz-hero { border-radius: 0; }
   /* En el reverso, kanji más compacto para que el resultado y la respuesta quepan sin desplazar. */
-  .kz-back .kz-hero { padding: 10px 16px 6px; }
-  .kz-back .kz-char { font-size: clamp(72px, 20vw, 110px); }
+  .kz-back .kz-hero { padding: 6px 16px 4px; }
+  .kz-back .kz-char { font-size: clamp(56px, 16vw, 72px); }
+  .kz-back .kz-kind { display: none; }
+  .kz-back .kz-prompt { margin-top: 8px; padding: 3px 10px; font-size: 14px; }
+  .kz-back .kz-answer { margin-top: 10px; padding: 10px 14px; }
+  .kz-back .kz-main { font-size: 24px; }
 }
