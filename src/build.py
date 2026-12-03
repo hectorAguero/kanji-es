@@ -489,6 +489,39 @@ def safe_json(obj) -> str:
             .replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e"))
 
 
+def fon_family(srcs: dict, cur: dict, k: str) -> tuple[str, str, bool, list[str]]:
+    """Componente, lectura (katakana), si el componente se lee así por sí solo, y otros kanji Jōyō de la familia."""
+    fo = str(cur.get(k, {}).get("fonetico") or "")
+    m = re.findall(r"[ァ-ヿ]+", fo)
+    if not fo or not m:
+        return fo[:1], "", False, []
+    comp, r = fo[0], m[0]
+
+    def used(x):  # on'yomi con uso real (≥ 10 % de la lectura más usada) o enseñadas en el mazo
+        s, u = srcs[x], srcs[x].get("uso_lecturas") or {}
+        top = max(u.values(), default=0)
+        taught = {hira(str((cur.get(x) or {}).get(f) or "").split(".")[0]) for f in ("lectura", "lectura2")}
+        return {o for o in s["on"] if not u or u.get(hira(o), 0) >= max(2, top * 0.1) or hira(o) in taught}
+    own = comp in srcs and r in used(comp)
+    sib = [x for x, s in srcs.items() if x not in (k, comp) and r in s["on"] and r in used(x)
+           and (s.get("fonetico_kvg") == comp or str((cur.get(x) or {}).get("fonetico") or "")[:1] == comp)]
+    sib.sort(key=lambda x: (srcs[x].get("grado") or 99, srcs[x].get("freq_kanjidic") or 9999))
+    return comp, r, own, sib
+
+
+def fon_html(items, k):
+    srcs = {x: it["src"] for x, it in items.items() if it.get("src")}
+    cur = {x: items[x]["cur"] for x in srcs}
+    fo = cur[k].get("fonetico") or ""
+    comp, r, own, sib = fon_family(srcs, cur, k)
+    if not r:
+        return html.escape(fo)
+    out = f"{ja(comp)} → {r}"
+    if sib:
+        out += f' <span class="kz-small">(familia: {ja("、".join(sib[:4]))})</span>'
+    return out
+
+
 def kanji_record(items, k, level, ambig):
     it = items[k]
     c, s = it["cur"], it["src"]
@@ -513,7 +546,7 @@ def kanji_record(items, k, level, ambig):
         "Mnemotecnia de lectura 2": html.escape(c.get("mnemo_lectura2", "")),
         "Radicales": rad_html,
         "Componentes": comp_html(items, k),
-        "Componente fonético": html.escape(c.get("fonetico", "")),
+        "Componente fonético": fon_html(items, k),
         "Componente semántico": html.escape(c.get("semantico", "")),
         "Número de trazos": str(s["trazos"]),
         "Diagrama de trazos": f'<img src="kvg-{ord(k):05x}.svg" alt="Orden de trazos de {k}">' if kvg_svg(k) else "",

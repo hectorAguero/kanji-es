@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 import sys
 import tempfile
 from pathlib import Path
@@ -46,6 +47,9 @@ def text_problems(where: str, field: str, v, errs: list, maxlen: int) -> None:
         errs.append(f"{where}: «{field}» contiene llaves dobles o HTML")
     if len(v) > maxlen:
         errs.append(f"{where}: «{field}» es demasiado largo ({len(v)} > {maxlen} caracteres)")
+
+
+FUENTES = json.loads((build.BUILD / "kanji_fuentes.json").read_text(encoding="utf-8"))["kanji"]
 
 
 def check_kanji_file(path: Path) -> tuple[list, list]:
@@ -118,6 +122,12 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
         fon_r = {build.hira(x) for x in re.findall(r"[ァ-ヿ]+", fon)}
         if fon and fon_r and not fon_r & taught:
             errs.append(f"{k}: «fonetico» {fon} da una lectura que ninguna tarjeta enseña ({'/'.join(sorted(taught))}); quítalo y explícalo en notas si hace falta")
+        if fon and fon_r:
+            comp, r, own, sib = build.fon_family(FUENTES, data, k)
+            sord = lambda x: unicodedata.normalize("NFD", x).replace("\u3099", "").replace("\u309a", "")
+            near = any(sord(o) == sord(r) for o in FUENTES.get(comp, {}).get("on", []))
+            if comp in FUENTES and not own and not near and not sib:
+                errs.append(f"{k}: «fonetico» {fon}: {comp} por sí solo se lee {'/'.join(FUENTES[comp]['on'])} y ningún otro kanji Jōyō de su familia se lee {r}; la pista confunde. Quítala")
         if fon and (c.get("mnemo_lectura") or c.get("mnemo_lectura2")):
             warns.append(f"{k}: tiene «fonetico» y además mnemo_lectura; sobra una de las dos pistas")
         for f, lf in (("ejemplos", "lectura"), ("ejemplos2", "lectura2")):
