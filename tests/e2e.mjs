@@ -121,6 +121,7 @@ console.log('Lectura (Desktop)');
 await open('人 · 2 · Lectura');
 await page.screenshot({ path: path.join(shots, '04-anverso-lectura.png') });
 ok((await text('.kz-rtype')).includes("on'yomi"), 'el anverso indica que se pide la on\'yomi');
+ok(await page.$eval('.kz-rtype', (e) => e.classList.contains('kz-on') && e.textContent.startsWith('音')), 'la etiqueta on\'yomi es sólida y lleva 音 (no depende solo del color)');
 await page.click('#typeans');
 await page.type('#typeans', 'ni');
 ok(await page.$eval('#typeans', (e) => e.value) === 'に', 'convierte rōmaji a kana mientras se escribe');
@@ -144,6 +145,7 @@ ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), 
 
 await open('人 · 3 · Segunda lectura');
 ok((await text('.kz-rtype')).includes("kun'yomi"), 'la segunda tarjeta de 人 pide la kun\'yomi (anversos distintos)');
+ok(await page.$eval('.kz-rtype', (e) => e.classList.contains('kz-kun') && e.textContent.startsWith('訓')), 'la etiqueta kun\'yomi es de contorno y lleva 訓');
 await typeAndEnter('hito');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«hito» → ひと es correcta');
 

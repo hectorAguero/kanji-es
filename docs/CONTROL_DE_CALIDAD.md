@@ -95,3 +95,18 @@ No adoptado, con motivo:
 - **Segundas tarjetas para 体 (からだ) y 土 (つち):** no llegan al umbral de uso en compuestos; la palabra suelta se explica en las notas y se aprende como vocabulario.
 - **Formulario propio con botón «Comprobar» en todas las plataformas (idea de mazo-1):** duplicaría la caja de respuesta en AnkiDroid y AnkiMobile. Se mantiene la caja nativa; en el móvil, la tecla Intro del teclado debería dar el mismo aviso con reintento (sin verificar en un dispositivo real).
 - **Preset de opciones propio y formato `.anki21`:** genanki no los genera. El orden ya funciona con las opciones por defecto (orden de recogida «Mazo»). Se revisará al construir el mazo completo.
+
+## Council de color (GPT Sol 7,5 · Gemini 4 Neon 7,5 · Claude Fable 5.2 7)
+
+Pregunta: ¿color distinto por tipo de tarjeta (significado / on'yomi / kun'yomi) y reverso teñido según acierto o fallo?
+
+| Propuesta | GPT | Neon | Fable | Decisión |
+|---|---|---|---|---|
+| Significado vs lectura | Sí, solo la barra | Parcial, solo la barra | Parcial, solo la barra | **Adoptado**: en oscuro la barra de significado pasa a clara (`#d9d9de`); lectura sigue casi negra con borde. Misma regla en ambos temas: barra clara = significado, oscura = lectura. |
+| Color on vs kun | No (texto) | Sí (color + forma + 音/訓) | No (forma) | **Sin color nuevo** (2 de 3). Etiqueta a 14 px: on = sólida con 音, kun = contorno con 訓. |
+| Teñir el reverso | Parcial (solo el bloque) | Parcial (solo el bloque) | No | **Solo el bloque del resultado** (2 de 3), con los tokens `--kz-*-bg`; nunca la página entera. «Sin respuesta» queda neutro. |
+| Ámbar de aviso (4,07:1) | Corregir | Corregir | Corregir | **Adoptado**: `#8a5700` (5,64:1); pastilla con texto blanco en claro. |
+| Componente en oscuro (3,68:1) y rótulo con opacidad | — | — | Corregir | **Adoptado**: `#1565c0` en ambos temas; sin `opacity` en el rótulo. |
+
+Rechazado por los tres: teñir el fondo de toda la tarjeta (fatiga en sesiones largas; el fondo de `.card` no cubre toda la pantalla en todos los clientes) y tocar el héroe magenta/azul.
+Contraste comprobado con script para todos los pares nuevos: todos ≥ 4,5:1. Sin verificar todavía en AnkiDroid, AnkiMobile ni en el tema oscuro de AnkiWeb.

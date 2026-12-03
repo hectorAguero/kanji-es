@@ -17,10 +17,16 @@
   --kz-ok-bg: #e7f4e8;
   --kz-bad: #c62828;
   --kz-bad-bg: #fbe9e9;
-  --kz-warn: #a86b00;
+  --kz-warn: #8a5700;
   --kz-warn-bg: #fff4dc;
+  --kz-warn-on: #ffffff;
+  --kz-ok-text: #245b36;
+  --kz-bad-text: #8b252c;
+  --kz-warn-text: #754900;
   --kz-ok-fill: #2e7d32;
   --kz-bad-fill: #c62828;
+  --kz-chip: #ececea;
+  --kz-reading-edge: transparent;
   --kz-ja: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", YuGothic, Meiryo,
     "Noto Sans CJK JP", "Noto Sans JP", "Source Han Sans JP", sans-serif;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, var(--kz-ja);
@@ -39,16 +45,22 @@
   --kz-panel: #202024;
   --kz-line: #34343a;
   --kz-kanji: #d81b60;
-  --kz-comp: #1e88e5;
-  --kz-meaning-bar: #2a2a2f;
-  --kz-meaning-fg: #ececee;
+  --kz-comp: #1565c0;
+  --kz-meaning-bar: #d9d9de;
+  --kz-meaning-fg: #18181b;
   --kz-reading-bar: #050506;
+  --kz-reading-edge: #3f3f46;
+  --kz-chip: #2a2a2f;
   --kz-ok: #66bb6a;
   --kz-ok-bg: #16301a;
   --kz-bad: #ef5350;
   --kz-bad-bg: #3a1717;
   --kz-warn: #ffca28;
   --kz-warn-bg: #3a2f12;
+  --kz-warn-on: #1d1d1f;
+  --kz-ok-text: #b9e6c0;
+  --kz-bad-text: #ffd1d4;
+  --kz-warn-text: #ffe09a;
   --kz-ok-fill: #2e7d32;
   --kz-bad-fill: #c62828;
 }
@@ -74,7 +86,7 @@
   display: inline-block;
 }
 .kz-char img { height: 1em; width: auto; vertical-align: -0.1em; }
-.kz-kind { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.kz-kind { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
 
 /* Barra de pregunta: significado (claro) y lectura (oscuro) */
 .kz-prompt {
@@ -86,7 +98,10 @@
   background: var(--kz-meaning-bar);
   color: var(--kz-meaning-fg);
 }
-.kz-reading .kz-prompt { background: var(--kz-reading-bar); color: var(--kz-reading-fg); }
+.kz-reading .kz-prompt {
+  background: var(--kz-reading-bar); color: var(--kz-reading-fg);
+  box-shadow: inset 0 0 0 1px var(--kz-reading-edge);
+}
 
 /* Caja de respuesta nativa de Anki */
 .kz-input { margin: 12px 16px 0; }
@@ -120,7 +135,10 @@
 }
 
 /* Resultado */
-.kz-result { margin: 12px 16px 0; }
+.kz-result { margin: 12px 16px 0; padding: 8px; border-radius: 14px; }
+.kz-result.kz-correct { background: var(--kz-ok-bg); }
+.kz-result.kz-wrong { background: var(--kz-bad-bg); }
+.kz-result.kz-warn { background: var(--kz-warn-bg); }
 .kz-result:empty { display: none; }
 .kz-typed {
   display: flex; align-items: center; justify-content: center; gap: 10px;
@@ -128,12 +146,13 @@
 }
 .kz-correct .kz-typed { background: var(--kz-ok-fill); }
 .kz-wrong .kz-typed { background: var(--kz-bad-fill); }
-.kz-warn .kz-typed, .kz-empty .kz-typed { background: var(--kz-warn); color: #1d1d1f; }
+.kz-warn .kz-typed { background: var(--kz-warn); color: var(--kz-warn-on); }
+.kz-empty .kz-typed { background: var(--kz-muted); color: var(--kz-panel); }
 .kz-icon { font-size: 22px; }
 .kz-verdict { text-align: center; font-size: 15px; margin-top: 6px; color: var(--kz-muted); }
-.kz-correct .kz-verdict { color: var(--kz-ok); }
-.kz-wrong .kz-verdict { color: var(--kz-bad); }
-.kz-warn .kz-verdict { color: var(--kz-warn); }
+.kz-correct .kz-verdict { color: var(--kz-ok-text); }
+.kz-wrong .kz-verdict { color: var(--kz-bad-text); }
+.kz-warn .kz-verdict { color: var(--kz-warn-text); }
 .kz-result { animation: kzIn calc(.18s * var(--kz-motion)) ease-out; }
 @keyframes kzIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
 
@@ -147,8 +166,13 @@
 .kz-sub { color: var(--kz-muted); font-size: 16px; margin-top: 2px; }
 .kz-tag {
   display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 99px;
-  background: var(--kz-meaning-bar); color: var(--kz-meaning-fg); vertical-align: middle;
+  background: var(--kz-chip); color: var(--kz-fg); vertical-align: middle;
 }
+.kz-rtype.kz-on, .kz-rtype.kz-kun { font-size: 14px; font-weight: 700; padding: 1px 10px; }
+.kz-rtype.kz-on { background: var(--kz-fg); color: var(--kz-panel); }
+.kz-rtype.kz-kun { background: transparent; color: var(--kz-fg); box-shadow: inset 0 0 0 1.5px currentColor; }
+.kz-prompt .kz-rtype.kz-on { background: var(--kz-reading-fg); color: var(--kz-reading-bar); }
+.kz-prompt .kz-rtype.kz-kun { color: var(--kz-reading-fg); }
 
 /* Calificación */
 .kz-grade { margin: 12px 16px 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; }
@@ -191,7 +215,7 @@ kbd {
 .kz-ja { font-family: var(--kz-ja); }
 .kz-mnemo { border-left: 3px solid var(--kz-kanji); padding-left: 10px; }
 .kz-comp .kz-mnemo { border-left-color: var(--kz-comp); }
-.kz-c { display: inline-block; margin: 2px 6px 2px 0; padding: 2px 10px; border-radius: 8px; background: var(--kz-meaning-bar); }
+.kz-c { display: inline-block; margin: 2px 6px 2px 0; padding: 2px 10px; border-radius: 8px; background: var(--kz-chip); }
 .kz-c .kz-ja { font-size: 20px; }
 .kz-cimg { height: 1.2em; width: auto; vertical-align: -0.25em; }
 .nightMode .kz-cimg, .night_mode .kz-cimg { filter: invert(1); }

@@ -404,7 +404,13 @@
 
   function setRType(d) {
     var els = document.querySelectorAll('.kz-rtype');
-    for (var i = 0; i < els.length; i++) if (d['r' + d.slot]) els[i].textContent = typeLabel(d['r' + d.slot].type);
+    var r = d['r' + d.slot];
+    if (!r) return;
+    // Forma y prefijo, no solo color: on = etiqueta sólida 音, kun = contorno 訓.
+    for (var i = 0; i < els.length; i++) {
+      els[i].textContent = (r.type === 'on' ? '音 ' : '訓 ') + typeLabel(r.type);
+      els[i].classList.add(r.type === 'on' ? 'kz-on' : 'kz-kun');
+    }
   }
 
   KZ.front = function () {
