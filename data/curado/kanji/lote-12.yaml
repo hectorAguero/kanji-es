@@ -16,7 +16,6 @@
   componentes: [亻, 固]
   fonetico: 固 (コ)
   mnemo_significado: Una persona (亻) deja endurecer (固) el yeso de su huella. El dibujo identifica a un solo individuo.
-  mnemo_lectura: Cada cosa se cuenta por separado → こ.
   ejemplos: [[個人, こじん, individuo; particular], [個性, こせい, individualidad], [一個, いっこ, una unidad]]
   notas: 個 (こ) se usa como contador de objetos. En 一個 (いっこ) la consonante doble viene de 一.
   similares: [固]
@@ -45,7 +44,7 @@
   secundarios: [especialidad, uso exclusivo]
   lectura: せん
   componentes: [由, 寸]
-  mnemo_significado: Dos flautas difieren en dimensión (寸) por una pulgada. Un aprendiz busca la razón (由) por la que suenan distinto y en eso decide especializarse.
+  mnemo_significado: Un aprendiz busca la razón (由) por la que dos flautas suenan distinto; una mide una pulgada (寸) más. En eso decide especializarse.
   ejemplos: [[専門, せんもん, especialidad], [専攻, せんこう, especialidad académica], [専用, せんよう, de uso exclusivo]]
   notas: 専ら (もっぱら) significa principalmente o exclusivamente.
   similares: [博]
@@ -344,14 +343,12 @@
   secundarios: [arrestar]
   aceptadas_extra: [capturar]
   lectura: ほ
-  lectura2: つか.まえる
-  motivo_lectura: ほ aparece en 逮捕 y 捕獲 y se repite en la serie de 甫. つか(まえる) es la forma cotidiana de «atrapar» y forma pareja con 捕まる.
+  motivo_lectura: ほ aparece en 逮捕 y 捕獲 y se repite en la serie de 甫.
   componentes: [扌, 甫]
   fonetico: 甫 (ホ)
   mnemo_significado: Una mariquita alza el vuelo desde el semillero (甫). Ya tienes abierta la mano (扌) con la que la vas a atrapar.
   ejemplos: [[捕獲, ほかく, captura], [逮捕, たいほ, arresto], [捕手, ほしゅ, receptor (béisbol)]]
-  ejemplos2: [[捕まえる, つかまえる, atrapar], [捕まる, つかまる, quedar atrapado; ser arrestado]]
-  notas: También se lee と(らえる) en 捕らえる (とらえる, capturar) y と(る) en 捕る (とる, atrapar, por ejemplo un pez).
+  notas: 捕まえる (つかまえる) es el verbo cotidiano «atrapar»; su pareja intransitiva es 捕まる (つかまる, ser atrapado). También se lee と(らえる) en 捕らえる (とらえる, capturar) y と(る) en 捕る (とる, atrapar, por ejemplo un pez).
   similares: [補, 浦]
 
 免:
@@ -593,14 +590,14 @@
   similares: [称, 張]
 
 象:
-  significado: elefante
-  secundarios: [imagen, forma, imitar]
-  lectura: ぞう
-  motivo_lectura: ぞう es la lectura de 象, la palabra «elefante», y de 象牙. しょう es más productiva en compuestos como 印象 y 現象.
+  significado: fenómeno
+  secundarios: [elefante, imagen, forma]
+  lectura: しょう
+  motivo_lectura: しょう es la lectura de los compuestos frecuentes 印象, 現象 y 対象, que expresan el sentido principal.
   componentes: [𠂊, 豕]
-  mnemo_significado: En el dibujo del jabalí (豕) las líneas de arriba se doblan como un codo (𠂊) y se alargan en una trompa. Ahora parece un elefante.
-  ejemplos: [[象, ぞう, elefante], [象牙, ぞうげ, marfil]]
-  notas: En 印象 (いんしょう, impresión) y 現象 (げんしょう, fenómeno), 象 se lee しょう.
+  mnemo_significado: Un jabalí (豕) se tapa los ojos con el codo (𠂊); en el cielo brillan dos arcoíris a la vez. Nunca había visto tal fenómeno.
+  ejemplos: [[印象, いんしょう, impresión], [現象, げんしょう, fenómeno], [対象, たいしょう, objeto; destinatario]]
+  notas: Suelto, 象 se lee ぞう y significa «elefante» (象, ぞう); también en 象牙 (ぞうげ, marfil). 気象 (きしょう) es el tiempo atmosférico.
   similares: [像, 家]
 
 汽:

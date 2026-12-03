@@ -15,7 +15,6 @@
   componentes: [⻖, 皆]
   fonetico: 皆 (カイ)
   mnemo_significado: La colina (⻖) tiene una escalera en la ladera. Al subirla, todos (皆) llegan a la misma planta.
-  mnemo_lectura: El caimán subió las escaleras hasta la segunda planta → かい.
   ejemplos: [[二階, にかい, segundo piso], [階段, かいだん, escalera], [段階, だんかい, etapa]]
   notas: Se usa como contador de pisos, por ejemplo en 一階 (いっかい, planta baja).
 但:
@@ -107,8 +106,7 @@
   significado: uso general
   lectura: はん
   componentes: [氵, 凡]
-  componentes_nombres: {凡: corriente}
-  mnemo_significado: Un grifo de agua (氵) corriente (凡) sirve para llenar una olla, regar una maceta o lavarse las manos. Es un grifo de uso general.
+  mnemo_significado: Un grifo de agua (氵) ordinario (凡) sirve para llenar una olla, regar una maceta o lavarse las manos. Es un grifo de uso general.
   ejemplos: [[汎, はん, pan- (prefijo)], [汎用, はんよう, uso general]]
   notas: Se usa al principio de palabras con el sentido de pan- o de alcance amplio, como 汎用 (はんよう).
 歌:
@@ -242,7 +240,7 @@
   aceptadas_extra: [reglamentación]
   lectura: き
   componentes: [夫, 見]
-  mnemo_significado: Tu esposo (夫) se acerca para ver (見) si el letrero del jardín respeta la altura que exige la regulación.
+  mnemo_significado: Tu esposo (夫) se acerca a ver (見) si la valla del jardín respeta la altura que exige la regulación.
   ejemplos: [[規制, きせい, regulación; restricción], [規則, きそく, regla], [規模, きぼ, escala; magnitud]]
   notas: 定規 (じょうぎ) significa regla para medir o trazar líneas.
   similares: [視]
@@ -316,7 +314,7 @@
   mnemo_significado: Las tres chispas (⺍) te hacen levantar la cubierta (冖) para ver (見) el dibujo que acabas de recordar.
   ejemplos: [[感覚, かんかく, sensación; sentido], [錯覚, さっかく, ilusión perceptiva], [自覚, じかく, conciencia de uno mismo]]
   ejemplos2: [[覚える, おぼえる, aprender; memorizar], [見覚え, みおぼえ, recuerdo de haber visto algo]]
-  notas: En 目が覚める (めがさめる) significa despertar. 目覚まし (めざまし) es un despertador.
+  notas: 覚えている (おぼえている) es «recordar» (tener algo en la memoria). En 目が覚める (めがさめる) significa despertar. 目覚まし (めざまし) es un despertador.
   similares: [学]
 浦:
   significado: bahía
@@ -483,8 +481,7 @@
   secundarios: [precintar, cerrar]
   lectura: ふう
   componentes: [圭, 寸]
-  componentes_nombres: {寸: dimensión}
-  mnemo_significado: La doble tierra (圭) del sello de arcilla tiene la dimensión (寸) justa para tapar el agujero que quieres sellar.
+  mnemo_significado: La doble tierra (圭) del sello de arcilla mide una pulgada (寸) justa para tapar el agujero que quieres sellar.
   ejemplos: [[封筒, ふうとう, sobre], [密封, みっぷう, cierre hermético], [同封, どうふう, inclusión en el mismo sobre]]
   notas: En 封建 (ほうけん, feudalismo), 封 se lee ほう.
   similares: [街]
@@ -523,8 +520,7 @@
   aceptadas_extra: [funcionario público, funcionario]
   lectura: り
   componentes: [丈, 口]
-  componentes_nombres: {丈: robusto}
-  mnemo_significado: Un hombre robusto (丈) asoma por la boca (口) de la ventanilla. Es el oficial del gobierno.
+  mnemo_significado: Un hombre de gran estatura (丈) asoma por la boca (口) de la ventanilla. Es el oficial del gobierno.
   ejemplos: [[官吏, かんり, funcionario público], [吏員, りいん, empleado público]]
   similares: [史, 使]
 使:

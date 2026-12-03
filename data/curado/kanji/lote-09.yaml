@@ -72,7 +72,7 @@
 期:
   significado: período
   secundarios: [plazo, fecha prevista]
-  aceptadas_extra: [periodo, lapso]
+  aceptadas_extra: [lapso]
   lectura: き
   motivo_lectura: き domina en compuestos y es la lectura que comparte con 基, 棋 y 旗.
   componentes: [其, 月]
@@ -236,14 +236,14 @@
   significado: alinear
   secundarios: [alinearse, corriente]
   aceptadas_extra: [poner en fila]
-  lectura: なら.ぶ
+  lectura: なら.べる
   lectura2: へい
-  motivo_lectura: ならぶ es el verbo básico para ponerse en fila. へい aparece en compuestos como 並行 y 並列.
+  motivo_lectura: ならべる es el verbo básico para alinear o poner cosas en fila. へい aparece en compuestos como 並行 y 並列.
   componentes: [八, 一, 业]
   mnemo_significado: Ocho (八) macetas esperan junto a la valla (业). El trazo de uno (一) marca dónde las vas a alinear.
-  ejemplos: [[並ぶ, ならぶ, ponerse en fila], [立ち並ぶ, たちならぶ, levantarse en hilera]]
+  ejemplos: [[並べる, ならべる, alinear; poner en fila], [並べ替える, ならべかえる, reordenar]]
   ejemplos2: [[並行, へいこう, marcha en paralelo], [並列, へいれつ, disposición en paralelo]]
-  notas: 並べる (ならべる) es «alinear algo». 並ぶ (ならぶ) es «ponerse en fila». 並み (なみ) indica lo corriente o habitual.
+  notas: Su pareja intransitiva es 並ぶ (ならぶ, ponerse en fila; alinearse), como en 立ち並ぶ (たちならぶ, estar en hilera). 並み (なみ) indica lo corriente o habitual.
 
 束:
   significado: ramo
@@ -428,8 +428,8 @@
   componentes: [𠂊, 厄]
   mnemo_significado: El codo (𠂊) queda justo encima de la desgracia (厄). Está a un roce de tirar la taza que se balancea en el borde. Qué sitio tan peligroso.
   ejemplos: [[危険, きけん, peligro], [危機, きき, crisis], [危惧, きぐ, temor]]
-  ejemplos2: [[危ない, あぶない, peligroso], [危なっかしい, あぶなっかしい, que parece poco seguro]]
-  notas: También se lee あや en 危うい (あやうい, precario o peligroso) y 危うく (あやうく, por poco).
+  ejemplos2: [[危ない, あぶない, peligroso]]
+  notas: 危なっかしい (あぶなっかしい) es «que parece poco seguro». También se lee あや en 危うい (あやうい, precario o peligroso) y 危うく (あやうく, por poco).
   similares: [厄]
 
 解:
@@ -464,7 +464,6 @@
   componentes: [刑, 土]
   fonetico: 刑 (ケイ)
   mnemo_significado: Qué pena (刑) da que se borre la forma en la tierra (土) húmeda. Te quedó tan bien que querías hacer un molde de ese tipo.
-  mnemo_lectura: En el «catálogo», cada página muestra un tipo distinto → かた.
   ejemplos: [[型, かた, tipo], [新型, しんがた, nuevo modelo], [血液型, けつえきがた, grupo sanguíneo]]
   ejemplos2: [[典型, てんけい, ejemplo típico], [模型, もけい, modelo a escala], [原型, げんけい, modelo original]]
   similares: [形, 刑]
@@ -605,7 +604,7 @@
   componentes: [女, 少]
   mnemo_significado: Una mujer (女) añade un poco (少) de pimienta al helado. Lo prueba y se sorprende de su sabor peculiar.
   ejemplos: [[妙, みょう, raro], [奇妙, きみょう, extraño], [絶妙, ぜつみょう, de gran maestría]]
-  notas: También se lee びょう en 微妙 (びみょう, sutil o delicado).
+  notas: En 微妙 (びみょう, sutil o delicado), 妙 se lee みょう; び es la lectura de 微.
   similares: [秒, 抄]
 
 怪:
