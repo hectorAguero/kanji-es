@@ -321,7 +321,8 @@ def collisions(items):
             owners = primary.get(a, [])
             others = [x for x in kanji_only if x[:-3] not in owners]
             if owners and others:
-                errors.append(f"«{a}» es el significado principal de {owners[0]} y también se acepta en {others}")
+                # Sin tarjetas inversas no hay ambigüedad: aceptar «cielo» en 天 no confunde con 空.
+                warnings.append(f"«{a}» es el significado principal de {owners[0]} y también se acepta en {others}")
             elif not owners:
                 warnings.append(f"Respuesta secundaria compartida por varios kanji: «{a}» → {kanji_only}")
         elif len(ks) > 1:

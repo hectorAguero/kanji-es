@@ -12,6 +12,7 @@ Cómo se escribe el contenido de los 2.106 kanji que faltan (el prototipo ya cub
 ## Público y tono
 
 - Hispanohablante principiante, de España o de América. Español neutro: sin «vosotros», sin regionalismos, vocabulario común a ambos lados.
+- **Prohibido en texto visible** (mnemotecnias, notas, glosas, secundarios): *coger* (usa *tomar, agarrar*), *coche* (*auto, vehículo*), *tarta* (*pastel*), *tumbarse* (*acostarse*), *ordenador* (*computadora*), *móvil* (*teléfono*), *chile*, *zumo* (*jugo*), *patata* (*papa*), *gafas* (*lentes*), *aparcar* (*estacionar*). Las variantes regionales sí van en `aceptadas_extra` para que valgan al escribir (車: auto, coche, carro). El validador lo comprueba.
 - La tarjeta ignora tildes y ñ al comparar, pero el contenido se escribe con ortografía correcta.
 
 ## Formato de un kanji
@@ -26,7 +27,7 @@ Cómo se escribe el contenido de los 2.106 kanji que faltan (el prototipo ya cub
   motivo_lectura: やす(む) es la palabra básica; きゅう es la más productiva en compuestos (休日).
   componentes: [亻, 木]
   mnemo_significado: Una persona (亻) apoyada en un árbol (木) se para a descansar.
-  mnemo_lectura: Me tumbo a descansar y digo «¡ya está, ya es mucho!» → やすむ.
+  mnemo_lectura: Después de tanto trabajo, ¡ya se sube a la cama a descansar! → やすむ.
   ejemplos: [[休む, やすむ, descansar], [休み, やすみ, vacaciones; descanso]]
   ejemplos2: [[休日, きゅうじつ, día festivo], [休憩, きゅうけい, pausa]]
   notas: En compuestos se lee きゅう.
@@ -38,32 +39,34 @@ Claves permitidas: `significado, secundarios, aceptadas_extra, lectura, lectura2
 ### Significado
 
 - **`significado`**: 1 a 3 palabras, en minúscula. Es la respuesta principal y se muestra en grande. Elige el sentido más útil para aprender el kanji, partiendo de los significados de KANJIDIC2 y de las palabras de ejemplo, no de una traducción literal del inglés. Verbos en infinitivo; adjetivos en masculino singular; sustantivos sin artículo.
-- **Debe ser único en todo el mazo.** Si dos kanji significan casi lo mismo (思 pensar, 考 considerar), busca el matiz que los distingue. El validador falla si el principal coincide con el de otro kanji, o si una respuesta aceptada es el principal de otro kanji.
+- **El más útil para un principiante, sin «reservar» palabras para kanji futuros.** 天 es «cielo», no «firmamento»; 中 es «dentro» o «centro», no un término raro. El principal debe ser único en todo el mazo: si al validar choca con otro kanji ya curado, busca el matiz (思 pensar, 考 considerar). Las respuestas **aceptadas sí pueden coincidir** con el principal de otro kanji (no hay tarjetas inversas): 天 acepta «cielo» aunque otro kanji lo use; solo da un aviso.
+- El sentido que enseñan las palabras básicas manda: 者 «persona (que…)» por 医者, 記者; 太 «grueso» (太い), no «gordo».
 - **`secundarios`** (0–3): otros sentidos habituales. **`aceptadas_extra`**: sinónimos o formas que también deben valer (femenino, plural, un número «3»). No pongas significados demasiado genéricos.
 
 ### Lecturas
 
 - **`lectura`**: por defecto, `lectura_propuesta` del paquete. Puedes cambiarla si otra es claramente más útil, explicándolo en `motivo_lectura`. Debe figurar en KANJIDIC2 (`on`/`kun` del paquete). On'yomi en hiragana; kun'yomi con punto antes del okurigana (`あか.るい`).
-- **`lectura2`**: solo si el paquete la propone o si de verdad hay dos lecturas imprescindibles. Debe ser **de la otra familia** (on frente a kun): con dos lecturas de la misma familia, las dos tarjetas serían iguales. La otra lectura frecuente de la misma familia va a `notas`.
+- **`lectura2`**: solo si el paquete la propone **o** si la palabra suelta es vocabulario básico (nivel N5–N4) que da sentido al kanji. Debe ser **de la otra familia** (on frente a kun): con dos lecturas de la misma familia, las dos tarjetas serían iguales. La otra lectura frecuente de la misma familia va a `notas`. Objetivo: no más de un tercio del lote con segunda tarjeta, salvo kanji muy básicos.
+- **Nunca** el contador 〜つ como tarjeta (八つ, 九つ): va en `notas`. Cuando el recuento del paquete prefiera una forma derivada, elige la palabra nuclear que coincide con el significado: 上 うえ, 入 はい.る, 出 で.る (no あげる, いれる, だす).
 - **`motivo_lectura`**: una o dos frases. Obligatorio si cambias la propuesta o si hay `lectura2`.
 
 ### Componentes
 
 - **`componentes`**: por defecto, los de `componentes_kanjivg` del paquete y en ese orden (campo `c`). Cada uno debe ser un kanji Jōyō o un componente definido en `data/curado/componentes/`. Lista vacía si el kanji no se descompone.
 - **`componentes_nombres`**: cuando un componente significa otra cosa en este kanji (月 como «carne» en 胸, 王 como «joya» en 理). Ejemplo: `{月: carne}`.
-- **`fonetico`**: solo si `fonetico_kanjivg` lo indica y ayuda (el componente aporta la lectura on).
+- **`fonetico`**: solo si el componente aporta la misma on'yomi en al menos dos kanji Jōyō (青→清・晴・精). La etiqueta de KanjiVG sola no basta (癶 no predice はつ en 発).
 
 ### Mnemotecnias
 
-- **`mnemo_significado`** (obligatoria, ≤ 200 caracteres recomendados): una imagen o mini historia original que **une los componentes, con sus nombres, y termina en el significado**. Ejemplo: «Una persona (亻) apoyada en un árbol (木) se para a descansar». Sin componentes: describe la forma.
-- **`mnemo_lectura`** (opcional, ≤ 200): solo si hay un gancho natural en español (palabra o expresión que suene parecida) que conecte con el significado. Formato: historia breve que acaba en `→ かな`. No la fuerces: mejor ninguna que una rebuscada.
+- **`mnemo_significado`** (obligatoria, ≤ 200 caracteres recomendados): una imagen o mini historia original que **une los componentes, con su nombre exacto en el mazo, y termina en el significado principal** (no en un secundario). Ejemplo: «Una persona (亻) apoyada en un árbol (木) se para a descansar». Debe coincidir con el dibujo: no inventes trazos ni componentes que no están (行 no tiene dos 彳). Sin componentes: describe la forma.
+- **`mnemo_lectura`** (opcional, ≤ 200; **omitirla es lo normal**): solo si una palabra española común contiene exactamente esos sonidos, con las mismas vocales y la misma longitud (て en «te tiendo la mano» sí; «foto» por ふと, «toro» por とお, «gol» por ごう, no). Sin nombres propios ni palabras que el alumno pueda no conocer («sha»). Formato: historia breve que acaba en `→ かな`.
 - Concretas y visuales. Nada violento, sexual, ofensivo ni basado en estereotipos.
 - **No son etimología.** Nunca escribas «originalmente significaba», «en chino antiguo», etc. en una mnemotecnia. Lo histórico va en `origen`, y solo si es una explicación aceptada (pictogramas evidentes: 山, 木). Si dudas, omite `origen`.
 
 ### Ejemplos
 
-- **`ejemplos`**: 2 o 3 palabras de `ejemplos_candidatos` **bajo la clave de la lectura objetivo** (o una variante con cambio de sonido de ella). Copia `palabra` y `lectura` exactamente; el validador comprueba en JMdict que la palabra existe y usa esa lectura.
-- El significado en español: breve (≤ 40 caracteres), natural y fiel a las glosas `en`/`es`. Varios sentidos se separan con «;».
+- **`ejemplos`**: 2 o 3 palabras, preferentemente de `ejemplos_candidatos` **bajo la clave de la lectura objetivo** (o una variante con cambio de sonido de ella). Puedes usar otra palabra frecuente si la conoces bien: el validador comprueba en JMdict que existe, que es de uso frecuente y que usa esa lectura. Copia `palabra` y `lectura` exactamente.
+- El significado en español: breve (≤ 40 caracteres), natural y **preciso en la acepción**: 以上 «… o más; como mínimo» (incluye el límite), 実際 «realidad; práctica» (sustantivo), 前回 «la vez anterior». Varios sentidos se separan con «;».
 - Prefiere palabras frecuentes y útiles para un principiante. **`ejemplos2`**: lo mismo para `lectura2`.
 
 ### Otros campos

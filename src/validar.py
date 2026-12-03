@@ -28,6 +28,9 @@ KANJI_KEYS = {"significado", "secundarios", "aceptadas_extra", "lectura", "lectu
               "notas", "similares", "variantes_extra"}
 COMP_KEYS = {"nombre", "aceptadas", "descripcion", "mnemotecnia", "svg_de"}
 ETYMO = re.compile(r"etimol|originalmente (significaba|era)|en (el )?chino antiguo|antiguamente significaba|procede del dibujo", re.I)
+# Palabras de uso regional o con otro sentido en parte del mundo hispano: no en texto visible.
+REGIONAL = re.compile(r"\b(coger|coge|cogí|coges|cogido|coche|coches|tarta|tartas|tumbarse|tumbado|me tumbo|ordenador|móvil|"
+                      r"chile|chiles|guay|zumo|patata|patatas|gafas|aparcar|pluma estilográfica)\b", re.I)
 KANA = re.compile(r"^[ぁ-ゟ゠-ヿ・ー]+$")
 
 
@@ -71,6 +74,16 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
         for f, n in (("mnemo_significado", 260), ("mnemo_lectura", 220), ("mnemo_lectura2", 220),
                      ("motivo_lectura", 300), ("notas", 400), ("origen", 160)):
             text_problems(k, f, c.get(f), errs, n)
+        visible = [c.get(f) or "" for f in ("mnemo_significado", "mnemo_lectura", "mnemo_lectura2", "notas", "significado")]
+        visible += [e[2] for f in ("ejemplos", "ejemplos2") for e in (c.get(f) or []) if isinstance(e, list) and len(e) == 3]
+        visible += list(c.get("secundarios") or [])
+        reg = sorted({m.group(0).lower() for t in visible if isinstance(t, str) for m in REGIONAL.finditer(t)})
+        if reg:
+            errs.append(f"{k}: palabras regionales en texto visible {reg}; usa español neutro (pueden ir en aceptadas_extra)")
+        if c.get("lectura2") and str(c["lectura2"]).endswith(".つ"):
+            errs.append(f"{k}: «lectura2» es el contador 〜つ; va en notas, no como tarjeta")
+        if c.get("fonetico") and not c.get("motivo_lectura"):
+            warns.append(f"{k}: «fonetico» sin justificar; inclúyelo solo si el componente da la misma on en ≥ 2 kanji Jōyō")
         for f in ("mnemo_significado", "mnemo_lectura", "mnemo_lectura2"):
             if c.get(f) and ETYMO.search(c[f]):
                 errs.append(f"{k}: «{f}» presenta la mnemotecnia como etimología; lo histórico va en «origen»")
