@@ -129,8 +129,9 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
                 if isinstance(e, list) and e and isinstance(e[0], str) and e[0].startswith(k) and len(e[0]) > 1:
                     rest = e[0][1:]
                     U2I = dict(zip("うくぐすつぬぶむる", "いきぎしちにびみり"))
-                    noun = oku[:-1] + U2I.get(oku[-1], "") if oku else ""  # 扱う → 扱い, 匂う → 匂い
-                    if all("ぁ" <= ch <= "ゟ" for ch in rest) and rest not in (oku, noun) and rest[-1] in "うくぐすつぬぶむるい":
+                    # Sustantivo del mismo verbo: 扱う → 扱い (godan), 悔いる → 悔い (ichidan).
+                    nouns = {oku[:-1] + U2I.get(oku[-1], ""), oku[:-1] if oku.endswith("る") else None} if oku else set()
+                    if all("ぁ" <= ch <= "ゟ" for ch in rest) and rest != oku and rest not in nouns and rest[-1] in "うくぐすつぬぶむるい":
                         errs.append(f"{k}: el ejemplo {e[0]} es otro verbo/adjetivo, no {k}{oku} ({target}); va en notas")
         main = {build.fold(x) for x in [c.get("significado") or ""] + list(c.get("secundarios") or []) if isinstance(x, str)}
         dup = [x for x in c.get("aceptadas_extra") or [] if isinstance(x, str) and build.fold(x) in main]
