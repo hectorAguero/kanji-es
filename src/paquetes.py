@@ -61,7 +61,10 @@ def main() -> None:
 
     # Nombres ya fijados: componentes curados y significado principal de los kanji ya curados.
     # Se regeneran antes de cada tanda para que las mnemotecnias usen los nombres del mazo.
+    tabla_path = CURADO / "significados.yaml"
+    tabla = yaml.safe_load(tabla_path.read_text(encoding="utf-8")) if tabla_path.exists() else {}
     names = {ch: c["nombre"] for ch, c in proto["componentes"].items()}
+    names.update(tabla)
     names.update({k: c["significado"] for k, c in proto["kanji"].items()})
     for f in sorted((CURADO / "componentes").glob("*.yaml")):
         names.update({ch: c["nombre"] for ch, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items()})
@@ -75,8 +78,6 @@ def main() -> None:
 
     # Significado principal fijado en la tabla global (src/significados.py) y series fonéticas:
     # kanji Jōyō con el mismo componente fonético según KanjiVG y sus on'yomi.
-    tabla_path = CURADO / "significados.yaml"
-    tabla = yaml.safe_load(tabla_path.read_text(encoding="utf-8")) if tabla_path.exists() else {}
     series: dict[str, list[str]] = {}
     for k in order:
         if src[k]["fonetico_kvg"]:
