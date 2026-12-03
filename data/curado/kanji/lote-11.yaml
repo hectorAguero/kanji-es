@@ -7,12 +7,11 @@
   secundarios: [agitar, balancear]
   aceptadas_extra: [sacudida]
   lectura: ふ.る
-  motivo_lectura: 'ふ(る) es la más frecuente y es el verbo básico «agitar, sacudir». しん aparece en compuestos más técnicos (振動) y su sonido lo anticipa 辰, igual que en 震 y 唇.'
+  motivo_lectura: 'ふ(る) es la más frecuente y es el verbo básico «agitar, sacudir». しん aparece en compuestos más técnicos (振動).'
   componentes: [扌, 辰]
-  fonetico: 辰 (シン)
   mnemo_significado: 'Una mano (扌) agarra por la cola al dragón zodiacal (辰) y no para de sacudir.'
   ejemplos: [[振る, ふる, agitar; sacudir; mover la mano], [振り返る, ふりかえる, voltearse a mirar; repasar], [振り込み, ふりこみ, transferencia bancaria]]
-  notas: 'On: しん en 振動 (しんどう, vibración) y 不振 (ふしん, mala racha; estancamiento). En compuestos ふり suena ぶり: 身振り (みぶり, gesto).'
+  notas: 'On: しん en 振動 (しんどう, vibración) y 不振 (ふしん, mala racha; estancamiento); el sonido しん lo comparte con 震 y 唇, que también llevan 辰. En compuestos ふり suena ぶり: 身振り (みぶり, gesto).'
   similares: [震, 娠]
 
 易:
@@ -24,7 +23,7 @@
   componentes: [日, 勿]
   mnemo_significado: 'Un día (日) de viento, los banderines (勿) se izan solos: así todo es fácil.'
   ejemplos: [[容易, ようい, fácil; sencillo], [安易, あんい, fácil; a la ligera], [簡易, かんい, simple; simplificado]]
-  ejemplos2: [[易しい, やさしい, fácil; sencillo], [生易しい, なまやさしい, (no) tan fácil]]
+  ejemplos2: [[易しい, やさしい, fácil; sencillo], [生易しい, なまやさしい, fácil (casi siempre con negación)]]
   notas: 'También えき: 貿易 (ぼうえき, comercio exterior). 易しい (fácil) no debe confundirse con 優しい (やさしい, amable).'
   similares: [場, 湯]
 
@@ -47,7 +46,7 @@
   motivo_lectura: 'し es la más productiva en compuestos (指示, 指定); ゆび es la palabra «dedo». Su sonido し lo anticipa 旨, igual que en 脂.'
   componentes: [扌, 旨]
   fonetico: 旨 (シ)
-  mnemo_significado: 'De la mano (扌) sale un dedo que señala el sentido (旨) de la frase en el libro.'
+  mnemo_significado: 'La mano (扌) señala en el libro el sentido (旨) de la frase con un dedo.'
   ejemplos: [[指示, しじ, instrucción; indicación], [指定, してい, designación; reserva (asiento)], [指導, しどう, orientación; enseñanza]]
   ejemplos2: [[指, ゆび, dedo], [親指, おやゆび, pulgar], [指輪, ゆびわ, anillo]]
   notas: 'さ(す) significa «señalar; apuntar»: 指す (さす). Con sonorización: 目指す (めざす, aspirar a).'
@@ -65,15 +64,16 @@
   similares: [芽, 雅]
 
 頃:
-  significado: por entonces
-  secundarios: [hacia, alrededor de, época]
+  significado: alrededor de
+  secundarios: [época, por entonces]
+  aceptadas_extra: [hacia, aproximadamente]
   lectura: ころ
   motivo_lectura: 'ころ/ごろ es prácticamente la única lectura en uso; ころ es la palabra suelta.'
   componentes: [匕, 頁]
-  mnemo_significado: 'Con una cuchara (匕) junto a la cabeza (頁) recuerdas la papilla que comías por entonces.'
-  mnemo_lectura: 'Por entonces cantabas en el coro de la escuela → ころ.'
+  mnemo_significado: 'Con la cuchara (匕) en la mano, tu cabeza (頁) calcula cuándo estará lista la sopa: alrededor de.'
+  mnemo_lectura: 'Alrededor de las ocho empieza el ensayo del coro → ころ.'
   ejemplos: [[頃, ころ, época; momento], [子供の頃, こどものころ, la infancia], [若い頃, わかいころ, la juventud]]
-  notas: 'Detrás de otra palabra suena ごろ: 日頃 (ひごろ, habitualmente), 今頃 (いまごろ, a estas horas), 近頃 (ちかごろ, últimamente).'
+  notas: 'Con horas y fechas suena ごろ: 三時頃 (さんじごろ, alrededor de las tres), 今頃 (いまごろ, a estas horas). Tras una descripción suele ser ころ: 若い頃 (わかいころ), 子供の頃. También ごろ en 日頃 (ひごろ, habitualmente) y 近頃 (ちかごろ, últimamente).'
   similares: [項, 傾]
 
 呉:
@@ -93,7 +93,7 @@
   lectura: しょう
   motivo_lectura: 'しょう cubre casi todo el uso (将来, 将軍).'
   componentes: [⺦, ⺤, 寸]
-  mnemo_significado: 'Apoyado en un tablón (⺦), la garra (⺤) del general mide pulgada (寸) a pulgada el mapa de campaña.'
+  mnemo_significado: 'Apoyada en un tablón (⺦), una garra (⺤) mide pulgada (寸) a pulgada el mapa de campaña: es la mano del general.'
   ejemplos: [[将来, しょうらい, futuro], [将軍, しょうぐん, sogún; general], [将棋, しょうぎ, shogi (ajedrez japonés)]]
   notas: 'En 中将 (ちゅうじょう, teniente general) suena じょう.'
   similares: [状, 壮]
@@ -237,7 +237,7 @@
   componentes: [亠, 从, 十]
   mnemo_significado: 'Dos personas (从) con gorro (亠) de birrete, tras diez (十) años de estudio, por fin van a graduarse.'
   ejemplos: [[卒業, そつぎょう, graduación], [新卒, しんそつ, recién graduado], [大卒, だいそつ, titulado universitario]]
-  notas: 'En 脳卒中 (のうそっちゅう, ictus) suena そっ.'
+  notas: 'En 脳卒中 (のうそっちゅう, derrame cerebral) suena そっ.'
   similares: [率, 午]
 
 劣:
@@ -277,14 +277,16 @@
   similares: [族, 施]
 
 楽:
-  significado: música
-  secundarios: [cómodo, divertido]
+  significado: divertido
+  secundarios: [música, cómodo]
   lectura: がく
-  motivo_lectura: 'がく/がっ es la más frecuente y la que da el significado principal (音楽, 楽器). らく «cómodo» y たの(しい) «divertido» expresan otros sentidos y van en las notas.'
+  lectura2: たの.しい
+  motivo_lectura: 'がく/がっ es la más frecuente en compuestos (音楽, 楽器) y enseña el sentido «música»; たの(しい) es el adjetivo básico «divertido», el significado principal. らく «cómodo» va en las notas.'
   componentes: [白, 冫, 木]
-  mnemo_significado: 'Un tambor blanco (白) sobre un soporte de árbol (木), y a los lados dos trocitos de hielo (冫) que tintinean: suena la música.'
+  mnemo_significado: 'Un tambor blanco (白) sobre un soporte de árbol (木), y a los lados dos trocitos de hielo (冫) que tintinean: tocar música así es divertido.'
   ejemplos: [[音楽, おんがく, música], [楽器, がっき, instrumento musical], [楽譜, がくふ, partitura]]
-  notas: 'らく significa «cómodo; fácil»: 楽 (らく), 気楽 (きらく, despreocupado). たの(しい) significa «divertido»: 楽しい (たのしい), 楽しむ (たのしむ, disfrutar).'
+  ejemplos2: [[楽しい, たのしい, divertido; agradable], [楽しみ, たのしみ, placer; ilusión]]
+  notas: 'らく significa «cómodo; fácil»: 楽 (らく), 気楽 (きらく, despreocupado). Del mismo kun: 楽しむ (たのしむ, disfrutar), 楽しみ (たのしみ, ilusión; ganas).'
   similares: [薬, 率]
 
 路:
@@ -366,7 +368,8 @@
   componentes: [且, 力]
   mnemo_significado: 'Tu fuerza (力) y también (且) la mía: juntas sirven para ayudar.'
   ejemplos: [[援助, えんじょ, ayuda; asistencia], [助言, じょげん, consejo], [助手, じょしゅ, asistente]]
-  ejemplos2: [[助ける, たすける, ayudar; salvar], [助かる, たすかる, salvarse; ser de gran ayuda], [手助け, てだすけ, ayuda]]
+  ejemplos2: [[助ける, たすける, ayudar; salvar], [手助け, てだすけ, ayuda]]
+  notas: 'Pareja intransitiva: 助かる (たすかる, salvarse; ser de gran ayuda).'
   similares: [組, 査]
 
 組:
@@ -507,7 +510,7 @@
   motivo_lectura: 'ゆ es la más productiva (石油, 灯油); あぶら es la palabra básica «aceite». Su sonido ゆ lo anticipa 由.'
   componentes: [氵, 由]
   fonetico: 由 (ユ)
-  mnemo_significado: 'Por alguna razón (由) el aceite nunca se mezcla con el agua (氵): siempre flota encima.'
+  mnemo_significado: 'Por alguna razón (由), lo que flota sobre el agua (氵) sin mezclarse es siempre el aceite.'
   ejemplos: [[石油, せきゆ, petróleo], [灯油, とうゆ, queroseno], [原油, げんゆ, petróleo crudo]]
   ejemplos2: [[油, あぶら, aceite], [油絵, あぶらえ, pintura al óleo]]
   notas: '油断 (ゆだん) significa «descuido».'
@@ -525,13 +528,14 @@
   similares: [休, 林]
 
 序:
-  significado: ordenación
-  secundarios: [orden, comienzo, prólogo]
+  significado: prólogo
+  secundarios: [orden, comienzo]
+  aceptadas_extra: [prefacio]
   lectura: じょ
   motivo_lectura: 'じょ es prácticamente la única lectura en uso.'
   componentes: [广, 予]
-  mnemo_significado: 'En el cobertizo (广) lo colocas todo de antemano (予), cada cosa en su sitio: una ordenación perfecta.'
-  ejemplos: [[順序, じゅんじょ, orden; secuencia], [秩序, ちつじょ, orden; disciplina], [序盤, じょばん, fase inicial]]
+  mnemo_significado: 'En el cobertizo (广) dejas todo listo de antemano (予), antes de que empiece la historia: es el prólogo.'
+  ejemplos: [[序文, じょぶん, prólogo; prefacio], [順序, じゅんじょ, orden; secuencia], [秩序, ちつじょ, orden; disciplina]]
   notas: 'ついで (序で) significa «aprovechando la ocasión»; suele escribirse en kana.'
   similares: [予, 野, 庁]
 
@@ -561,12 +565,11 @@
   significado: sudor
   secundarios: [sudar]
   lectura: あせ
-  motivo_lectura: 'あせ es la palabra «sudor» y la más frecuente; かん aparece en pocas palabras (発汗) y su sonido lo anticipa 干, como en 刊 y 幹.'
+  motivo_lectura: 'あせ es la palabra «sudor» y la más frecuente; かん aparece en pocas palabras (発汗).'
   componentes: [氵, 干]
-  fonetico: 干 (カン)
   mnemo_significado: 'El agua (氵) que tienes que secar (干) de la frente después de correr: el sudor.'
   ejemplos: [[汗, あせ, sudor], [冷や汗, ひやあせ, sudor frío], [汗だく, あせだく, empapado en sudor]]
-  notas: 'On: かん en 発汗 (はっかん, sudoración).'
+  notas: 'On: かん en 発汗 (はっかん, sudoración); el sonido かん lo comparte con 干, 刊 y 幹.'
   similares: [干, 汁, 汚]
 
 枝:
@@ -607,12 +610,11 @@
   secundarios: [mover, mudarse]
   aceptadas_extra: [traslado]
   lectura: い
-  lectura2: うつ.す
-  motivo_lectura: 'い es la más productiva (移動, 移転). Como segunda tarjeta se elige うつ(す) «trasladar algo», que coincide con el significado principal, en vez de うつ(る) «moverse».'
+  motivo_lectura: 'い es la más productiva (移動, 移転). うつ(す) «trasladar» no tiene un segundo ejemplo frecuente y va en las notas.'
   componentes: [禾, 多]
   mnemo_significado: 'Hay mucho (多) grano de espiga (禾) y no cabe en el granero: hay que trasladar la cosecha.'
   ejemplos: [[移動, いどう, movimiento; desplazamiento], [移転, いてん, traslado; mudanza], [移民, いみん, inmigración; inmigrante]]
-  ejemplos2: [[移す, うつす, trasladar; contagiar], [移る, うつる, mudarse; pasar a]]
+  notas: 'うつ(す) significa «trasladar; contagiar»: 移す (うつす). Su pareja intransitiva es 移る (うつる, mudarse; pasar a).'
   similares: [多, 秒]
 
 没:
@@ -627,7 +629,6 @@
 
 茶:
   significado: té
-  aceptadas_extra: [te]
   lectura: ちゃ
   motivo_lectura: 'ちゃ es la más frecuente; さ aparece en palabras concretas y va en las notas.'
   componentes: [艹, 人, 木]
@@ -637,12 +638,13 @@
   similares: [茎, 荷]
 
 亜:
-  significado: subcategoría
-  secundarios: [sub-, Asia]
+  significado: sub-
+  secundarios: [Asia]
+  aceptadas_extra: [sub, subcategoría]
   lectura: あ
   motivo_lectura: 'あ es la única lectura en uso.'
   componentes: [二, 口]
-  mnemo_significado: 'Una boca (口) encajonada entre las dos (二) rayas, sin sitio propio: queda en segundo plano, como una subcategoría.'
+  mnemo_significado: 'Una boca (口) encajonada entre las dos (二) rayas, sin sitio propio: queda por debajo, en segundo plano, como el prefijo sub-.'
   ejemplos: [[亜熱帯, あねったい, zona subtropical], [亜鉛, あえん, zinc], [亜種, あしゅ, subespecie]]
   notas: 'También abrevia «Asia» (亜細亜): 東亜 (とうあ, Asia Oriental).'
   similares: [悪, 垂]
@@ -655,7 +657,7 @@
   lectura2: わる.い
   motivo_lectura: 'あく es la más productiva (最悪, 悪化); わる(い) es el adjetivo básico «malo».'
   componentes: [亜, 心]
-  mnemo_significado: 'Un corazón (心) de subcategoría (亜), de segunda clase, solo puede ser malo.'
+  mnemo_significado: 'Un corazón (心) de categoría sub- (亜), de segunda clase, solo puede ser malo.'
   ejemplos: [[最悪, さいあく, lo peor; pésimo], [悪魔, あくま, demonio], [悪化, あっか, empeoramiento]]
   ejemplos2: [[悪い, わるい, malo], [悪口, わるくち, hablar mal de alguien], [意地悪, いじわる, malintencionado]]
   notas: 'También お: 嫌悪 (けんお, aversión).'
@@ -705,6 +707,7 @@
   motivo_lectura: 'さ(す) es el verbo básico «pinchar, clavar»; し es casi igual de frecuente en compuestos (名刺, 刺激).'
   componentes: [朿, 刂]
   mnemo_significado: 'Una espina (朿) afilada como una espada (刂): con solo rozarla te puede pinchar.'
-  ejemplos: [[刺す, さす, pinchar; picar], [刺さる, ささる, clavarse]]
+  ejemplos: [[刺す, さす, pinchar; picar], [突き刺す, つきさす, clavar; atravesar]]
   ejemplos2: [[名刺, めいし, tarjeta de visita], [刺激, しげき, estímulo]]
+  notas: 'Pareja intransitiva: 刺さる (ささる, clavarse). 刺身 (さしみ) es el pescado crudo en láminas.'
   similares: [策, 制]

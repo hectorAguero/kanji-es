@@ -4,7 +4,7 @@
   lectura: せん
   componentes: [丿, 十]
   mnemo_significado: Por el tobogán (丿) bajan diez (十) fichas en cada turno. Tras cien turnos, al pie del tobogán hay mil.
-  mnemo_lectura: «Sentado en la escalera del tobogán, cuentas hasta mil» → せん.
+  mnemo_lectura: Sentado en la escalera del tobogán, cuentas hasta mil → せん.
   ejemplos: [[千, せん, mil], [四千, よんせん, cuatro mil], [三千, さんぜん, tres mil]]
   notas: 千 suena ぜん en 三千 (さんぜん) y せん en 四千 (よんせん). La lectura ち aparece en 千代 (ちよ, mil generaciones).
   similares: [干, 午]
@@ -103,7 +103,7 @@
   lectura: か
   componentes: [力, 口]
   mnemo_significado: En la boca (口) de un frasco hay un embudo. Aún queda espacio y, con un poco de fuerza (力), queda otra cucharada por añadir.
-  mnemo_lectura: «La caja está abierta y queda un libro por añadir» → か.
+  mnemo_lectura: La caja está abierta y queda un libro por añadir → か.
   ejemplos: [[参加, さんか, participación], [増加, ぞうか, aumento], [加速, かそく, aceleración]]
   notas: "加える (くわえる) es añadir algo. 加わる (くわわる) es añadirse o sumarse."
   similares: [可]
@@ -145,7 +145,7 @@
   lectura: と
   componentes: []
   mnemo_significado: Bajo la raya del dintel, el panel se inclina hacia la izquierda como una puerta.
-  mnemo_lectura: «Toca dos veces antes de abrir la puerta» → と.
+  mnemo_lectura: Toca dos veces antes de abrir la puerta → と.
   ejemplos: [[戸, と, puerta], [戸棚, とだな, armario; alacena]]
   notas: "と cambia a ど en 井戸 (いど, pozo). La lectura こ aparece en 戸籍 (こせき, registro familiar) y cuenta viviendas en 〜戸."
 金:
@@ -226,8 +226,8 @@
   lectura: む.く
   componentes: [丿, 冂, 口]
   mnemo_significado: Bajo el tobogán (丿) hay una portería (冂) con una boca (口) cuadrada en el centro. Quien baja busca esa abertura para orientarse.
-  ejemplos: [[向く, むく, mirar hacia; ser apto], [向き, むき, orientación; dirección], [向こう, むこう, al otro lado; allá]]
-  notas: "向ける (むける) es orientar algo. En 方向 (ほうこう, dirección) y 傾向 (けいこう, tendencia) se lee こう."
+  ejemplos: [[向く, むく, mirar hacia; ser apto], [向き, むき, orientación; dirección], [前向き, まえむき, positivo; mirando al frente]]
+  notas: "向ける (むける) es orientar algo; 向こう (むこう) es «el otro lado; allá». En 方向 (ほうこう, dirección) y 傾向 (けいこう, tendencia) se lee こう."
   similares: [同, 何]
 共:
   significado: juntos
@@ -305,7 +305,7 @@
   lectura: ご
   componentes: [二]
   mnemo_significado: Entre las barras de dos (二) se dobla el trazo del medio, como una grapa de alambre con forma de cinco.
-  mnemo_lectura: «Cinco gomas de borrar en el estuche» → ご.
+  mnemo_lectura: Cinco gomas de borrar en el estuche → ご.
   ejemplos: [[五, ご, cinco], [五月, ごがつ, mayo], [十五, じゅうご, quince]]
   notas: 五つ (いつつ) significa cinco cosas con el contador general 〜つ.
   similares: [互]
@@ -331,7 +331,7 @@
   motivo_lectura: か domina en compuestos básicos como 家族 y 家具. 家 (いえ) es la palabra básica para «casa».
   componentes: [宀, 豕]
   mnemo_significado: Un jabalí (豕) duerme bajo el tejado (宀) y asoma el hocico por la entrada de su casa.
-  mnemo_lectura: «El jabalí duerme en casa» → か.
+  mnemo_lectura: El jabalí duerme en casa → か.
   ejemplos: [[家族, かぞく, familia], [家具, かぐ, muebles], [家事, かじ, tareas domésticas]]
   ejemplos2: [[家, いえ, casa; familia], [持ち家, もちいえ, vivienda propia], [家出, いえで, huida de casa]]
   notas: "Como sufijo, 〜家 (か) puede indicar una profesión, como en 作家 (さっか, escritor). También や en 家賃 (やちん, alquiler) y け en 王家 (おうけ, familia real)."

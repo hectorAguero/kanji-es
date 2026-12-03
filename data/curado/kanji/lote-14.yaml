@@ -126,18 +126,18 @@
   similares: [万, 厚]
 
 屈:
-  significado: doblar
+  significado: doblegarse
   secundarios: [ceder, someterse]
-  aceptadas_extra: [doblegar, encorvar]
+  aceptadas_extra: [doblarse, encorvarse]
   lectura: くつ
   motivo_lectura: くつ/くっ es la única lectura en uso.
   componentes: [尸, 出]
-  mnemo_significado: Para salir (出) por debajo del toldo (尸) tan bajo tienes que doblar la espalda.
+  mnemo_significado: Para salir (出) por debajo de un toldo (尸) tan bajo, hasta el más orgulloso tiene que doblegarse.
   ejemplos:
-    - [退屈, たいくつ, aburrimiento; aburrido]
-    - [理屈, りくつ, razonamiento; teoría]
-    - [窮屈, きゅうくつ, estrecho; incómodo]
-  notas: 'Antes de s, t, p o k suena くっ: 屈折 (くっせつ, refracción), 屈指 (くっし, de los mejores).'
+    - [屈服, くっぷく, sumisión; rendición]
+    - [屈する, くっする, doblegarse; ceder]
+    - [屈伸, くっしん, flexión y extensión]
+  notas: 'Antes de s, t, p o k suena くっ: 屈折 (くっせつ, refracción), 屈指 (くっし, de los mejores). Palabras frecuentes: 退屈 (たいくつ, aburrimiento), 理屈 (りくつ, razonamiento), 窮屈 (きゅうくつ, estrecho; incómodo).'
   similares: [掘, 堀]
 
 皆:
@@ -281,7 +281,7 @@
   lectura: たい
   motivo_lectura: たい es la única lectura.
   componentes: [⻖, 豕]
-  mnemo_significado: Por la colina (⻖) avanza en fila un escuadrón que sigue el rastro de un jabalí (豕).
+  mnemo_significado: Tras el rastro de un jabalí (豕), avanza en fila por la colina (⻖) todo un escuadrón.
   ejemplos:
     - [軍隊, ぐんたい, ejército; tropas]
     - [部隊, ぶたい, unidad militar]
@@ -376,15 +376,15 @@
 
 斤:
   significado: hacha
-  secundarios: [hogaza de pan]
+  secundarios: [contador de pan de molde]
   lectura: きん
   motivo_lectura: きん es la única lectura en uso.
   componentes: []
   mnemo_significado: Un mango largo y, arriba, una hoja inclinada; es un hacha.
   ejemplos:
-    - [一斤, いっきん, una hogaza de pan de molde]
+    - [一斤, いっきん, un pan de molde (entero)]
     - [斤量, きんりょう, peso]
-  notas: Hoy se usa sobre todo para contar hogazas de pan de molde (一斤). Es componente de 近, 新, 所 y 折.
+  notas: Hoy se usa sobre todo como contador de pan de molde (一斤). Es componente de 近, 新, 所 y 折.
   similares: [斥, 近]
 
 所:
@@ -423,8 +423,7 @@
   ejemplos2:
     - [近い, ちかい, cercano; cerca]
     - [近道, ちかみち, atajo]
-    - [近づく, ちかづく, acercarse]
-  notas: 'En compuestos ちか puede sonar ぢか: 身近 (みぢか, cercano; familiar).'
+  notas: 'En compuestos ちか puede sonar ぢか: 身近 (みぢか, cercano; familiar). Verbo derivado: 近づく (ちかづく, acercarse).'
   similares: [迎, 返, 折]
 
 新:
@@ -476,14 +475,13 @@
   similares: [丘, 浜, 共]
 
 折:
-  significado: plegar
-  secundarios: [romper, doblar]
-  aceptadas_extra: [plegarse]
+  significado: doblar
+  secundarios: [plegar, romper]
   lectura: せつ
   lectura2: お.る
-  motivo_lectura: せつ/せっ es la lectura de los compuestos (骨折, 右折); お(る) es el verbo básico «doblar, plegar».
+  motivo_lectura: せつ/せっ es la lectura de los compuestos (骨折, 右折); お(る) es el verbo básico «doblar».
   componentes: [扌, 斤]
-  mnemo_significado: La mano (扌) no necesita ningún hacha (斤) para plegar una hoja de papel.
+  mnemo_significado: La mano (扌) no necesita ningún hacha (斤) para una hoja de papel; le basta con doblar.
   ejemplos:
     - [骨折, こっせつ, fractura de hueso]
     - [右折, うせつ, giro a la derecha]
@@ -492,7 +490,7 @@
     - [折る, おる, doblar; romper]
     - [折り紙, おりがみ, papiroflexia; origami]
     - [折り返す, おりかえす, doblar; volver atrás]
-  notas: 'おり (sin verbo) es «ocasión»: 時折 (ときおり, de vez en cuando).'
+  notas: 'Pareja intransitiva: 折れる (おれる, doblarse; romperse). おり (sin verbo) es «ocasión»: 時折 (ときおり, de vez en cuando).'
   similares: [析, 祈, 近]
 
 匠:
@@ -534,7 +532,6 @@
   motivo_lectura: はま es la palabra «playa» y la lectura más frecuente; ひん casi solo aparece en 海浜.
   componentes: [氵, 兵]
   mnemo_significado: Un soldado (兵) chapotea en el agua (氵) en su día libre en la playa.
-  mnemo_lectura: En la playa cuelgas la hamaca entre dos palmeras → はま.
   ejemplos:
     - [浜, はま, playa]
     - [砂浜, すなはま, playa de arena]
@@ -563,10 +560,10 @@
   lectura: しゅく
   motivo_lectura: しゅく es la única on'yomi; las palabras habituales (叔父, 叔母) tienen lectura especial y se ven en las notas.
   componentes: [尗, 又]
-  mnemo_significado: Además (又) del pequeñín (尗) de la casa, viene de visita el hermano menor de papá, el tío menor.
+  mnemo_significado: Además (又) del pequeñín (尗) de la casa, viene de visita el hermano menor de mamá, el tío menor.
   ejemplos:
     - [伯叔, はくしゅく, tíos (mayores y menores)]
-  notas: '叔父 se lee おじ (tío, hermano menor de un padre) y 叔母 おば (tía). Para el hermano mayor se escriben 伯父 y 伯母, con la misma lectura.'
+  notas: '叔父 se lee おじ y 叔母 おば: el hermano o la hermana menor del padre o de la madre, y también sus cónyuges (tíos por matrimonio). Para los hermanos mayores de cualquiera de los progenitores, y sus cónyuges, se escriben 伯父 y 伯母, con la misma lectura.'
   similares: [淑, 督]
 
 妖:
@@ -667,7 +664,7 @@
   lectura: しゃ
   motivo_lectura: しゃ es la lectura de casi todas las palabras; い(る) es poco frecuente.
   componentes: [身, 寸]
-  mnemo_significado: Con todo el cuerpo humano (身) en tensión, apuntas sin desviarte ni una pulgada (寸) antes de disparar la flecha al blanco.
+  mnemo_significado: Con todo el cuerpo humano (身) en tensión, apuntas sin desviarte ni una pulgada (寸) y llega el momento de disparar.
   ejemplos:
     - [注射, ちゅうしゃ, inyección]
     - [反射, はんしゃ, reflejo; reflexión]
@@ -709,8 +706,7 @@
     - [激怒, げきど, furia; enfurecerse]
   ejemplos2:
     - [怒る, おこる, enojarse; regañar]
-    - [怒らせる, おこらせる, hacer enojar]
-  notas: 'También いか: 怒り (いかり, ira).'
+  notas: 'También いか: 怒り (いかり, ira). Forma causativa: 怒らせる (おこらせる, hacer enojar).'
   similares: [努, 奴]
 
 福:
@@ -733,14 +729,13 @@
   secundarios: [obstaculizar, impedir]
   aceptadas_extra: [estorbo]
   lectura: さまた.げる
-  motivo_lectura: さまた(げる) es el verbo básico «estorbar»; la on ぼう (que 方 aporta también en 防, 房 y otros) casi solo aparece en 妨害, en las notas.
+  motivo_lectura: さまた(げる) es el verbo básico «estorbar»; la on ぼう casi solo aparece en 妨害, en las notas.
   componentes: [女, 方]
-  fonetico: 方 (ボウ)
   mnemo_significado: Una mujer (女) se planta en tu dirección (方) para estorbar el paso.
   ejemplos:
     - [妨げる, さまたげる, estorbar; impedir]
     - [妨げ, さまたげ, estorbo; obstáculo]
-  notas: 'On ぼう: 妨害 (ぼうがい, obstrucción; interferencia), la palabra más frecuente con este kanji.'
+  notas: 'On ぼう: 妨害 (ぼうがい, obstrucción; interferencia), la palabra más frecuente con este kanji. Ese sonido lo comparte con 防 y 房, que también llevan 方.'
   similares: [防, 坊, 妹]
 
 値:
@@ -752,7 +747,7 @@
   motivo_lectura: ね es la lectura más frecuente (値段, 値上げ); ち es la de los compuestos de «valor» (価値, 数値), y 直 la aporta también en 置.
   componentes: [亻, 直]
   fonetico: 直 (チ)
-  mnemo_significado: Una persona (亻) te dice el precio directo (直), sin regatear.
+  mnemo_significado: Una persona (亻) te dice directo (直), sin regatear, cuál es el precio.
   ejemplos:
     - [値段, ねだん, precio]
     - [値上げ, ねあげ, subida de precios]
@@ -769,7 +764,7 @@
   lectura: やく
   motivo_lectura: やく es la lectura de «traducir» (翻訳, 通訳). La kun わけ significa «razón, motivo», otro sentido, y va en las notas.
   componentes: [言, 尺]
-  mnemo_significado: Para traducir mides con una escala (尺) cada palabra que vas a decir (言).
+  mnemo_significado: Mides con una escala (尺) cada palabra que vas a decir (言) antes de traducir.
   ejemplos:
     - [翻訳, ほんやく, traducción]
     - [通訳, つうやく, interpretación; intérprete]
@@ -810,7 +805,6 @@
 肝:
   significado: hígado
   secundarios: [lo esencial, valor]
-  aceptadas_extra: [higado]
   lectura: かん
   motivo_lectura: かん es la lectura de los compuestos (肝臓, 肝心); 干 aporta かん también en 刊, 汗 y 幹.
   componentes: [月, 干]
@@ -830,7 +824,7 @@
   lectura: どう
   motivo_lectura: どう es la única lectura.
   componentes: [尚, 土]
-  mnemo_significado: Sobre la tierra (土) aún (尚) se alza el gran salón donde se reúne el pueblo.
+  mnemo_significado: Sobre la tierra (土) aún (尚) se alza, donde se reúne el pueblo, el gran salón.
   ejemplos:
     - [食堂, しょくどう, comedor]
     - [講堂, こうどう, auditorio]
@@ -875,7 +869,7 @@
   motivo_lectura: てつ/てっ es la única lectura; 失 aporta てつ también en 迭.
   componentes: [金, 失]
   fonetico: 失 (テツ)
-  mnemo_significado: El dinero (金) se puede perder (失), pero el hierro dura para siempre.
+  mnemo_significado: El dinero (金) se puede perder (失); lo que dura para siempre es el hierro.
   ejemplos:
     - [鉄, てつ, hierro]
     - [地下鉄, ちかてつ, metro; tren subterráneo]

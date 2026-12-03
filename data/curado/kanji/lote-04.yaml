@@ -44,10 +44,9 @@
   lectura: え
   motivo_lectura: 江 se lee え como palabra suelta y en nombres como 江戸. La lectura こう coincide con la on'yomi de su componente 工 y aparece en 長江.
   componentes: [氵, 工]
-  fonetico: 工 (コウ)
   mnemo_significado: El agua (氵) entra por el hueco entre la costa y una construcción (工) que hace de dique. Ese rincón resguardado es una ensenada.
   ejemplos: [[江, え, ensenada], [江戸, えど, "Edo, antiguo nombre de Tokio"], [江戸時代, えどじだい, período Edo]]
-  notas: 長江 (ちょうこう) es el nombre del río Yangtsé en japonés.
+  notas: En 長江 (ちょうこう, río Yangtsé) se lee こう, la misma lectura que su componente 工.
   similares: [汚]
 
 米:
@@ -101,7 +100,6 @@
   componentes: [言, 己]
   fonetico: 己 (キ)
   mnemo_significado: En el diario, «decir» (言) queda a la izquierda y el «propio yo» (己) a la derecha. Antes de dormir, lo que le quieres decir a tu propio yo lo vas a anotar.
-  mnemo_lectura: Un kilo de papel para anotar todo lo que recuerdas → き.
   ejemplos: [[記号, きごう, símbolo], [記事, きじ, artículo periodístico], [記憶, きおく, memoria; recuerdo]]
   notas: En 記す (しるす, anotar) se lee しる.
   similares: [紀]
@@ -127,9 +125,9 @@
   motivo_lectura: 早い (はやい) es el adjetivo básico para «temprano». そう es productiva en compuestos como 早朝 y 早期.
   componentes: [日, 十]
   mnemo_significado: El día (日) asoma por encima del diez (十) del reloj. Hoy quedaste a las diez y ya hay luz mucho más temprano.
-  ejemplos: [[早い, はやい, temprano], [早起き, はやおき, madrugar], [早める, はやめる, adelantar]]
+  ejemplos: [[早い, はやい, temprano], [早起き, はやおき, madrugar], [早口, はやくち, hablar rápido]]
   ejemplos2: [[早朝, そうちょう, primeras horas de la mañana], [早期, そうき, etapa temprana]]
-  notas: 速い se lee igual y se usa para la velocidad. 早い destaca que algo ocurre antes o tarda poco. En 早速 (さっそく, enseguida) se lee さっ.
+  notas: 早める (はやめる) es adelantar. 速い se lee igual y se usa para la velocidad. 早い destaca que algo ocurre antes o tarda poco. En 早速 (さっそく, enseguida) se lee さっ.
   similares: [草]
 
 乙:
@@ -321,7 +319,6 @@
   lectura: まつ
   motivo_lectura: まつ es la palabra «pino». En 松竹梅 aparece しょう, lectura que 松 comparte con 訟 en la serie de 公.
   componentes: [木, 公]
-  fonetico: 公 (ショウ en 松 y 訟)
   mnemo_significado: En un jardín público (公), todo el suelo bajo el árbol (木) está cubierto de agujas. Levanta la vista y verás el pino.
   ejemplos: [[松, まつ, pino], [松林, まつばやし, pinar], [門松, かどまつ, adorno de pino de Año Nuevo]]
   notas: En 松竹梅 (しょうちくばい, pino, bambú y ciruelo) se lee しょう.
