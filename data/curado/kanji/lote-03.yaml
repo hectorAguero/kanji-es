@@ -76,10 +76,10 @@
   aceptadas_extra: [mutua, recíproco]
   lectura: そう
   lectura2: あい
-  motivo_lectura: そう es la lectura on principal (真相, 相続); あい es muy productiva en palabras básicas como 相手.
+  motivo_lectura: そう es la lectura on principal (相互, 相続); あい es muy productiva en palabras básicas como 相手.
   componentes: [木, 目]
   mnemo_significado: 'Un ojo (目) mira un árbol (木) y el árbol le devuelve la mirada: un intercambio de miradas mutuo.'
-  ejemplos: [[相談, そうだん, consulta; conversación], [真相, しんそう, verdad; realidad], [相続, そうぞく, herencia; sucesión]]
+  ejemplos: [[相互, そうご, mutuo; recíproco], [相談, そうだん, consulta; conversación], [相続, そうぞく, herencia; sucesión]]
   ejemplos2: [[相手, あいて, compañero; interlocutor], [相変わらず, あいかわらず, como siempre], [相性, あいしょう, compatibilidad; afinidad]]
   notas: 'Se lee しょう para cargos ministeriales: 首相 (しゅしょう, primer ministro), 外相 (がいしょう, ministro de Exteriores).'
   similares: [箱, 想]
@@ -119,7 +119,7 @@
   motivo_lectura: り domina ampliamente en compuestos; き(く) aparece en expresiones puntuales.
   componentes: [禾, 刂]
   mnemo_significado: Al segar la espiga (禾) con la espada (刂) se obtiene la cosecha, el beneficio.
-  ejemplos: [[権利, けんり, derecho; privilegio], [勝利, しょうり, victoria], [不利, ふり, desventaja]]
+  ejemplos: [[利益, りえき, beneficio; ganancia], [権利, けんり, derecho; privilegio], [不利, ふり, desventaja]]
   notas: 'También se lee き(く) «hacer efecto» en 利く (きく) y 左利き (ひだりきき, zurdo).'
   similares: [和, 科]
 
@@ -279,11 +279,12 @@
   significado: sin falta
   secundarios: [necesariamente, inevitable]
   lectura: ひつ
-  motivo_lectura: ひつ/ひっ cubre la gran mayoría de compuestos; かなら(ず) es un adverbio muy común que va en notas.
+  lectura2: かなら.ず
+  motivo_lectura: ひつ/ひっ cubre la gran mayoría de compuestos (必要, 必死); かなら(ず) es el adverbio básico N4 que expresa el significado principal «sin falta».
   componentes: [心, 丿]
   mnemo_significado: Un tobogán (丿) cruza directo por el centro del corazón (心) como una promesa que se cumplirá sin falta.
   ejemplos: [[必要, ひつよう, necesario], [必死, ひっし, desesperado; a toda costa], [必然, ひつぜん, inevitable]]
-  notas: 'El adverbio básico 必ず se lee かならず (sin falta; siempre).'
+  ejemplos2: [[必ず, かならず, sin falta; siempre], [必ずしも, かならずしも, (no) necesariamente]]
   similares: [心, 秘]
 
 吉:
@@ -360,7 +361,7 @@
   motivo_lectura: やく es claramente la lectura principal; えき se usa en servicio militar o penal.
   componentes: [彳, 殳]
   mnemo_significado: Dar un paso (彳) al frente con una vara (殳) para cumplir tu papel y tu función.
-  ejemplos: [[役割, やくわり, papel; función], [役者, やくしゃ, actor; actriz], [役所, やくしょ, oficina municipal]]
+  ejemplos: [[役割, やくわり, papel; función], [役者, やくしゃ, actor; actriz], [役所, やくしょ, oficina pública]]
   notas: 'También se lee えき en 現役 (げんえき, en activo), 兵役 (へいえき, servicio militar) y 懲役 (ちょうえき, prisión).'
   similares: [投, 没]
 
@@ -384,13 +385,11 @@
   secundarios: [dividir, minuto]
   aceptadas_extra: [partes, porción]
   lectura: ぶん
-  lectura2: わ.ける
-  motivo_lectura: ぶん es la lectura más productiva (自分, 十分); わ(ける) «dividir» es vocabulario básico N4 ligado al sentido de «parte».
+  motivo_lectura: ぶん es la lectura más productiva (部分, 自分, 十分); la kun わ(ける) significa «dividir», no «parte», y va en las notas.
   componentes: [八, 刀]
   mnemo_significado: Con una espada (刀) cortas algo en ocho (八) trozos para quedarte con cada parte.
-  ejemplos: [[自分, じぶん, uno mismo], [十分, じゅうぶん, suficiente], [気分, きぶん, estado de ánimo]]
-  ejemplos2: [[分ける, わける, dividir; repartir], [引き分け, ひきわけ, empate], [見分ける, みわける, distinguir]]
-  notas: 'El intransitivo es 分かれる (わかれる, dividirse). Para minutos se lee ふん/ぷん (五分 ごふん, 十分 じゅっぷん). También ぶ (大分 だいぶ, bastante) y わ(かる) en 分かる (entender).'
+  ejemplos: [[部分, ぶぶん, parte], [半分, はんぶん, mitad], [成分, せいぶん, componente]]
+  notas: '分ける (わける) significa «dividir; repartir» y 分かれる (わかれる), «dividirse». Con ぶん también son muy frecuentes 自分 (じぶん, uno mismo) y 十分 (じゅうぶん, suficiente). Para minutos se lee ふん/ぷん (五分 ごふん, 十分 じゅっぷん). También ぶ (大分 だいぶ, bastante) y わ(かる) en 分かる (entender).'
   similares: [公, 切]
 
 初:
@@ -520,11 +519,12 @@
   significado: comparar
   secundarios: [proporción, comparación]
   lectura: ひ
-  motivo_lectura: ひ es la lectura más productiva en compuestos (比較, 比率).
+  lectura2: くら.べる
+  motivo_lectura: ひ es la lectura más productiva en compuestos (比較, 比率); くら(べる) es el verbo básico N4 «comparar».
   componentes: [匕]
   mnemo_significado: Poner una cuchara (匕) junto a otra igual, lado a lado, sirve para comparar.
   ejemplos: [[比較, ひかく, comparación], [比率, ひりつ, proporción; tasa], [対比, たいひ, contraste]]
-  notas: 'Como verbo se lee くら(べる): 比べる (くらべる, comparar).'
+  ejemplos2: [[比べる, くらべる, comparar], [見比べる, みくらべる, comparar con la vista]]
   similares: [北, 昆]
 
 収:
@@ -727,7 +727,7 @@
   motivo_lectura: じ domina casi por completo en compuestos (漢字, 数字).
   componentes: [宀, 子]
   mnemo_significado: Bajo un tejado (宀), un niño (子) practica trazos una y otra vez hasta aprender cada letra.
-  ejemplos: [[漢字, かんじ, kanji; carácter chino], [数字, すうじ, número; dígito], [赤字, あかじ, déficit; números rojos]]
+  ejemplos: [[漢字, かんじ, kanji; carácter chino], [文字, もじ, letra; carácter], [数字, すうじ, número; dígito]]
   notas: 'También se lee あざ para divisiones rurales o barrios de un pueblo.'
   similares: [学, 守]
 

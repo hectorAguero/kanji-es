@@ -86,8 +86,8 @@
   semantico: 心 (corazón)
   mnemo_significado: Bajo un cobertizo (广) abres el corazón (心) para responder.
   ejemplos:
+    - [応答, おうとう, respuesta; contestación]
     - [応援, おうえん, apoyo; aliento]
-    - [応対, おうたい, atención (al cliente); trato]
     - [一応, いちおう, en principio; más o menos]
   notas: Se lee のう en 反応 (はんのう, reacción) y 順応 (じゅんのう, adaptación). La kun こた(える) «responder a expectativas» se usa en 応える (こたえる) y 手応え (てごたえ, sensación de resultado).
   similares: [広, 庁, 忘]
@@ -150,7 +150,7 @@
     - [旧式, きゅうしき, modelo antiguo; anticuado]
     - [新旧, しんきゅう, lo nuevo y lo viejo]
     - [復旧, ふっきゅう, restauración; restablecimiento]
-  notas: 'Aparece como prefijo «ex-, antiguo» en 旧姓 (きゅうせい, apellido de soltera) o 旧友 (きゅうゆう, viejo amigo).'
+  notas: 'Aparece como prefijo «ex-, antiguo» en 旧姓 (きゅうせい, apellido anterior) y 旧友 (きゅうゆう, viejo amigo).'
   similares: [日, 白, 旦]
 
 寸:
@@ -165,7 +165,7 @@
     - [寸法, すんぽう, medida; dimensiones]
     - [寸前, すんぜん, justo antes; al borde de]
     - [一寸, いっすん, un sun (unos 3 cm); un poco]
-  notas: El 寸 (sun) es una medida tradicional de unos 3 cm, la décima parte de un shaku; por eso se traduce como «pulgada». De ahí «medida» en 寸法 y «un poco» en 一寸.
+  notas: 'El sun (寸) es una unidad japonesa de longitud de unos 3,03 cm, una décima parte del shaku (尺); por eso se traduce como «pulgada». En 寸法 (すんぽう) expresa longitud o dimensiones, y en 一寸, «un poco».'
   similares: [才, 村, 付]
 
 対:
@@ -189,18 +189,18 @@
   aceptadas_extra: [adherir, anexar]
   lectura: つ.ける
   lectura2: ふ
-  motivo_lectura: つ(ける)/つ(く) (y su variante づ) es la lectura más frecuente y el verbo básico; ふ es muy productiva en compuestos (付近, 寄付, 交付).
+  motivo_lectura: つ(ける) es el verbo básico para adjuntar o pegar algo; ふ aparece en compuestos frecuentes como 付近 y 寄付.
   componentes: [亻, 寸]
   mnemo_significado: Una persona (亻) deja una pulgada (寸) de margen en la hoja para adjuntar una nota.
   ejemplos:
-    - [付き合い, つきあい, trato; relación social]
-    - [気付く, きづく, darse cuenta; notar]
+    - [付ける, つける, adjuntar]
+    - [付け加える, つけくわえる, añadir]
     - [裏付け, うらづけ, respaldo; prueba]
   ejemplos2:
     - [付近, ふきん, alrededores; cercanías]
     - [寄付, きふ, donación; contribución]
     - [付加, ふか, adición; añadido]
-  notas: 'En compuestos つ(く)/つ(ける) suele sonar づ(く)/づ(ける) (気付く きづく, 日付 ひづけ «fecha»). El verbo 付ける (つける) significa «adjuntar; poner» y 付く (つく) «quedar pegado; venir incluido».'
+  notas: 'El intransitivo es 付く (つく, quedar pegado; venir incluido), como en 付き合い (つきあい, trato; relación social) y 気付く (きづく, darse cuenta). En compuestos つ suele sonar づ (日付 ひづけ «fecha», 裏付け).'
   similares: [対, 村, 符]
 
 村:
@@ -300,14 +300,19 @@
   secundarios: [defender, guardar, cumplir]
   aceptadas_extra: [cuidar, resguardar]
   lectura: しゅ
-  motivo_lectura: しゅ es la lectura más productiva en compuestos (保守, 守備); la kun まも(る) se usa como verbo y va en las notas.
+  lectura2: まも.る
+  motivo_lectura: しゅ es la lectura más productiva en compuestos (保守, 守備, 厳守); まも(る) es el verbo básico N4 que expresa el significado principal «proteger».
   componentes: [宀, 寸]
   mnemo_significado: Bajo un tejado (宀) vigilas cada pulgada (寸) del hogar que quieres proteger.
   ejemplos:
     - [守備, しゅび, defensa]
     - [保守, ほしゅ, conservación; conservadurismo]
     - [厳守, げんしゅ, estricto cumplimiento]
-  notas: 'La kun まも(る) «proteger; cumplir» es muy frecuente: 守る (まもる), お守り (おまもり, amuleto). También se lee す en 留守 (るす, ausencia de casa) y もり en 子守 (こもり, cuidado de niños).'
+  ejemplos2:
+    - [守る, まもる, proteger; cumplir]
+    - [守り, まもり, protección; defensa]
+    - [お守り, おまもり, amuleto]
+  notas: 'También se lee す en 留守 (るす, ausencia de casa) y もり en 子守 (こもり, cuidado de niños).'
   similares: [宇, 宅, 寸]
 
 供:
@@ -437,10 +442,10 @@
   componentes: [䏍, 匕, 匕]
   mnemo_significado: Con una luna puntiaguda (䏍) y dos cucharas (匕匕) a la derecha haces malabares de gran capacidad.
   ejemplos:
+    - [能力, のうりょく, capacidad; habilidad]
     - [可能, かのう, posible; factible]
     - [機能, きのう, función; capacidad técnica]
-    - [技能, ぎのう, habilidad técnica; destreza]
-  notas: 'También da nombre al teatro tradicional japonés 能 (のう, teatro nō) y aparece en 能力 (のうりょく, capacidad).'
+  notas: 'También da nombre al teatro tradicional japonés 能 (のう, teatro nō) y aparece en 技能 (ぎのう, habilidad técnica).'
   similares: [態, 熊, 罷]
 
 凡:
@@ -461,7 +466,7 @@
 干:
   significado: secar
   secundarios: [intervenir]
-  aceptadas_extra: [secarse, airear]
+  aceptadas_extra: [airear]
   lectura: かん
   lectura2: ほ.す
   motivo_lectura: かん es la más frecuente en compuestos (干渉, 若干); ほ(す) es el verbo que expresa directamente el significado principal «secar».
@@ -505,8 +510,8 @@
   mnemo_significado: Un tendedero para secar (干) con dos pesas simétricas colgando a ambos lados queda completamente plano.
   ejemplos:
     - [水平, すいへい, horizontal; a nivel]
+    - [平面, へいめん, plano; superficie plana]
     - [公平, こうへい, justo; imparcial]
-    - [平常, へいじょう, normal; habitual]
   notas: 'Otras lecturas útiles: びょう en 平等 (びょうどう, igualdad), ひら en 平地 (ひらち, terreno llano) y たい(ら) en 平ら (たいら, plano; llano). También aparece en 平和 (へいわ, paz).'
   similares: [干, 半, 評]
 
@@ -624,16 +629,15 @@
   semantico: 言 (decir)
   mnemo_significado: Al decir (言) cifras de diez (十) en diez, empiezas a calcular.
   ejemplos:
+    - [計算, けいさん, cálculo]
     - [計画, けいかく, plan; proyecto]
     - [会計, かいけい, contabilidad; cuenta]
-    - [家計, かけい, economía familiar]
   notas: 'También aparece en 時計 (とけい, reloj, lectura irregular) y en sufijos de instrumentos de medición (体温計 たいおんけい, termómetro). La kun はか(る) significa «medir; calcular».'
   similares: [訂, 討, 許]
 
 流:
   significado: fluir
   secundarios: [flujo, estilo]
-  aceptadas_extra: [derramar]
   lectura: りゅう
   motivo_lectura: りゅう domina ampliamente en compuestos (交流, 一流, 上流); la kun なが(れる) es útil y se recoge en las notas.
   componentes: [氵, 㐬]
@@ -752,18 +756,18 @@
   aceptadas_extra: [retornar, reembolsar]
   lectura: かえ.す
   lectura2: へん
-  motivo_lectura: かえ(す)/かえ(る) (y su variante がえ) es la lectura más frecuente y el verbo básico; へん es muy productiva en compuestos (返事, 返済, 返還).
+  motivo_lectura: かえ(す) es el verbo básico para devolver algo; へん es muy productiva en compuestos (返事, 返済, 返還).
   componentes: [反, ⻌]
   mnemo_significado: Tomas la carretera (⻌) en sentido opuesto (反) con el paquete que debes devolver.
   ejemplos:
     - [返す, かえす, devolver (algo)]
     - [繰り返す, くりかえす, repetir]
-    - [振り返る, ふりかえる, mirar hacia atrás]
+    - [読み返す, よみかえす, volver a leer]
   ejemplos2:
     - [返事, へんじ, respuesta; contestación]
     - [返済, へんさい, reembolso; devolución (de deuda)]
     - [返還, へんかん, devolución; restitución]
-  notas: 'En compuestos かえ suele sonorizarse a がえ: 裏返し (うらがえし, al revés), 恩返し (おんがえし, retribución de un favor).'
+  notas: 'El intransitivo es 返る (かえる, volver), como en 振り返る (ふりかえる, mirar hacia atrás). En compuestos かえ suele sonorizarse a がえ: 裏返し (うらがえし, al revés), 恩返し (おんがえし, retribución de un favor).'
   similares: [反, 仮, 板]
 
 特:
@@ -967,8 +971,8 @@
   componentes: [亻, 呆]
   mnemo_significado: Una persona (亻) se queda como pasmado (呆) vigilando el objeto que debe conservar.
   ejemplos:
+    - [保存, ほぞん, conservación; guardado]
     - [保険, ほけん, seguro; garantía]
-    - [確保, かくほ, aseguramiento; obtención]
     - [保管, ほかん, custodia; almacenamiento]
   notas: 'Tras ん suena ぽ: 担保 (たんぽ, garantía; aval), 安保 (あんぽ, seguridad nacional). El verbo 保つ se lee たもつ («conservar; mantener»).'
   similares: [休, 体, 係]

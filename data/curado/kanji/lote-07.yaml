@@ -2,7 +2,7 @@
 
 動:
   significado: moverse
-  secundarios: [mover, movimiento]
+  secundarios: [movimiento]
   aceptadas_extra: [desplazarse, trasladarse]
   lectura: どう
   lectura2: うご.く
@@ -86,15 +86,17 @@
 
 育:
   significado: criar
-  secundarios: [educar, crecer]
+  secundarios: [educar]
   aceptadas_extra: [crianza]
   lectura: いく
-  motivo_lectura: いく domina claramente en compuestos frecuentes (教育, 体育, 育児).
+  lectura2: そだ.てる
+  motivo_lectura: いく domina claramente en compuestos frecuentes (教育, 体育, 育児); そだ(てる) es el verbo básico N4 que expresa el significado principal «criar».
   componentes: [亠, 厶, 月]
   componentes_nombres: {月: carne}
   mnemo_significado: Con un gorro (亠) sobre un triángulo (厶) que acoge un pequeño cuerpo de carne (月), proteges a un niño para poder criar.
   ejemplos: [[教育, きょういく, educación], [体育, たいいく, educación física], [育児, いくじ, crianza de los hijos]]
-  notas: 'En palabras sueltas se usan そだ(つ) «crecer» (育つ) y そだ(てる) «criar, educar» (育てる).'
+  ejemplos2: [[育てる, そだてる, criar; educar], [子育て, こそだて, crianza de los hijos], [育て上げる, そだてあげる, criar hasta hacerse mayor]]
+  notas: 'El intransitivo es 育つ (そだつ, crecer; criarse).'
   similares: [背, 胃]
 
 皮:
@@ -219,12 +221,14 @@
   secundarios: [progresar, adelantar]
   aceptadas_extra: [avance]
   lectura: しん
-  motivo_lectura: しん domina ampliamente en compuestos (進化, 進学, 進行).
+  lectura2: すす.む
+  motivo_lectura: しん domina ampliamente en compuestos (進化, 進学, 進行); すす(む) es el verbo básico N4 que expresa el significado principal «avanzar».
   componentes: [隹, ⻌]
   semantico: ⻌ (carretera)
   mnemo_significado: Un pajarito (隹) corre a saltitos por la carretera (⻌) sin dejar de avanzar.
   ejemplos: [[進化, しんか, evolución], [進行, しんこう, progreso; avance], [進学, しんがく, pasar a estudios superiores]]
-  notas: 'El verbo básico es 進む (すすむ, avanzar) y su transitivo 進める (すすめる, hacer avanzar; promover). En 精進 (しょうじん) suena じん.'
+  ejemplos2: [[進む, すすむ, avanzar], [進み, すすみ, avance; progreso], [突き進む, つきすすむ, avanzar con decisión]]
+  notas: 'El transitivo es 進める (すすめる, hacer avanzar; promover). En 精進 (しょうじん) suena じん.'
   similares: [集, 準, 追]
 
 如:
@@ -259,10 +263,10 @@
   secundarios: [número, cifra, contar]
   aceptadas_extra: [cantidades]
   lectura: すう
-  motivo_lectura: すう es con mucho la lectura más productiva (数学, 数字, 回数).
+  motivo_lectura: すう es con mucho la lectura más productiva (数量, 数学, 数字, 回数).
   componentes: [娄, 攵]
   mnemo_significado: Con un golpe (攵) en la arrocera (娄) salen volando los granos y te toca contar la cantidad.
-  ejemplos: [[数学, すうがく, matemáticas], [数字, すうじ, número; cifra], [回数, かいすう, número de veces; frecuencia]]
+  ejemplos: [[数量, すうりょう, cantidad], [数学, すうがく, matemáticas], [数字, すうじ, número; cifra]]
   notas: 'Como palabra suelta se lee かず (数, número; cantidad), y el verbo «contar» es 数える (かぞえる). En 人数 (にんずう, número de personas) suena ずう.'
   similares: [楼, 類]
 
@@ -382,13 +386,13 @@
   aceptadas_extra: [arrancar, retirar]
   lectura: ぬ.く
   lectura2: ばつ
-  motivo_lectura: ぬ(く)/ぬ(ける) es la lectura más frecuente en verbos y compuestos (抜け出す, 手抜き); ばつ/ばっ es productiva en compuestos (抜群, 選抜).
+  motivo_lectura: ぬ(く) es el verbo básico para sacar algo; ばつ/ばっ es productiva en compuestos (抜群, 選抜, 抜粋).
   componentes: [扌, 友]
   semantico: 扌 (mano)
   mnemo_significado: 'A tu amigo (友) se le clavó una astilla: con la mano (扌) tiras con cuidado y la consigues extraer.'
-  ejemplos: [[抜け出す, ぬけだす, escaparse; salir a escondidas], [手抜き, てぬき, chapuza; omitir pasos], [抜き, ぬき, sin; omitiendo]]
+  ejemplos: [[抜く, ぬく, sacar; extraer], [引き抜く, ひきぬく, arrancar], [手抜き, てぬき, chapuza; hacer algo a medias]]
   ejemplos2: [[抜群, ばつぐん, sobresaliente; excepcional], [選抜, せんばつ, selección], [海抜, かいばつ, altitud sobre el nivel del mar]]
-  notas: 'Los verbos básicos son 抜く (ぬく, sacar; extraer) y 抜ける (ぬける, salirse; caerse). En compuestos ばつ suele sonar ばっ (抜粋 ばっすい, extracto).'
+  notas: 'El intransitivo es 抜ける (ぬける, salirse; caerse), como en 抜け出す (ぬけだす, escaparse). En compuestos ばつ suele sonar ばっ (抜粋 ばっすい, extracto).'
   similares: [投, 払, 友]
 
 玄:
@@ -414,7 +418,7 @@
   semantico: ⻌ (carretera)
   mnemo_significado: Por la carretera (⻌) avanzan los camiones del ejército (軍), cargados de víveres que deben transportar.
   mnemo_lectura: Con un camión basta para transportar todo → うん.
-  ejemplos: [[運転, うんてん, conducción; manejo], [運営, うんえい, gestión; administración], [運, うん, suerte; fortuna]]
+  ejemplos: [[運送, うんそう, transporte (de mercancías)], [運転, うんてん, conducción; manejo], [運, うん, suerte; fortuna]]
   ejemplos2: [[運ぶ, はこぶ, transportar; llevar], [運び, はこび, progreso; marcha]]
   notas: 'También aparece en 運動 (うんどう, ejercicio físico) y 運賃 (うんちん, tarifa de transporte).'
   similares: [軍, 連, 遠]
@@ -437,12 +441,14 @@
   secundarios: [cielo, aire, libre]
   aceptadas_extra: [vacía]
   lectura: くう
-  motivo_lectura: くう domina ampliamente en compuestos (空気, 空港, 空間); las lecturas kun se reparten entre そら, あ(く) y から, por lo que se explican en notas.
+  lectura2: から
+  motivo_lectura: くう domina ampliamente en compuestos (空気, 空港, 空間); から es la palabra suelta que expresa el significado principal «vacío».
   componentes: [穴, 工]
   semantico: 穴 (agujero)
   mnemo_significado: Terminas una construcción (工) bajo un enorme agujero (穴) abierto al aire, y el interior queda vacío.
   ejemplos: [[空気, くうき, aire; ambiente], [空港, くうこう, aeropuerto], [空間, くうかん, espacio]]
-  notas: 'Tres lecturas kun muy frecuentes: そら «cielo» (空 そら, 青空 あおぞら), あ(く)/あ(ける) «quedar libre; vaciar» (空き地 あきち), y から «vacío» (空 から, 空手 からて).'
+  ejemplos2: [[空, から, vacío], [空っぽ, からっぽ, completamente vacío]]
+  notas: 'Otras lecturas kun muy frecuentes: そら «cielo» (空 そら, 青空 あおぞら) y あ(く)/あ(ける) «quedar libre; vaciar» (空き地 あきち). En 空手 (からて, kárate) se lee から.'
   similares: [穴, 究, 室]
 
 究:
@@ -534,12 +540,12 @@
   secundarios: [huésped, invitado, visitante]
   aceptadas_extra: [clienta]
   lectura: きゃく
-  motivo_lectura: きゃく es la lectura más frecuente (客, 観客, 客室); la otra on'yomi かく (de su fonético 各) se detalla en notas.
+  motivo_lectura: きゃく es la lectura más frecuente (客, 観客, 客室); la otra on'yomi かく (旅客) se detalla en notas.
   componentes: [宀, 各]
   semantico: 宀 (tejado)
   mnemo_significado: Bajo tu tejado (宀) atiendes con esmero a cada uno (各) que entra, porque es un cliente.
   ejemplos: [[客, きゃく, cliente; invitado], [観客, かんきゃく, espectadores; público], [客室, きゃくしつ, habitación de huéspedes]]
-  notas: 'También se lee かく/かっ en palabras clave: 客観的 (かっかんてき, objetivo) y 旅客 (りょかく, pasajero). En cortesía se dice お客さん (おきゃくさん).'
+  notas: 'En 客観的 (きゃっかんてき, objetivo) se lee きゃっ. En 旅客 (りょかく, pasajero) se lee かく. En cortesía se dice お客さん (おきゃくさん).'
   similares: [各, 格, 容]
 
 周:
@@ -654,11 +660,11 @@
   secundarios: [afilar, estudiar]
   aceptadas_extra: [bruñir]
   lectura: けん
-  motivo_lectura: けん cubre casi todo el uso del kanji (研究, 研修, 研究室).
+  motivo_lectura: けん cubre casi todo el uso del kanji (研究, 研修, 研磨).
   componentes: [石, 开]
   semantico: 石 (piedra)
   mnemo_significado: Frotas una piedra (石) sobre un andamio (开) una y otra vez hasta dejarla brillante al pulir.
-  ejemplos: [[研究, けんきゅう, investigación; estudio], [研修, けんしゅう, formación; capacitación], [研究室, けんきゅうしつ, laboratorio]]
+  ejemplos: [[研磨, けんま, pulido], [研究, けんきゅう, investigación; estudio], [研修, けんしゅう, formación; capacitación]]
   notas: 'El verbo suelto es 研ぐ (とぐ, afilar cuchillos; lavar el arroz frotándolo).'
   similares: [刑, 形, 破]
 
@@ -703,12 +709,12 @@
   significado: sistema
   secundarios: [control, régimen, norma]
   lectura: せい
-  motivo_lectura: せい es prácticamente la única lectura en uso (制限, 規制, 強制).
+  motivo_lectura: せい es prácticamente la única lectura en uso (制度, 体制, 規制).
   componentes: [牛, 巾, 刂]
   semantico: 刂 (espada)
   mnemo_significado: Si cortas con una espada (刂) el paño (巾) que sujeta a una vaca (牛) sin orden, hace falta imponer un sistema.
-  ejemplos: [[制限, せいげん, restricción; límite], [規制, きせい, regulación; normativa], [強制, きょうせい, coacción; obligación]]
-  notas: 'También funciona como sufijo de regímenes o sistemas: 会員制 (かいいんせい, sistema de socios).'
+  ejemplos: [[制度, せいど, sistema; régimen], [体制, たいせい, sistema; organización], [規制, きせい, regulación]]
+  notas: 'También funciona como sufijo de regímenes o sistemas: 会員制 (かいいんせい, sistema de socios). Con el sentido de «control» aparece en 制限 (せいげん, restricción; límite) y 強制 (きょうせい, coacción).'
   similares: [製, 利, 判]
 
 布:

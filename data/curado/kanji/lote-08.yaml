@@ -179,7 +179,7 @@
 
 戻:
   significado: volver
-  secundarios: [devolver, regresar]
+  secundarios: [regresar]
   lectura: もど.る
   motivo_lectura: 'もど es la única lectura en uso; se elige もど(る) en lugar de もど(す) porque coincide con el sentido principal «volver».'
   componentes: [戸, 大]
@@ -374,7 +374,7 @@
 映:
   significado: proyectar
   secundarios: [reflejar]
-  aceptadas_extra: [proyección, reflejarse]
+  aceptadas_extra: [proyección]
   lectura: えい
   lectura2: うつ.す
   motivo_lectura: えい es muy productiva (映画, 映像, 上映); うつ(す) «proyectar; reflejar» es el verbo que expresa el significado principal.
@@ -639,7 +639,7 @@
 
 残:
   significado: quedar
-  secundarios: [resto, dejar]
+  secundarios: [resto]
   aceptadas_extra: [sobrar, permanecer]
   lectura: ざん
   lectura2: のこ.る
@@ -694,11 +694,11 @@
   secundarios: [ingrediente, materia prima]
   aceptadas_extra: [cuota, cargo]
   lectura: りょう
-  motivo_lectura: 'りょう es la única lectura (料理, 給料, 無料, 材料).'
+  motivo_lectura: 'りょう es la única lectura (料金, 無料, 材料, 料理).'
   componentes: [米, 斗]
   mnemo_significado: 'El arroz (米) que se mide con un cazo (斗) en el mercado sirve para calcular el pago y la tarifa.'
-  ejemplos: [[料理, りょうり, cocina; plato], [給料, きゅうりょう, salario; sueldo], [材料, ざいりょう, material; ingrediente]]
-  notas: 'También aparece en 無料 (むりょう, gratuito) y 料金 (りょうきん, tarifa; importe).'
+  ejemplos: [[料金, りょうきん, tarifa; importe], [無料, むりょう, gratis], [材料, ざいりょう, material; ingrediente]]
+  notas: 'También aparece en 料理 (りょうり, cocina; plato) y 給料 (きゅうりょう, salario; sueldo).'
   similares: [科, 斗]
 
 冷:
@@ -743,8 +743,8 @@
 
 伸:
   significado: estirarse
-  secundarios: [crecer, extender]
-  aceptadas_extra: [alargarse, estirar]
+  secundarios: [crecer, extenderse]
+  aceptadas_extra: [alargarse]
   lectura: の.びる
   motivo_lectura: 'の(びる)/の(ばす) domina claramente en el uso cotidiano; しん aparece sobre todo en compuestos técnicos y financieros.'
   componentes: [亻, 申]
