@@ -7,7 +7,7 @@
   secundarios: [señal, talismán]
   aceptadas_extra: [signos, marca, símbolo]
   lectura: ふ
-  motivo_lectura: 'ふ (ぷ tras っ o ん) es la única lectura; 付 da ふ también en 府 y 附.'
+  motivo_lectura: 'ふ es la lectura base. Se conserva en 疑問符 (ぎもんふ) y aparece como ぷ en 切符 (きっぷ) y 音符 (おんぷ). 付 también da ふ en 府 y 附.'
   componentes: [竹, 付]
   fonetico: 付 (フ)
   semantico: 竹 (bambú)
@@ -75,7 +75,7 @@
   componentes: [臣, 𠂉, 皿]
   mnemo_significado: 'Un súbdito (臣) con sombrerito (𠂉) se inclina sobre un plato (皿) de agua que refleja todo el patio: está de vigilancia.'
   mnemo_lectura: 'Para no dormirse durante la guardia, el vigilante canta una canción → かん.'
-  ejemplos: [[監督, かんとく, director (de cine); entrenador], [監視, かんし, vigilancia; supervisión], [監禁, かんきん, encierro; secuestro]]
+  ejemplos: [[監督, かんとく, director (de cine); entrenador], [監視, かんし, vigilancia; supervisión], [監禁, かんきん, encierro forzoso; reclusión]]
   similares: [覧, 艦, 鑑]
 
 据:
@@ -182,14 +182,14 @@
 
 扉:
   significado: hoja de puerta
-  secundarios: [portada]
+  secundarios: [portada interior]
   aceptadas_extra: [puerta, portón]
   lectura: とびら
   motivo_lectura: 'とびら es la palabra suelta y la lectura más útil; ひ/ぴ solo aparece en compuestos raros (門扉 もんぴ), así que no lleva segunda tarjeta.'
   componentes: [戸, 非]
   mnemo_significado: 'Una puerta (戸) que se abre en dos mitades separadas, como las rayas de negativo (非): cada mitad es una hoja de puerta.'
-  ejemplos: [[扉, とびら, puerta (de hoja); portada (de un libro)], [自動扉, じどうとびら, puerta automática]]
-  notas: 'También significa la portada interior de un libro (扉絵 とびらえ, ilustración de portada). La on ひ aparece en 門扉 (もんぴ, puertas de un portón).'
+  ejemplos: [[扉, とびら, puerta; portada interior], [自動扉, じどうとびら, puerta automática]]
+  notas: 'En un libro, 扉 es la portada interior y 扉絵 (とびらえ) es la ilustración del frontispicio. 門扉 (もんぴ) son las hojas de un portón.'
   similares: [扇, 戻, 排]
 
 絡:
@@ -373,7 +373,7 @@
   lectura: い
   motivo_lectura: 'い es la lectura de los compuestos (畏敬, 畏怖). かしこ(まる) se usa sobre todo en la fórmula かしこまりました, cuyo sentido («entendido») no coincide con el principal, así que va en notas.'
   componentes: [田, 一]
-  mnemo_significado: 'Bajo un inmenso arrozal (田), uno (一) solo, agachado en el suelo, no puede evitar sobrecogerse.'
+  mnemo_significado: 'Bajo el arrozal (田) se tiende una raya: el uno (一). Debajo, tres trazos se abren como las patas y la cola de una figura enorme; al verla, cualquiera puede sobrecogerse.'
   ejemplos: [[畏敬, いけい, reverencia; respeto profundo], [畏怖, いふ, temor reverencial]]
   notas: 'かしこまりました (畏まりました, «entendido; con mucho gusto») es la respuesta cortés de los empleados a un cliente. También 畏れる (おそれる, temer con respeto).'
   similares: [異, 胃, 長]
@@ -469,8 +469,8 @@
   fonetico: 扁 (ヘン)
   semantico: 亻 (persona)
   mnemo_significado: 'Una persona (亻) que solo ha leído una tablilla (扁) tiene una visión muy parcial.'
-  ejemplos: [[偏見, へんけん, prejuicio], [偏差値, へんさち, puntuación estándar (escolar)], [偏重, へんちょう, énfasis excesivo]]
-  notas: 'Kun: 偏る (かたよる, inclinarse hacia un lado; estar sesgado). En gramática del kanji, 偏 (へん) es el radical de la izquierda: 人偏 (にんべん).'
+  ejemplos: [[偏見, へんけん, prejuicio], [偏差値, へんさち, puntuación escolar estandarizada], [偏重, へんちょう, énfasis excesivo]]
+  notas: '偏る (かたよる) significa «inclinarse hacia un lado» o «estar sesgado». 偏 (へん) también nombra un radical situado a la izquierda, como 人偏 (にんべん).'
   similares: [編, 遍]
 
 挫:
@@ -482,7 +482,7 @@
   componentes: [扌, 坐]
   mnemo_significado: 'Una mano (扌) obliga a seguir sentados (坐) a los que querían levantarse: así se logra frustrar su intento.'
   ejemplos: [[挫折, ざせつ, fracaso; revés; desánimo], [捻挫, ねんざ, torcedura; esguince], [挫傷, ざしょう, contusión]]
-  notas: 'Kun: 挫く (くじく, torcerse; desanimar) y 挫ける (くじける, desanimarse; venirse abajo).'
+  notas: 'Kun 挫く (くじく) significa «torcer una articulación» o «desanimar a alguien». 挫ける (くじける) significa «desanimarse» o «venirse abajo».'
   similares: [座]
 
 租:
@@ -612,7 +612,7 @@
   componentes: [貴, ⻌]
   mnemo_significado: 'Se marcha por la carretera (⻌) y lo valioso (貴) se queda en casa: lo que ha decidido dejar atrás.'
   ejemplos: [[遺産, いさん, herencia; patrimonio], [遺跡, いせき, ruinas; yacimiento], [遺伝, いでん, herencia genética]]
-  notas: '遺言 se lee ゆいごん (testamento). No confundir con 遣 (enviar), muy parecido: 遺 lleva 貴 (valioso).'
+  notas: '遺言 (testamento) suele leerse ゆいごん. En el ámbito jurídico también se usa いごん. Para distinguir 遺 de 遣 (enviar), fíjate en 貴 (valioso) dentro de 遺.'
   similares: [遣, 貴, 遭]
 
 蚕:
@@ -671,11 +671,11 @@
   secundarios: [temblar, oscilar]
   aceptadas_extra: [mecerse, sacudirse]
   lectura: ゆ.れる
-  motivo_lectura: 'ゆ(れる) «balancearse; temblar» es el verbo básico; la on よう solo aparece en 動揺.'
+  motivo_lectura: 'ゆ(れる) es el verbo habitual para «balancearse». La on よう aparece en 動揺 (どうよう, agitación) y en el término técnico 揺動 (ようどう, oscilación).'
   componentes: [扌, 䍃]
   mnemo_significado: 'Una mano (扌) empuja la jarra (䍃) que cuelga de una cuerda y esta empieza a balancearse.'
   ejemplos: [[揺れる, ゆれる, balancearse; temblar], [揺れ, ゆれ, sacudida; temblor]]
-  notas: 'Pareja transitiva: 揺らす (ゆらす, mecer). Otros verbos de la familia: 揺らぐ (ゆらぐ, tambalearse), 揺さぶる (ゆさぶる, sacudir). On よう: 動揺 (どうよう, agitación; turbación).'
+  notas: 'Pareja transitiva: 揺らす (ゆらす, mecer). Otros verbos de la familia: 揺らぐ (ゆらぐ, tambalearse), 揺さぶる (ゆさぶる, sacudir).'
   similares: [謡, 揚]
 
 署:
@@ -747,7 +747,7 @@
   lectura: きん
   motivo_lectura: 'きん es la única lectura del kanji.'
   componentes: [艹, 囗, 禾]
-  mnemo_significado: 'Bajo la hierba (艹), en un recinto (囗) húmedo, una espiga (禾) olvidada cría moho: cada mancha es un germen.'
+  mnemo_significado: 'Bajo la hierba (艹) hay un recinto (囗) húmedo con una espiga (禾) olvidada. Al mirarla con el microscopio descubres un germen.'
   ejemplos: [[細菌, さいきん, bacteria], [殺菌, さっきん, esterilización; desinfección], [菌, きん, germen; bacteria; hongo]]
   similares: [困, 菊]
 

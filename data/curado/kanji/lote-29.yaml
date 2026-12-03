@@ -14,7 +14,7 @@
   mnemo_significado: 'Una hierba (艹) que te vuelve a poner divertido (楽) cuando estás enfermo es una buena medicina.'
   ejemplos: [[薬品, やくひん, medicamentos; productos químicos], [薬局, やっきょく, farmacia], [医薬品, いやくひん, productos farmacéuticos]]
   ejemplos2: [[薬, くすり, medicina; medicamento], [目薬, めぐすり, colirio; gotas para los ojos], [薬指, くすりゆび, dedo anular]]
-  notas: 'En compuestos くすり suele sonar ぐすり: 目薬 (めぐすり), 風邪薬 (かぜぐすり, medicina para el resfriado).'
+  notas: 'Como segundo elemento de compuestos, くすり suele sonar ぐすり: 目薬 (めぐすり), 風邪薬 (かぜぐすり, medicina para el resfriado).'
   similares: [楽]
 
 踊:
@@ -39,8 +39,8 @@
   componentes: [金, 本]
   componentes_nombres: {金: metal}
   mnemo_significado: 'Un recipiente de metal (金) tan ancho como un libro (本) abierto, lleno de tierra y con una flor: una maceta.'
-  ejemplos: [[鉢, はち, cuenco; maceta], [植木鉢, うえきばち, maceta; tiesto], [鉢巻き, はちまき, cinta para la cabeza]]
-  notas: 'En compuestos suele sonar ばち: 植木鉢 (うえきばち), 火鉢 (ひばち, brasero).'
+  ejemplos: [[鉢, はち, cuenco; maceta], [植木鉢, うえきばち, maceta (para plantas)], [鉢巻き, はちまき, cinta para la cabeza]]
+  notas: 'Como segundo elemento de compuestos suele sonar ばち: 植木鉢 (うえきばち), 火鉢 (ひばち, brasero).'
   similares: [鈴, 本]
 
 塞:
@@ -88,7 +88,7 @@
   lectura: ばん
   motivo_lectura: 'ばん es la única lectura en uso.'
   componentes: [亦, 虫]
-  mnemo_significado: 'Un acróbata (亦) que se mete insectos (虫) en la boca y grita sin ningún modal parece un bárbaro.'
+  mnemo_significado: 'Un acróbata (亦) que se mete insectos (虫) en la boca y grita sin modales parece un bárbaro.'
   ejemplos: [[野蛮, やばん, salvaje; bárbaro], [蛮行, ばんこう, barbaridad; salvajada], [蛮勇, ばんゆう, temeridad; valor imprudente]]
   similares: [変, 恋]
 
@@ -100,7 +100,7 @@
   motivo_lectura: 'ばい es la única lectura; el componente 咅 da ばい también en 培 y 賠.'
   componentes: [⻖, 咅]
   fonetico: 咅 (バイ)
-  mnemo_significado: 'Al pie de la colina (⻖), el orador (咅) da su discurso y la gente del pueblo se sienta a asistir a él.'
+  mnemo_significado: 'Al pie de la colina (⻖), el orador (咅) prepara su discurso y la gente del pueblo se sienta para asistir a la charla.'
   ejemplos: [[陪審, ばいしん, jurado], [陪審員, ばいしんいん, miembro del jurado]]
   similares: [倍, 培, 賠]
 
@@ -306,7 +306,7 @@
   fonetico: 青 (セイ)
   mnemo_significado: 'Bajo el cielo azul (青) te armas de valor para decir (言) lo que necesitas pedir.'
   ejemplos: [[申請, しんせい, solicitud], [請求, せいきゅう, reclamación; cobro], [要請, ようせい, petición; requerimiento]]
-  notas: 'Kun: 下請け (したうけ, subcontratación), 請負 (うけおい, contrata). 請う (こう, rogar) es literario.'
+  notas: 'Kun: 下請け (したうけ, subcontratación), 請負 (うけおい, contrato de obra). 請う (こう, rogar) es literario.'
   similares: [清, 晴, 精]
 
 慣:
@@ -338,7 +338,7 @@
 
 溶:
   significado: disolver
-  secundarios: [derretir, fundir, disolverse]
+  secundarios: [derretir, fundir]
   lectura: よう
   motivo_lectura: 'よう es la lectura de los compuestos (溶液, 溶岩) y la anticipa 容; los verbos と(ける)/と(かす) van en notas.'
   componentes: [氵, 容]
@@ -536,7 +536,7 @@
   fonetico: 啇 (テキ)
   mnemo_significado: 'La mano (扌) abre el cofre (啇) y, con un dedo, empieza a señalar lo que falta.'
   ejemplos: [[指摘, してき, observación; señalamiento], [摘発, てきはつ, denuncia; destape], [摘出, てきしゅつ, extirpación; extracción]]
-  notas: 'Kun: 摘む (つむ, recoger flores o té) y 摘む (つまむ, tomar con los dedos).'
+  notas: 'Kun: 摘む (つむ, recoger flores o té) y 摘まむ (つまむ, tomar con los dedos).'
   similares: [適, 敵, 滴]
 
 職:
@@ -548,7 +548,7 @@
   componentes: [耳, 戠]
   fonetico: 戠 (ショク)
   mnemo_significado: 'La oreja (耳) atenta al clarín (戠) de la mañana: es hora de ir al empleo.'
-  ejemplos: [[職業, しょくぎょう, profesión; ocupación], [就職, しゅうしょく, conseguir empleo], [職場, しょくば, lugar de trabajo]]
+  ejemplos: [[職業, しょくぎょう, profesión; ocupación], [就職, しゅうしょく, obtención de empleo; entrar a trabajar], [職場, しょくば, lugar de trabajo]]
   similares: [織, 識]
 
 逓:
@@ -625,7 +625,7 @@
   componentes: [亻, 桀]
   semantico: 亻 (persona)
   mnemo_significado: 'Una persona (亻) capaz de superar al mejor equilibrista (桀) del circo es alguien eminente.'
-  ejemplos: [[傑作, けっさく, obra maestra], [傑出, けっしゅつ, destacar; sobresalir], [豪傑, ごうけつ, héroe; gran hombre]]
+  ejemplos: [[傑作, けっさく, obra maestra], [傑出, けっしゅつ, excelencia; sobresalir], [豪傑, ごうけつ, héroe; gran hombre]]
   similares: [傷, 保]
 
 箱:
@@ -636,8 +636,8 @@
   componentes: [竹, 相]
   semantico: 竹 (bambú)
   mnemo_significado: 'Tablillas de bambú (竹) que se sostienen en apoyo mutuo (相) forman una caja.'
-  ejemplos: [[箱, はこ, caja], [ゴミ箱, ごみばこ, cubo de basura; papelera], [本箱, ほんばこ, estantería de libros]]
-  notas: 'En compuestos suele sonar ばこ: 投票箱 (とうひょうばこ, urna).'
+  ejemplos: [[箱, はこ, caja], [ゴミ箱, ごみばこ, papelera; cesto de basura], [本箱, ほんばこ, estante para libros]]
+  notas: 'Como segundo elemento de compuestos suele sonar ばこ: 投票箱 (とうひょうばこ, urna).'
   similares: [相, 霜, 箇]
 
 痴:

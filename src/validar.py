@@ -31,7 +31,7 @@ COMP_KEYS = {"nombre", "aceptadas", "descripcion", "mnemotecnia", "svg_de"}
 ETYMO = re.compile(r"etimol|originalmente (significaba|era)|en (el )?chino antiguo|antiguamente significaba|procede del dibujo", re.I)
 # Palabras de uso regional o con otro sentido en parte del mundo hispano: no en texto visible.
 REGIONAL = re.compile(r"\b(coger|coge|cogí|coges|cogido|coche|coches|tarta|tartas|tumbarse|tumbado|me tumbo|ordenador|móvil|"
-                      r"chile|chiles|guay|zumo|patata|patatas|gafas|aparcar|pluma estilográfica|ictus|braza)\b", re.I)
+                      r"chile|chiles|guay|zumo|patata|patatas|gafas|aparcar|pluma estilográfica|ictus|braza|cubo de basura|tiesto|tiestos)\b", re.I)
 KANA = re.compile(r"^[ぁ-ゟ゠-ヿ・ー]+$")
 HOOK_END = re.compile(r"→\s*[ぁ-ゟ゠-ヿー]+\.?$")
 CLICHE = re.compile(r"\b(cartel|letrero|etiqueta|rótulo|botón)\b[^.]{0,40}\b(dice|pone)\b", re.I)

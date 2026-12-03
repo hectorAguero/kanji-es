@@ -11,7 +11,7 @@
   fonetico: 方 (ボウ)
   semantico: 糸 (hilo)
   mnemo_significado: 'Con el hilo (糸) girando siempre en la misma dirección (方), la rueca se pone a hilar.'
-  ejemplos: [[紡績, ぼうせき, hilatura; industria textil], [混紡, こんぼう, tejido mixto]]
+  ejemplos: [[紡績, ぼうせき, hilatura; industria textil], [混紡, こんぼう, hilado de fibras mezcladas]]
   notas: 'El verbo 紡ぐ (つむぐ) significa «hilar».'
   similares: [紛, 訪, 防]
 
@@ -25,13 +25,13 @@
   semantico: 艹 (hierba)
   mnemo_significado: 'Sobre un torrente (滕) cuelgan racimos morados de una hierba (艹) trepadora: es la glicina.'
   ejemplos: [[藤, ふじ, glicina], [藤色, ふじいろ, color lila; violeta claro]]
-  notas: 'La lectura とう/どう es muy frecuente en apellidos: 佐藤 (さとう), 加藤 (かとう), 伊藤 (いとう). También en 葛藤 (かっとう, conflicto interno).'
+  notas: 'En apellidos se lee とう en 佐藤 (さとう) y 加藤 (かとう), y どう en 近藤 (こんどう). También se lee とう en 葛藤 (かっとう, conflicto o dilema interno).'
 
 盟:
   significado: alianza
   secundarios: [pacto, juramento]
   lectura: めい
-  motivo_lectura: 'めい es la única lectura en uso. 明 da めい también en 明 mismo.'
+  motivo_lectura: 'めい es la única lectura en uso; 明 se lee también めい.'
   componentes: [明, 皿]
   fonetico: 明 (メイ)
   mnemo_significado: 'Sobre un plato (皿) brillante (明) se sella el juramento: así nace una alianza.'
@@ -70,7 +70,7 @@
   motivo_lectura: 'ろく es la única lectura en uso.'
   componentes: [金, 彔]
   semantico: 金 (dinero)
-  mnemo_significado: 'Cada goteo (彔) de dinero (金) que entra en la caja se apunta en el libro: todo hay que registrar.'
+  mnemo_significado: 'Cada gota del goteo (彔) de dinero (金) que cae en la caja queda anotada en el libro. Hasta la última hay que registrar.'
   ejemplos: [[記録, きろく, registro; récord], [登録, とうろく, inscripción; registro], [録音, ろくおん, grabación de audio]]
   similares: [緑, 縁]
 
@@ -82,8 +82,8 @@
   motivo_lectura: 'さい es la lectura de 埼玉 (Saitama), prácticamente el único uso del kanji.'
   componentes: [土, 奇]
   mnemo_significado: 'Una lengua de tierra (土) con un perfil extraño (奇) que se mete en el mar: una punta de tierra.'
-  ejemplos: [[埼玉, さいたま, Saitama (ciudad)], [埼玉県, さいたまけん, prefectura de Saitama]]
-  notas: 'Se usa casi solo en el nombre de Saitama. Con el sentido de «cabo» se usa más 崎 (さき).'
+  ejemplos: [[埼玉, さいたま, Saitama (prefectura)], [埼玉県, さいたまけん, prefectura de Saitama]]
+  notas: 'El kanji se usa en 埼玉県 (さいたまけん, prefectura de Saitama). Su capital se escribe さいたま市, en hiragana. Para «cabo» es más común 崎 (さき).'
   similares: [崎, 椅, 奇]
 
 損:
@@ -107,7 +107,7 @@
   mnemo_significado: 'Das unos toques con una vara (殳) al caparazón (壳) y se abre la cáscara.'
   mnemo_lectura: 'El caracol vive dentro de su cáscara → から.'
   ejemplos: [[殻, から, cáscara; caparazón], [貝殻, かいがら, concha (de molusco)], [吸い殻, すいがら, colilla]]
-  notas: 'En compuestos suele sonar がら (貝殻). La lectura かく aparece en 地殻 (ちかく, corteza terrestre).'
+  notas: 'Detrás de otra palabra suele sonar がら: 貝殻 (かいがら), 吸い殻 (すいがら). La lectura かく aparece en 地殻 (ちかく, corteza terrestre).'
   similares: [穀, 設]
 
 豚:
@@ -135,7 +135,7 @@
   fonetico: 奉 (ホウ)
   mnemo_significado: 'La persona (亻) que sabe consagrar (奉) su tiempo al trabajo recibe a cambio un salario.'
   ejemplos: [[年俸, ねんぽう, salario anual], [俸給, ほうきゅう, sueldo; salario], [減俸, げんぽう, rebaja de sueldo]]
-  notas: 'Tras ん suena ぽう: 年俸 (ねんぽう), 減俸 (げんぽう).'
+  notas: 'En 年俸 (ねんぽう) y 減俸 (げんぽう) suena ぽう.'
   similares: [棒, 奉]
 
 雇:
@@ -143,7 +143,7 @@
   secundarios: [emplear]
   lectura: こ
   lectura2: やと.う
-  motivo_lectura: 'こ es la lectura de los compuestos (雇用, 解雇); やと(う) es el verbo «contratar», casi igual de frecuente. 戸 da こ también en 戸 mismo.'
+  motivo_lectura: 'こ es la lectura de los compuestos (雇用, 解雇); やと(う) es el verbo «contratar», casi igual de frecuente. 戸 se lee también こ.'
   componentes: [戸, 隹]
   fonetico: 戸 (コ)
   mnemo_significado: 'Abres la puerta (戸) de la jaula, un pajarito (隹) entra a trabajar y lo acabas de contratar.'
@@ -200,7 +200,7 @@
   componentes_nombres: {月: carne}
   mnemo_significado: 'La carne (月) que es necesario (要) cuidar para sostener el cuerpo es la de la cintura.'
   ejemplos: [[腰, こし, cintura; parte baja de la espalda], [腰掛ける, こしかける, sentarse], [本腰, ほんごし, esfuerzo serio]]
-  notas: 'En compuestos suele sonar ごし (本腰). La lectura よう aparece en 腰痛 (ようつう, dolor lumbar).'
+  notas: 'Detrás de otra palabra suele sonar ごし: 本腰 (ほんごし), 物腰 (ものごし, modales). La lectura よう aparece en 腰痛 (ようつう, dolor lumbar).'
   similares: [要, 腹]
 
 軟:
@@ -416,7 +416,7 @@
   mnemo_significado: 'La tela es una persona (人) con los brazos abiertos; debajo se apiñan dos personas (从) y dos personas (从) más junto al mango del diez (十): un paraguas.'
   mnemo_lectura: 'Un paraguas abierto es como una casa portátil → かさ.'
   ejemplos: [[傘, かさ, paraguas], [日傘, ひがさ, sombrilla]]
-  notas: 'En compuestos suele sonar がさ (日傘). La lectura さん aparece en 傘下 (さんか, bajo el control de; filial) y 落下傘 (らっかさん, paracaídas).'
+  notas: 'Detrás de otra palabra suele sonar がさ: 日傘 (ひがさ), 雨傘 (あまがさ, paraguas). La lectura さん aparece en 傘下 (さんか, bajo el control de; filial) y 落下傘 (らっかさん, paracaídas).'
 
 郭:
   significado: contorno
@@ -436,7 +436,7 @@
   componentes: [尚, 手]
   fonetico: 尚 (ショウ)
   mnemo_significado: 'Abres la mano (手) y aún (尚) se ve lo que guardabas en la palma.'
-  ejemplos: [[車掌, しゃしょう, revisor (de tren)], [掌握, しょうあく, control; dominio], [合掌, がっしょう, juntar las palmas (al rezar)]]
+  ejemplos: [[車掌, しゃしょう, encargado del servicio a bordo], [掌握, しょうあく, control; dominio], [合掌, がっしょう, juntar las palmas (al rezar)]]
   notas: 'La palabra てのひら (palma de la mano) se escribe 掌 o 手のひら.'
   similares: [賞, 堂, 常]
 
@@ -460,7 +460,7 @@
   mnemo_significado: 'Dos camaradas (朋) clavan tablas de árbol (木) en la pared y montan un estante.'
   mnemo_lectura: 'Pon un estante bajo la ventana → たな.'
   ejemplos: [[棚, たな, estante], [本棚, ほんだな, estantería para libros], [戸棚, とだな, alacena; armario]]
-  notas: 'En compuestos suele sonar だな (本棚).'
+  notas: 'Detrás de otra palabra suele sonar だな: 本棚 (ほんだな), 戸棚 (とだな).'
   similares: [崩]
 
 導:
@@ -526,8 +526,8 @@
   motivo_lectura: 'し(く)/しき es la lectura de casi todas las palabras (敷地, 屋敷); ふ aparece en pocas.'
   componentes: [旉, 攵]
   mnemo_significado: 'Un golpe (攵) de muñeca y la alfombra (旉) se desenrolla: no hay nada más fácil de extender.'
-  ejemplos: [[敷く, しく, extender; tender], [敷地, しきち, terreno; solar], [屋敷, やしき, mansión]]
-  notas: 'La lectura ふ aparece en 敷設 (ふせつ, tendido de vías o cables).'
+  ejemplos: [[敷く, しく, extender; tender], [敷き布団, しきぶとん, futón para dormir], [敷き詰める, しきつめる, cubrir toda una superficie]]
+  notas: 'También aparece en 敷地 (しきち, terreno), 屋敷 (やしき, mansión) y 敷設 (ふせつ, tendido de vías o cables).'
   similares: [激, 数]
 
 戚:
@@ -613,7 +613,7 @@
   motivo_lectura: 'いん es la lectura de los compuestos; el kun みだ(ら) es poco frecuente.'
   componentes: [氵, ⺤, 壬]
   mnemo_significado: 'Agua (氵) que se desborda, una garra (⺤) que todo lo quiere y un rey torcido (壬): un deseo sin freno, lascivo.'
-  ejemplos: [[淫乱, いんらん, lascivia; libertinaje], [姦淫, かんいん, adulterio]]
+  ejemplos: [[淫乱, いんらん, lascivia; libertinaje], [姦淫, かんいん, relaciones sexuales ilícitas]]
   notas: 'El kun 淫ら (みだら) significa «indecente».'
   similares: [浮, 妊]
 
@@ -649,7 +649,7 @@
   mnemo_lectura: 'Una melena tan larga que barre el camino → かみ.'
   ejemplos: [[髪, かみ, cabello; pelo], [髪の毛, かみのけ, pelo (de la cabeza)], [前髪, まえがみ, flequillo; fleco]]
   ejemplos2: [[散髪, さんぱつ, corte de pelo], [金髪, きんぱつ, pelo rubio], [頭髪, とうはつ, cabello (formal)]]
-  notas: 'Tras ん o っ suele sonar ぱつ (散髪, 金髪). 白髪 se lee normalmente しらが.'
+  notas: 'En 散髪 (さんぱつ) y 金髪 (きんぱつ) suena ぱつ. 白髪 se lee normalmente しらが.'
 
 募:
   significado: reclutar

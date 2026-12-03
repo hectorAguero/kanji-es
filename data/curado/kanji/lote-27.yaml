@@ -7,14 +7,13 @@
   secundarios: [anillo, aro, círculo]
   aceptadas_extra: [ruedas]
   lectura: りん
-  lectura2: わ
-  motivo_lectura: 'りん es la lectura más productiva (車輪, 五輪); わ es la palabra «aro; círculo» y aparece en 指輪 (anillo).'
+  motivo_lectura: 'りん es la lectura de 車輪 (しゃりん, rueda de vehículo) y 年輪 (ねんりん, anillo de crecimiento).'
   componentes: [車, 侖]
   fonetico: 侖 (リン)
   semantico: 車 (vehículo)
   mnemo_significado: 'Junto a la biblioteca (侖), un vehículo (車) espera con el aire perdido en una rueda.'
-  ejemplos: [[車輪, しゃりん, rueda (de vehículo)], [五輪, ごりん, Juegos Olímpicos], [年輪, ねんりん, anillos de un árbol]]
-  ejemplos2: [[輪, わ, aro; círculo], [指輪, ゆびわ, anillo], [輪ゴム, わゴム, goma elástica]]
+  ejemplos: [[車輪, しゃりん, rueda (de vehículo)], [五輪, ごりん, Juegos Olímpicos], [年輪, ねんりん, anillos de crecimiento (árbol)]]
+  notas: 'La kun わ significa «aro» o «círculo». Aparece en 指輪 (ゆびわ, anillo) y 輪ゴム (わゴム, banda elástica).'
   similares: [論, 倫]
 
 粘:
@@ -28,7 +27,7 @@
   semantico: 米 (arroz)
   mnemo_significado: 'El arroz (米) recién cocido llega a ocupar (占) toda la olla y se adhiere a la cuchara: está pegajoso.'
   ejemplos: [[粘る, ねばる, ser pegajoso; no rendirse], [粘り, ねばり, viscosidad; tenacidad], [粘り強い, ねばりづよい, tenaz; perseverante]]
-  ejemplos2: [[粘土, ねんど, arcilla; plastilina], [粘着, ねんちゃく, adherencia], [粘膜, ねんまく, mucosa]]
+  ejemplos2: [[粘土, ねんど, arcilla; masa para modelar], [粘着, ねんちゃく, adherencia], [粘膜, ねんまく, mucosa]]
   similares: [枯]
 
 焦:
@@ -40,7 +39,7 @@
   componentes: [隹, 灬]
   semantico: 灬 (fuego)
   mnemo_significado: 'Un pajarito (隹) se posa demasiado cerca del fuego (灬): las plumas de la cola se le empiezan a chamuscar.'
-  ejemplos: [[焦点, しょうてん, foco; punto central], [焦燥, しょうそう, impaciencia; ansiedad]]
+  ejemplos: [[焦点, しょうてん, foco; punto central], [焦燥, しょうそう, impaciencia; ansiedad], [焦土, しょうど, tierra quemada]]
   notas: 'Verbos frecuentes: 焦げる (こげる, quemarse; chamuscarse), 焦がす (こがす, quemar; chamuscar), 焦る (あせる, impacientarse; ponerse nervioso) y 焦り (あせり, impaciencia).'
   similares: [集, 進, 準]
 
@@ -76,7 +75,7 @@
   lectura: わず.か
   motivo_lectura: 'わず(か) «apenas; un poco» es prácticamente el único uso del kanji.'
   componentes: [亻, 艹, 三]
-  mnemo_significado: 'Una persona (亻) arranca hierba (艹) y en la mano le quedan tres (三) briznas, apenas.'
+  mnemo_significado: 'Una persona (亻) planta hierba (艹) en una maceta cuadrada, sobre un palo con tres (三) travesaños; la planta crece apenas.'
   ejemplos: [[僅か, わずか, apenas; un poco], [僅かに, わずかに, ligeramente; apenas]]
   notas: 'En compuestos formales se lee きん: 僅差 (きんさ, margen mínimo), 僅少 (きんしょう, muy poco).'
   similares: [勤, 謹]
@@ -104,7 +103,7 @@
   semantico: 攵 (golpe)
   mnemo_significado: 'Alguien abre tu cofre (啇) a golpe (攵) de martillo: es tu enemigo.'
   ejemplos: [[敵, てき, enemigo; rival], [無敵, むてき, invencible], [素敵, すてき, precioso; maravilloso]]
-  notas: 'En 匹敵 (ひってき, igualar; rivalizar) suena てき tras っ. 敵わない (かなわない, no poder competir con) usa una lectura kun.'
+  notas: 'También 匹敵 (ひってき, igualar; rivalizar). 敵わない (かなわない, no poder competir con) usa una lectura kun.'
   similares: [適, 滴, 摘]
 
 庸:
@@ -186,9 +185,9 @@
   motivo_lectura: 'れん es la lectura más productiva (練習, 訓練). ね(る) «amasar» no coincide con el significado principal y va en notas.'
   componentes: [糸, 東]
   semantico: 糸 (hilo)
-  mnemo_significado: 'Cada mañana, mirando al este (東), la tejedora pasa el hilo (糸) una y otra vez para practicar.'
+  mnemo_significado: 'La tejedora pasa una y otra vez el hilo (糸) por un telar con la forma del kanji «este» (東). Lo hace todos los días para practicar.'
   ejemplos: [[練習, れんしゅう, práctica; entrenamiento], [訓練, くんれん, entrenamiento; simulacro], [試練, しれん, prueba (dura)]]
-  notas: 'Kun: 練る (ねる, amasar; pulir un plan), 練り直す (ねりなおす, rehacer). 練 y 錬 comparten la parte derecha y la lectura れん.'
+  notas: '練る (ねる) significa «amasar» o «pulir un plan». 練り直す (ねりなおす) significa «rehacer». La derecha de 練 y 錬 se parece a 東 en la forma japonesa actual; la forma antigua conserva 柬. Ambos se leen れん.'
   similares: [錬, 線, 東]
 
 堤:
@@ -229,7 +228,7 @@
   motivo_lectura: 'けい es la lectura más productiva (携帯, 連携). たずさ(える) tiene un solo ejemplo y va en notas.'
   componentes: [扌, 隽]
   semantico: 扌 (mano)
-  mnemo_significado: 'Con la mano (扌) agarras la jaula de la paloma mensajera (隽): es lo que siempre vas a llevar consigo.'
+  mnemo_significado: 'Con la mano (扌) levanta la jaula de la paloma mensajera (隽). Es lo que siempre quiere llevar consigo.'
   ejemplos: [[携帯, けいたい, llevar encima; teléfono celular], [連携, れんけい, cooperación; coordinación], [提携, ていけい, colaboración; alianza]]
   notas: 'Kun: 携える (たずさえる, llevar consigo). 携わる (たずさわる, participar en) es otro verbo de la misma raíz.'
   similares: [推, 進]
@@ -267,7 +266,7 @@
   fonetico: 乗 (ジョウ)
   semantico: 刂 (espada)
   mnemo_significado: 'Demasiada gente quiere montar (乗) en la barca; con una espada (刂) de madera, el capitán señala a los que sobran: son el excedente.'
-  ejemplos: [[過剰, かじょう, exceso; excesivo], [余剰, よじょう, excedente; sobrante], [剰余金, じょうよきん, superávit]]
+  ejemplos: [[過剰, かじょう, exceso; excesivo], [余剰, よじょう, excedente; sobrante], [剰余金, じょうよきん, excedente de fondos]]
   similares: [乗, 刺]
 
 雷:
@@ -275,11 +274,11 @@
   secundarios: [rayo, relámpago]
   aceptadas_extra: [truenos]
   lectura: らい
-  motivo_lectura: 'らい es la lectura más productiva (落雷, 地雷). かみなり es la palabra suelta, pero no tiene más ejemplos frecuentes y va en notas.'
+  motivo_lectura: 'らい es la lectura más productiva (落雷, 雷雨). かみなり es la palabra suelta, pero no tiene más ejemplos frecuentes y va en notas.'
   componentes: [雨, 田]
   semantico: 雨 (lluvia)
   mnemo_significado: 'Cae la lluvia (雨) a cántaros sobre el arrozal (田) y retumba un trueno.'
-  ejemplos: [[落雷, らくらい, caída de un rayo], [雷雨, らいう, tormenta eléctrica], [地雷, じらい, mina terrestre]]
+  ejemplos: [[落雷, らくらい, caída de un rayo], [雷雨, らいう, tormenta eléctrica], [雷鳴, らいめい, trueno; retumbo del trueno]]
   notas: 'La palabra suelta es 雷 (かみなり, trueno; rayo). Refrán: 地震雷火事親父 (じしんかみなりかじおやじ, terremoto, trueno, incendio y padre: lo que más se teme).'
   similares: [雪, 電, 雲]
 
@@ -343,7 +342,7 @@
   secundarios: [regañar]
   aceptadas_extra: [increpar, reñir]
   lectura: かつ
-  motivo_lectura: 'かつ (かっ ante consonante) es la única lectura del kanji.'
+  motivo_lectura: 'かつ se conserva en 恐喝 (きょうかつ) e 一喝 (いっかつ). En 喝采 (かっさい) aparece como かっ.'
   componentes: [口, 曷]
   fonetico: 曷 (カツ)
   semantico: 口 (boca)
@@ -377,7 +376,7 @@
   fonetico: 奐 (カン)
   semantico: 口 (boca)
   mnemo_significado: 'Alguien con disfraz (奐) abre la boca (口) y grita tu nombre por la plaza: te quiere hacer venir.'
-  ejemplos: [[喚起, かんき, despertar (la atención); suscitar], [召喚, しょうかん, citación; convocatoria], [喚問, かんもん, citación (a declarar)]]
+  ejemplos: [[喚起, かんき, suscitar; llamar (la atención)], [召喚, しょうかん, citación; convocatoria], [喚問, かんもん, citación (a declarar)]]
   notas: 'Kun: 喚く (わめく, gritar; vociferar).'
   similares: [換]
 
@@ -386,7 +385,7 @@
   secundarios: [barco]
   aceptadas_extra: [navío]
   lectura: はく
-  motivo_lectura: 'はく (ぱく tras ん) es la única lectura del kanji.'
+  motivo_lectura: 'はく es la única lectura del kanji; en 船舶 (せんぱく) suena ぱく.'
   componentes: [舟, 白]
   fonetico: 白 (ハク)
   semantico: 舟 (bote)
@@ -454,11 +453,11 @@
   secundarios: [nuera, esposa]
   aceptadas_extra: [recién casada]
   lectura: よめ
-  motivo_lectura: 'よめ es la lectura más frecuente y la palabra «novia; nuera». か solo aparece en 転嫁 y va en notas.'
+  motivo_lectura: 'よめ es la palabra de uso habitual para «nuera», «esposa» o «novia en la boda». La on か aparece en 転嫁 y 再嫁.'
   componentes: [女, 家]
   mnemo_significado: 'Una mujer (女) vestida de blanco entra en la casa (家) de su nuevo marido: es la novia.'
-  ejemplos: [[嫁, よめ, novia; nuera], [花嫁, はなよめ, novia (en la boda)], [嫁入り, よめいり, casamiento (de la mujer)]]
-  notas: 'On: 転嫁 (てんか, echar la culpa a otro). Verbo: 嫁ぐ (とつぐ, casarse una mujer).'
+  ejemplos: [[嫁, よめ, nuera; esposa; novia en la boda], [花嫁, はなよめ, novia (en la boda)], [嫁入り, よめいり, casamiento (de la mujer)]]
+  notas: '転嫁 (てんか) significa «trasladar la culpa o la carga a otro». 嫁ぐ (とつぐ) significa «casarse», dicho de una mujer. 再嫁 (さいか) es un nuevo matrimonio.'
   similares: [稼, 家]
 
 奪:
@@ -542,13 +541,13 @@
   aceptadas_extra: [resbalarse, patinar]
   lectura: かつ
   lectura2: すべ.る
-  motivo_lectura: 'かつ (かっ ante consonante) es la on de los compuestos (円滑, 滑走); すべ(る) «resbalar» es el verbo básico.'
+  motivo_lectura: 'La on es かつ en 円滑 (えんかつ) y 潤滑油 (じゅんかつゆ), con かっ en 滑走路 (かっそうろ). La kun すべ(る) «resbalar» es el verbo básico.'
   componentes: [氵, 骨]
   semantico: 氵 (agua)
   mnemo_significado: 'Agua (氵) en el suelo del baño: pisas mal y casi te haces daño en un hueso (骨) al resbalar.'
   ejemplos: [[円滑, えんかつ, fluido; sin problemas], [滑走路, かっそうろ, pista de aterrizaje], [潤滑油, じゅんかつゆ, lubricante]]
   ejemplos2: [[滑る, すべる, resbalar; deslizarse], [滑り台, すべりだい, tobogán]]
-  notas: 'Adjetivo: 滑らか (なめらか, liso; suave). 滑稽 (こっけい, gracioso) usa la lectura こっ.'
+  notas: '滑らか (なめらか) significa «liso» o «suave». 滑稽 se lee こっけい y puede significar «cómico» o «ridículo».'
   similares: [骨]
 
 塗:
@@ -624,7 +623,6 @@
   mnemo_significado: 'El agua (氵) cae con la fuerza de un dragón (竜) que se lanza desde lo alto: una cascada.'
   mnemo_lectura: Compras la entrada en la taquilla para ver la cascada → たき.
   ejemplos: [[滝, たき, cascada], [滝壺, たきつぼ, poza al pie de la cascada]]
-  notas: 'En compuestos puede sonar だき.'
   similares: [竜, 池]
 
 複:
@@ -673,7 +671,7 @@
   motivo_lectura: 'ぼう es la lectura de casi todas las palabras (暴力, 乱暴); あば(れる) y ばく van en notas.'
   componentes: [日, 㳟]
   mnemo_significado: 'Un día (日) de tormenta, el chapoteo (㳟) de las olas golpea la costa con un oleaje violento.'
-  ejemplos: [[暴力, ぼうりょく, violencia], [乱暴, らんぼう, brusco; violento], [暴走, ぼうそう, conducción temeraria; descontrol]]
+  ejemplos: [[暴力, ぼうりょく, violencia], [乱暴, らんぼう, brusco; violento], [暴走, ぼうそう, marcha descontrolada; descontrol]]
   notas: 'Kun: 暴れる (あばれる, alborotar; ponerse violento). La lectura ばく aparece en 暴露 (ばくろ, revelación; desvelar).'
   similares: [爆]
 
@@ -683,7 +681,7 @@
   aceptadas_extra: [húmeda]
   lectura: しつ
   lectura2: しめ.る
-  motivo_lectura: 'しつ (しっ ante consonante) es la on de los compuestos (湿度, 湿気); しめ(る) «humedecerse» es la palabra kun más usada.'
+  motivo_lectura: 'La on es しつ en 湿度 (しつど) y 湿原 (しつげん), con しっ en 湿気 (しっけ). La kun しめ(る) significa «humedecerse».'
   componentes: [氵, 日, 业]
   semantico: 氵 (agua)
   mnemo_significado: 'El agua (氵) de la lluvia no se seca en todo el día (日) y empapa la valla (业) del jardín: todo queda húmedo.'
@@ -728,7 +726,7 @@
   semantico: 日 (día)
   mnemo_significado: 'El primer rayo del día (日) asoma por encima del torreón (尭): es el alba.'
   ejemplos: [[暁, あかつき, alba; amanecer], [暁の空, あかつきのそら, cielo del alba]]
-  notas: 'あかつきに también significa «en caso de que; cuando por fin»: 成功の暁には (cuando se logre el éxito). On: 暁星 (ぎょうせい, lucero del alba).'
+  notas: '〜の暁には significa «una vez que se haya logrado…». 成功の暁には se traduce como «cuando por fin se logre el éxito». On ぎょう en 暁星 (ぎょうせい, lucero del alba).'
   similares: [焼]
 
 窒:

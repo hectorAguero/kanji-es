@@ -64,7 +64,7 @@
   fonetico: 袁 (エン)
   semantico: ⺨ (perro)
   mnemo_significado: 'Un animal parecido a un perro (⺨), pero que se pone una túnica (袁) y camina en dos patas: es un mono.'
-  ejemplos: [[類人猿, るいじんえん, simio antropoide], [猿人, えんじん, homínido primitivo], [犬猿の仲, けんえんのなか, llevarse como perro y gato]]
+  ejemplos: [[類人猿, るいじんえん, simio antropoide], [猿人, えんじん, homínido primitivo], [犬猿の仲, けんえんのなか, pésima relación (como perro y gato)]]
   ejemplos2: [[猿, さる, mono], [子猿, こざる, cría de mono]]
   similares: [遠, 園]
 
@@ -151,13 +151,13 @@
   significado: mustio
   secundarios: [marchitarse, perder fuerza]
   aceptadas_extra: [marchito, lacio]
-  lectura: な.える
-  motivo_lectura: 'な(える) es la lectura propuesta; las tres palabras kun (萎える, 萎れる, 萎む) y el compuesto 萎縮 tienen un uso parecido.'
+  lectura: しお.れる
+  motivo_lectura: 'Se elige しお(れる) porque expresa directamente «ponerse mustio; marchitarse»; las demás lecturas (萎える, 萎む, 萎縮) tienen un uso parecido y van en notas.'
   componentes: [艹, 委]
   semantico: 艹 (hierba)
   mnemo_significado: 'Le encomendaron (委) regar la hierba (艹), pero se olvidó y ahora el césped está mustio.'
-  ejemplos: [[萎える, なえる, perder fuerza; desanimarse]]
-  notas: 'Otras palabras: 萎れる (しおれる, marchitarse), 萎む (しぼむ, encogerse; marchitarse) y 萎縮 (いしゅく, atrofia; cohibirse).'
+  ejemplos: [[萎れる, しおれる, marchitarse; ponerse mustio]]
+  notas: 'Otras palabras: 萎える (なえる, perder fuerza; desanimarse), 萎む (しぼむ, encogerse; marchitarse) y 萎縮 (いしゅく, atrofia; cohibirse).'
   similares: [委]
 
 頼:
@@ -168,8 +168,7 @@
   lectura2: たよ.る
   motivo_lectura: 'らい es la más productiva (信頼, 依頼); たよ(る) es el verbo que expresa «contar con alguien». たの(む) «pedir» va en notas.'
   componentes: [束, 頁]
-  semantico: 頁 (cabeza)
-  mnemo_significado: 'Cargas un ramo (束) enorme sobre la cabeza (頁) porque sabes que puedes contar con tu cuello.'
+  mnemo_significado: 'Llevas un ramo (束) enorme sobre la cabeza (頁) sin miedo: tu cuello es fuerte y sabes que puedes contar con él.'
   ejemplos: [[信頼, しんらい, confianza], [依頼, いらい, encargo; petición], [信頼性, しんらいせい, fiabilidad]]
   ejemplos2: [[頼る, たよる, contar con; depender de], [頼り, たより, apoyo; confianza]]
   notas: 'Otra lectura kun muy común: 頼む (たのむ, pedir un favor), 頼もしい (たのもしい, fiable).'
@@ -198,7 +197,7 @@
   semantico: 飠 (comida)
   mnemo_significado: 'Quien sabe dirigir (司) el reparto de comida (飠) en la granja es el encargado de criar animales.'
   ejemplos: [[飼う, かう, tener (un animal); criar], [飼い主, かいぬし, dueño de una mascota], [飼い犬, かいいぬ, perro doméstico]]
-  ejemplos2: [[飼育, しいく, cría (de animales)], [飼料, しりょう, pienso; forraje]]
+  ejemplos2: [[飼育, しいく, cría (de animales)], [飼料, しりょう, alimento para animales; forraje]]
   notas: 'No confundir con 買う (かう, comprar): suenan igual.'
   similares: [飾, 詞, 伺]
 
@@ -224,7 +223,6 @@
   motivo_lectura: 'き es la lectura de los compuestos (国旗, 旗手); はた es la palabra suelta «bandera».'
   componentes: [方, 𠂉, 其]
   fonetico: 其 (キ)
-  semantico: 方 (dirección)
   mnemo_significado: 'Para marcar la dirección (方) del campamento, alguien con sombrerito (𠂉) clava un palo en una cesta (其) y cuelga una bandera.'
   ejemplos: [[国旗, こっき, bandera nacional], [旗手, きしゅ, abanderado], [星条旗, せいじょうき, bandera de EE. UU.]]
   ejemplos2: [[旗, はた, bandera], [旗印, はたじるし, emblema; lema]]
@@ -381,7 +379,7 @@
   fonetico: 戋 (セン)
   semantico: 金 (dinero)
   mnemo_significado: 'Un poco de dinero (金) metálico con borde de doble filo (戋): una moneda.'
-  ejemplos: [[金銭, きんせん, dinero], [銭湯, せんとう, baño público], [釣り銭, つりせん, cambio; vuelto]]
+  ejemplos: [[金銭, きんせん, dinero], [銭湯, せんとう, baño público], [釣り銭, つりせん, cambio (de dinero)]]
   notas: 'Con la lectura kun ぜに: 小銭 (こぜに, monedas sueltas; cambio). El sen era la centésima parte del yen.'
   similares: [浅, 残, 践]
 
@@ -393,9 +391,9 @@
   motivo_lectura: 'Se elige いね, la palabra suelta «planta de arroz», sobre la propuesta いな, que es la forma que toma en compuestos (稲作, 稲妻).'
   componentes: [禾, ⺤, 旧]
   semantico: 禾 (espiga)
-  mnemo_significado: 'Una garra (⺤) arranca la espiga (禾) del mortero anterior (旧) donde se descascarilla la planta de arroz.'
+  mnemo_significado: 'Una garra (⺤) recoge la espiga (禾) que quedó de la cosecha anterior (旧) en el campo de la planta de arroz.'
   ejemplos: [[稲, いね, planta de arroz], [稲刈り, いねかり, siega del arroz]]
-  notas: 'En compuestos suena いな: 稲作 (いなさく, cultivo de arroz), 稲穂 (いなほ, espiga de arroz), 稲妻 (いなずま, relámpago).'
+  notas: 'En muchos compuestos suena いな: 稲作 (いなさく, cultivo de arroz), 稲穂 (いなほ, espiga de arroz), 稲妻 (いなずま, relámpago).'
   similares: [陥, 稿]
 
 貼:
@@ -458,7 +456,7 @@
   componentes: [木, 隹]
   mnemo_significado: 'Un pajarito (隹) posado en un árbol (木) mira el tronco, recto y segmentado como una vértebra tras otra.'
   ejemplos: [[脊椎, せきつい, columna vertebral], [腰椎, ようつい, vértebra lumbar], [椎間板, ついかんばん, disco intervertebral]]
-  notas: 'También es el nombre de un árbol, el 椎 (しい, castaño japonés).'
+  notas: 'También es el nombre de un árbol perenne japonés (椎 しい, género Castanopsis), de donde viene el nombre de la seta 椎茸 (しいたけ, shiitake).'
   similares: [推, 唯, 稚]
 
 慈:
@@ -567,7 +565,7 @@
   componentes: [疒, 叟]
   semantico: 疒 (enfermedad)
   mnemo_significado: 'Tras una larga enfermedad (疒), el abuelo (叟) apenas comía y empezó a adelgazar.'
-  ejemplos: [[痩せる, やせる, adelgazar], [痩せ我慢, やせがまん, aguantarse por orgullo]]
+  ejemplos: [[痩せる, やせる, adelgazar], [痩せ我慢, やせがまん, aguante por puro orgullo]]
   notas: 'La lectura on aparece en 痩身 (そうしん, cuerpo esbelto; adelgazamiento).'
   similares: [捜, 疲]
 
@@ -618,9 +616,9 @@
   motivo_lectura: 'くつ es la palabra de uso diario; か solo aparece en palabras raras (軍靴).'
   componentes: [革, 化]
   semantico: 革 (cuero)
-  mnemo_significado: 'El zapatero toma un trozo de cuero (革) y lo hace transformar (化) en un zapato.'
+  mnemo_significado: 'El zapatero toma un trozo de cuero (革) y lo empieza a transformar (化) en un zapato.'
   ejemplos: [[靴, くつ, zapato; calzado], [靴下, くつした, calcetín], [革靴, かわぐつ, zapatos de cuero]]
-  notas: 'En compuestos suena ぐつ: 長靴 (ながぐつ, botas de lluvia), 運動靴 (うんどうぐつ, zapatillas deportivas).'
+  notas: 'Como segundo elemento de compuestos suele sonar ぐつ: 長靴 (ながぐつ, botas de lluvia), 運動靴 (うんどうぐつ, zapatillas deportivas).'
   similares: [革]
 
 霊:
@@ -630,7 +628,6 @@
   lectura: れい
   motivo_lectura: 'れい es la lectura más frecuente (幽霊, 慰霊); りょう aparece en pocas palabras.'
   componentes: [雨, 一, 亚]
-  semantico: 雨 (lluvia)
   mnemo_significado: 'Bajo la lluvia (雨), solo uno (一) de los cirios arde en el candelero (亚) del altar para el espíritu de difunto.'
   ejemplos: [[幽霊, ゆうれい, fantasma], [霊, れい, espíritu; alma], [慰霊, いれい, homenaje a los difuntos]]
   notas: 'Con りょう: 悪霊 (あくりょう, espíritu maligno), 怨霊 (おんりょう, espíritu vengativo).'
@@ -755,7 +752,7 @@
   lectura: こ
   motivo_lectura: 'こ es la lectura más frecuente (太鼓, 鼓動); つづみ es un tambor tradicional concreto.'
   componentes: [壴, 支]
-  mnemo_significado: 'Un tamboril (壴) grande sobre un soporte que lo hace apoyar (支) en el suelo: el tambor del festival.'
+  mnemo_significado: 'Un tamboril (壴) tan grande que hay que apoyar (支) sobre un soporte en el suelo: el tambor del festival.'
   ejemplos: [[太鼓, たいこ, tambor (japonés)], [鼓動, こどう, latido], [鼓膜, こまく, tímpano]]
   notas: 'Como palabra suelta, 鼓 (つづみ) es un tamboril japonés con forma de reloj de arena.'
   similares: [喜, 樹]
@@ -784,7 +781,7 @@
   fonetico: 真 (シン)
   semantico: 忄 (corazón)
   mnemo_significado: 'Un corazón (忄) verdadero (真) piensa antes de actuar: es prudente.'
-  ejemplos: [[慎重, しんちょう, prudente; cauteloso], [謹慎, きんしん, arresto domiciliario; autocontención], [不謹慎, ふきんしん, imprudente; irrespetuoso]]
+  ejemplos: [[慎重, しんちょう, prudente; cauteloso], [謹慎, きんしん, reclusión disciplinaria; autocontención], [不謹慎, ふきんしん, imprudente; irrespetuoso]]
   notas: 'El verbo es 慎む (つつしむ, moderarse; ser discreto).'
   similares: [真, 鎮]
 
@@ -811,5 +808,5 @@
   mnemo_significado: 'Un esposo (夫) con hierba (艹) en el pelo y la boca (口) abierta intenta atrapar un pajarito (隹): ¡qué difícil!'
   ejemplos: [[困難, こんなん, dificultad], [避難, ひなん, evacuación; refugio], [難民, なんみん, refugiado]]
   ejemplos2: [[難しい, むずかしい, difícil], [気難しい, きむずかしい, quisquilloso; difícil de tratar]]
-  notas: 'Como sufijo se lee がたい: 有り難い (ありがたい, agradecido). De ahí viene ありがとう.'
+  notas: 'Como sufijo se lee がたい: 有り難い (ありがたい, de agradecer; valioso). De ahí viene ありがとう.'
   similares: [漢, 勤, 嘆]

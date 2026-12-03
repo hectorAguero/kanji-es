@@ -35,7 +35,7 @@
   componentes: [串, 心]
   semantico: 心 (corazón)
   fonetico: 串 (カン)
-  mnemo_significado: 'Un corazón (心) atravesado por una brocheta (串): así se siente al padecer.'
+  mnemo_significado: 'Las preocupaciones se apilan como bocados en una brocheta (串) encima del corazón (心): así se siente padecer.'
   ejemplos: [[患者, かんじゃ, paciente], [疾患, しっかん, enfermedad; afección], [急患, きゅうかん, paciente de urgencia]]
   notas: 'El verbo kun 患う (わずらう, padecer una enfermedad) es de uso escrito.'
   similares: [串, 忠]
@@ -75,7 +75,7 @@
   componentes: [艹, 圣]
   mnemo_significado: 'El jardinero (圣) poda la hierba (艹) cortando cada planta por el tallo.'
   ejemplos: [[茎, くき, tallo], [歯茎, はぐき, encías]]
-  notas: 'En 歯茎 suena ぐき. La on けい aparece en 地下茎 (ちかけい, rizoma).'
+  notas: 'En 歯茎 (はぐき, encías) suena ぐき. La lectura on けい aparece en 地下茎 (ちかけい, tallo subterráneo).'
   similares: [経, 径, 軽]
 
 悦:
@@ -301,7 +301,7 @@
   secundarios: [grupo, multitud, manada]
   aceptadas_extra: [agrupación]
   lectura: ぐん
-  motivo_lectura: 'ぐん domina claramente (群衆, 抜群) y coincide con el componente fonético 君 (como en 郡).'
+  motivo_lectura: 'ぐん es la lectura de 群衆 y 抜群 y se comparte con 郡. La lectura on de 君 es くん.'
   componentes: [君, 羊]
   semantico: 羊 (oveja)
   fonetico: 君 (グン)
@@ -472,7 +472,7 @@
   componentes: [氵, ⺕, 冖, 又]
   semantico: 氵 (agua)
   mnemo_significado: 'Mete el peine (⺕) bajo la cubierta (冖) de agua (氵) y, además (又), lo empuja hasta sumergir.'
-  ejemplos: [[浸す, ひたす, sumergir; remojar], [お浸し, おひたし, verduras escaldadas con soya]]
+  ejemplos: [[浸す, ひたす, sumergir; remojar], [お浸し, おひたし, verduras cocidas con salsa de soya]]
   ejemplos2: [[浸透, しんとう, penetración; filtración], [浸水, しんすい, inundación], [浸食, しんしょく, erosión]]
   notas: 'La pareja intransitiva es 浸る (ひたる, empaparse; sumirse en): 水浸し (みずびたし, anegado).'
   similares: [侵, 寝]
@@ -510,7 +510,7 @@
   componentes: [彳, 卸]
   mnemo_significado: 'Con pasos (彳) cortos y reverencias, el de la venta mayorista (卸) recibe al cliente con tratamiento honorífico.'
   ejemplos: [[御飯, ごはん, arroz cocido; comida], [御用, ごよう, asunto; encargo], [御殿, ごてん, palacio]]
-  notas: 'La on ぎょ aparece en 制御 (せいぎょ, control) y 防御 (ぼうぎょ, defensa). Como prefijo también se lee お (御礼 おれい, agradecimiento) y おん (御中 おんちゅう, «a la atención de»). Hoy el prefijo suele escribirse en kana.'
+  notas: 'La lectura ぎょ aparece en 制御 (せいぎょ, control) y 防御 (ぼうぎょ, defensa). Como prefijo también se lee お, como en 御礼 (おれい, agradecimiento). 御中 (おんちゅう) se añade al nombre de una organización o un departamento cuando se les dirige correspondencia. Hoy el prefijo suele escribirse en kana.'
   similares: [卸]
 
 斬:
@@ -518,11 +518,11 @@
   secundarios: [cortar con espada]
   aceptadas_extra: [rebanar]
   lectura: ざん
-  motivo_lectura: 'ざん aparece en 斬新, la palabra más útil; き(る) es una forma literaria de 切る.'
+  motivo_lectura: 'ざん aparece en 斬新 (ざんしん, novedoso), el ejemplo más útil de esta tarjeta.'
   componentes: [車, 斤]
   mnemo_significado: 'Con el hacha (斤) se corta de un golpe limpio la madera para el vehículo (車): eso es tajar.'
   ejemplos: [[斬新, ざんしん, novedoso; original]]
-  notas: 'El verbo 斬る (きる) es «cortar con espada», variante escrita de 切る.'
+  notas: '斬る (きる) se usa para cortar con un arma blanca.'
   similares: [暫, 漸]
 
 釣:
@@ -672,7 +672,7 @@
   semantico: 力 (fuerza)
   fonetico: 亥 (ガイ)
   mnemo_significado: 'Con toda su fuerza (力), el jabalí zodiacal (亥) golpea la mesa del consejo: los abusos del gobierno hay que censurar.'
-  ejemplos: [[弾劾, だんがい, juicio político; destitución]]
+  ejemplos: [[弾劾, だんがい, acusación formal; juicio político]]
   notas: 'Prácticamente solo se usa en 弾劾 (por ejemplo, 弾劾裁判, juicio político a un juez).'
   similares: [該, 核, 刻]
 
@@ -686,7 +686,7 @@
   mnemo_significado: 'Debajo del padre (父) asoma una base de metal: es el caldero donde se cuece el arroz.'
   mnemo_lectura: 'Dejó el caldero caliente encima de la cama → かま.'
   ejemplos: [[釜, かま, caldero; olla de hierro], [釜飯, かまめし, arroz cocido en olla individual]]
-  notas: 'En compuestos suele sonar がま: 電気釜 (でんきがま, arrocera eléctrica).'
+  notas: 'En 電気釜 (でんきがま, arrocera eléctrica) y 茶釜 (ちゃがま, tetera de hierro) suena がま.'
   similares: [金]
 
 虚:
@@ -712,7 +712,7 @@
   semantico: 月 (carne)
   fonetico: 同 (ドウ)
   mnemo_significado: 'Un bloque de carne (月) del mismo (同) grosor de arriba abajo, sin brazos ni piernas: el torso.'
-  ejemplos: [[胴, どう, torso; tronco], [胴体, どうたい, torso; fuselaje], [胴上げ, どうあげ, mantear (lanzar en alto a alguien)]]
+  ejemplos: [[胴, どう, torso; tronco], [胴体, どうたい, torso; fuselaje], [胴上げ, どうあげ, lanzar a alguien en alto para celebrar]]
   similares: [洞, 銅, 同]
 
 精:
@@ -732,12 +732,12 @@
 亀:
   significado: tortuga
   lectura: かめ
-  motivo_lectura: 'かめ es la palabra «tortuga»; la on き solo aparece en 亀裂, así que no lleva segunda tarjeta.'
+  motivo_lectura: 'かめ es la palabra suelta «tortuga». La lectura on queda en las notas.'
   componentes: [𠂊, 电]
   mnemo_significado: 'Una cabeza doblada como un codo (𠂊) asoma sobre un caparazón dibujado como un relámpago (电): la tortuga.'
   mnemo_lectura: 'Una tortuga cruza el desierto subida a un camello → かめ.'
   ejemplos: [[亀, かめ, tortuga], [海亀, うみがめ, tortuga marina]]
-  notas: 'La on き aparece en 亀裂 (きれつ, grieta; fisura).'
+  notas: 'La lectura on き aparece en 亀裂 (きれつ, grieta) y su variante geminada きっ en 亀甲 (きっこう, caparazón de tortuga).'
   similares: [竜, 電]
 
 刹:

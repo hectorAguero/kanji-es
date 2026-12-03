@@ -49,7 +49,7 @@
   lectura: てつ
   componentes: [彳, 育, 攵]
   mnemo_significado: 'Paso (彳) a paso, sin rendirte ante ningún golpe (攵) de mala suerte, te dedicas a criar (育) a tu hijo hasta el final.'
-  ejemplos: [[徹夜, てつや, pasar la noche en vela], [徹底, てってい, minuciosidad; llevar a fondo], [冷徹, れいてつ, frío y calculador]]
+  ejemplos: [[徹夜, てつや, noche en vela; trasnochar], [徹底, てってい, minuciosidad; llevar a fondo], [冷徹, れいてつ, frío y calculador]]
   notas: 'Ante t suena てっ: 徹底 (てってい, a fondo), 徹底的 (てっていてき, minucioso).'
   similares: [撤, 徴]
 
@@ -76,7 +76,7 @@
   mnemo_significado: 'El galán (彦) gira la cabeza (頁) despacio para que todos admiren su rostro.'
   mnemo_lectura: Después de la fiesta, su rostro era un caos → かお.
   ejemplos: [[顔, かお, cara; rostro], [笑顔, えがお, cara sonriente], [顔色, かおいろ, color de la cara; semblante]]
-  notas: 'En compuestos suele sonar がお (笑顔 えがお, 横顔 よこがお). La on がん aparece en 洗顔 (せんがん, lavado de cara) y 顔面 (がんめん, cara).'
+  notas: 'Como segundo elemento de compuestos suele sonar がお (笑顔 えがお, 横顔 よこがお). La on がん aparece en 洗顔 (せんがん, lavado de cara) y 顔面 (がんめん, cara).'
   similares: [頭, 額]
 
 覧:
@@ -280,7 +280,7 @@
   motivo_lectura: 'かく es la lectura de casi todas las palabras (獲得). 蒦 da かく también en 穫.'
   componentes: [⺨, 蒦]
   fonetico: 蒦 (カク)
-  mnemo_significado: 'El perro (⺨) salta sobre la presa (蒦) y por fin la consigue capturar.'
+  mnemo_significado: 'El perro (⺨) salta sobre la presa (蒦): esta vez la va a capturar.'
   ejemplos: [[獲得, かくとく, obtención; conseguir], [捕獲, ほかく, captura], [漁獲, ぎょかく, captura de peces; pesca]]
   notas: '獲物 (えもの, presa; botín) usa la kun え.'
   similares: [穫, 護]
@@ -328,8 +328,8 @@
   motivo_lectura: 'ひょう es la lectura más frecuente (漂流, 漂白). 票 da ひょう también en 標. ただよ(う) solo tiene una palabra y va en notas.'
   componentes: [氵, 票]
   fonetico: 票 (ヒョウ)
-  mnemo_significado: 'Sobre el agua (氵) cae una papeleta de voto (票) que la corriente lleva de aquí para allá: queda a flotar sin rumbo.'
-  ejemplos: [[漂流, ひょうりゅう, deriva; ir a la deriva], [漂白, ひょうはく, blanqueo], [漂着, ひょうちゃく, llegar a la costa a la deriva]]
+  mnemo_significado: 'Sobre el agua (氵) cae una papeleta de voto (票) que la corriente arrastra de aquí para allá y hace flotar sin rumbo.'
+  ejemplos: [[漂流, ひょうりゅう, deriva; ir a la deriva], [漂白, ひょうはく, blanqueo], [漂着, ひょうちゃく, llegada a la costa a la deriva]]
   notas: 'La palabra kun es 漂う (ただよう, flotar a la deriva; flotar en el aire un olor o un ambiente).'
   similares: [標, 票]
 
@@ -340,7 +340,7 @@
   lectura: さん
   componentes: [夫, 夫, 貝]
   mnemo_significado: 'Dos esposos (夫) ponen cada uno su concha (貝) sobre la mesa: los dos votan para aprobar el plan.'
-  ejemplos: [[賛成, さんせい, estar a favor; aprobación], [賛否, さんぴ, a favor o en contra], [称賛, しょうさん, elogio]]
+  ejemplos: [[賛成, さんせい, aprobación; estar a favor], [賛否, さんぴ, a favor o en contra], [称賛, しょうさん, elogio]]
   similares: [替, 質]
 
 澄:
@@ -406,7 +406,7 @@
   componentes: [月, 木, 氺]
   componentes_nombres: {月: carne}
   mnemo_significado: 'Carne (月) alrededor de un hueso firme como un árbol (木) y un manantial (氺) de líquido que lo lubrica: la rodilla.'
-  ejemplos: [[膝, ひざ, rodilla; regazo], [膝枕, ひざまくら, apoyar la cabeza en el regazo]]
+  ejemplos: [[膝, ひざ, rodilla; regazo], [膝枕, ひざまくら, regazo como almohada]]
   similares: [漆]
 
 餅:
@@ -417,7 +417,7 @@
   componentes: [⻞, 并]
   mnemo_significado: 'Granos de arroz machacados y amasados todos juntos (并) forman un alimento (⻞) elástico: el pastel de arroz.'
   mnemo_lectura: Llevas un pastel de arroz en la mochila → もち.
-  ejemplos: [[餅, もち, mochi; pastel de arroz], [尻餅, しりもち, caer de nalgas], [焼き餅, やきもち, celos; mochi asado]]
+  ejemplos: [[餅, もち, mochi; pastel de arroz], [尻餅, しりもち, caída de nalgas], [焼き餅, やきもち, celos; mochi asado]]
   notas: 'La on べい aparece en 煎餅 (せんべい, galleta de arroz).'
   similares: [併, 餌]
 
@@ -472,7 +472,7 @@
   motivo_lectura: 'わい es la on de las palabras del soborno (賄賂, 収賄); まかな(う) «proveer, costear» es el verbo que da el significado principal.'
   componentes: [貝, 有]
   mnemo_significado: 'Si llegas a tener (有) muchas conchas (貝), puedes proveer de comida a toda la casa.'
-  ejemplos: [[賄賂, わいろ, soborno], [収賄, しゅうわい, aceptar sobornos], [贈賄, ぞうわい, dar sobornos]]
+  ejemplos: [[賄賂, わいろ, soborno], [収賄, しゅうわい, aceptación de sobornos], [贈賄, ぞうわい, pago de sobornos]]
   ejemplos2: [[賄う, まかなう, costear; proveer (comidas)], [賄い, まかない, comida del personal; pensión]]
   similares: [賂, 有]
 
@@ -519,7 +519,7 @@
   componentes: [孰, 灬]
   mnemo_significado: 'El fruto redondo (孰) se calienta al fuego (灬) del sol día tras día hasta madurar.'
   ejemplos: [[成熟, せいじゅく, madurez; madurar], [未熟, みじゅく, inmaduro; inexperto], [熟語, じゅくご, palabra compuesta (de kanji)]]
-  notas: 'Se usa también en 熟す (こなす, dominar; manejar bien) y en 熟れる (うれる, madurar la fruta).'
+  notas: 'Se usa también en 熟す (じゅくす, madurar; con la lectura こなす, dominar o manejar bien, suele ir en kana) y en 熟れる (うれる, madurar la fruta).'
   similares: [熱, 塾]
 
 講:
@@ -592,8 +592,8 @@
 
 餌:
   significado: cebo
-  secundarios: [comida para animales, pienso]
-  aceptadas_extra: [carnada]
+  secundarios: [comida para animales, forraje]
+  aceptadas_extra: [carnada, pienso]
   lectura: えさ
   componentes: [⻞, 耳]
   mnemo_significado: 'Un alimento (⻞) que se mueve junto a la oreja (耳) del pez para tentarlo: el cebo.'

@@ -158,9 +158,8 @@
   significado: juego de go
   aceptadas_extra: [go]
   lectura: ご
-  motivo_lectura: 'ご es la única lectura del kanji; la comparte con 期 (最期).'
+  motivo_lectura: 'ご es la única lectura del kanji.'
   componentes: [其, 石]
-  fonetico: 其 (ゴ)
   semantico: 石 (piedra)
   mnemo_significado: 'Una cesta (其) llena de piedras (石) blancas y negras, lista para el juego de go.'
   ejemplos: [[囲碁, いご, el juego de go], [碁盤, ごばん, tablero de go], [碁, ご, go (juego de mesa)]]
@@ -214,7 +213,7 @@
   semantico: 月 (carne)
   mnemo_significado: 'Dentro de la carne (月) de la barriga, caliente como un sol radiante (昜), trabaja el intestino.'
   ejemplos: [[大腸, だいちょう, intestino grueso; colon], [胃腸, いちょう, estómago e intestinos], [腸, ちょう, intestino]]
-  notas: '小腸 (しょうちょう) es el intestino delgado; 盲腸 (もうちょう), el apéndice.'
+  notas: '小腸 (しょうちょう) es el intestino delgado; 盲腸 (もうちょう), el ciego (y coloquialmente el apéndice).'
   similares: [場, 陽, 腹]
 
 趣:
@@ -264,10 +263,9 @@
   lectura2: となり
   motivo_lectura: 'りん es la lectura de los compuestos (隣人, 近隣); となり es la palabra básica «el de al lado».'
   componentes: [⻖, 粦]
-  semantico: ⻖ (colina)
   mnemo_significado: 'Detrás de la colina (⻖) brilla un fuego fatuo (粦): es la lámpara de la casa del vecino.'
   ejemplos: [[隣人, りんじん, vecino], [近隣, きんりん, vecindad; alrededores], [隣接, りんせつ, contigüidad; colindante]]
-  ejemplos2: [[隣, となり, al lado; vecino], [隣近所, となりきんじょ, el vecindario], [両隣, りょうどなり, ambos lados]]
+  ejemplos2: [[隣, となり, al lado; vecino], [隣近所, となりきんじょ, el vecindario], [両隣, りょうどなり, vecinos de ambos lados]]
   notas: 'En compuestos となり puede sonar どなり (両隣).'
   similares: [陣, 隊]
 
@@ -389,11 +387,13 @@
   secundarios: [separarse, separación]
   aceptadas_extra: [apartarse, distanciarse]
   lectura: り
-  motivo_lectura: 'り es con diferencia la lectura más frecuente (距離, 離婚); el verbo はな(れる) va en notas.'
+  lectura2: はな.れる
+  motivo_lectura: 'り es la lectura más frecuente en compuestos (距離, 離婚); はな(れる) es el verbo básico «alejarse».'
   componentes: [离, 隹]
   mnemo_significado: 'El duende (离) se acerca de puntillas y el pajarito (隹) sale volando para alejarse.'
   ejemplos: [[距離, きょり, distancia], [離婚, りこん, divorcio], [分離, ぶんり, separación]]
-  notas: 'Verbos: 離れる (はなれる, alejarse; separarse) y 離す (はなす, separar; soltar).'
+  ejemplos2: [[離れる, はなれる, alejarse; separarse], [離れ離れ, はなればなれ, separados; dispersos]]
+  notas: 'Su pareja transitiva es 離す (はなす, separar; soltar).'
   similares: [難, 璃]
 
 煩:
@@ -531,7 +531,7 @@
   componentes: [言, 亥]
   fonetico: 亥 (ガイ)
   mnemo_significado: 'Todos hablan del jabalí zodiacal (亥); cuando alguien quiere decir (言) «ese», se refiere al animal en cuestión.'
-  ejemplos: [[該当, がいとう, corresponder; cumplir los requisitos], [当該, とうがい, el … en cuestión; competente]]
+  ejemplos: [[該当, がいとう, correspondencia (a un caso); ser aplicable], [当該, とうがい, el … en cuestión; competente]]
   similares: [核, 刻, 劾]
 
 輩:

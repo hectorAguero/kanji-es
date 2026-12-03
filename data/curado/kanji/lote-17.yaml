@@ -15,7 +15,7 @@
   mnemo_significado: 'El tronco de un árbol (木) colocado como pieza principal (主) de la casa sostiene el techo: es la columna.'
   ejemplos: [[電柱, でんちゅう, poste eléctrico], [円柱, えんちゅう, cilindro; columna], [支柱, しちゅう, soporte; puntal]]
   ejemplos2: [[柱, はしら, columna; pilar], [大黒柱, だいこくばしら, pilar central; sostén de la familia]]
-  notas: 'En compuestos はしら suele sonar ばしら (大黒柱, 火柱 ひばしら).'
+  notas: 'Detrás de otra palabra, はしら suele sonar ばしら (大黒柱, 火柱 ひばしら).'
   similares: [注, 住, 往]
 
 陣:
@@ -62,7 +62,7 @@
   componentes: [冖, 元, 寸]
   fonetico: 元 (カン)
   mnemo_significado: 'Una cubierta (冖) sobre la cabeza del origen (元) del linaje, ajustada pulgada (寸) a pulgada: la corona.'
-  ejemplos: [[王冠, おうかん, corona (de rey)], [栄冠, えいかん, laureles; gloria], [冠婚葬祭, かんこんそうさい, bodas y funerales; grandes ritos familiares]]
+  ejemplos: [[王冠, おうかん, corona (de rey)], [栄冠, えいかん, laureles; gloria], [冠婚葬祭, かんこんそうさい, ritos de paso y ceremonias familiares]]
   notas: 'La palabra suelta 冠 se lee かんむり (corona; tocado ceremonial). También es el nombre de los radicales que van arriba (草冠 くさかんむり).'
   similares: [完]
 
@@ -175,7 +175,7 @@
   semantico: 氵 (agua)
   fonetico: 原 (ゲン)
   mnemo_significado: 'El agua (氵) original (原), la que brota primero de la roca, sale de la fuente.'
-  ejemplos: [[資源, しげん, recursos], [電源, でんげん, fuente de alimentación; enchufe], [起源, きげん, origen]]
+  ejemplos: [[資源, しげん, recursos], [電源, でんげん, fuente de alimentación], [起源, きげん, origen]]
   notas: 'La palabra suelta 源 se lee みなもと (nacimiento de un río; origen).'
   similares: [原, 願]
 
@@ -305,7 +305,7 @@
   lectura: りょう
   motivo_lectura: 'りょう cubre casi todo el uso (大量, 重量).'
   componentes: [旦, 里]
-  mnemo_significado: 'Al amanecer (旦) el poblado (里) pesa la cosecha para saber su volumen.'
+  mnemo_significado: 'Al amanecer (旦), el poblado (里) mide cuánto espacio ocupa la cosecha en el granero para calcular su volumen.'
   ejemplos: [[大量, たいりょう, gran cantidad], [重量, じゅうりょう, peso], [数量, すうりょう, cantidad; volumen]]
   notas: 'El verbo 量る (はかる) es «medir, pesar»; la misma lectura tienen 計る y 測る.'
   similares: [童, 重, 里]
@@ -331,7 +331,7 @@
   componentes: [口, 七]
   mnemo_significado: 'Una boca (口) que repite lo mismo siete (七) veces seguidas: está a punto de regañar.'
   ejemplos: [[𠮟る, しかる, regañar], [𠮟り付ける, しかりつける, reñir con dureza]]
-  notas: 'Fuera de la lista oficial se escribe casi siempre con la variante 叱 (叱る), que verás mucho más. 𠮟責 (しっせき) es «reprimenda».'
+  notas: 'También se escribe 叱る, con la variante gráfica 叱, que es la que más verás en textos y pantallas. La lista Jōyō recoge 𠮟 con las lecturas しかる y シツ, como en 𠮟責 (しっせき, reprimenda).'
   similares: [吐, 叫]
 
 率:
@@ -424,7 +424,6 @@
 脱:
   significado: desprenderse
   secundarios: [quitarse, escapar]
-  aceptadas_extra: [desprender]
   lectura: だつ
   lectura2: ぬ.ぐ
   motivo_lectura: 'だつ/だっ es la más productiva (脱出, 脱税); ぬ(ぐ) es el verbo básico «quitarse (ropa)».'
@@ -433,7 +432,7 @@
   mnemo_significado: 'Un diablillo (兌) muda la carne (月) vieja como una serpiente su piel, para desprenderse de ella.'
   ejemplos: [[脱出, だっしゅつ, huida; escape], [脱税, だつぜい, evasión de impuestos], [離脱, りだつ, separación; retirada]]
   ejemplos2: [[脱ぐ, ぬぐ, quitarse (ropa o zapatos)], [脱ぎ捨てる, ぬぎすてる, quitarse y dejar tirado]]
-  notas: 'Antes de k, s, t o p suele sonar だっ (脱出, 脱退). 脱げる (ぬげる) es «salirse, caerse (la ropa)».'
+  notas: 'Se lee だっ en 脱出 (だっしゅつ, huida) y 脱退 (だったい, retirada). En 脱炭素 (だつたんそ, descarbonización) conserva だつ. 脱げる (ぬげる) significa «salirse» o «caerse», dicho de una prenda o un zapato.'
   similares: [説, 税, 鋭]
 
 殊:
@@ -458,8 +457,8 @@
   motivo_lectura: 'さい es la más productiva en compuestos (祭典, 前夜祭); まつ(り) es la palabra básica «festival».'
   componentes: [月, 示]
   componentes_nombres: {月: carne}
-  mnemo_significado: 'Se ofrece carne (月) en el altar para mostrar (示) gratitud a los dioses: empieza el festival.'
-  ejemplos: [[祭典, さいてん, festival; celebración], [芸術祭, げいじゅつさい, festival de arte], [前夜祭, ぜんやさい, víspera de la fiesta]]
+  mnemo_significado: 'Arriba a la izquierda está la carne (月). Los dos trazos de la derecha hacen de mano y la bajan al altar para mostrar (示) la ofrenda: empieza el festival.'
+  ejemplos: [[祭典, さいてん, festival; celebración], [芸術祭, げいじゅつさい, festival de arte], [前夜祭, ぜんやさい, celebración de la víspera]]
   ejemplos2: [[祭り, まつり, festival], [夏祭り, なつまつり, festival de verano], [後の祭り, あとのまつり, demasiado tarde]]
   notas: 'El verbo 祭る (まつる) es «venerar, rendir culto».'
   similares: [際, 察]
@@ -486,7 +485,7 @@
   motivo_lectura: 'ほう/ぽう es la única lectura y la comparte con 包, 抱, 泡, 胞 y 飽.'
   componentes: [石, 包]
   fonetico: 包 (ホウ)
-  mnemo_significado: 'Envolver (包) una bola de piedra (石) en pólvora y lanzarla lejos con estruendo: eso hace el cañón.'
+  mnemo_significado: 'A la izquierda, una bola de piedra (石). A la derecha, la tela con que el personal del museo acaba de envolver (包) un viejo cañón.'
   ejemplos: [[大砲, たいほう, cañón], [鉄砲, てっぽう, arma de fuego; fusil], [砲弾, ほうだん, proyectil de artillería]]
   similares: [泡, 抱, 胞]
 
@@ -568,12 +567,12 @@
   secundarios: [muslo, bifurcación]
   aceptadas_extra: [ingle]
   lectura: また
-  motivo_lectura: 'また es la única lectura en uso.'
+  motivo_lectura: 'また es la palabra suelta para «entrepierna» y aparece en 大股.'
   componentes: [月, 殳]
   componentes_nombres: {月: carne}
   mnemo_significado: 'La carne (月) de las piernas se separa como una vara (殳) en horquilla justo en la entrepierna.'
   ejemplos: [[股, また, entrepierna; ingle], [大股, おおまた, zancada; paso largo]]
-  notas: 'También indica bifurcación: 二股 (ふたまた, horquilla; jugar a dos bandas).'
+  notas: 'La lectura on こ aparece en 股間 (こかん, entrepierna) y 股関節 (こかんせつ, articulación de la cadera). 二股 (ふたまた) significa «bifurcación» y, en sentido figurado, «doble relación amorosa».'
   similares: [投, 役]
 
 盲:
@@ -586,7 +585,7 @@
   fonetico: 亡 (モウ)
   mnemo_significado: 'Cuando la luz del ojo (目) llega a fallecer (亡) del todo, la persona queda ciega: es ciego.'
   ejemplos: [[盲点, もうてん, punto ciego], [盲導犬, もうどうけん, perro guía], [盲目, もうもく, ceguera; ciego]]
-  notas: 'La lectura めくら existe, pero hoy se considera ofensiva y no se usa.'
+  notas: 'La lectura めくら aparece en textos antiguos. Referida a una persona, hoy se considera despectiva.'
   similares: [妄, 忘, 目]
 
 貴:
@@ -647,7 +646,7 @@
   motivo_lectura: 'しん es la más productiva en compuestos (方針, 指針); はり es la palabra básica «aguja».'
   componentes: [金, 十]
   componentes_nombres: {金: metal}
-  mnemo_significado: 'Un hilo de metal (金) fino, con la punta en cruz como un diez (十) bordado: la aguja.'
+  mnemo_significado: 'A la izquierda brilla el metal (金). A la derecha se ve el diez (十) que acaba de bordar la aguja.'
   ejemplos: [[方針, ほうしん, política; rumbo], [指針, ししん, directriz; aguja (de instrumento)], [針路, しんろ, rumbo]]
   ejemplos2: [[針, はり, aguja], [針金, はりがね, alambre], [釣り針, つりばり, anzuelo]]
   similares: [計, 鉄]
@@ -700,7 +699,8 @@
   componentes: [氵, 良]
   fonetico: 良 (ロウ)
   mnemo_significado: 'El agua (氵) del mar brilla y el día es bueno (良): perfecto para vagar sin rumbo por la costa.'
-  ejemplos: [[浪費, ろうひ, derroche], [放浪, ほうろう, vagabundeo], [浪人, ろうにん, samurái sin señor; estudiante que repite examen]]
+  ejemplos: [[浪費, ろうひ, derroche], [放浪, ほうろう, vagabundeo], [浪人, ろうにん, samurái sin señor]]
+  notas: 'En el ámbito universitario, 浪人 también designa a quien se prepara para volver a intentar el ingreso después de no haber sido admitido.'
   similares: [朗, 郎]
 
 孫:
@@ -748,7 +748,6 @@
 閉:
   significado: cerrar
   secundarios: [clausurar]
-  aceptadas_extra: [cerrarse]
   lectura: へい
   lectura2: し.める
   motivo_lectura: 'へい es la más productiva (閉店, 閉会); し(める) es el verbo básico «cerrar».'

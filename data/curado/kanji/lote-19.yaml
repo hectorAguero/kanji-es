@@ -29,7 +29,7 @@
   mnemo_significado: 'Un viajero con una larga túnica (袁) recorre la carretera (⻌) hasta llegar muy lejos.'
   ejemplos: [[永遠, えいえん, eternidad; para siempre], [望遠鏡, ぼうえんきょう, telescopio], [遠慮, えんりょ, reserva; abstenerse]]
   ejemplos2: [[遠い, とおい, lejano; lejos], [遠回り, とおまわり, rodeo; desvío]]
-  notas: 'En compuestos とお suena どお: 待ち遠しい (まちどおしい, esperado con impaciencia).'
+  notas: 'En 待ち遠しい (まちどおしい, que se espera con impaciencia) suena どお. En 遠回り (とおまわり, rodeo) conserva とお.'
   similares: [園, 違]
 
 総:
@@ -105,7 +105,7 @@
   componentes: [土, 里]
   mnemo_significado: 'En la tierra (土) a las afueras del poblado (里) cavan un hoyo para enterrar un cofre.'
   ejemplos: [[埋める, うめる, enterrar; llenar], [埋め立て, うめたて, relleno de terreno], [穴埋め, あなうめ, rellenar un hueco]]
-  ejemplos2: [[埋葬, まいそう, entierro; sepultura], [埋蔵, まいぞう, yacimiento; estar enterrado], [埋没, まいぼつ, quedar sepultado]]
+  ejemplos2: [[埋葬, まいそう, entierro; sepultura], [埋蔵, まいぞう, enterrar; reservas subterráneas], [埋没, まいぼつ, quedar sepultado]]
   notas: 'El intransitivo es 埋まる (うまる, quedar enterrado; llenarse).'
   similares: [理, 里]
 
@@ -193,7 +193,7 @@
 浴:
   significado: bañarse
   secundarios: [baño]
-  aceptadas_extra: [bañar, tomar un baño]
+  aceptadas_extra: [tomar un baño]
   lectura: よく
   motivo_lectura: 'よく es la lectura de casi todas las palabras (入浴, 浴室) y la comparte el componente fonético 谷 (como en 欲).'
   componentes: [氵, 谷]
@@ -645,7 +645,7 @@
   mnemo_significado: 'Repartes cada parte (分) del pastel en un plato (皿) y los llevas todos juntos en una bandeja.'
   mnemo_lectura: 'En la bandeja de plata queda un último bombón → ぼん.'
   ejemplos: [[盆地, ぼんち, cuenca (entre montañas)], [盆踊り, ぼんおどり, baile del festival de Obon], [盆栽, ぼんさい, bonsái]]
-  notas: 'お盆 (おぼん) es tanto «bandeja» como el festival de Obon de agosto.'
+  notas: 'お盆 (おぼん) significa «bandeja» y también nombra el festival en honor a los antepasados, que se celebra en julio o agosto según la región.'
   similares: [分, 盛, 益]
 
 透:

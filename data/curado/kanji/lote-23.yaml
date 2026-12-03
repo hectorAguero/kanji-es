@@ -49,7 +49,7 @@
   lectura: とら.える
   motivo_lectura: 'とら(える) es la única lectura de uso común; las on そく y さく casi no aparecen.'
   componentes: [扌, 足]
-  mnemo_significado: 'Con la mano (扌) estirada y el pie (足) bien apoyado, el portero consigue captar la pelota en el aire.'
+  mnemo_significado: 'Con el pie (足) firme y la mano (扌) en la cámara, el fotógrafo se inclina: ese reflejo en el agua es lo que quiere captar.'
   ejemplos: [[捉える, とらえる, captar; percibir], [捉え方, とらえかた, forma de entender algo]]
   notas: 'Con el sentido de «capturar a alguien» se escribe más a menudo 捕らえる (とらえる); 捉える se usa para captar una idea, un momento o una imagen.'
   similares: [促, 足]
@@ -111,7 +111,7 @@
   lectura2: けい
   motivo_lectura: 'つ(ぐ) es el verbo básico «suceder, heredar»; けい es muy productiva en compuestos (継続, 中継).'
   componentes: [糸, 米]
-  mnemo_significado: 'Con un hilo (糸) se ata el saco de arroz (米) del abuelo, que pasa a manos del hijo: ahora le toca suceder.'
+  mnemo_significado: 'A la izquierda cuelga el hilo (糸). A la derecha, un trazo en ángulo sostiene el arroz (米) del abuelo: quien recibe la cosecha es quien lo va a suceder.'
   ejemplos: [[継ぐ, つぐ, suceder; heredar], [受け継ぐ, うけつぐ, heredar], [引き継ぐ, ひきつぐ, hacerse cargo de]]
   ejemplos2: [[継続, けいぞく, continuación], [中継, ちゅうけい, retransmisión], [継承, けいしょう, sucesión]]
   notas: 'En 継母 (ままはは, madrastra) se lee まま.'
@@ -181,7 +181,6 @@
   motivo_lectura: 'すい es la única lectura del kanji.'
   componentes: [丿, 巾]
   mnemo_significado: 'Desde lo alto de un tobogán (丿), ondeando un paño (巾) como bandera, da sus órdenes el comandante.'
-  mnemo_lectura: 'El comandante suizo da órdenes en tres idiomas → すい.'
   ejemplos: [[元帥, げんすい, mariscal], [総帥, そうすい, líder supremo], [統帥, とうすい, mando supremo]]
   similares: [師, 帰]
 
@@ -240,7 +239,7 @@
   componentes: [土, 冢]
   mnemo_significado: 'Echan tierra (土) sobre el túmulo (冢) una y otra vez hasta formar un montículo artificial.'
   ejemplos: [[塚, つか, montículo; túmulo], [貝塚, かいづか, conchero prehistórico], [一里塚, いちりづか, mojón; hito]]
-  notas: 'En compuestos suele sonar づか (貝塚). Aparece en muchos apellidos y topónimos: 大塚 (おおつか), 宝塚 (たからづか).'
+  notas: 'Detrás de otra palabra puede sonar づか, como en 貝塚 y 宝塚 (たからづか), o conservar つか, como en 大塚 (おおつか). Aparece en muchos apellidos y topónimos.'
   similares: [家]
 
 湖:
@@ -301,7 +300,7 @@
   mnemo_significado: 'Un árbol (木) altísimo (喬) caído de orilla a orilla sirve de puente.'
   ejemplos: [[鉄橋, てっきょう, puente de hierro], [歩道橋, ほどうきょう, paso elevado peatonal], [陸橋, りっきょう, paso elevado]]
   ejemplos2: [[橋, はし, puente], [石橋, いしばし, puente de piedra], [橋渡し, はしわたし, mediación]]
-  notas: 'En compuestos はし suele sonar ばし (石橋 いしばし, 桟橋 さんばし).'
+  notas: 'Detrás de otra palabra, はし suele sonar ばし (石橋 いしばし, 桟橋 さんばし).'
   similares: [矯]
 
 衛:
@@ -351,11 +350,12 @@
   significado: diagonal
   secundarios: [inclinado, oblicuo]
   lectura: しゃ
-  motivo_lectura: 'しゃ es la lectura de los compuestos (斜面, 傾斜); la palabra suelta 斜め va en las notas porque no tiene más compuestos frecuentes.'
+  lectura2: なな.め
+  motivo_lectura: 'しゃ aparece en 斜面 y 傾斜. ななめ es la palabra de uso cotidiano para indicar una posición o dirección diagonal.'
   componentes: [余, 斗]
   mnemo_significado: 'Como va a sobrar (余) sopa, inclinas el cazo (斗) en diagonal para devolverla a la olla.'
   ejemplos: [[斜面, しゃめん, pendiente; ladera], [傾斜, けいしゃ, inclinación; pendiente]]
-  notas: 'La palabra suelta 斜め se lee ななめ (diagonal; inclinado).'
+  ejemplos2: [[斜め, ななめ, 'en diagonal; inclinado'], [斜め向かい, ななめむかい, en diagonal al otro lado]]
   similares: [料, 余]
 
 拷:
@@ -436,7 +436,7 @@
   componentes: [扌, 非]
   fonetico: 非 (ハイ)
   mnemo_significado: 'Con un gesto negativo (非) de la mano (扌), el portero decide excluir a quien no trae invitación.'
-  ejemplos: [[排除, はいじょ, exclusión; eliminación], [排水, はいすい, drenaje], [排気, はいき, gases de escape]]
+  ejemplos: [[排除, はいじょ, exclusión; eliminación], [排水, はいすい, drenaje], [排気, はいき, expulsión de aire o gases]]
   similares: [俳, 非]
 
 寒:
@@ -551,13 +551,12 @@
   componentes: [女, 因]
   fonetico: 因 (イン)
   mnemo_significado: 'La mujer (女) y su prometido tienen una buena causa (因) para celebrar: su unión matrimonial.'
-  ejemplos: [[婚姻, こんいん, matrimonio], [婚姻届, こんいんとどけ, acta de matrimonio], [姻戚, いんせき, parientes políticos]]
+  ejemplos: [[婚姻, こんいん, matrimonio], [婚姻届, こんいんとどけ, formulario de registro de matrimonio], [姻戚, いんせき, parientes políticos]]
   similares: [因, 恩]
 
 滅:
   significado: extinguir
-  secundarios: [destruir, desaparecer]
-  aceptadas_extra: [extinguirse]
+  secundarios: [extinguirse, destruir, desaparecer]
   lectura: めつ
   motivo_lectura: 'めつ (めっ) es la lectura de casi todas las palabras (絶滅, 消滅).'
   componentes: [氵, 戌, 火]
@@ -587,7 +586,7 @@
   componentes: [免, ⻌]
   mnemo_significado: 'Al eximir (免) al conductor de seguir la ruta, toma la carretera (⻌) secundaria y empieza a desviarse.'
   ejemplos: [[逸脱, いつだつ, desviación], [逸話, いつわ, anécdota], [秀逸, しゅういつ, excelente; sobresaliente]]
-  notas: 'Antes de p suena いっ: 逸品 (いっぴん, pieza excepcional). 逸れる (それる, desviarse) suele escribirse en kana.'
+  notas: 'En 逸品 (いっぴん, pieza excepcional) suena いっ. 逸れる (それる, desviarse) suele escribirse en kana.'
   similares: [免]
 
 宵:
@@ -620,7 +619,7 @@
   componentes: [覀, 示]
   mnemo_significado: 'Levantan la tapadera (覀) de la urna para mostrar (示) a todos cada voto.'
   ejemplos: [[投票, とうひょう, votación], [票, ひょう, voto], [開票, かいひょう, recuento de votos]]
-  notas: 'Tras っ o ん suena ぴょう: 一票 (いっぴょう, un voto), 伝票 (でんぴょう, comprobante).'
+  notas: 'En 一票 (いっぴょう, un voto) y 伝票 (でんぴょう, comprobante) se lee ぴょう. En 住民票 (じゅうみんひょう, certificado de residencia) conserva ひょう.'
   similares: [標, 漂]
 
 揮:
@@ -686,7 +685,7 @@
   mnemo_significado: 'Alrededor (周) de la estatua quedan virutas finas como tres pelos (彡): el artista acaba de esculpir.'
   ejemplos: [[彫刻, ちょうこく, escultura], [彫像, ちょうぞう, estatua]]
   ejemplos2: [[彫る, ほる, tallar; grabar], [木彫り, きぼり, talla en madera], [浮き彫り, うきぼり, relieve]]
-  notas: 'El componente 周 se lee しゅう como kanji suelto; ちょう es la lectura de 彫 y 調. En compuestos ほり suena ぼり (木彫り).'
+  notas: 'El componente 周 se lee しゅう como kanji suelto; ちょう es la lectura de 彫 y 調. Detrás de otra palabra, ほり suele sonar ぼり (木彫り, 浮き彫り).'
   similares: [調, 周]
 
 器:
