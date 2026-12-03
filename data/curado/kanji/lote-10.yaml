@@ -259,7 +259,7 @@
   lectura: きょ
   motivo_lectura: 'きょ domina abrumadoramente en compuestos (選挙, 一挙, 快挙).'
   componentes: [⺍, 八, 手]
-  mnemo_significado: 'Saltan tres chispas (⺍) sobre el número ocho (八) mientras extiendes la mano (手) hacia arriba para alzar un voto.'
+  mnemo_significado: 'Tres chispas (⺍) iluminan la raya de una pancarta. Debajo, ocho (八) votantes estiran la mano (手): es el momento de alzar.'
   ejemplos: [[選挙, せんきょ, elecciones; votación], [一挙, いっきょ, de un solo golpe; de una vez], [快挙, かいきょ, gran hazaña; proeza]]
   notas: 'En lectura kun, 挙げる (あげる) significa alzar o citar un ejemplo, y 挙句 (あげく) significa «al final de todo».'
   similares: [誉, 拳]
@@ -269,11 +269,13 @@
   secundarios: [contaminación, ensuciar]
   aceptadas_extra: [sucia, suciedad, manchado]
   lectura: お
-  motivo_lectura: 'お domina en compuestos de uso frecuente (汚染, 汚職, 汚水); las lecturas kun son varias y se recogen en las notas.'
+  lectura2: きたな.い
+  motivo_lectura: 'お domina en compuestos de uso frecuente (汚染, 汚職, 汚水); 汚い (きたない) es vocabulario N5 y expresa el significado principal.'
   componentes: [氵, 二]
   mnemo_significado: 'El agua (氵) que corre por dos (二) tuberías retorcidas en un codo oxidado sale turbia y deja todo sucio.'
   ejemplos: [[汚染, おせん, contaminación], [汚職, おしょく, corrupción (de funcionarios)], [汚水, おすい, aguas residuales]]
-  notas: 'En lectura kun tiene el adjetivo básico 汚い (きたない, sucio) y los verbos 汚れる (よごれる, ensuciarse) y 汚す (よごす, ensuciar).'
+  ejemplos2: [[汚い, きたない, sucio]]
+  notas: 'Otras lecturas kun: 汚れる (よごれる, ensuciarse), 汚れ (よごれ, mancha; suciedad) y 汚す (よごす, ensuciar).'
   similares: [汗, 朽, 号]
 
 忘:
@@ -418,7 +420,7 @@
   componentes: [少, 目]
   mnemo_significado: 'Con un ojo (目) atento que revisa hasta lo más poco (少) de cada presupuesto, trabaja un ministerio.'
   ejemplos: [[外務省, がいむしょう, Ministerio de Asuntos Exteriores], [省庁, しょうちょう, ministerios y organismos], [文部省, もんぶしょう, antiguo Ministerio de Educación]]
-  notas: 'Con el sentido de reflexionar se lee せい: 反省 (はんせい, autocrítica; reflexión), 帰省 (きせい, regreso al pueblo natal). En kun: 省く (はぶく, omitir) y 省みる (かえりみる, reflexionar).'
+  notas: 'La lectura せい aparece en 反省 (はんせい, reflexión sobre la propia conducta) y 帰省 (きせい, regreso al lugar de origen). En kun, 省く (はぶく) significa «omitir» y 省みる (かえりみる), «reflexionar sobre la propia conducta».'
   similares: [看, 着, 少]
 
 続:
@@ -637,11 +639,13 @@
   secundarios: [locura, frenesí]
   aceptadas_extra: [volverse loco, desquiciarse]
   lectura: きょう
-  motivo_lectura: 'きょう cubre la gran mayoría de compuestos frecuentes (熱狂, 狂気, 狂言).'
+  lectura2: くる.う
+  motivo_lectura: 'きょう cubre la gran mayoría de compuestos frecuentes (熱狂, 狂気, 狂言); 狂う (くるう) es la palabra suelta que expresa el significado principal.'
   componentes: [⺨, 王]
   mnemo_significado: 'Un perro (⺨) travieso que se cree el rey (王) de la casa corre en círculos hasta enloquecer.'
   ejemplos: [[熱狂, ねっきょう, entusiasmo frenético], [狂気, きょうき, locura; demencia], [狂言, きょうげん, kyogen (teatro cómico clásico)]]
-  notas: 'En lectura kun, 狂う (くるう) significa enloquecer o desajustarse (como un reloj).'
+  ejemplos2: [[狂う, くるう, enloquecer; desajustarse], [死に物狂い, しにものぐるい, a la desesperada]]
+  notas: '狂う también se dice de un aparato que se desajusta (時計が狂う, el reloj se desajusta). Su pareja transitiva es 狂わす (くるわす, trastornar).'
   similares: [往, 旺, 犯]
 
 背:

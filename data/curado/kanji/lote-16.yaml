@@ -223,14 +223,13 @@
   significado: inusual
   secundarios: [raro, curioso, valioso]
   aceptadas_extra: [poco común, extraño]
-  lectura: ちん
-  motivo_lectura: 'ちん es la lectura más frecuente en compuestos (珍品, 珍味); el adjetivo 珍しい solo tiene un ejemplo frecuente y se indica en notas.'
+  lectura: めずら.しい
+  motivo_lectura: 'El adjetivo 珍しい (めずらしい) es vocabulario básico y expresa el significado principal; ちん se limita a compuestos cultos (珍品, 珍味).'
   componentes: [王, 人, 彡]
   componentes_nombres: {王: joya}
   mnemo_significado: 'Una persona (人) con tres pelos (彡) brillantes exhibe una joya (王) muy inusual.'
-  mnemo_lectura: 'Al brindar con un té inusual, todos hacen «¡chin-chin!» → ちん.'
-  ejemplos: [[珍品, ちんぴん, objeto raro; curiosidad], [珍味, ちんみ, manjar exquisito; delicia], [珍重, ちんちょう, apreciar mucho; valorar]]
-  notas: 'El adjetivo básico 珍しい se lee めずらしい (inusual; poco común; raro).'
+  ejemplos: [[珍しい, めずらしい, inusual; poco común]]
+  notas: 'La lectura ちん aparece en 珍品 (ちんぴん, objeto raro; curiosidad), 珍味 (ちんみ, manjar exquisito) y 珍重 (ちんちょう, apreciar mucho).'
   similares: [診, 珠]
 
 章:
@@ -353,13 +352,13 @@
   significado: pecho
   secundarios: [corazón, ánimo]
   aceptadas_extra: [tórax, seno]
-  lectura: きょう
-  motivo_lectura: 'きょう es la lectura productiva en compuestos (胸部, 胸中, 度胸). Se descarta むな como segunda tarjeta por ser solo forma prefija; la palabra suelta むね se explica en notas.'
+  lectura: むね
+  motivo_lectura: 'La palabra suelta 胸 (むね) es vocabulario básico y expresa el significado principal; きょう aparece en compuestos menos frecuentes (胸部, 胸中, 度胸).'
   componentes: [月, 匈]
   componentes_nombres: {月: carne}
   mnemo_significado: 'La carne (月) que rodea y protege el tórax (匈) forma el pecho.'
-  ejemplos: [[胸部, きょうぶ, pecho; región torácica], [胸中, きょうちゅう, en el fondo del corazón; pensamientos], [度胸, どきょう, valor; coraje]]
-  notas: 'La palabra suelta 胸 se lee むね (pecho). En algunos compuestos suena むな: 胸元 (むなもと, escote; parte superior del pecho).'
+  ejemplos: [[胸, むね, pecho]]
+  notas: 'En algunos compuestos suena むな: 胸元 (むなもと, escote). La lectura きょう aparece en 胸部 (きょうぶ, región torácica), 胸中 (きょうちゅう, pensamientos íntimos) y 度胸 (どきょう, valor; coraje).'
   similares: [脳, 腹]
 
 評:
@@ -548,7 +547,7 @@
   motivo_lectura: 'まん domina ampliamente en compuestos (満足, 満員, 不満).'
   componentes: [氵, 艹, 両]
   mnemo_significado: 'Con agua (氵) y hierba (艹) en ambos (両) lados del estanque, todo el recipiente queda lleno.'
-  mnemo_lectura: 'Una manada entera ocupa el prado hasta dejarlo lleno → まん.'
+  mnemo_lectura: 'Con tantas mantas apiladas, el armario queda lleno → まん.'
   ejemplos: [[満足, まんぞく, satisfacción; satisfecho], [満員, まんいん, cupo completo; aforo lleno], [不満, ふまん, insatisfacción; descontento]]
   notas: 'En lectura kun: 満たす (みたす, llenar; satisfacer) y 満ちる (みちる, llenarse; subir la marea).'
   similares: [両, 溝]

@@ -209,15 +209,13 @@
   significado: guerrero samurái
   secundarios: [servir]
   aceptadas_extra: [samurái, samurai]
-  lectura: じ
-  motivo_lectura: じ es la on'yomi de los compuestos (侍従); 寺 aporta じ también en 時 y 持. La palabra «samurái» se ve en las notas porque solo tiene un ejemplo.
+  lectura: さむらい
+  motivo_lectura: 'La palabra suelta 侍 (さむらい) expresa el significado principal; じ solo aparece en compuestos cortesanos poco frecuentes (侍従, 侍女).'
   componentes: [亻, 寺]
-  fonetico: 寺 (ジ)
   mnemo_significado: Una persona (亻) armada vigila la puerta del templo (寺); es un guerrero samurái.
   ejemplos:
-    - [侍従, じじゅう, chambelán]
-    - [侍女, じじょ, dama de compañía]
-  notas: La palabra suelta 侍 se lee さむらい (samurái).
+    - [侍, さむらい, samurái]
+  notas: 'En 侍従 (じじゅう, chambelán) y 侍女 (じじょ, dama de compañía) se lee じ y expresa la idea de servir a alguien de rango superior.'
   similares: [待, 持, 特]
 
 鳥:
@@ -281,7 +279,7 @@
   lectura: たい
   motivo_lectura: たい es la única lectura.
   componentes: [⻖, 豕]
-  mnemo_significado: Tras el rastro de un jabalí (豕), avanza en fila por la colina (⻖) todo un escuadrón.
+  mnemo_significado: Por la colina (⻖), dos huellas frescas marcan el paso de un jabalí (豕); tras él avanza en fila todo un escuadrón.
   ejemplos:
     - [軍隊, ぐんたい, ejército; tropas]
     - [部隊, ぶたい, unidad militar]
@@ -306,14 +304,14 @@
 柳:
   significado: sauce
   aceptadas_extra: [sauce llorón]
-  lectura: りゅう
-  motivo_lectura: りゅう es la lectura más frecuente en compuestos; やなぎ es la palabra suelta «sauce».
+  lectura: やなぎ
+  motivo_lectura: 'やなぎ es la palabra suelta «sauce», que expresa el significado principal; りゅう se limita a compuestos literarios (川柳, 花柳界).'
   componentes: [木, 卯]
   mnemo_significado: Un conejo (卯) duerme a la sombra de un árbol (木) de ramas colgantes; es un sauce.
   ejemplos:
-    - [川柳, せんりゅう, senryū (poema satírico corto)]
-    - [花柳界, かりゅうかい, mundo de las geishas]
-  notas: La palabra suelta 柳 se lee やなぎ (sauce).
+    - [柳, やなぎ, sauce]
+    - [柳刃包丁, やなぎばぼうちょう, cuchillo para sashimi]
+  notas: 'La lectura りゅう aparece en 川柳 (せんりゅう, poema satírico breve) y 花柳界 (かりゅうかい, mundo de las geishas).'
   similares: [卵, 抑]
 
 克:
@@ -449,14 +447,13 @@
   significado: loma
   secundarios: [colina, cerro]
   aceptadas_extra: [lomas]
-  lectura: きゅう
-  motivo_lectura: きゅう es la lectura de los compuestos (丘陵, 砂丘); la palabra suelta おか se ve en las notas porque solo tiene un ejemplo.
+  lectura: おか
+  motivo_lectura: 'La palabra suelta 丘 (おか) expresa el significado principal; きゅう se limita a unos pocos compuestos (丘陵, 砂丘).'
   componentes: [斤, 一]
   mnemo_significado: Un hacha (斤) clavada sobre la raya del uno (一), el suelo que se eleva un poco; es una loma.
   ejemplos:
-    - [丘陵, きゅうりょう, colinas; lomas]
-    - [砂丘, さきゅう, duna]
-  notas: La palabra suelta 丘 se lee おか (colina, loma).
+    - [丘, おか, colina; loma]
+  notas: 'La lectura きゅう aparece en 丘陵 (きゅうりょう, colinas; lomas) y 砂丘 (さきゅう, duna).'
   similares: [兵, 岳, 斤]
 
 兵:
@@ -515,7 +512,7 @@
   lectura: だん
   motivo_lectura: だん domina con mucha diferencia; los kun ことわ(る) y た(つ) tienen otros sentidos y van en las notas.
   componentes: [米, 斤]
-  mnemo_significado: El hacha (斤) parte el saco de arroz (米) y el grano deja de caer; tienes que interrumpir la cena.
+  mnemo_significado: 'El hacha (斤) parte la esquina en L del saco de arroz (米): el grano se sale y tienes que interrumpir la cena.'
   mnemo_lectura: Un apagón obliga a parar la danza → だん.
   ejemplos:
     - [判断, はんだん, juicio; decisión]

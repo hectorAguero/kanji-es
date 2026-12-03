@@ -38,7 +38,7 @@
   lectura2: かわ
   motivo_lectura: 'かく cuadruplica a かわ en compuestos frecuentes (改革, 革命, 革新); かわ se añade como segunda lectura porque es la palabra básica «cuero» y tiene tres ejemplos frecuentes.'
   componentes: [廿, 口]
-  mnemo_significado: 'Estiras veinte (廿) veces una piel alrededor de la boca (口) de un tambor hasta curtirla y obtener cuero.'
+  mnemo_significado: 'Estiras veinte (廿) veces una piel sobre la boca (口) de un tambor; debajo la sujetan una barra y un palo que la atraviesa. Así se curte el cuero.'
   ejemplos: [[改革, かいかく, reforma], [革命, かくめい, revolución], [革新, かくしん, innovación; reforma]]
   ejemplos2: [[革, かわ, cuero], [革靴, かわぐつ, zapatos de cuero], [革製品, かわせいひん, artículos de cuero]]
   notas: 'También aparece con sentido de «cuero» en lectura on en 皮革 (ひかく, cuero y pieles).'
@@ -51,7 +51,7 @@
   lectura: とつ
   motivo_lectura: 'とつ (y su variante とっ) aparece en los compuestos principales (凹凸, 凸版).'
   componentes: [一, 凵]
-  mnemo_significado: 'Una barra de uno (一) que sobresale en medio de una caja abierta (凵) dibuja un perfil convexo.'
+  mnemo_significado: 'Una torre de paredes rectas con tejado de uno (一) asoma en medio de una caja abierta (凵): el bulto dibuja un perfil convexo.'
   ejemplos: [[凹凸, おうとつ, irregularidad; desnivel], [凸版, とっぱん, impresión en relieve], [凸版印刷, とっぱんいんさつ, tipografía en relieve]]
   notas: 'Con su pareja 凹 forma 凸凹 (でこぼこ, desigual; lleno de baches).'
   similares: [凹]
@@ -75,7 +75,7 @@
   lectura: ちょう
   motivo_lectura: 'ちょう cubre la mayoría de compuestos (兆候, 前兆, 兆 «billón»); きざ(し) solo tiene una palabra frecuente, así que va en notas.'
   componentes: [儿, 冫]
-  mnemo_significado: 'Dos piernas (儿) rodeadas de marcas de hielo (冫) que se agrieta anuncian un claro presagio.'
+  mnemo_significado: 'Dos piernas (儿) pisan un lago helado: a la izquierda, dos marcas de hielo (冫); a la derecha, otras dos grietas. Ese crujido es un claro presagio.'
   ejemplos: [[兆候, ちょうこう, indicio; síntoma], [前兆, ぜんちょう, presagio; augurio], [兆, ちょう, billón]]
   notas: 'La lectura kun aparece en 兆し (きざし, indicio; señal). En números, 兆 equivale a 10¹² (un billón en español).'
   similares: [逃, 挑, 桃]
@@ -155,7 +155,7 @@
   lectura: てん
   motivo_lectura: 'てん es la única lectura en uso.'
   componentes: [尸, 廾]
-  mnemo_significado: 'Bajo el toldo (尸), usas las manos juntas (廾) para abrir una gran lona y poderla desplegar.'
+  mnemo_significado: 'Bajo el toldo (尸), tus manos juntas (廾) tiran de una barra y, debajo, cuelgan los pliegues de una gran lona que vas a desplegar.'
   mnemo_lectura: '«¡Ten, ayuda a desplegar este mapa sobre la mesa!» → てん.'
   ejemplos: [[展示, てんじ, exhibición; muestra], [発展, はってん, desarrollo; progreso], [展開, てんかい, despliegue; desarrollo]]
   similares: [屋, 屈, 届]
@@ -430,11 +430,13 @@
   secundarios: [granero, bodega]
   aceptadas_extra: [depósito, silo]
   lectura: そう
-  motivo_lectura: 'そう forma la palabra principal 倉庫 y otros compuestos (穀倉, 船倉); くら aparece sobre todo en topónimos o se suele escribir 蔵, así que queda en notas.'
+  lectura2: くら
+  motivo_lectura: 'そう forma la palabra principal 倉庫 y otros compuestos (穀倉, 船倉); くら es la palabra suelta 倉 (almacén tradicional), que expresa el significado principal.'
   componentes: [人, 口]
-  mnemo_significado: 'Un gran techo en forma de persona (人) protege una puerta como una boca (口) llena de sacos en un almacén.'
+  mnemo_significado: 'Bajo un gran techo en forma de persona (人) se abre una puerta de madera y, debajo, una boca (口) llena de sacos: es un almacén.'
   ejemplos: [[倉庫, そうこ, almacén; depósito], [穀倉, こくそう, granero], [船倉, せんそう, bodega de un barco]]
-  notas: 'También se lee くら (倉 くら, almacén tradicional; 鎌倉 かまくら, Kamakura) y ぐら en 米倉 (こめぐら, granero de arroz).'
+  ejemplos2: [[倉, くら, almacén tradicional; granero], [米倉, こめぐら, granero de arroz]]
+  notas: 'En compuestos くら puede sonar ぐら (米倉). También aparece en topónimos como 鎌倉 (かまくら, Kamakura).'
   similares: [創, 食, 会]
 
 庭:
@@ -704,7 +706,7 @@
   motivo_lectura: 'ひつじ es la palabra básica «oveja»; よう se añade porque aparece en compuestos (羊毛, 羊肉) y es la lectura que 羊 aporta como componente fonético (洋, 様, 養).'
   componentes: [䒑]
   origen: Pictograma de la cabeza de un carnero con cuernos.
-  mnemo_significado: 'Dos cuernos (䒑) arriba y tres rayas de lana espesa dibujan la cara de una oveja.'
+  mnemo_significado: 'Dos cuernos (䒑) con su raya arriba, dos rayas más de lana espesa y un palo vertical que baja por el morro dibujan la cara de una oveja.'
   ejemplos: [[羊, ひつじ, oveja], [子羊, こひつじ, cordero]]
   ejemplos2: [[羊毛, ようもう, lana], [羊肉, ようにく, carne de cordero], [羊水, ようすい, líquido amniótico]]
   similares: [美, 半, 洋]
