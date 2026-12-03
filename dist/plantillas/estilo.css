@@ -257,3 +257,8 @@ kbd {
   .kz-back .kz-answer { margin-top: 10px; padding: 10px 14px; }
   .kz-back .kz-main { font-size: 24px; }
 }
+/* Audio: botón ▶ de cada palabra de ejemplo y reproductor de la respuesta */
+.kz-play { border: 0; background: transparent; color: var(--kz-muted); font-size: 15px; line-height: 1; padding: 2px 6px; margin-left: 2px; cursor: pointer; border-radius: 6px; }
+.kz-play:hover, .kz-play:focus-visible { color: var(--kz-text, inherit); background: var(--kz-line); }
+.kz-ex audio { display: none; }
+.kz-audio { margin-top: 4px; }

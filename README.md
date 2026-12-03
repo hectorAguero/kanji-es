@@ -6,7 +6,7 @@ Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el ingl�
 
 ## Instalación (3 pasos)
 
-1. Descarga `dist/kanji-es.apkg` (17 MB).
+1. Descarga `dist/kanji-es.apkg` (47 MB, con audio).
 2. Ábrelo con Anki (doble clic, o **Archivo → Importar**).
 3. Estudia el mazo **Kanji ES › Jōyō**.
 
