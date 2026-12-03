@@ -71,7 +71,7 @@ def main() -> None:
     used_primary = {}
     for f in sorted((CURADO / "kanji").glob("*.yaml")):
         for k, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items():
-            names[k] = c["significado"]
+            names[k] = tabla.get(k) or c["significado"]  # la tabla global manda sobre los lotes
             used_primary[c["significado"]] = k
     used_primary.update({c["significado"]: k for k, c in proto["kanji"].items()})
     (out / "significados-usados.json").write_text(json.dumps(used_primary, ensure_ascii=False, indent=0), encoding="utf-8")

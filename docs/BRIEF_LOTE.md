@@ -16,6 +16,9 @@ Fallos que el council encontró en las tandas anteriores y que NO debes repetir 
 - aceptadas_extra: solo flexiones, sinónimos estrictos y variantes regionales; un sentido distinto va en secundarios.
 - notas: solo hechos comprobables (是非 es ぜひ, 馬車 es ばしゃ).
 - fonetico: solo si `serie_fonetica.comparten_on_con_este` del paquete no está vacío.
+- Ejemplos de una lectura kun: la misma palabra, no su pareja transitiva/intransitiva (渡る ≠ 渡す); la forma que coincide con el principal (なら.べる «alinear»).
+- fonetico solo si una tarjeta enseña esa on'yomi; con fonetico, normalmente sobra mnemo_lectura. El gancho debe cubrir TODO el kana tras la flecha dentro de una sola palabra; la h española es muda («hamaca» no da はま).
+- Usa los nombres actuales del paquete (nombre_en_el_mazo); no los sobrescribas con componentes_nombres salvo que el componente signifique otra cosa en ese kanji.
 - Glosas precisas (特急 «tren expreso», 研究室 «laboratorio», 以上 «… o más; como mínimo»). Español neutro (el validador rechaza coger, coche, tarta, ordenador…).
 
 Escribe data/curado/kanji/lote-NN.yaml con los 60 kanji del paquete, en el mismo orden. En las mnemotecnias usa los nombres de los componentes tal como figuran en el mazo (nombre_en_el_mazo) y pon el carácter entre paréntesis la primera vez: «Una persona (亻) apoyada en un árbol (木)…». Escribe mnemo_lectura solo cuando haya un gancho natural en español. Para kanji poco frecuentes elige igualmente ejemplos de los candidatos, prefiriendo las palabras más comunes. Valores YAML con «: » o que empiecen por un carácter especial van entre comillas.

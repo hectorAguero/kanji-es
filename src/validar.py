@@ -30,7 +30,7 @@ COMP_KEYS = {"nombre", "aceptadas", "descripcion", "mnemotecnia", "svg_de"}
 ETYMO = re.compile(r"etimol|originalmente (significaba|era)|en (el )?chino antiguo|antiguamente significaba|procede del dibujo", re.I)
 # Palabras de uso regional o con otro sentido en parte del mundo hispano: no en texto visible.
 REGIONAL = re.compile(r"\b(coger|coge|cogí|coges|cogido|coche|coches|tarta|tartas|tumbarse|tumbado|me tumbo|ordenador|móvil|"
-                      r"chile|chiles|guay|zumo|patata|patatas|gafas|aparcar|pluma estilográfica)\b", re.I)
+                      r"chile|chiles|guay|zumo|patata|patatas|gafas|aparcar|pluma estilográfica|ictus|braza)\b", re.I)
 KANA = re.compile(r"^[ぁ-ゟ゠-ヿ・ー]+$")
 HOOK_END = re.compile(r"→\s*[ぁ-ゟ゠-ヿー]+\.?$")
 CLICHE = re.compile(r"\b(cartel|letrero|etiqueta|rótulo|botón)\b[^.]{0,40}\b(dice|pone)\b", re.I)
@@ -113,6 +113,29 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
                     errs.append(f"{k}: «{f}» repite la pista del componente fonético (ya la muestra la tarjeta); usa «fonetico» o quítala")
         if c.get("ejemplos2") is not None and len(c.get("ejemplos2") or []) < 2:
             warns.append(f"{k}: solo {len(c.get('ejemplos2') or [])} ejemplo(s) para la segunda lectura; usa dos o quita la segunda tarjeta")
+        taught = {build.hira(str(c[f]).split(".")[0]) for f in ("lectura", "lectura2") if c.get(f)}
+        fon = str(c.get("fonetico") or "")
+        fon_r = {build.hira(x) for x in re.findall(r"[ァ-ヿ]+", fon)}
+        if fon and fon_r and not fon_r & taught:
+            errs.append(f"{k}: «fonetico» {fon} da una lectura que ninguna tarjeta enseña ({'/'.join(sorted(taught))}); quítalo y explícalo en notas si hace falta")
+        if fon and (c.get("mnemo_lectura") or c.get("mnemo_lectura2")):
+            warns.append(f"{k}: tiene «fonetico» y además mnemo_lectura; sobra una de las dos pistas")
+        for f, lf in (("ejemplos", "lectura"), ("ejemplos2", "lectura2")):
+            target = str(c.get(lf) or "")
+            if "." not in target:
+                continue
+            oku = target.split(".", 1)[1]
+            for e in c.get(f) or []:
+                if isinstance(e, list) and e and isinstance(e[0], str) and e[0].startswith(k) and len(e[0]) > 1:
+                    rest = e[0][1:]
+                    U2I = dict(zip("うくぐすつぬぶむる", "いきぎしちにびみり"))
+                    noun = oku[:-1] + U2I.get(oku[-1], "") if oku else ""  # 扱う → 扱い, 匂う → 匂い
+                    if all("ぁ" <= ch <= "ゟ" for ch in rest) and rest not in (oku, noun) and rest[-1] in "うくぐすつぬぶむるい":
+                        errs.append(f"{k}: el ejemplo {e[0]} es otro verbo/adjetivo, no {k}{oku} ({target}); va en notas")
+        main = {build.fold(x) for x in [c.get("significado") or ""] + list(c.get("secundarios") or []) if isinstance(x, str)}
+        dup = [x for x in c.get("aceptadas_extra") or [] if isinstance(x, str) and build.fold(x) in main]
+        if dup:
+            warns.append(f"{k}: aceptadas_extra {dup} solo repiten otra respuesta sin tildes (la tarjeta ya ignora tildes); quítalas")
         ms = c.get("mnemo_significado") or ""
         if isinstance(ms, str) and c.get("significado") and build.fold(c["significado"]) not in build.fold(ms):
             warns.append(f"{k}: la mnemotecnia de significado no termina en el significado principal «{c['significado']}»")
