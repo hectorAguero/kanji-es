@@ -2,11 +2,11 @@
 
 Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el inglés. Escribes la respuesta y la tarjeta la corrige al estilo de WaniKani. No necesita complementos.
 
-> **Estado: prototipo 0.2.** Incluye 30 kanji representativos, sus 6 componentes y 81 tarjetas, todo revisado. El sistema ya procesa los 2.136 kanji Jōyō en un borrador automático (`dist/base-completa-borrador.*`). Ese contenido completo todavía **no** está revisado.
+> **Estado: 1.0 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.104 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos lo ha revisado por muestreo. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
 
 ## Instalación (3 pasos)
 
-1. Descarga `dist/kanji-es-prototipo.apkg`.
+1. Descarga `dist/kanji-es.apkg` (17 MB).
 2. Ábrelo con Anki (doble clic, o **Archivo → Importar**).
 3. Estudia el mazo **Kanji ES › Jōyō**.
 
@@ -71,11 +71,13 @@ Cada nota tiene un identificador estable (`K-xxxxx` para kanji, `C-xxxxx` para c
 
 | Ruta | Qué es |
 | --- | --- |
-| `dist/kanji-es-prototipo.apkg` | Mazo listo para importar |
-| `dist/kanji-es-prototipo.json`, `*-kanji.csv`, `*-componentes.csv` | Base de datos del prototipo |
-| `dist/base-completa-borrador.json` / `.csv` | Borrador automático de los 2.136 kanji (sin revisar) |
+| `dist/kanji-es.apkg` | Mazo completo listo para importar |
+| `dist/kanji-es.json`, `*-kanji.csv`, `*-componentes.csv` | Base de datos del mazo completo |
+| `dist/kanji-es-prototipo.*` | Prototipo de 30 kanji (para pruebas rápidas) |
+| `dist/base-completa-borrador.json` / `.csv` | Borrador automático inicial, sin curar (solo referencia) |
 | `dist/plantillas/` | Plantillas HTML, CSS y JS exportadas (idénticas a las del mazo) |
-| `data/curado/` | Contenido curado: significados, mnemotecnias, lecturas, ejemplos |
+| `data/curado/significados.yaml` | Tabla global: un significado principal único por kanji |
+| `data/curado/kanji/lote-NN.yaml`, `data/curado/componentes/` | Contenido curado por lotes: mnemotecnias, lecturas, ejemplos |
 | `src/` | Código para regenerar el mazo |
 | `tests/` | Pruebas: lógica de validación, importación en Anki y pruebas en navegador |
 | `docs/` | Investigación, arquitectura, fuentes y licencias, control de calidad |
@@ -88,8 +90,10 @@ Requiere Python 3.11+, Node 20+ y, para las pruebas en navegador, Google Chrome.
 uv venv .venv && uv pip install --python .venv/bin/python genanki anki pyyaml
 bash src/descargar_fuentes.sh             # descarga KANJIDIC2, KanjiVG, JMdict…
 .venv/bin/python src/extract.py           # une las fuentes → build/kanji_fuentes.json
-.venv/bin/python src/build.py             # valida, ordena y genera dist/*.apkg
-.venv/bin/python src/borrador_completo.py # borrador de los 2.136 kanji
+.venv/bin/python src/paquetes.py          # paquetes de datos por lote → build/paquetes/ (para curar)
+.venv/bin/python src/validar.py data/curado/kanji/lote-01.yaml  # valida un lote
+.venv/bin/python src/build.py             # valida todo, ordena y genera dist/kanji-es.apkg
+.venv/bin/python src/build.py --prototipo # solo el prototipo de 30 kanji
 .venv/bin/python tests/test_mazo.py       # importa en Anki y genera el simulador
 npm install && npm test                   # lógica de validación + pruebas en Chrome
 ```
