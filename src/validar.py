@@ -32,6 +32,8 @@ ETYMO = re.compile(r"etimol|originalmente (significaba|era)|en (el )?chino antig
 REGIONAL = re.compile(r"\b(coger|coge|cogí|coges|cogido|coche|coches|tarta|tartas|tumbarse|tumbado|me tumbo|ordenador|móvil|"
                       r"chile|chiles|guay|zumo|patata|patatas|gafas|aparcar|pluma estilográfica)\b", re.I)
 KANA = re.compile(r"^[ぁ-ゟ゠-ヿ・ー]+$")
+HOOK_END = re.compile(r"→\s*[ぁ-ゟ゠-ヿー]+\.?$")
+CLICHE = re.compile(r"\b(cartel|letrero|etiqueta|rótulo|botón)\b[^.]{0,40}\b(dice|pone)\b", re.I)
 
 
 def text_problems(where: str, field: str, v, errs: list, maxlen: int) -> None:
@@ -102,6 +104,18 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
             v = c.get(f)
             if v and not KANA.match(str(v).replace(".", "")):
                 errs.append(f"{k}: «{f}» debe ir en kana (con punto antes del okurigana): {v}")
+        for f in ("mnemo_lectura", "mnemo_lectura2"):
+            v = c.get(f)
+            if isinstance(v, str) and v:
+                if not HOOK_END.search(v.strip()):
+                    errs.append(f"{k}: «{f}» debe terminar en «→ かな.»")
+                if re.search(r"componente|fon[ée]tico", v, re.I):
+                    errs.append(f"{k}: «{f}» repite la pista del componente fonético (ya la muestra la tarjeta); usa «fonetico» o quítala")
+        if c.get("ejemplos2") is not None and len(c.get("ejemplos2") or []) < 2:
+            warns.append(f"{k}: solo {len(c.get('ejemplos2') or [])} ejemplo(s) para la segunda lectura; usa dos o quita la segunda tarjeta")
+        ms = c.get("mnemo_significado") or ""
+        if isinstance(ms, str) and c.get("significado") and build.fold(c["significado"]) not in build.fold(ms):
+            warns.append(f"{k}: la mnemotecnia de significado no termina en el significado principal «{c['significado']}»")
         exs = c.get("ejemplos") or []
         if len(exs) < 2:
             warns.append(f"{k}: solo {len(exs)} ejemplo(s) para la lectura objetivo")
@@ -120,6 +134,16 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
             if other:
                 warns.append(f"{k}: componentes distintos de KanjiVG {other} (KanjiVG: {sorted(kvg)})")
 
+    hooks = sum(1 for c in data.values() if isinstance(c, dict) and (c.get("mnemo_lectura") or c.get("mnemo_lectura2")))
+    if hooks > max(8, len(data) // 6):
+        warns.append(f"{hooks} kanji con mnemotecnia de lectura: demasiadas; deja solo las de sonido exacto y natural (≈ 1 de cada 6 como máximo)")
+    l2 = sum(1 for c in data.values() if isinstance(c, dict) and c.get("lectura2"))
+    if l2 > len(data) // 3:
+        errs.append(f"{l2} kanji con lectura2: el máximo es un tercio del lote ({len(data) // 3})")
+    cl = [k for k, c in data.items() if isinstance(c, dict) and CLICHE.search(c.get("mnemo_significado") or "")]
+    if len(cl) > 3:
+        warns.append(f"Muletilla «cartel/letrero/etiqueta que dice…» en {len(cl)} mnemotecnias ({''.join(cl)}); varía las imágenes")
+
     # Comprobaciones del build sobre todo lo curado hasta ahora (incluido este archivo).
     build.PARTIAL = True
     build.SOLO_LOTE = path
@@ -129,6 +153,18 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
     if path.parent != build.CURADO / "kanji":
         errs.append(f"El lote debe estar en {build.CURADO / 'kanji'}")
     items = build.build_items(src, vocab, cur, rad)
+    # Nombres de componentes: el del mazo (tabla global o componente curado) o el de componentes_nombres.
+    for k, c in data.items():
+        if not isinstance(c, dict):
+            continue
+        ms = build.fold(c.get("mnemo_significado") or "")
+        for comp in c.get("componentes") or []:
+            name = (c.get("componentes_nombres") or {}).get(comp) or tabla.get(comp) or \
+                (cur["componentes"].get(comp) or {}).get("nombre")
+            if name and build.fold(name) not in ms and comp not in (c.get("mnemo_significado") or ""):
+                warns.append(f"{k}: la mnemotecnia no nombra el componente {comp} («{name}»)")
+            elif name and build.fold(name) not in ms:
+                warns.append(f"{k}: el componente {comp} se llama «{name}» en el mazo; la mnemotecnia usa otro nombre")
     build.collisions(items)
     mine = set(data)
     pat = re.compile("|".join(re.escape(k) for k in mine)) if mine else None

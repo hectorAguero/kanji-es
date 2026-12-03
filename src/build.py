@@ -234,7 +234,10 @@ def check_example(k: str, ex: list, target: str, vocab: dict, label: str) -> dic
     if not entry:
         errors.append(f"{k}: el ejemplo {word} ({reading}) no está en JMdict")
         return {"palabra": word, "lectura": reading, "es": meaning, "jmdict": None, "frecuente": False}
-    score, segs, _spa, jid = entry
+    score, segs, _spa, jid = entry[:4]
+    if len(entry) > 4 and not entry[4]:
+        best = [key.split("|")[1] for key, v in vocab.items() if key.startswith(word + "|") and len(v) > 4 and v[4]]
+        errors.append(f"{k}: el ejemplo {word} ({reading}) usa una lectura minoritaria; la estándar es {'/'.join(best) or '?'}")
     if score == 0:
         warnings.append(f"{k}: el ejemplo {word} ({reading}) no tiene marca de uso frecuente en JMdict")
     used = [hira(rt) for ruby, rt in segs if ruby == k]

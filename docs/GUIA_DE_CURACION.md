@@ -47,7 +47,7 @@ Claves permitidas: `significado, secundarios, aceptadas_extra, lectura, lectura2
 ### Lecturas
 
 - **`lectura`**: por defecto, `lectura_propuesta` del paquete. Puedes cambiarla si otra es claramente más útil, explicándolo en `motivo_lectura`. Debe figurar en KANJIDIC2 (`on`/`kun` del paquete). On'yomi en hiragana; kun'yomi con punto antes del okurigana (`あか.るい`).
-- **`lectura2`**: solo si el paquete la propone **o** si la palabra suelta es vocabulario básico (nivel N5–N4) que da sentido al kanji. Debe ser **de la otra familia** (on frente a kun): con dos lecturas de la misma familia, las dos tarjetas serían iguales. La otra lectura frecuente de la misma familia va a `notas`. Objetivo: no más de un tercio del lote con segunda tarjeta, salvo kanji muy básicos.
+- **`lectura2`**: solo si el paquete la propone **o** si la palabra suelta es vocabulario básico (nivel N5–N4) que da sentido al kanji. Debe ser **de la otra familia** (on frente a kun): con dos lecturas de la misma familia, las dos tarjetas serían iguales. La otra lectura frecuente de la misma familia va a `notas`. Un tercio del lote es el **techo, no una cuota**: si solo 8 kanji lo merecen, pon 8. Aunque el paquete la proponga, una `lectura2` kun debe ser una palabra básica cuyo sentido coincide con el significado principal (直 «directo» no lleva なお.す «arreglar»; 冷 «frío» lleva つめ.たい, no ひ.える). Necesita al menos 2 `ejemplos2`; si no los hay, va a `notas`.
 - **Nunca** el contador 〜つ como tarjeta (八つ, 九つ): va en `notas`. Los numerales no llevan tarjeta kun. Si hay `lectura2` kun, debe ser la palabra que expresa el significado principal (出 «salir» → で.る, no だ.す). Cuando el recuento del paquete prefiera una forma derivada, elige la palabra nuclear que coincide con el significado: 上 うえ, 入 はい.る, 出 で.る (no あげる, いれる, だす).
 - **`motivo_lectura`**: una o dos frases. Obligatorio si cambias la propuesta o si hay `lectura2`.
 
@@ -60,19 +60,22 @@ Claves permitidas: `significado, secundarios, aceptadas_extra, lectura, lectura2
 ### Mnemotecnias
 
 - **`mnemo_significado`** (obligatoria, ≤ 200 caracteres recomendados): una imagen o mini historia original que **une los componentes, con su nombre exacto en el mazo, y termina en el significado principal** (no en un secundario). Ejemplo: «Una persona (亻) apoyada en un árbol (木) se para a descansar». Debe coincidir con el dibujo: no inventes trazos ni componentes que no están (行 no tiene dos 彳). Sin componentes: describe la forma.
-- **`mnemo_lectura`** (opcional, ≤ 200; **omitirla es lo normal**): solo si una palabra española común contiene exactamente esos sonidos, con las mismas vocales y la misma longitud (て en «te tiendo la mano» sí; «foto» por ふと, «toro» por とお, «gol» por ごう, no). Sin nombres propios ni palabras que el alumno pueda no conocer («sha»). Formato: historia breve que acaba en `→ かな`.
-- Concretas y visuales. Nada violento, sexual, ofensivo ni basado en estereotipos.
+- **`mnemo_lectura`** (opcional, ≤ 200; **omitirla es lo normal**, como mucho 1 de cada 6 kanji): solo si una palabra española común contiene exactamente esos sonidos, con las mismas vocales y la misma longitud (て en «te tiendo la mano», なみ en «tsunami», さん en «sandía» sí; «foto» por ふと, «toro» por とお, «gol» por ごう, «quince» por き, «cuatro» por く, «isla» por い, no). Nada que dependa de la pronunciación regional («yo» por よ) ni ganchos de una sola vocal. Sin nombres propios ni palabras que el alumno pueda no conocer («sha»). La pista del componente fonético **no** va aquí: la tarjeta ya la muestra con `fonetico`. Formato fijo, sin comillas envolventes: historia breve que acaba en `→ かな.`
+- Concretas y visuales. Nada violento (tampoco ejecuciones ni castigos), sexual, ofensivo ni basado en estereotipos.
+- Varía las imágenes: evita la muletilla «un cartel/letrero/etiqueta que dice…».
+- Si usas `componentes_nombres` (王 como «joya» en 理), la mnemotecnia usa ese nombre, no el general.
 - **No son etimología.** Nunca escribas «originalmente significaba», «en chino antiguo», etc. en una mnemotecnia. Lo histórico va en `origen`, y solo si es una explicación aceptada (pictogramas evidentes: 山, 木). Si dudas, omite `origen`.
 
 ### Ejemplos
 
+- **Lectura estándar**: la palabra se escribe con la lectura moderna habitual (前半 ぜんはん, 各国 かっこく, 小雨 こさめ, 南西 なんせい). El validador rechaza las lecturas minoritarias de JMdict. Y el ejemplo debe contener la lectura objetivo de verdad (素直 tiene なお, no なお.す; en 乞食 el こ es on).
 - **`ejemplos`**: 2 o 3 palabras, preferentemente de `ejemplos_candidatos` **bajo la clave de la lectura objetivo** (o una variante con cambio de sonido de ella). Puedes usar otra palabra frecuente si la conoces bien: el validador comprueba en JMdict que existe, que es de uso frecuente y que usa esa lectura. Copia `palabra` y `lectura` exactamente.
 - El significado en español: breve (≤ 40 caracteres), natural y **preciso en la acepción**: 以上 «… o más; como mínimo» (incluye el límite), 実際 «realidad; práctica» (sustantivo), 前回 «la vez anterior». Varios sentidos se separan con «;».
 - Prefiere palabras frecuentes y útiles para un principiante. **`ejemplos2`**: lo mismo para `lectura2`.
 
 ### Otros campos
 
-- **`notas`** (≤ 400): otras lecturas importantes con una palabra de ejemplo, usos frecuentes o la diferencia con un kanji parecido. Opcional.
+- **`notas`** (≤ 400): otras lecturas importantes con una palabra de ejemplo, usos frecuentes o la diferencia con un kanji parecido. Opcional. Solo hechos que puedas comprobar: no inventes reglas de sonorización (是非 es ぜひ, sin cambio) ni lecturas (馬車 es ばしゃ). Las lecturas de palabras enteras se presentan como tales (故郷 ふるさと, 仮名 かな).
 - **`similares`** (0–3): kanji Jōyō que se confunden a la vista (no por significado). Opcional.
 
 ## Formato de un componente

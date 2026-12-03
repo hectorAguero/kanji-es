@@ -115,10 +115,12 @@ def parse_jmdict_priority() -> dict[tuple[str, str], dict]:
                     lang = g.get("{http://www.w3.org/XML/1998/namespace}lang", "eng")
                     (spa if lang == "spa" else eng if lang == "eng" else []).append(g.text)
             for keb, kp in kebs.items():
-                for reb, rp, restr in rebs:
-                    if restr and keb not in restr:
-                        continue
-                    tags = set(kp) & set(rp) if kp and rp else set(kp or [])
+                applicable = [x for x in rebs if not x[2] or keb in x[2]]
+                for i, (reb, rp, restr) in enumerate(applicable):
+                    # Lectura minoritaria: no es la primera de la entrada y no tiene marca de frecuencia
+                    # propia (前半 ぜんぱん, 各国 かくこく, 南西 みなみにし). No cuenta como uso ni como ejemplo.
+                    principal = i == 0 or bool(rp)
+                    tags = (set(kp) & set(rp) if kp and rp else set(kp or [])) if principal else set()
                     score = 0
                     for t in tags:
                         if t in ("news1", "ichi1", "spec1", "gai1"):
@@ -127,7 +129,8 @@ def parse_jmdict_priority() -> dict[tuple[str, str], dict]:
                             score += 1
                         elif t.startswith("nf"):
                             score += max(0, 3 - (int(t[2:]) - 1) // 16)  # nf01-nf48 -> 3..1
-                    pri[(keb, reb)] = {"score": score, "spa": spa[:4], "eng": eng[:3], "id": e.findtext("ent_seq")}
+                    pri[(keb, reb)] = {"score": score, "spa": spa[:4], "eng": eng[:3], "id": e.findtext("ent_seq"),
+                                       "principal": principal}
             e.clear()
     return pri
 
@@ -143,7 +146,7 @@ def reading_usage(joyo: dict, pri: dict) -> tuple[dict[str, dict], dict]:
         if any(ch in joyo for ch in item["text"]):
             p = pri.get((item["text"], item["reading"]))
             if p:
-                index[item["text"] + "|" + item["reading"]] = [p["score"], [[s["ruby"], s.get("rt") or ""] for s in item["furigana"]], p["spa"], p["id"]]
+                index[item["text"] + "|" + item["reading"]] = [p["score"], [[s["ruby"], s.get("rt") or ""] for s in item["furigana"]], p["spa"], p["id"], p["principal"]]
     usage: dict[str, Counter] = defaultdict(Counter)
     examples: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))
     for item in data:
