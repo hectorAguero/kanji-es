@@ -73,6 +73,26 @@ def main() -> None:
     used_primary.update({c["significado"]: k for k, c in proto["kanji"].items()})
     (out / "significados-usados.json").write_text(json.dumps(used_primary, ensure_ascii=False, indent=0), encoding="utf-8")
 
+    # Significado principal fijado en la tabla global (src/significados.py) y series fonéticas:
+    # kanji Jōyō con el mismo componente fonético según KanjiVG y sus on'yomi.
+    tabla_path = CURADO / "significados.yaml"
+    tabla = yaml.safe_load(tabla_path.read_text(encoding="utf-8")) if tabla_path.exists() else {}
+    series: dict[str, list[str]] = {}
+    for k in order:
+        if src[k]["fonetico_kvg"]:
+            series.setdefault(src[k]["fonetico_kvg"], []).append(k)
+
+    def serie(k: str) -> dict | None:
+        f = src[k]["fonetico_kvg"]
+        if not f:
+            return None
+        mine = {hira(x) for x in src[k]["on"]}
+        otros = [{"k": o, "on": [hira(x) for x in src[o]["on"]][:3]} for o in series[f] if o != k]
+        if f in joyo:
+            otros.insert(0, {"k": f, "on": [hira(x) for x in src[f]["on"]][:3]})
+        comparten = [o["k"] for o in otros if mine & set(o["on"])]
+        return {"componente": f, "kanji_joyo": otros[:12], "comparten_on_con_este": comparten}
+
     # Lotes de kanji (sin los del prototipo, ya curados)
     todo = [k for k in order if k not in curated]
     n = 0
@@ -86,7 +106,7 @@ def main() -> None:
             cands = {r: [{x: e[x] for x in ("palabra", "lectura", "en", "es", "puntos")} for e in s["ejemplos_por_lectura"].get(r, [])[:6]]
                      for r in top}
             batch.append({
-                "kanji": k, "orden": pos[k] + 1, "grado": s["grado"], "trazos": s["trazos"],
+                "kanji": k, "significado_fijado": tabla.get(k), "orden": pos[k] + 1, "grado": s["grado"], "trazos": s["trazos"],
                 "jlpt": s["jlpt_waller"], "frecuencia_prensa": s["frecuencia_corpus"].get("news"),
                 "on": s["on"], "kun": [pretty_kun(x) for x in s["kun"]],
                 "significados_en": s["en_kanjidic"], "significados_es_kanjidic": s["es_kanjidic"],
@@ -100,6 +120,7 @@ def main() -> None:
                      "en": src[c["c"]]["en_kanjidic"][:2] if c["c"] in joyo else None}
                     for c in s["componentes_kvg"] if c["c"] != k and len(c["c"]) == 1],
                 "fonetico_kanjivg": s["fonetico_kvg"],
+                "serie_fonetica": serie(k),
                 "ejemplos_candidatos": cands,
             })
         (out / f"lote-{n:02d}.json").write_text(json.dumps(batch, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -58,10 +58,18 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
             errs.append(f"Faltan {len(missing)} kanji del paquete: {''.join(missing)}")
         if extra:
             errs.append(f"Kanji que no son de este lote: {''.join(extra)}")
+    tabla_path = build.CURADO / "significados.yaml"
+    tabla = yaml.safe_load(tabla_path.read_text(encoding="utf-8")) if tabla_path.exists() else {}
     for k, c in data.items():
         if not isinstance(c, dict):
             errs.append(f"{k}: la entrada no es un diccionario")
             continue
+        if tabla.get(k) and c.get("significado") != tabla[k]:
+            errs.append(f"{k}: el significado principal fijado en data/curado/significados.yaml es «{tabla[k]}», no «{c.get('significado')}»")
+        if c.get("fonetico") and pkt.get(k):
+            sf = pkt[k].get("serie_fonetica") or {}
+            if len(sf.get("comparten_on_con_este") or []) < 1:
+                errs.append(f"{k}: «fonetico» {c['fonetico']} no comparte on'yomi con ningún otro kanji Jōyō de su serie; quítalo")
         unknown = set(c) - KANJI_KEYS
         if unknown:
             errs.append(f"{k}: claves desconocidas {sorted(unknown)}")
