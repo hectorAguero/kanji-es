@@ -14,4 +14,12 @@ for f in aozora news wikipedia; do
 done
 curl -fsSL -o kanjidata-kanji.json https://raw.githubusercontent.com/davidluzgouveia/kanji-data/master/kanji.json
 rm -rf kvg && mkdir kvg && (cd kvg && unzip -q "../kanjivg-${KVG#r}-main.zip")
+# Audio (opcional; src/audio.py)
+mkdir -p audio
+curl -fsSL -o audio/ka-mp3.zip https://media.kanjialive.com/examples_audio/audio-mp3.zip
+curl -fsSL -o audio/ka_data.csv https://raw.githubusercontent.com/kanjialive/kanji-data-media/master/language-data/ka_data.csv
+curl -fsSL -o audio/wk.zip https://codeload.github.com/tofugu/japanese-vocabulary-pronunciation-audio/zip/refs/heads/master
+# Descomprime con Python (unzip de macOS estropea los nombres japoneses) y separa las voces de WaniKani:
+#   ka-mp3.zip → audio/ka/audio-mp3/   ·   wk.zip (lib/mp3/*) → audio/wanikani/   ·   tono medio → audio/wk_f0.json
+# Motor VOICEVOX (macOS arm64): https://github.com/VOICEVOX/voicevox_engine/releases (archivo .vvpp = zip; respeta los enlaces simbólicos)
 echo "Fuentes descargadas en $(pwd)"

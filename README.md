@@ -26,6 +26,7 @@ Hay tres tipos de tarjeta por kanji y una por componente:
 1. Escribe la respuesta y pulsa **Enter**.
 2. Para las lecturas puedes escribir en kana o en rōmaji. `kyuu` se convierte en `きゅう` mientras escribes.
 3. El reverso muestra en verde o en rojo si has acertado, la respuesta correcta, la mnemotecnia y secciones desplegables con componentes, lecturas, ejemplos, trazos y datos.
+4. **Audio:** al mostrar el reverso de una tarjeta de lectura suena una palabra con esa lectura (la del primer ejemplo con grabación). Cada palabra de ejemplo tiene un botón ▶. Si prefieres silencio, activa en las opciones del mazo «No reproducir audio automáticamente». Las grabaciones son de hablantes nativos (Kanji alive y WaniKani, acento estándar); las palabras sin grabación usan voz sintética (VOICEVOX). La sección «Datos» de cada nota indica el origen.
 
 Reglas de corrección:
 - **Significados:** acepta todos los sinónimos de la lista. Ignora mayúsculas, artículos («el río»), signos y espacios de más. **Las tildes nunca se exigen**: «rio» vale por «río», «arbol» por «árbol» y «montana» por «montaña» (tampoco hace falta la ñ). Si parece una errata (una letra de diferencia en palabras de 7 o más letras), avisa y deja corregir; si la envías igualmente, decides tú. No acepta coincidencias parciales: «todavía» no vale por «todavía no».
@@ -87,11 +88,13 @@ Cada nota tiene un identificador estable (`K-xxxxx` para kanji, `C-xxxxx` para c
 Requiere Python 3.11+, Node 20+ y, para las pruebas en navegador, Google Chrome.
 
 ```bash
-uv venv .venv && uv pip install --python .venv/bin/python genanki anki pyyaml
+uv venv .venv && uv pip install --python .venv/bin/python genanki anki pyyaml numpy   # y ffmpeg para el audio
 bash src/descargar_fuentes.sh             # descarga KANJIDIC2, KanjiVG, JMdict…
 .venv/bin/python src/extract.py           # une las fuentes → build/kanji_fuentes.json
 .venv/bin/python src/paquetes.py          # paquetes de datos por lote → build/paquetes/ (para curar)
 .venv/bin/python src/validar.py data/curado/kanji/lote-01.yaml  # valida un lote
+.venv/bin/python src/audio_f0.py sources/audio/wanikani sources/audio/wk_f0.json  # separa las voces de WaniKani
+.venv/bin/python src/audio.py --voicevox 14  # audio de los ejemplos → build/audio/ (requiere el motor VOICEVOX en marcha)
 .venv/bin/python src/build.py             # valida todo, ordena y genera dist/kanji-es.apkg
 .venv/bin/python src/build.py --prototipo # solo el prototipo de 30 kanji
 .venv/bin/python tests/test_mazo.py       # importa en Anki y genera el simulador

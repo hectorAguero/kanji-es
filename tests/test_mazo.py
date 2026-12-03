@@ -16,7 +16,8 @@ from pathlib import Path
 from anki.collection import Collection, ImportAnkiPackageOptions, ImportAnkiPackageRequest
 
 ROOT = Path(__file__).resolve().parents[1]
-APKG = ROOT / "dist" / "kanji-es-prototipo.apkg"
+APKG = ROOT / "dist" / (sys.argv[1] if len(sys.argv) > 1 else "kanji-es-prototipo.apkg")
+PROTO = APKG.name == "kanji-es-prototipo.apkg"
 TYPE_PAT = re.compile(r"\[\[type:(.+?)\]\]")
 INPUT_HTML = ('<center><input type=text id=typeans onkeypress="_typeAnsPress();" '
               'style="font-family: \'Arial\'; font-size: 20px;"></center>')
@@ -45,8 +46,9 @@ def main() -> int:
     nids = col.find_notes("")
     cids = col.find_cards("")
     print(f"Importado: {len(nids)} notas, {len(cids)} tarjetas")
-    check(len(nids) == 36, f"se esperaban 36 notas, hay {len(nids)}")
-    check(len(cids) == 81, f"se esperaban 81 tarjetas, hay {len(cids)}")
+    if PROTO:
+        check(len(nids) == 36, f"se esperaban 36 notas, hay {len(nids)}")
+        check(len(cids) == 81, f"se esperaban 81 tarjetas, hay {len(cids)}")
     names = sorted(m["name"] for m in col.models.all())
     check("Kanji ES · Kanji" in names and "Kanji ES · Componente" in names, f"tipos de nota: {names}")
     check(any(d.name == "Kanji ES::Jōyō" for d in col.decks.all_names_and_ids()), "falta el mazo Kanji ES::Jōyō")
@@ -85,7 +87,11 @@ def main() -> int:
     sim_cards.append({"label": "Otro mazo · Escribir", "q": "<p>Capital de Francia</p>" + INPUT_HTML,
                       "a": "<p>Capital de Francia</p>[[type:Respuesta]]", "expected": "París", "due": 10**6})
     # 30 diagramas de trazos + 6 componentes + 6 versiones oscuras de componentes no kanji para la lista de componentes
-    check(len(referenced) == 42, f"se esperaban 42 archivos referenciados, hay {len(referenced)}")
+    images = {f for f in referenced if not f.startswith("au-")}
+    if PROTO:
+        check(len(images) == 42, f"se esperaban 42 imágenes referenciadas, hay {len(images)}")
+    on_disk = {f.name for f in Path(col.media.dir()).iterdir()}
+    check(referenced <= on_disk, f"referencias sin archivo: {sorted(referenced - on_disk)[:5]}")
     check(all(c.due > 0 for c in cards), "hay tarjetas sin posición de estudio")
 
     # Primera tarjeta en el orden de estudio debe ser de un elemento sin dependencias
@@ -100,6 +106,17 @@ def main() -> int:
     page = (ROOT / "tests" / "simulador.html").read_text(encoding="utf-8")
     page = page.replace("/*CSS*/", css).replace("/*CARDS*/", json.dumps(sim_cards, ensure_ascii=False).replace("</", "<\\/"))
     (sim_dir / "index.html").write_text(page, encoding="utf-8")
+    # Audio: nada suena en el anverso; Anki reconoce como usados todos los clips (también los de ▶).
+    mc = col.media.check()
+    unused_au = [f for f in mc.unused if f.startswith("au-")]
+    check(not unused_au, f"Anki considera sin usar {len(unused_au)} clips de audio (p. ej. {unused_au[:3]})")
+    check(not list(mc.missing), f"faltan archivos multimedia: {list(mc.missing)[:5]}")
+    auto = 0
+    for card in cards:
+        check(not card.question_av_tags(), f"el anverso de {card.note().fields[0]} ({card.ord + 1}) reproduce audio")
+        if card.ord in (1, 2) and card.answer_av_tags():
+            auto += 1
+    print(f"Tarjetas de lectura con audio automático en el reverso: {auto}")
     col.close()
 
     if fails:

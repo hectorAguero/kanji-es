@@ -435,12 +435,51 @@ def comp_html(items, k):
     return " + ".join(parts) if parts else '<span class="kz-small">Carácter básico (no se descompone en este mazo).</span>'
 
 
+AUDIO_DIR = BUILD / "audio"
+AUDIO = json.loads((AUDIO_DIR / "manifest.json").read_text(encoding="utf-8")) if (AUDIO_DIR / "manifest.json").exists() else {}
+AUDIO_USED: set[str] = set()
+HUMAN = ("Kanji alive", "WaniKani")
+
+
+def audio_of(e):
+    a = AUDIO.get(f'{e["palabra"]}|{hira(e["lectura"])}')
+    return a if a and (AUDIO_DIR / a["archivo"]).exists() else None
+
+
 def ex_html(exs):
     if not exs:
         return ""
-    lis = "".join(f'<li><span class="kz-w" lang="ja">{html.escape(e["palabra"])}</span>'
-                  f'<span class="kz-r" lang="ja">{html.escape(e["lectura"])}</span>{html.escape(e["es"])}</li>' for e in exs)
-    return f'<ul class="kz-ex">{lis}</ul>'
+    lis = []
+    for e in exs:
+        a = audio_of(e)
+        play = ""
+        if a:
+            AUDIO_USED.add(a["archivo"])
+            play = (f'<button class="kz-play" type="button" aria-label="Escuchar {html.escape(e["palabra"])}">▶</button>'
+                    f'<audio preload="none" src="{a["archivo"]}"></audio>')
+        lis.append(f'<li><span class="kz-w" lang="ja">{html.escape(e["palabra"])}</span>'
+                   f'<span class="kz-r" lang="ja">{html.escape(e["lectura"])}</span>{html.escape(e["es"])}{play}</li>')
+    return f'<ul class="kz-ex">{"".join(lis)}</ul>'
+
+
+def main_audio(exs):
+    """[sound:] de la primera palabra con grabación humana; si no hay, de la primera con audio."""
+    cands = [a for a in (audio_of(e) for e in exs or []) if a]
+    best = next((a for a in cands if a["fuente"].startswith(HUMAN)), cands[0] if cands else None)
+    if not best:
+        return ""
+    AUDIO_USED.add(best["archivo"])
+    return f'[sound:{best["archivo"]}]'
+
+
+def audio_credits(exs_lists):
+    fu = []
+    for exs in exs_lists:
+        for e in exs or []:
+            a = audio_of(e)
+            if a and a["fuente"] not in fu:
+                fu.append(a["fuente"])
+    return " · ".join(fu)
 
 
 def grade_text(g):
@@ -475,7 +514,7 @@ KANJI_FIELDS = [
     "Número de trazos", "Diagrama de trazos", "Frecuencia", "JLPT orientativo", "Grado escolar",
     "Nivel de aprendizaje", "Ejemplos de vocabulario", "Ejemplos de vocabulario 2", "Kanji similares",
     "Origen", "Notas", "Notas personales", "Sinónimos personales", "Fuentes", "Licencia",
-    "Estado de revisión", "Datos de validación",
+    "Estado de revisión", "Datos de validación", "Audio lectura", "Audio lectura 2", "Créditos de audio",
 ]
 COMP_FIELDS = [
     "Componente", "ID", "Nombre", "Respuestas aceptadas", "Imagen", "Descripción", "Mnemotecnia",
@@ -565,6 +604,9 @@ def kanji_record(items, k, level, ambig):
         "Licencia": LICENSE,
         "Estado de revisión": c.get("_estado", ESTADO_LOTE),
         "Datos de validación": safe_json(val),
+        "Audio lectura": main_audio(it["ex1"]),
+        "Audio lectura 2": main_audio(it["ex2"]),
+        "Créditos de audio": html.escape(audio_credits([it["ex1"], it["ex2"]])),
     }
     return rec
 
@@ -657,7 +699,8 @@ INFO_BODY = ("<dl class=\"kz-grid\">"
              "{{#Frecuencia}}<dt>Frecuencia</dt><dd>{{Frecuencia}}</dd>{{/Frecuencia}}"
              "<dt>Nivel</dt><dd>{{Nivel de aprendizaje}}</dd>"
              "<dt>Revisión</dt><dd>{{Estado de revisión}}</dd>"
-             "</dl><p class=\"kz-small\">{{Fuentes}} · {{Licencia}}</p>")
+             "</dl><p class=\"kz-small\">{{Fuentes}} · {{Licencia}}</p>"
+             "{{#Créditos de audio}}<p class=\"kz-small\">Audio: {{Créditos de audio}}</p>{{/Créditos de audio}}")
 NOTES_BODY = ("{{#Origen}}<p><span class=\"kz-label\">Origen:</span> {{Origen}}</p>{{/Origen}}"
               "{{#Notas}}<p>{{Notas}}</p>{{/Notas}}"
               "{{#Notas personales}}<p><span class=\"kz-label\">Mis notas:</span> {{Notas personales}}</p>{{/Notas personales}}")
@@ -697,8 +740,9 @@ def kanji_templates():
                   + more("m-more", "lecturas, ejemplos, trazos",
                          similar + sub("Lecturas", READINGS_BODY) + examples_all + strokes + notes + info))
 
-    def r_answer(field):
+    def r_answer(field, audio):
         return (f'<div class="kz-main" lang="ja">{{{{{field}}}}}</div>'
+                f'{{{{#{audio}}}}}<div class="kz-audio">{{{{{audio}}}}}</div>{{{{/{audio}}}}}'
                 '<div class="kz-sub"><span class="kz-tag kz-rtype">lectura</span> · {{Significado principal}}</div>'
                 '<div class="kz-rhint kz-small"></div>')
 
@@ -715,11 +759,11 @@ def kanji_templates():
         {"name": "2 · Lectura",
          "qfmt": front("reading", 1, "Lectura objetivo",
                        'Lectura <span class="kz-tag kz-rtype">…</span>'),
-         "afmt": back("reading", 1, "Lectura objetivo", 'Lectura', r_answer("Lectura objetivo"),
+         "afmt": back("reading", 1, "Lectura objetivo", 'Lectura', r_answer("Lectura objetivo", "Audio lectura"),
                       r_sections("Mnemotecnia de lectura", "Ejemplos de vocabulario"))},
         {"name": "3 · Segunda lectura",
          "qfmt": "{{#Lectura objetivo 2}}" + front("reading", 2, "Lectura objetivo 2", 'Lectura <span class="kz-tag kz-rtype">…</span>') + "{{/Lectura objetivo 2}}",
-         "afmt": back("reading", 2, "Lectura objetivo 2", 'Lectura', r_answer("Lectura objetivo 2"),
+         "afmt": back("reading", 2, "Lectura objetivo 2", 'Lectura', r_answer("Lectura objetivo 2", "Audio lectura 2"),
                       r_sections("Mnemotecnia de lectura 2", "Ejemplos de vocabulario 2"))},
     ]
 
@@ -846,7 +890,7 @@ def main() -> int:
                     errors.append(f"Orden: {k} aparece antes que su componente {c}")
     checks.append(f"{sum(1 for r in records if 'Kanji' in r)} kanji y {sum(1 for r in records if 'Componente' in r)} componentes")
     checks.append(f"{sum(1 + (1 if r.get('Lectura objetivo 2') else 0) + 1 for r in records if 'Kanji' in r) + sum(1 for r in records if 'Componente' in r)} tarjetas")
-    checks.append(f"{len(media)} archivos multimedia")
+    checks.append(f"{len(media)} archivos multimedia (+ {len(AUDIO_USED)} clips de audio)")
 
     if errors:
         print("ERRORES:", *errors, sep="\n  ", file=sys.stderr)
@@ -854,6 +898,7 @@ def main() -> int:
 
     DIST.mkdir(exist_ok=True)
     out = DIST / f"{OUT_STEM}.apkg"
+    media += [AUDIO_DIR / f for f in sorted(AUDIO_USED)]
     genanki.Package(deck, media_files=[str(m) for m in media]).write_to_file(str(out))
 
     # Base de datos

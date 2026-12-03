@@ -498,6 +498,19 @@
     if (typed === null) typed = stored && stored.key === key ? stored.value : null;
     root.classList.add('kz-js');
     setRType(d);
+    // ▶ en las palabras de ejemplo: reproduce su <audio> solo al pulsar. Lo que suena al abrir
+    // el reverso es el [sound:] de la respuesta, que gestiona Anki.
+    root.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.kz-play');
+      if (!b) return;
+      var a = b.parentNode.querySelector('audio');
+      if (!a) return;
+      try {
+        a.currentTime = 0;
+        var pr = a.play();
+        if (pr && pr.catch) pr.catch(function () { /* el sistema bloqueó el audio */ });
+      } catch (err) { /* sin audio */ }
+    });
     window.__kanjiESState = { side: 'back', root: root };
 
     var box = document.getElementById('kz-result');
