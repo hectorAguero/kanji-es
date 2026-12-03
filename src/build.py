@@ -351,12 +351,14 @@ def name_of(items, ch):
 
 def comp_html(items, k):
     parts = []
+    # componentes_nombres: nombre propio en este kanji (p. ej. la parte de 青 que parece 月 pero no es «luna»)
+    labels = items[k]["cur"].get("componentes_nombres") or {}
     for c in items[k]["cur"].get("componentes") or []:
         if items.get(c, {}).get("tipo") == "kanji":
-            parts.append(f'<span class="kz-c kz-c-kanji">{ja(c)} {html.escape(name_of(items, c))}</span>')
+            parts.append(f'<span class="kz-c kz-c-kanji">{ja(c)} {html.escape(labels.get(c) or name_of(items, c))}</span>')
         else:  # imagen: los componentes poco comunes pueden faltar en las fuentes del sistema
             img = f'<img class="kz-cimg" src="kvgc-{ord(c):05x}-n.svg" alt="{c}">'
-            parts.append(f'<span class="kz-c kz-c-comp">{img} {html.escape(name_of(items, c))}</span>')
+            parts.append(f'<span class="kz-c kz-c-comp">{img} {html.escape(labels.get(c) or name_of(items, c))}</span>')
     return " + ".join(parts) if parts else '<span class="kz-small">Carácter básico (no se descompone en este mazo).</span>'
 
 

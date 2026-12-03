@@ -40,6 +40,7 @@ Se revisaron a mano los 30 kanji y los 6 componentes, contrastando con KANJIDIC2
 
 1. **Pruebas en dispositivos reales.** La lógica se probó en Chrome con un simulador que reproduce la inserción de `{{type:}}` y el formato de comparación de Anki, y la importación con la biblioteca oficial de Anki. Faltan pruebas manuales en Anki Desktop (interfaz), AnkiDroid y AnkiMobile:
    - En Desktop, el comportamiento de Enter tras un fallo se basa en la lectura del código del revisor (26.09); no se ha observado en la interfaz real.
+   - La tarjeta no puede leer las preferencias del revisor. Tras un fallo, Enter y Espacio marcan «Otra vez» y las teclas 1-4 califican aunque el usuario haya desactivado «Enter/Espacio califica» o reasignado las teclas de respuesta. Los botones en pantalla funcionan siempre.
    - En AnkiDroid, el botón de calificación depende de `buttonAnswerEase1..4`, documentado en la wiki de AnkiDroid.
    - En el peor caso la tarjeta sigue funcionando y se califica a mano.
 2. **AnkiMobile y AnkiWeb** no permiten calificar desde la tarjeta: la tarjeta indica qué botón pulsar. AnkiWeb no muestra la caja `{{type:}}`: la tarjeta crea la suya y evalúa en el reverso lo que se escribió.

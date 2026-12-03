@@ -96,6 +96,12 @@ await new Promise((r) => setTimeout(r, 120));
 ok(await state() === 'answer', 'Enter otra vez con el mismo texto la envía igualmente');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-warn'), 'la errata queda como «decide tú», sin calificación automática');
 
+await open('木 · 1 · Significado');
+await typeAndEnter('ki');
+await page.evaluate(() => document.getElementById('typeans').dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', repeat: true, bubbles: true, cancelable: true })));
+await new Promise((r) => setTimeout(r, 120));
+ok(await state() === 'question', 'mantener Enter pulsado no confirma el aviso');
+
 await open('末 · 1 · Significado');
 await typeAndEnter('perro');
 await page.click('details summary');
@@ -139,6 +145,12 @@ await typeAndEnter('やすむ');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«やすむ» es correcta para やす(む)');
 
 await open('日 · 2 · Lectura');
+await page.click('#typeans', { clickCount: 3 });
+await page.keyboard.press('Backspace');
+await page.type('#typeans', '-bi');
+await page.keyboard.press('Enter');
+await new Promise((r) => setTimeout(r, 120));
+ok(await state() === 'question' && (await text('#kz-msg')).length > 0, '日: «-bi» escrito en vivo (ーび) avisa como lectura válida no objetivo');
 await typeAndEnter('ジツ');
 ok(await state() === 'question', '日: «ジツ» (lectura válida no objetivo) avisa');
 await typeAndEnter('にちx');

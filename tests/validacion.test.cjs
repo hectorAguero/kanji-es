@@ -40,7 +40,10 @@ test('vocales largas ambiguas y guiones de afijo', () => {
   const { readingCandidates } = KZ._;
   assert.ok(readingCandidates('ōkii').includes('おおきい'));
   assert.ok(readingCandidates('ōkii').includes('おうきい'));
-  assert.deepEqual(readingCandidates('コー').sort(), ['こう', 'こお']);
+  assert.deepEqual(readingCandidates('コー').sort(), ['こ', 'こう', 'こお']);
+  // guiones de afijo ya convertidos en vivo a ー
+  assert.ok(readingCandidates('ーび').includes('び'));
+  assert.ok(readingCandidates('あおー').includes('あお'));
   assert.ok(readingCandidates('kyō').includes('きょう'));
   assert.equal(normReading('-bi'), 'び');
   assert.equal(normReading('あお-'), 'あお');
@@ -123,7 +126,7 @@ test('significados: sinónimos, mayúsculas, tildes, artículos y espacios', () 
   assert.equal(KZ.evalMeaning('no', d).status, 'wrong');
   const r = meaningData(['río', 'arroyo']);
   assert.equal(KZ.evalMeaning('el río', r).status, 'correct');
-  assert.equal(KZ.evalMeaning('rio', r).status, 'correct');
+  assert.equal(KZ.evalMeaning('rio', r).status, 'wrong'); // «rio» es el pretérito de «reír»
   assert.equal(KZ.evalMeaning('ríos', r).status, 'wrong');
 });
 

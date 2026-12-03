@@ -326,6 +326,7 @@ kanji:
     lectura2: せい
     motivo_lectura: あお (palabra «azul») es la más frecuente; せい se añade porque es la lectura que 青 aporta como componente fonético (晴, 清, 精, 静).
     componentes: [龶, 月]
+    componentes_nombres: {月: 'forma de 月 (aquí no es «luna»)'}
     origen: 'La forma antigua combinaba 生 (brotar) y 丹 (pigmento); el 月 actual no viene de «luna».'
     mnemo_significado: Un brote (龶) bajo la luz de la luna (月) se ve azulado.
     mnemo_lectura2: Pinta seis cielos azules → せい.
