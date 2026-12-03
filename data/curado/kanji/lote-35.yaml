@@ -53,8 +53,8 @@
   secundarios: [fino, delicado]
   lectura: せん
   motivo_lectura: 'せん es la única lectura.'
-  componentes: [糸, 土, 业]
-  mnemo_significado: 'Hilos (糸) tendidos sobre la tierra (土) junto a una valla (业), tan finos que cada uno es una sola fibra.'
+  componentes: [糸, 土, 业, 戈]
+  mnemo_significado: 'Hilos (糸) tendidos sobre la tierra (土) junto a una valla (业) y cortados con una alabarda (戈) hasta dejar una sola fibra.'
   ejemplos: [[繊維, せんい, fibra], [繊細, せんさい, delicado; sensible], [化学繊維, かがくせんい, fibra sintética]]
   similares: [織, 識]
 
@@ -123,7 +123,7 @@
   fonetico: 害 (カツ en 割)
   mnemo_significado: 'La policía detiene cualquier vehículo (車) que cause daño (害) dentro de su jurisdicción.'
   ejemplos: [[管轄, かんかつ, jurisdicción; competencia], [直轄, ちょっかつ, control directo], [所轄, しょかつ, jurisdicción (de un organismo)]]
-  similares: [割, 害, 轄]
+  similares: [割, 害]
 
 燥:
   significado: reseco
@@ -284,7 +284,7 @@
   lectura: かく
   motivo_lectura: 'かく es la única lectura en uso (威嚇).'
   componentes: [口, 赫]
-  mnemo_significado: 'Una boca (口) abierta, de color rojo vivo (赫) por el enfado, ruge para intimidar al rival.'
+  mnemo_significado: 'Una boca (口) abierta, de color rojo vivo (赫) por la ira, ruge para intimidar al rival.'
   ejemplos: [[威嚇, いかく, amenaza; intimidación], [威嚇射撃, いかくしゃげき, disparo de advertencia]]
   notas: 'Prácticamente solo aparece en 威嚇 (いかく).'
   similares: [赤, 赦]
@@ -296,7 +296,7 @@
   motivo_lectura: 'あご es la palabra «mandíbula» y la lectura más frecuente.'
   componentes: [咢, 頁]
   mnemo_significado: 'Te quedas boquiabierto (咢) y a tu cabeza (頁) se le cae la mandíbula.'
-  mnemo_lectura: 'Te quedas con la mandíbula caída al ver el lago → あご.'
+  mnemo_lectura: 'Bostezas tan agotado que se te desencaja la mandíbula → あご.'
   ejemplos: [[顎, あご, mandíbula; barbilla], [下顎, したあご, mandíbula inferior]]
   notas: 'La on がく aparece en términos médicos como 顎関節 (がくかんせつ, articulación de la mandíbula).'
   similares: [額, 顔]
@@ -402,11 +402,13 @@
   secundarios: [pollo, gallo]
   aceptadas_extra: [gallinas]
   lectura: けい
-  motivo_lectura: 'けい es la lectura de los compuestos (鶏卵, 養鶏); にわとり, la palabra «gallina», solo tiene ese ejemplo frecuente, así que va en notas.'
+  lectura2: にわとり
+  motivo_lectura: 'けい es la lectura de los compuestos (鶏卵, 養鶏); にわとり es la palabra básica «gallina».'
   componentes: [奚, 鳥]
   mnemo_significado: 'Un títere (奚) con forma de pájaro (鳥) que cacarea y pone huevos: una gallina.'
   ejemplos: [[鶏卵, けいらん, huevo de gallina], [養鶏, ようけい, avicultura]]
-  notas: 'La palabra suelta 鶏 se lee にわとり (gallina). En 鶏肉 (とりにく, carne de pollo) se lee とり.'
+  ejemplos2: [[鶏, にわとり, gallina], [鶏小屋, にわとりごや, gallinero]]
+  notas: 'En 鶏肉 (とりにく, carne de pollo) se lee とり.'
   similares: [鳴, 鳥]
 
 蹴:
@@ -645,12 +647,10 @@
 驚:
   significado: sorprenderse
   secundarios: [asombrarse, sorpresa]
-  aceptadas_extra: [sorprender]
   lectura: おどろ.く
   lectura2: きょう
-  motivo_lectura: 'おどろ(く) es la lectura más frecuente y el verbo básico «sorprenderse»; きょう aparece en compuestos (驚異) y la da 敬.'
+  motivo_lectura: 'おどろ(く) es la lectura más frecuente y el verbo básico «sorprenderse»; きょう aparece en compuestos (驚異, 驚嘆).'
   componentes: [敬, 馬]
-  fonetico: 敬 (キョウ)
   mnemo_significado: 'Un caballo (馬) hace una reverencia de respeto (敬) ante el público: todos van a sorprenderse.'
   ejemplos: [[驚く, おどろく, sorprenderse], [驚き, おどろき, sorpresa]]
   ejemplos2: [[驚異, きょうい, maravilla; prodigio], [驚嘆, きょうたん, admiración; asombro]]

@@ -129,9 +129,8 @@
   significado: encargar
   secundarios: [confiar (una tarea)]
   lectura: しょく
-  motivo_lectura: 'しょく es la única lectura en uso; 属 también se lee しょく en algunas palabras.'
+  motivo_lectura: 'しょく es la única lectura en uso (嘱託, 委嘱).'
   componentes: [口, 属]
-  fonetico: 属 (ショク)
   mnemo_significado: 'Con la boca (口) se da la orden a quien acaba de pertenecer (属) al equipo: así se le suele encargar el trabajo.'
   ejemplos: [[嘱託, しょくたく, encargo; empleado por contrato], [委嘱, いしょく, encargo (oficial); comisión], [嘱望, しょくぼう, grandes expectativas (en alguien)]]
   similares: [属]
@@ -155,9 +154,10 @@
   lectura: こう
   motivo_lectura: 'こう domina en compuestos (鉄鋼, 鋼材); 岡 da こう también en 綱. La palabra suelta はがね va en las notas.'
   componentes: [金, 岡]
+  componentes_nombres: {金: metal}
   fonetico: 岡 (コウ)
   semantico: 金 (metal)
-  mnemo_significado: 'El dinero (金) de la colina (岡) sale de su mina de hierro, que se funde y se endurece hasta volverse acero.'
+  mnemo_significado: 'El metal (金) extraído de la colina (岡) se funde y se endurece hasta volverse acero.'
   ejemplos: [[鉄鋼, てっこう, hierro y acero; siderurgia], [鋼鉄, こうてつ, acero], [鋼材, こうざい, material de acero]]
   notas: 'Como palabra suelta se lee はがね: 鋼 (はがね, acero).'
   similares: [綱, 網, 岡]
@@ -201,8 +201,9 @@
   lectura: かぎ
   motivo_lectura: 'かぎ es la palabra «llave» y el uso más frecuente; けん solo aparece en 鍵盤 y se deja en las notas.'
   componentes: [金, 建]
+  componentes_nombres: {金: metal}
   semantico: 金 (metal)
-  mnemo_significado: 'Con dinero (金) mandas construir (建) una casa, y lo primero que te entregan al terminarla es la llave.'
+  mnemo_significado: 'Cuando terminan de construir (建) tu casa, te entregan una pieza de metal (金) con dientes: la llave.'
   ejemplos: [[鍵, かぎ, llave; cerradura], [合鍵, あいかぎ, copia de una llave], [鍵穴, かぎあな, ojo de la cerradura]]
   notas: 'La on けん aparece en 鍵盤 (けんばん, teclado de piano).'
   similares: [健, 建, 鍛]
@@ -213,9 +214,10 @@
   lectura: じょう
   motivo_lectura: 'じょう es la única lectura; 定 también se lee じょう (定規).'
   componentes: [金, 定]
+  componentes_nombres: {金: metal}
   fonetico: 定 (ジョウ)
   semantico: 金 (metal)
-  mnemo_significado: 'Una pieza de metal que vale su dinero (金) y que sirve para determinar (定) quién puede entrar: una cerradura.'
+  mnemo_significado: 'Una pieza de metal (金) que sirve para determinar (定) quién puede entrar: una cerradura.'
   ejemplos: [[錠, じょう, cerradura; candado], [手錠, てじょう, esposas], [錠剤, じょうざい, comprimido; pastilla]]
   notas: 'También cuenta pastillas: 一錠 (いちじょう, una pastilla).'
   similares: [定, 綻]
@@ -225,8 +227,8 @@
   secundarios: [balanza]
   lectura: こう
   motivo_lectura: 'こう es la única lectura del kanji.'
-  componentes: [行, 𩵋]
-  mnemo_significado: 'Para ir (行) por el camino con un pez (𩵋) enorme colgado de una vara, hay que mantener el equilibrio.'
+  componentes: [行, 𩵋, 大]
+  mnemo_significado: 'Para ir (行) por el camino cargando un pez (𩵋) grande (大) colgado de una vara, hay que mantener el equilibrio.'
   ejemplos: [[均衡, きんこう, equilibrio; balance], [平衡, へいこう, equilibrio], [不均衡, ふきんこう, desequilibrio]]
   notas: 'También en 度量衡 (どりょうこう, sistema de pesas y medidas).'
   similares: [衝, 衛]
@@ -273,7 +275,7 @@
   lectura: らつ
   motivo_lectura: 'らつ es la única lectura en uso (辛辣, 辣腕).'
   componentes: [辛, 束]
-  mnemo_significado: 'Un ramo (束) entero de guindillas picantes (辛): así de picante y mordaz es su comentario.'
+  mnemo_significado: 'Un ramo (束) entero de pimientos picantes (辛): así de picante y mordaz es su comentario.'
   ejemplos: [[辛辣, しんらつ, mordaz; acerbo], [辣腕, らつわん, gran habilidad; mano firme], [悪辣, あくらつ, malicioso; sin escrúpulos]]
   similares: [辛, 束]
 
@@ -352,8 +354,9 @@
   lectura: れん
   motivo_lectura: 'れん es la única lectura en uso (錬金術, 鍛錬).'
   componentes: [金, 東]
+  componentes_nombres: {金: metal}
   semantico: 金 (metal)
-  mnemo_significado: 'El dinero (金) en bruto viaja al este (東), donde los herreros lo funden una y otra vez hasta refinar el metal.'
+  mnemo_significado: 'El metal (金) en bruto viaja al este (東), donde los herreros lo funden una y otra vez hasta refinarlo.'
   ejemplos: [[錬金術, れんきんじゅつ, alquimia], [鍛錬, たんれん, forja; entrenamiento duro], [精錬, せいれん, refinado (de metales)]]
   notas: 'Comparte lectura con 練 (れん, entrenar); 鍛錬 también se escribe 鍛練.'
   similares: [練, 凍]
@@ -375,10 +378,11 @@
   lectura2: かがみ
   motivo_lectura: 'きょう es la lectura de los compuestos (望遠鏡, 顕微鏡); かがみ es la palabra «espejo». 竟 da きょう también en 境.'
   componentes: [金, 竟]
+  componentes_nombres: {金: metal}
   fonetico: 竟 (キョウ)
   semantico: 金 (metal)
-  mnemo_significado: 'Pules un disco de metal como si fuera dinero (金) hasta que por fin (竟) te devuelve la cara: ya es un espejo.'
-  ejemplos: [[望遠鏡, ぼうえんきょう, telescopio], [顕微鏡, けんびきょう, microscopio], [双眼鏡, そうがんきょう, prismáticos]]
+  mnemo_significado: 'Pules un disco de metal (金) hasta que por fin (竟) te devuelve la cara: ya es un espejo.'
+  ejemplos: [[望遠鏡, ぼうえんきょう, telescopio], [顕微鏡, けんびきょう, microscopio], [双眼鏡, そうがんきょう, binoculares]]
   ejemplos2: [[鏡, かがみ, espejo], [手鏡, てかがみ, espejo de mano]]
   notas: '眼鏡 se lee めがね (lentes) como palabra entera.'
   similares: [境, 競]
@@ -424,8 +428,9 @@
   lectura: なべ
   motivo_lectura: 'なべ es la única lectura en uso.'
   componentes: [金, 咼]
+  componentes_nombres: {金: metal}
   semantico: 金 (metal)
-  mnemo_significado: 'Con el dinero (金) del mercado compra una vasija de metal tan honda como un pozo (咼): una olla.'
+  mnemo_significado: 'Una vasija de metal (金) tan honda como un pozo (咼): una olla.'
   mnemo_lectura: 'La olla es tan enorme que parece una nave → なべ.'
   ejemplos: [[鍋, なべ, olla; cazuela], [土鍋, どなべ, olla de barro], [鍋料理, なべりょうり, guiso en olla (servido en la mesa)]]
   similares: [過, 渦, 禍]
@@ -448,8 +453,9 @@
   lectura: い.る
   motivo_lectura: 'い(る) es la lectura más frecuente (鋳物, 鋳型); ちゅう solo aparece en 鋳造 y se deja en las notas.'
   componentes: [金, 寿]
+  componentes_nombres: {金: metal}
   semantico: 金 (metal)
-  mnemo_significado: 'Funden el dinero (金) viejo para hacer una estatua de la longevidad (寿) que dure siglos: hay que colar metal en un molde.'
+  mnemo_significado: 'Para una estatua de la longevidad (寿) que dure siglos, funden el metal (金) y lo vierten en un molde: es colar metal.'
   ejemplos: [[鋳物, いもの, pieza de fundición], [鋳型, いがた, molde], [鋳る, いる, fundir; colar (metal)]]
   notas: 'La on ちゅう aparece en 鋳造 (ちゅうぞう, fundición; acuñación).'
   similares: [寿, 鉄]
@@ -483,8 +489,9 @@
   lectura: かま
   motivo_lectura: 'かま es la única lectura en uso.'
   componentes: [金, 兼]
+  componentes_nombres: {金: metal}
   semantico: 金 (metal)
-  mnemo_significado: 'Una herramienta de metal que vale su dinero (金) porque permite compaginar (兼) la siega y la poda: la hoz.'
+  mnemo_significado: 'Una herramienta de metal (金) que permite compaginar (兼) la siega y la poda: la hoz.'
   mnemo_lectura: 'Alguien dejó la hoz olvidada encima de la cama → かま.'
   ejemplos: [[鎌, かま, hoz], [鎌倉, かまくら, Kamakura (ciudad)]]
   notas: 'No confundir con 窯 (かま, horno de cerámica) ni con 釜 (かま, olla).'
@@ -496,8 +503,9 @@
   lectura: さ
   motivo_lectura: 'さ domina en compuestos (閉鎖, 封鎖); la palabra suelta くさり se deja en las notas.'
   componentes: [金, ⺌, 貝]
+  componentes_nombres: {金: metal}
   semantico: 金 (metal)
-  mnemo_significado: 'Anillos comprados con dinero (金), cada uno pequeño (⺌) como una concha (貝), se enlazan uno tras otro en una cadena.'
+  mnemo_significado: 'Anillos de metal (金), cada uno pequeño (⺌) como una concha (貝), se enlazan uno tras otro en una cadena.'
   ejemplos: [[閉鎖, へいさ, cierre (de un lugar)], [封鎖, ふうさ, bloqueo], [連鎖, れんさ, cadena; serie encadenada]]
   notas: 'Como palabra suelta se lee くさり: 鎖 (くさり, cadena). También 鎖国 (さこく, aislamiento del país).'
   similares: [鎮, 鋳]
@@ -529,8 +537,9 @@
   lectura: ちん
   motivo_lectura: 'ちん domina claramente (鎮痛剤, 鎮火); しず(める) se deja en las notas.'
   componentes: [金, 真]
+  componentes_nombres: {金: metal}
   semantico: 金 (metal)
-  mnemo_significado: 'Una campana que costó mucho dinero (金) da un tono verdadero (真) y limpio que consigue calmar a todo el templo.'
+  mnemo_significado: 'Una campana de metal (金) da un tono verdadero (真) y limpio que consigue calmar a todo el templo.'
   ejemplos: [[鎮痛剤, ちんつうざい, analgésico], [鎮火, ちんか, extinción (de un incendio)], [重鎮, じゅうちん, figura destacada; autoridad]]
   notas: 'Kun: 鎮める (しずめる, calmar; apaciguar) y 鎮まる (しずまる, calmarse).'
   similares: [真, 慎, 鎖]
@@ -541,8 +550,9 @@
   lectura: きた.える
   motivo_lectura: 'きた(える) «forjar; entrenar» es el uso más frecuente; たん solo aparece en 鍛錬 y se deja en las notas.'
   componentes: [金, 段]
+  componentes_nombres: {金: metal}
   semantico: 金 (metal)
-  mnemo_significado: 'El metal, valioso como el dinero (金), se golpea escalón (段) a escalón, cada vez más duro: así se aprende a forjar.'
+  mnemo_significado: 'El metal (金) se golpea escalón (段) a escalón, cada vez más duro: así se aprende a forjar.'
   ejemplos: [[鍛える, きたえる, forjar; entrenar], [鍛え上げる, きたえあげる, forjar a fondo; curtir]]
   notas: 'La on たん aparece en 鍛錬 (たんれん, forja; entrenamiento duro). 鍛冶 se lee かじ (herrería) como palabra entera.'
   similares: [段, 鍵]

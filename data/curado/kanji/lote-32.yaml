@@ -359,11 +359,13 @@
   significado: nostalgia
   secundarios: [añoranza, seno]
   lectura: かい
-  motivo_lectura: 'かい es la lectura de los compuestos (懐中電灯, 懐疑). なつ(かしい) no lleva tarjeta porque solo hay una palabra de ejemplo frecuente; va en las notas.'
+  lectura2: なつ.かしい
+  motivo_lectura: 'かい es la lectura de los compuestos (懐中電灯, 懐疑); なつ(かしい) es el adjetivo básico que expresa «nostalgia».'
   componentes: [忄, 十, 罒, 衣]
   mnemo_significado: 'El corazón (忄) guarda diez (十) recuerdos atrapados en una red (罒), envueltos en una vieja prenda (衣): pura nostalgia.'
   ejemplos: [[懐中電灯, かいちゅうでんとう, linterna], [懐疑, かいぎ, duda; escepticismo], [懐古, かいこ, evocación nostálgica del pasado]]
-  notas: '懐かしい (なつかしい, añorado; que trae nostalgia) es la palabra más útil del kanji; el verbo es 懐かしむ (なつかしむ, añorar). La palabra 懐 (ふところ) es «seno; bolsillo».'
+  ejemplos2: [[懐かしい, なつかしい, añorado; que trae nostalgia], [昔懐かしい, むかしなつかしい, que evoca los viejos tiempos]]
+  notas: 'El verbo es 懐かしむ (なつかしむ, añorar). La palabra 懐 (ふところ) es «seno; bolsillo».'
   similares: [壊]
 
 潔:

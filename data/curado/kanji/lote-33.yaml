@@ -40,7 +40,7 @@
 墜:
   significado: precipitarse
   secundarios: [caer, estrellarse]
-  aceptadas_extra: [desplomarse, precipitar]
+  aceptadas_extra: [desplomarse]
   lectura: つい
   motivo_lectura: 'つい es la única lectura usada; el kun お(ちる) se escribe con 落.'
   componentes: [隊, 土]
@@ -372,7 +372,7 @@
   motivo_lectura: 'せん es la única lectura usada (便箋, 処方箋).'
   componentes: [竹, 戔]
   semantico: 竹 (bambú)
-  mnemo_significado: 'Antes del papel se escribía en tiras (戔) de bambú (竹); cada tira era una hoja de notas.'
+  mnemo_significado: 'Atas unas tiras (戔) finas de bambú (竹) para apuntar tus recados: cada una es una hoja de notas.'
   ejemplos: [[便箋, びんせん, papel de cartas], [処方箋, しょほうせん, receta médica]]
   notas: '付箋 (ふせん) es «nota adhesiva».'
   similares: [浅, 銭, 践]
@@ -480,8 +480,8 @@
 
 醒:
   significado: despertar
-  secundarios: [despertarse, volver en sí]
-  aceptadas_extra: [espabilar]
+  secundarios: [volver en sí, abrir los ojos]
+  aceptadas_extra: [despertarse, espabilar]
   lectura: せい
   motivo_lectura: 'せい es la única lectura usada (覚醒).'
   componentes: [酉, 星]
@@ -549,8 +549,9 @@
   lectura: にしき
   motivo_lectura: 'にしき es la palabra suelta «brocado» y la lectura más usada; きん aparece en pocos compuestos.'
   componentes: [金, 帛]
+  componentes_nombres: {金: oro}
   semantico: 帛 (tela blanca)
-  mnemo_significado: 'Hilos de oro que valen mucho dinero (金) bordados sobre tela blanca (帛): un lujoso tejido con relieve.'
+  mnemo_significado: 'Hilos de oro (金) bordados sobre tela blanca (帛): un lujoso tejido con relieve.'
   ejemplos: [[錦, にしき, brocado], [錦絵, にしきえ, grabado en madera a color]]
   notas: 'Expresión: 故郷に錦を飾る (こきょうににしきをかざる, volver triunfante a la tierra natal).'
   similares: [綿]
@@ -571,7 +572,6 @@
 糖:
   significado: azúcar
   secundarios: [glucosa]
-  aceptadas_extra: [dulce]
   lectura: とう
   motivo_lectura: 'とう es la única lectura (砂糖, 糖分).'
   componentes: [米, 唐]
@@ -584,7 +584,6 @@
 縫:
   significado: coser
   secundarios: [zurcir, costura]
-  aceptadas_extra: [bordar]
   lectura: ぬ.う
   lectura2: ほう
   motivo_lectura: 'ぬ(う) es el verbo cotidiano «coser»; ほう aparece en compuestos (裁縫, 縫製).'
@@ -605,7 +604,7 @@
   componentes: [原, 頁]
   semantico: 頁 (cabeza)
   mnemo_significado: 'Desde lo más original (原) de tu ser inclinas la cabeza (頁) para pedir con fervor.'
-  mnemo_lectura: 'Pides algo con muchas ganas → がん.'
+  mnemo_lectura: 'Pides con fervor que te salga una ganga → がん.'
   ejemplos: [[願望, がんぼう, deseo; aspiración], [念願, ねんがん, deseo largamente acariciado], [出願, しゅつがん, solicitud (formal)]]
   ejemplos2: [[願う, ねがう, desear; pedir], [願い, ねがい, deseo; petición], [お願い, おねがい, favor; petición]]
   similares: [原, 源, 顔]
@@ -667,9 +666,9 @@
   motivo_lectura: 'そう es la más productiva (騒音, 騒動); さわ(ぐ) es el verbo básico «hacer ruido; armar alboroto».'
   componentes: [馬, 又, 虫]
   semantico: 馬 (caballo)
-  mnemo_significado: 'Un caballo (馬) con una mano que lo pica (又) y además un insecto (虫) en la oreja no para de saltar y hacer ruido.'
+  mnemo_significado: 'Un caballo (馬) con un insecto (虫) en la oreja que además (又) se asusta no para de saltar y hacer ruido.'
   ejemplos: [[騒音, そうおん, ruido], [騒動, そうどう, alboroto; disturbio], [物騒, ぶっそう, peligroso; inseguro]]
-  ejemplos2: [[騒ぐ, さわぐ, hacer ruido; alborotar], [騒ぎ, さわぎ, alboroto; jaleo], [大騒ぎ, おおさわぎ, gran alboroto]]
+  ejemplos2: [[騒ぐ, さわぐ, hacer ruido; alborotar], [騒ぎ, さわぎ, alboroto; revuelo], [大騒ぎ, おおさわぎ, gran alboroto]]
   notas: 'Adjetivo: 騒がしい (さわがしい, ruidoso).'
   similares: [験, 駐]
 
@@ -688,7 +687,7 @@
 薫:
   significado: perfumar
   secundarios: [fragancia, ser fragante]
-  aceptadas_extra: [aromatizar, perfumarse]
+  aceptadas_extra: [aromatizar]
   lectura: くん
   motivo_lectura: 'くん es la lectura on de los compuestos (薫陶, 薫製); かお(る) es un verbo literario y va en notas.'
   componentes: [艹, 重, 灬]
@@ -741,7 +740,7 @@
   lectura: とく
   motivo_lectura: 'とく es la única lectura usada (危篤, 重篤).'
   componentes: [竹, 馬]
-  mnemo_significado: 'Un caballo (馬) herido con una vara de bambú (竹) yace en el establo: su estado es grave.'
+  mnemo_significado: 'Un caballo (馬) con fiebre descansa en un establo de bambú (竹) mientras el veterinario lo atiende: su estado es grave.'
   ejemplos: [[危篤, きとく, estado crítico], [重篤, じゅうとく, grave (estado de salud)], [篤志家, とくしか, filántropo]]
   notas: 'También expresa sinceridad o fervor: 篤い (あつい, ferviente, poco usado).'
   similares: [罵, 驚, 竹]
