@@ -10,7 +10,7 @@
   motivo_lectura: 'こう es la única lectura del kanji.'
   componentes: [氵, 共]
   semantico: 氵 (agua)
-  mnemo_significado: 'Cuando toda el agua (氵) de los ríos baja juntos (共) por el mismo valle, se produce una gran inundación.'
+  mnemo_significado: 'Cuando ríos y arroyos echan su agua (氵) juntos (共) en el mismo valle, se produce una gran inundación.'
   ejemplos: [[洪水, こうずい, inundación], [大洪水, だいこうずい, gran inundación; diluvio]]
   similares: [供, 港]
 
@@ -22,7 +22,7 @@
   motivo_lectura: 'ろう domina en compuestos (明朗, 朗読, 朗報) y la comparte con el componente fonético 良 (como en 郎 y 浪).'
   componentes: [良, 月]
   fonetico: 良 (ロウ)
-  mnemo_significado: 'Un buen cielo, bueno (良) y despejado bajo la luna (月), deja el ambiente completamente claro.'
+  mnemo_significado: 'Con un tiempo bueno (良) y la luna (月) brillando sin una sola nube, el cielo nocturno queda completamente claro.'
   ejemplos: [[明朗, めいろう, alegre; claro], [朗読, ろうどく, lectura en voz alta], [朗報, ろうほう, buena noticia]]
   notas: 'La lectura kun aparece en 朗らか (ほがらか, alegre; afable).'
   similares: [郎, 浪]
@@ -117,7 +117,7 @@
   componentes: [糸, 分]
   semantico: 糸 (hilo)
   fonetico: 分 (フン)
-  mnemo_significado: 'Cuando un hilo (糸) se enreda y se divide en cada parte (分) por separado, todo acaba en confusión.'
+  mnemo_significado: 'Un hilo (糸) cortado en mil partes (分) que se enredan entre sí: el costurero es pura confusión.'
   ejemplos: [[紛争, ふんそう, conflicto; disputa], [紛失, ふんしつ, extravío; pérdida], [紛糾, ふんきゅう, complicación; enredo]]
   notas: 'En kun se usa en 紛れる (まぎれる, confundirse; mezclarse), 紛らわしい (まぎらわしい, confuso; engañoso) y 紛れ (まぐれ, casualidad).'
   similares: [粉, 雰, 紋]
@@ -145,7 +145,7 @@
   motivo_lectura: 'しょう domina claramente en compuestos (合唱, 歌唱, 提唱).'
   componentes: [口, 昌]
   semantico: 口 (boca)
-  mnemo_significado: 'Abrir la boca (口) con voz limpia en un coro próspero (昌) permite al grupo entonar.'
+  mnemo_significado: 'Con la boca (口) bien abierta y un ánimo próspero (昌) y radiante, el coro empieza a entonar.'
   ejemplos: [[合唱, がっしょう, coro; canto coral], [歌唱, かしょう, canto], [提唱, ていしょう, propuesta; defensa de una idea]]
   notas: 'El verbo kun es 唱える (となえる, recitar; proclamar).'
   similares: [晶, 鳴]
@@ -208,7 +208,7 @@
   lectura: と
   motivo_lectura: 'と domina a través de 嫉妬 (しっと); el verbo kun ねた(む) tiene pocos ejemplos frecuentes y va en notas.'
   componentes: [女, 石]
-  mnemo_significado: 'Una mujer (女) mira la piedra (石) preciosa que lleva otra persona y no puede evitar envidiar.'
+  mnemo_significado: 'Una mujer (女) luce una piedra (石) preciosa tan brillante que todos la empiezan a envidiar.'
   ejemplos: [[嫉妬, しっと, celos; envidia], [嫉妬心, しっとしん, sentimiento de celos]]
   notas: 'El verbo kun es 妬む (ねたむ, envidiar; tener celos).'
   similares: [拓, 妹]
@@ -234,7 +234,7 @@
   componentes: [亻, 貞]
   semantico: 亻 (persona)
   fonetico: 貞 (テイ)
-  mnemo_significado: 'Una persona (亻) que guarda estricta castidad (貞) y silencio se esconde tras la esquina para espiar.'
+  mnemo_significado: 'Nadie sospecha de una persona (亻) que parece la castidad (貞) en persona: es perfecta para espiar.'
   ejemplos: [[探偵, たんてい, detective], [偵察, ていさつ, reconocimiento; exploración], [内偵, ないてい, investigación secreta]]
   similares: [貞, 頂, 測]
 
@@ -247,7 +247,7 @@
   motivo_lectura: 'ゆめ es la palabra básica «sueño»; む tiene el mismo peso en compuestos frecuentes (悪夢, 夢中, 夢想).'
   componentes: [艹, 罒, 冖, 夕]
   semantico: 夕 (atardecer)
-  mnemo_significado: 'Sobre la hierba (艹), los ojos cerrados como una red (罒) bajo una cubierta (冖) al llegar el atardecer (夕) se llenan de un sueño.'
+  mnemo_significado: 'Acostado en la hierba (艹) bajo una cubierta (冖), cierras los ojos, finos como una red (罒), y al atardecer (夕) te envuelve un sueño.'
   ejemplos: [[夢, ゆめ, sueño], [初夢, はつゆめ, primer sueño del año], [夢物語, ゆめものがたり, relato fantástico]]
   ejemplos2: [[悪夢, あくむ, pesadilla], [夢中, むちゅう, absorto; entusiasmado], [夢想, むそう, fantasía; ensueño]]
   notas: 'Para «tener sueño» (somnolencia) se usa 眠い (ねむい), no 夢.'
@@ -338,7 +338,7 @@
   lectura: はい
   motivo_lectura: 'はい/ぱい domina por completo en compuestos (廃止, 廃棄, 撤廃).'
   componentes: [广, 発]
-  mnemo_significado: 'Cuando todos deciden partir (発) y dejar vacío el viejo cobertizo (广), esa norma en desuso se acaba por abolir.'
+  mnemo_significado: 'Del viejo cobertizo (广) de la estación ya no vuelve a partir (発) ningún tren: esa línea la acaban de abolir.'
   ejemplos: [[廃止, はいし, abolición; supresión], [廃棄, はいき, desecho; eliminación], [撤廃, てっぱい, abolición; derogación]]
   notas: 'En compuestos puede sonar ぱい (撤廃 てっぱい, 全廃 ぜんぱい). El verbo kun es 廃れる (すたれる, caer en desuso).'
   similares: [発, 度, 席]
@@ -351,7 +351,7 @@
   motivo_lectura: 'かん domina claramente en compuestos (一貫, 貫通, 貫徹).'
   componentes: [毋, 貝]
   mnemo_significado: 'Una madre (毋) enhebra una concha (貝) tras otra con un cordón que las logra atravesar.'
-  mnemo_lectura: Para atravesar la montaña abren una cantera → かん.
+  mnemo_lectura: Un canal atraviesa la montaña de lado a lado → かん.
   ejemplos: [[一貫, いっかん, coherencia; consistencia], [貫通, かんつう, perforación; atravesar de lado a lado], [貫徹, かんてつ, llevar hasta el final]]
   notas: 'El verbo kun es 貫く (つらぬく, atravesar; mantenerse fiel a un principio). Históricamente 貫 (かん) era también una unidad de peso (≈ 3,75 kg).'
   similares: [慣, 買, 責]
@@ -380,7 +380,7 @@
   componentes: [菫, 力]
   semantico: 力 (fuerza)
   mnemo_significado: 'Con una flor de violeta (菫) en la solapa y nueva fuerza (力) cada mañana, te preparas para acudir al trabajo.'
-  ejemplos: [[勤務, きんむ, servicio; jornada laboral], [通勤, つうきん, desplazamiento al trabajo], [出勤, しゅっきん, asistencia al trabajo]]
+  ejemplos: [[勤務, きんむ, trabajo; servicio], [通勤, つうきん, desplazamiento al trabajo], [出勤, しゅっきん, asistencia al trabajo]]
   notas: 'En kun se lee つと(める): 勤める (つとめる, trabajar en una empresa) y 勤め先 (つとめさき, lugar de trabajo).'
   similares: [勧, 観, 謹]
 
@@ -420,7 +420,7 @@
   componentes: [言, 乇]
   semantico: 言 (decir)
   fonetico: 乇 (タク)
-  mnemo_significado: 'Al decir (言) un secreto importante, lo dejas colgado en un anzuelo (乇) seguro de alguien en quien puedes confiar.'
+  mnemo_significado: 'Cuelgas del anzuelo (乇) de un amigo el mensaje que quieres decir (言) para que lo entregue: en él puedes confiar.'
   ejemplos: [[託す, たくす, confiar; encomendar], [委託, いたく, encargo; consignación], [受託, じゅたく, aceptación de un encargo]]
   similares: [宅, 記, 訂]
 
@@ -511,7 +511,7 @@
   lectura: ぎ
   motivo_lectura: 'ぎ domina ampliamente en compuestos (疑問, 容疑者, 懐疑).'
   componentes: [匕, 矢, マ, 疋]
-  mnemo_significado: 'Si encuentras una cuchara (匕), una flecha (矢), el signo ma (マ) y una pata (疋) en la misma caja, no puedes evitar dudar.'
+  mnemo_significado: '¿Una cuchara (匕) que lanza una flecha (矢)? ¿Una ma (マ) con pata (疋)? Ante algo tan raro, cualquiera empieza a dudar.'
   ejemplos: [[疑問, ぎもん, duda; pregunta], [容疑者, ようぎしゃ, sospechoso], [懐疑, かいぎ, escepticismo; duda]]
   notas: 'En kun se usa con frecuencia en 疑う (うたがう, dudar; desconfiar), 疑い (うたがい, duda) y 疑わしい (うたがわしい, dudoso).'
   similares: [凝, 擬, 痴]
@@ -588,8 +588,8 @@
   motivo_lectura: 'ちょう domina ampliamente en compuestos y como prefijo «súper-/ultra-» (超過, 超越, 超特急).'
   componentes: [走, 召]
   semantico: 走 (correr)
-  mnemo_significado: 'Te pones a correr (走) en cuanto logran convocar (召) la carrera y no paras de rebasar.'
-  ejemplos: [[超過, ちょうか, exceso; sobrepasar el límite], [超越, ちょうえつ, trascendencia; superar], [超党派, ちょうとうは, suprapartidista]]
+  mnemo_significado: 'Al oír convocar (召) la carrera, echas a correr (走) y empiezas a rebasar a todos.'
+  ejemplos: [[超過, ちょうか, exceso; sobrepasar el límite], [超越, ちょうえつ, trascendencia; superación], [超党派, ちょうとうは, suprapartidista]]
   notas: 'En kun se lee こ(える) en 超える (こえる, superar; rebasar) y こ(す) en 超す (こす, exceder; pasar).'
   similares: [越, 起, 趣]
 
@@ -601,7 +601,7 @@
   motivo_lectura: 'ひん es la lectura más productiva en compuestos (貧困, 貧富, 貧血).'
   componentes: [分, 貝]
   semantico: 貝 (concha)
-  mnemo_significado: 'Si tienes que repartir una sola concha (貝) en cada parte (分), lo que te queda es muy pobre.'
+  mnemo_significado: 'Si una sola concha (貝) de dinero se reparte en muchas partes (分), a cada uno le toca tan poco que es pobre.'
   ejemplos: [[貧困, ひんこん, pobreza; miseria], [貧富, ひんぷ, riqueza y pobreza], [貧血, ひんけつ, anemia]]
   notas: 'También se lee びん en 貧乏 (びんぼう, pobreza; pobre) y まず(しい) en el adjetivo 貧しい (まずしい, pobre; escaso).'
   similares: [貪, 貸, 貨]
@@ -660,7 +660,7 @@
   componentes: [足, 亦]
   semantico: 足 (pie)
   mnemo_significado: 'Al caer tras un salto, el pie (足) del acróbata (亦) deja en la arena su huella.'
-  mnemo_lectura: Tras la sequía, cada huella queda marcada en el barro → せき.
+  mnemo_lectura: En la tierra agrietada por la sequía, cada huella queda marcada → せき.
   ejemplos: [[遺跡, いせき, ruinas históricas], [追跡, ついせき, persecución; rastreo], [奇跡, きせき, milagro]]
   ejemplos2: [[跡, あと, huella; rastro], [足跡, あしあと, pisadas; huellas], [傷跡, きずあと, cicatriz]]
   similares: [路, 踏, 距]
@@ -765,7 +765,7 @@
   componentes: [彳, 十, 罒, 心]
   semantico: 心 (corazón)
   mnemo_significado: 'Dar cada paso (彳) guiado por diez (十) ojos atentos como una red (罒) y un corazón (心) sincero cultiva la virtud.'
-  ejemplos: [[道徳, どうとく, moral; ética], [悪徳, あくとく, inmoralidad; corrupto], [不徳, ふとく, falta de virtud]]
+  ejemplos: [[道徳, どうとく, moral; ética], [悪徳, あくとく, vicio; inmoralidad], [不徳, ふとく, falta de virtud]]
   notas: 'Ante k puede sonar とっ en compuestos formales como 徳行 (とっこう, obra virtuosa).'
   similares: [得, 聴, 徴]
 
@@ -793,7 +793,7 @@
   componentes: [劦, 月]
   componentes_nombres: {月: carne}
   fonetico: 劦 (キョウ)
-  mnemo_significado: 'Unir tres fuerzas (劦) para presionar la carne (月) de alguien sin escapatoria es amenazar.'
+  mnemo_significado: 'Tres fuerzas (劦) alzadas ante tu carne (月) temblorosa: alguien te quiere amenazar.'
   ejemplos: [[脅す, おどす, amenazar; intimidar], [脅し, おどし, amenaza]]
   ejemplos2: [[脅迫, きょうはく, amenaza; coacción], [脅威, きょうい, amenaza; peligro grave]]
   notas: 'También se usa 脅かす leído おどかす (asustar; intimidar) u おびやかす (amenazar la estabilidad o seguridad).'
