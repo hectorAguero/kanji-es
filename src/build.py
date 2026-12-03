@@ -1,6 +1,8 @@
 """Paso 2: une datos de fuentes + contenido curado, valida, ordena y genera el mazo.
 
-Uso:  python src/build.py            (prototipo de 30 kanji)
+Uso:  python src/build.py               mazo completo (todos los lotes curados) → dist/kanji-es.*
+      python src/build.py --prototipo   solo los 30 kanji revisados → dist/kanji-es-prototipo.* (pruebas)
+      python src/build.py --parcial     mientras faltan lotes → dist/kanji-es-parcial.*
 Salida en dist/: .apkg, base de datos JSON/CSV, plantillas exportadas e informe de control de calidad.
 """
 from __future__ import annotations
@@ -40,7 +42,10 @@ VOICE = dict(zip("かきくけこさしすせそたちつてとはひふへほ",
 VOICE_P = dict(zip("はひふへほ", "ぱぴぷぺぽ"))
 
 # PARTIAL: validación de un lote suelto; los kanji Jōyō aún sin curar cuentan como definidos.
-PARTIAL = False
+PARTIAL = "--parcial" in sys.argv
+# --prototipo: solo los 30 kanji revisados (es el mazo que usan las pruebas automáticas).
+ONLY_PROTO = "--prototipo" in sys.argv
+OUT_STEM = "kanji-es-prototipo" if ONLY_PROTO else ("kanji-es-parcial" if PARTIAL else "kanji-es")
 CURADO = ROOT / "data" / "curado"
 ESTADO_PROTOTIPO = "Revisado (prototipo)"
 ESTADO_LOTE = "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo"
@@ -201,10 +206,10 @@ def load():
     for c in cur["kanji"].values():
         c["_estado"], c["_lote"] = ESTADO_PROTOTIPO, "prototipo"
     # Componentes y kanji del mazo completo, en archivos por lote. El prototipo tiene prioridad.
-    for f in sorted((CURADO / "componentes").glob("*.yaml")):
+    for f in ([] if ONLY_PROTO else sorted((CURADO / "componentes").glob("*.yaml"))):
         for ch, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items():
             cur["componentes"].setdefault(ch, c)
-    for f in sorted((CURADO / "kanji").glob("*.yaml")):
+    for f in ([] if ONLY_PROTO else sorted((CURADO / "kanji").glob("*.yaml"))):
         for k, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items():
             if k in cur["kanji"]:
                 if cur["kanji"][k]["_lote"] != "prototipo":
@@ -745,7 +750,8 @@ def main() -> int:
     m_comp = genanki.Model(MODEL_COMP_ID, "Kanji ES · Componente", fields=[{"name": f} for f in COMP_FIELDS],
                            templates=comp_templates(), css=css, sort_field_index=0)
     deck = genanki.Deck(DECK_ID, DECK_NAME, description=(
-        "Kanji en español, con respuestas escritas. Prototipo de 30 kanji y 6 componentes. "
+        f"Kanji en español, con respuestas escritas. {sum(1 for it in items.values() if it['tipo'] == 'kanji')} kanji y "
+        f"{sum(1 for it in items.values() if it['tipo'] == 'componente')} componentes. "
         "Escribe la respuesta y pulsa Enter. On'yomi (音): lectura de origen chino, habitual en compuestos. "
         "Kun'yomi (訓): lectura japonesa, habitual sola o con okurigana. Más información en el README del proyecto."))
 
@@ -794,17 +800,17 @@ def main() -> int:
         return 1
 
     DIST.mkdir(exist_ok=True)
-    out = DIST / "kanji-es-prototipo.apkg"
+    out = DIST / f"{OUT_STEM}.apkg"
     genanki.Package(deck, media_files=[str(m) for m in media]).write_to_file(str(out))
 
     # Base de datos
     db = {"version": VERSION, "kanjidic2": src["meta"]["kanjidic2_version"], "orden": order, "elementos": records}
-    (DIST / "kanji-es-prototipo.json").write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
-    with open(DIST / "kanji-es-prototipo-kanji.csv", "w", encoding="utf-8", newline="") as f:
+    (DIST / f"{OUT_STEM}.json").write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
+    with open(DIST / f"{OUT_STEM}-kanji.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["_orden"] + KANJI_FIELDS)
         w.writeheader()
         w.writerows([r for r in records if "Kanji" in r])
-    with open(DIST / "kanji-es-prototipo-componentes.csv", "w", encoding="utf-8", newline="") as f:
+    with open(DIST / f"{OUT_STEM}-componentes.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["_orden"] + COMP_FIELDS)
         w.writeheader()
         w.writerows([r for r in records if "Componente" in r])
