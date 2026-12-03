@@ -55,7 +55,7 @@ Claves permitidas: `significado, secundarios, aceptadas_extra, lectura, lectura2
 
 - **`componentes`**: por defecto, los de `componentes_kanjivg` del paquete y en ese orden (campo `c`). Cada uno debe ser un kanji Jōyō o un componente definido en `data/curado/componentes/`. Lista vacía si el kanji no se descompone.
 - **`componentes_nombres`**: cuando un componente significa otra cosa en este kanji (月 como «carne» en 胸, 王 como «joya» en 理). Ejemplo: `{月: carne}`.
-- **`fonetico`**: solo si el componente aporta la misma on'yomi en al menos dos kanji Jōyō (青→清・晴・精). Mira `serie_fonetica` en el paquete: si `comparten_on_con_este` está vacío, no lo pongas. Y solo si alguna tarjeta enseña esa on'yomi (`lectura` o `lectura2`): si el kanji solo se estudia por su kun (沼 ぬま, 渡 わた.る), la pista despista. El validador rechaza ambos casos. La etiqueta de KanjiVG sola no basta (癶 no predice はつ en 発).
+- **`fonetico`**: solo si el componente aporta la misma on'yomi en al menos dos kanji Jōyō (青→清・晴・精). Mira `serie_fonetica` en el paquete: si `comparten_on_con_este` está vacío, no lo pongas. Y solo si alguna tarjeta enseña esa on'yomi (`lectura` o `lectura2`): si el kanji solo se estudia por su kun (沼 ぬま, 渡 わた.る), la pista despista. El validador rechaza ambos casos. La etiqueta de KanjiVG sola no basta (癶 no predice はつ en 発). La tarjeta lo muestra como familia (`主 → チュウ (familia: 柱、駐)`), así que vale aunque el componente por sí solo se lea distinto, siempre que la familia sea real; el validador rechaza la pista cuando el componente nunca se lee así (ni con o sin sonorización) y ningún kanji Jōyō de su serie la usa de verdad (逃 con 兆 トウ). Si KanjiVG descompone mal el kanji (練 como 糸 + 東), no pongas `fonetico`.
 
 ### Mnemotecnias
 
