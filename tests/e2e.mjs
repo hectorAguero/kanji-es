@@ -29,7 +29,7 @@ async function open(label, platform = 'desktop') {
   const i = await cardIndex(label);
   if (i < 0) throw new Error('No existe la tarjeta ' + label);
   await page.select('#sim-card', String(i));
-  await page.waitForSelector('#typeans');
+  if (platform !== 'droidclassic') await page.waitForSelector('#typeans');
 }
 async function typeAndEnter(text) {
   await page.click('#typeans', { clickCount: 3 });
@@ -105,6 +105,12 @@ ok(await state() === 'question', 'mantener Enter pulsado no confirma el aviso');
 await open('末 · 1 · Significado');
 await typeAndEnter('perro');
 await page.click('details summary');
+await new Promise((r) => setTimeout(r, 80));
+ok(await page.$eval('#kz', (e) => !e.classList.contains('kz-trap-off')), 'abrir una sección no hace parpadear el aviso de foco perdido');
+await resetEase();
+await page.keyboard.down('Control'); await page.keyboard.press('1'); await page.keyboard.up('Control');
+ok(await lastEase() === undefined, 'Ctrl+1 (bandera) no califica la tarjeta');
+await page.click('.kz-answer');
 await new Promise((r) => setTimeout(r, 80));
 ok(await page.evaluate(() => document.activeElement && document.activeElement.id === 'kz-trap'), 'tras abrir una sección, el foco vuelve al campo invisible');
 await resetEase();
@@ -193,6 +199,15 @@ await open('山 · 1 · Significado', 'ios');
 await typeAndEnter('lago');
 ok(await page.$('.kz-go') === null && (await text('#kz-grade')).includes('Otra vez'), 'AnkiMobile: indica qué botón pulsar');
 ok(await page.evaluate(() => !document.getElementById('kz-trap')), 'AnkiMobile: sin campo invisible (no abre el teclado)');
+
+console.log('AnkiDroid clásico (caja fuera de la tarjeta)');
+await open('山 · 1 · Significado', 'droidclassic');
+ok(await page.$('input.kz-own-input') === null, 'AnkiDroid clásico: no duplica la caja dentro de la tarjeta');
+ok(await page.$eval('#kz', (e) => e.classList.contains('kz-native-box')), 'AnkiDroid clásico: modo de caja nativa');
+await page.type('#sim-native', 'montaña');
+await page.click('#sim-show');
+await new Promise((r) => setTimeout(r, 120));
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), 'AnkiDroid clásico: el reverso evalúa lo escrito en la caja nativa');
 
 console.log('AnkiWeb (sin caja nativa)');
 await open('口 · 1 · Significado', 'web');

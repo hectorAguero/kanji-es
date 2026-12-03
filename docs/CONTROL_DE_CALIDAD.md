@@ -19,7 +19,7 @@ Se ejecutan en cada construcción. Si alguna falla, el mazo no se genera.
 | Importación con la biblioteca oficial de Anki 26.09.5 en una colección nueva | `tests/test_mazo.py` | ✔ 36 notas, 81 tarjetas, 42 archivos multimedia presentes |
 | Todas las tarjetas se renderizan sin errores de plantilla | `tests/test_mazo.py` | ✔ 81/81 |
 | El anverso no muestra la respuesta | `tests/test_mazo.py` | ✔ (los datos de validación van en un bloque oculto) |
-| Flujo completo en Chrome (simulador del revisor): Enter vacío, aviso y reintento, «Enter otra vez» para enviar un aviso, errata → «decide tú», acierto → Bien, fallo → Otra vez (también tras abrir secciones), corrección manual, rōmaji en vivo, significado escrito en la tarjeta de lectura, una tarjeta de otro mazo sin interferencias, AnkiDroid, AnkiMobile, AnkiWeb sin caja nativa, modo oscuro, móvil sin desplazamiento horizontal, sin errores JS en las 82 tarjetas | `tests/e2e.mjs` | ✔ 46 comprobaciones |
+| Flujo completo en Chrome (simulador del revisor): Enter vacío, aviso y reintento, «Enter otra vez» para enviar un aviso, errata → «decide tú», acierto → Bien, fallo → Otra vez (también tras abrir secciones), corrección manual, rōmaji en vivo, significado escrito en la tarjeta de lectura, una tarjeta de otro mazo sin interferencias, Enter mantenido, Ctrl+1 (bandera) sin calificar, guiones de afijo, AnkiDroid (también en modo clásico), AnkiMobile, AnkiWeb sin caja nativa, modo oscuro, móvil sin desplazamiento horizontal, sin errores JS en las 82 tarjetas | `tests/e2e.mjs` | ✔ 52 comprobaciones |
 
 ## Revisión lingüística manual (prototipo)
 
@@ -57,8 +57,13 @@ Se revisaron a mano los 30 kanji y los 6 componentes, contrastando con KANJIDIC2
 | Ronda | GPT Sol | Gemini 4 Neon |
 | --- | --- | --- |
 | 1 | 6.5/10 | 7.5/10 |
+| 2 | 7.8/10 · aprobar con correcciones | 8.2/10 · aprobar con correcciones |
 
 Ronda 1, aceptado y corregido: anversos idénticos en 人 y 月 (dos on'yomi), manejador de teclado global que afectaba a otros mazos, pérdida del foco tras abrir secciones, significado destrozado por la conversión a kana en la tarjeta de lectura, casos de rōmaji (nn, n', dzu, macrones, guiones), formas kun aceptadas en tarjetas on'yomi, tolerancia de erratas demasiado laxa, AnkiWeb sin caja de respuesta, botones en AnkiDroid cuando hay que decidir, estado de secciones compartido entre tarjetas, 三 antes de 二, límites de nivel, etiqueta jlpt::N0, contraste en modo oscuro, componentes sin glifo (龶), notas de 月 y 明, mnemotecnias de 言 y 士.
+
+Ronda 2, aceptado y corregido: AnkiDroid en modo clásico duplicaba la caja (la caja propia ahora es solo para AnkiWeb, y la plataforma se detecta por las clases del revisor, no por el navegador), guiones de afijo convertidos en vivo (`-bi` → ーび), Enter mantenido confirmaba un aviso, significados con tilde o ñ escritos en la tarjeta de lectura, Ctrl/Cmd+tecla calificaba en vez de poner bandera, abrir una sección hacía saltar los botones, el aviso de foco perdido afirmaba algo que depende de una preferencia de Anki, un aviso se podía confirmar tras editar, 青 mostraba «月 luna» como componente (ahora «forma de 月, aquí no es luna»), «rio» sin tilde (pretérito de reír), el componente 龶 en texto en su reverso.
+
+Ronda 2, aplazado al mazo completo: en el borrador automático, una raíz kun idéntica a una on'yomi (死: シ / し(ぬ)) se cuenta como on. Corregirlo exige distinguir el uso con okurigana; se hará al curar los lotes.
 
 Rechazado, con motivo:
 - **Mnemotecnia de lectura para las 45 lecturas:** la especificación pide priorizar mnemotecnias útiles sobre artificiales. Las lecturas muy frecuentes (いち, に, ひ…) se aprenden con el vocabulario.

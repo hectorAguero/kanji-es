@@ -95,6 +95,11 @@ test('lecturas: significado escrito en la tarjeta de lectura (aunque se conviert
   assert.equal(KZ.evalReading('うの', d, 1).status, 'warn');
   const p = readingData({ on: ['ケン'], kun: ['いぬ'], r1: 'いぬ', r2: 'けん', types: ['kun', 'on'], accepted: ['perro', 'can'] });
   assert.equal(KZ.evalReading('ぺっろ', p, 1).status, 'warn'); // «perro» convertido en vivo
+  const k = readingData({ on: ['モク', 'ボク'], kun: ['き', 'こ-'], r1: 'き', types: ['kun'], accepted: ['árbol', 'madera'] });
+  assert.equal(KZ.evalReading('árぼl', k, 1).status, 'warn'); // «árbol» con tilde, convertido en vivo
+  assert.equal(KZ.evalReading('Árbol', k, 1).status, 'warn');
+  const y = readingData({ on: ['サン'], kun: ['やま'], r1: 'やま', types: ['kun'], accepted: ['montaña'] });
+  assert.equal(KZ.evalReading('もんたñあ', y, 1).status, 'warn');
 });
 
 test('lecturas: macrones', () => {

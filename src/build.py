@@ -607,7 +607,7 @@ def comp_templates():
             f'{HERO_COMP}<div class="kz-prompt">Nombre del componente</div>'
             '<div class="kz-typeans">{{type:Nombre}}</div><div id="kz-result" class="kz-result" aria-live="polite"></div>'
             '<div class="kz-answer" id="answer"><div class="kz-main">{{Nombre}}</div>'
-            '<div class="kz-sub"><span class="kz-ja" lang="ja">{{Componente}}</span> · {{Descripción}}</div>'
+            '{{#Descripción}}<div class="kz-sub">{{Descripción}}</div>{{/Descripción}}'
             '{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}</div>'
             '<div id="kz-grade" class="kz-grade"></div><div class="kz-sections">'
             + details("c-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia}}</div>', open_=True, cond="Mnemotecnia")

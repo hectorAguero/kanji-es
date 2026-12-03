@@ -241,7 +241,9 @@
     var meanings = d.accepted.concat(d.personal);
     for (var i = 0; i < meanings.length; i++) {
       var m = normMeaning(meanings[i]);
-      if (stripAccents(m) === rawNorm || anyIn(cands, [kataToHira(romajiToKana(stripAccents(m).replace(/\s+/g, ''), true))]))
+      var mc = m.replace(/\s+/g, '');
+      if (stripAccents(m) === rawNorm || stripAccents(raw.toLowerCase().replace(/\s+/g, '')) === stripAccents(kataToHira(romajiToKana(mc, true))) ||
+          anyIn(cands, [kataToHira(romajiToKana(stripAccents(mc), true)), kataToHira(romajiToKana(mc, true))]))
         meaningSeen = true;
     }
     if (anyIn(cands, target.forms)) return { status: 'correct' };
@@ -315,9 +317,10 @@
 
   function platform() {
     var cls = (document.documentElement.className + ' ' + document.body.className).toLowerCase();
-    var ua = navigator.userAgent || '';
-    if (typeof window.buttonAnswerEase1 === 'function' || /android/.test(cls) || /Android/.test(ua)) return 'android';
-    if (/iphone|ipad/.test(cls) || /iPhone|iPad|iPod/.test(ua)) return 'ios';
+    // Anki añade la plataforma como clase (.android, .iphone, .ipad…); AnkiWeb no.
+    if (typeof window.buttonAnswerEase1 === 'function' || typeof window.AnkiDroidJS !== 'undefined' ||
+        /(^|\s)android(\s|$)/.test(cls)) return 'android';
+    if (/(^|\s)(iphone|ipad)(\s|$)/.test(cls)) return 'ios';
     if (typeof window.pycmd === 'function') return 'desktop';
     return 'web';
   }
@@ -348,6 +351,7 @@
     }
     if (st.side === 'back' && ev.target.id === 'kz-trap') {
       var k = ev.key;
+      if (ev.ctrlKey || ev.metaKey || ev.altKey) { ev.target.blur(); return; }
       var scroll = { ArrowDown: 60, ArrowUp: -60, PageDown: 0.85, PageUp: -0.85 };
       if (k === 'Enter' || k === ' ') { ev.preventDefault(); grade(1); }
       else if (/^[1-4]$/.test(k)) { ev.preventDefault(); grade(parseInt(k, 10)); }
@@ -393,7 +397,7 @@
     save({ key: key, value: '' });
 
     var input = document.getElementById('typeans');
-    if (!input) {
+    if (!input && platform() === 'web') {
       // AnkiWeb no genera la caja de respuesta: se crea una propia.
       var box = root.querySelector('.kz-input');
       if (box) {
@@ -422,11 +426,12 @@
           var conv = romajiToKana(input.value, false);
           if (conv !== input.value) input.value = conv;
         }
+        lastWarn = null;
         if (msg) { msg.textContent = ''; msg.className = 'kz-msg'; }
         save({ key: key, value: input.value });
       });
     } else {
-      // AnkiDroid con la caja fuera de la tarjeta: la evaluación se hace igualmente en el reverso.
+      // AnkiDroid/AnkiMobile con la caja fuera de la tarjeta: la evaluación se hace igualmente en el reverso.
       root.classList.add('kz-native-box');
     }
 
@@ -546,9 +551,9 @@
       };
       trap.addEventListener('focus', function () { root.classList.remove('kz-trap-off'); });
       trap.addEventListener('blur', function () { root.classList.add('kz-trap-off'); });
-      // Pulsar un botón de calificación no debe quitar el foco al campo: el aviso que aparecería
+      // Pulsar un botón o abrir una sección no debe quitar el foco al campo: el aviso que aparecería
       // al perderlo desplaza los botones entre mousedown y mouseup y el clic se pierde.
-      if (g) g.addEventListener('mousedown', function (e) { if (e.target.closest && e.target.closest('button')) e.preventDefault(); });
+      root.addEventListener('mousedown', function (e) { if (e.target.closest && e.target.closest('button, summary')) e.preventDefault(); });
       // Al abrir una sección o hacer clic en la tarjeta, el foco vuelve al campo invisible.
       root.addEventListener('click', function (e) {
         if (e.target.closest && e.target.closest('button, a, input, textarea')) return;
