@@ -12,7 +12,7 @@
   semantico: 艹 (hierba)
   mnemo_significado: 'Una hierba (艹) aromática mezclada con fruto (果) azucarado se convierte en una golosina.'
   ejemplos: [[菓子, かし, dulces; golosinas], [お菓子, おかし, golosinas; dulces], [製菓, せいか, confitería; elaboración de dulces]]
-  notas: 'En compuestos suele sonorizarse a が: 和菓子 (わがし, dulces japoneses tradicionales), 洋菓子 (ようがし, repostería occidental).'
+  notas: 'En algunos compuestos se sonoriza a が: 和菓子 (わがし, dulces japoneses tradicionales), 洋菓子 (ようがし, repostería occidental).'
   similares: [果, 課, 巣]
 
 厘:
@@ -33,7 +33,7 @@
   secundarios: [escatimar, lástima]
   aceptadas_extra: [deplorar, sentir pena]
   lectura: お.しむ
-  motivo_lectura: 'お(しむ) es el uso más frecuente y coincide con el verbo «lamentar» (preferido sobre la propuesta お.しい); せき solo aparece en pocos compuestos formales.'
+  motivo_lectura: 'お(しむ) es el verbo que coincide con «lamentar» (preferido sobre la propuesta お.しい); せき solo aparece en pocos compuestos formales.'
   componentes: [忄, 昔]
   semantico: 忄 (corazón)
   mnemo_significado: 'El corazón (忄) recuerda cómo eran las cosas antiguamente (昔) y no puede evitar lamentar lo perdido.'
@@ -64,7 +64,7 @@
   mnemo_significado: 'Dos figuras de rey (王) separadas por una espada (刂) se reparten las tareas al frente de su cuadrilla.'
   ejemplos: [[班, はん, grupo; cuadrilla; brigada], [班長, はんちょう, jefe de grupo], [班員, はんいん, integrante de un grupo]]
   notas: 'También aparece en 首班 (しゅはん, jefe de gobierno; primer ministro).'
-  similares: [斑, 珍, 理]
+  similares: [珍, 理]
 
 遂:
   significado: llevar a término
@@ -101,7 +101,7 @@
   lectura: す
   motivo_lectura: 'す es la lectura en uso moderno (必須).'
   componentes: [彡, 頁]
-  mnemo_significado: 'A una cabeza (頁) que cuida su aspecto hasta los tres pelos (彡) le parece un detalle imprescindible.'
+  mnemo_significado: 'Para una cabeza (頁) presumida, peinar hasta sus tres pelos (彡) cada mañana es imprescindible.'
   ejemplos: [[必須, ひっす, imprescindible; indispensable], [必須条件, ひっすじょうけん, condición indispensable]]
   notas: 'En la lengua moderna aparece sobre todo en 必須 (ひっす) y sus compuestos; la lectura clásica しゅ figura en términos poco frecuentes como 須要 (しゅよう).'
   similares: [順, 項, 領]
@@ -154,7 +154,7 @@
   semantico: 糸 (hilo)
   mnemo_significado: 'Tiras del hilo (糸) suelto con un gancho doble (丩) para destapar el engaño y poder denunciar.'
   ejemplos: [[糾弾, きゅうだん, denuncia; censura], [紛糾, ふんきゅう, complicación; enredo], [糾合, きゅうごう, reunión; agrupación]]
-  notas: 'La lectura kun 糾す (ただす, investigar; cuestionar) es poco frecuente y suele escribirse en kana o con 質す.'
+  notas: 'La lectura kun ただ(す) (糾す, investigar; esclarecer) es poco frecuente.'
   similares: [叫, 収, 紀]
 
 陳:
@@ -207,7 +207,7 @@
   semantico: 扌 (mano)
   mnemo_significado: 'Con la mano (扌) agarras firme la escoba (帚) y te pones a barrer.'
   ejemplos: [[掃除, そうじ, limpieza], [清掃, せいそう, aseo; limpieza], [掃除機, そうじき, aspiradora]]
-  notas: 'El verbo kun es 掃く (はく, barrer). También aparece en 一掃 (いっそう, eliminar por completo).'
+  notas: 'El verbo kun es 掃く (はく, barrer). También aparece en 一掃 (いっそう, barrida; eliminación total).'
   similares: [帰, 婦, 挿]
 
 雑:
@@ -237,8 +237,8 @@
 
 衷:
   significado: íntimo
-  secundarios: [fuero interno, conciliación]
-  aceptadas_extra: [profundo, sincero]
+  secundarios: [fuero interno, sincero]
+  aceptadas_extra: [íntima, interior]
   lectura: ちゅう
   motivo_lectura: 'ちゅう es la única lectura del kanji.'
   componentes: [衣, 口, 丨]
@@ -255,7 +255,7 @@
   componentes: [宀, 叔]
   mnemo_significado: 'Bajo el tejado (宀) silencioso, el tío menor (叔) pasa la tarde leyendo en completa soledad.'
   mnemo_lectura: En la tranquila soledad de la montaña crece la sabiduría → さび.
-  ejemplos: [[寂しい, さびしい, solitario; triste], [寂, さび, sobriedad; belleza de lo sereno]]
+  ejemplos: [[寂しい, さびしい, solitario; triste], [寂, さび, pátina; belleza serena de lo antiguo]]
   notas: '寂しい también se pronuncia さみしい en la lengua coloquial. En compuestos se lee じゃく (静寂 せいじゃく, silencio profundo) o せき (寂然 せきぜん, desolado).'
   similares: [叔, 督, 淑]
 
@@ -268,7 +268,7 @@
   componentes: [亻, 表]
   fonetico: 表 (ヒョウ)
   mnemo_significado: 'Una persona (亻) marca el peso para expresar (表) cuánto arroz contiene cada fardo.'
-  ejemplos: [[土俵, どひょう, cuadrilátero de sumo; arena], [土俵際, どひょうぎわ, borde del cuadrilátero; límite crítico], [土俵入り, どひょういり, entrada ceremonial al sumo]]
+  ejemplos: [[土俵, どひょう, cuadrilátero de sumo; arena], [土俵際, どひょうぎわ, borde del cuadrilátero; límite crítico], [土俵入り, どひょういり, ceremonia de entrada al cuadrilátero]]
   notas: 'La lectura kun たわら es la palabra tradicional «saco de paja» (para arroz o carbón); el círculo del sumo (土俵) está delimitado por sacos de este tipo.'
   similares: [表, 袋, 依]
 
@@ -287,8 +287,8 @@
 
 傍:
   significado: al lado
-  secundarios: [costado, espectador]
-  aceptadas_extra: [junto a, cerca, a un lado]
+  secundarios: [costado]
+  aceptadas_extra: [junto a, a un lado, al costado]
   lectura: ぼう
   motivo_lectura: 'ぼう domina claramente en compuestos (傍聴, 傍観, 傍受).'
   componentes: [亻, 旁]
@@ -320,7 +320,7 @@
   motivo_lectura: 'ふえ (y su variante sonora ぶえ) es la palabra cotidiana «flauta; silbato» y supera a てき.'
   componentes: [竹, 由]
   semantico: 竹 (bambú)
-  mnemo_significado: 'Con una caña de bambú (竹) perforada con buena razón (由) acústica se fabrica una flauta.'
+  mnemo_significado: 'Una caña de bambú (竹) tiene agujeros por una buena razón (由): soplas y suena la flauta.'
   ejemplos: [[笛, ふえ, flauta; silbato], [口笛, くちぶえ, silbido], [笛吹き, ふえふき, flautista]]
   notas: 'En compuestos ふえ puede sonorizarse a ぶえ (口笛 くちぶえ). La lectura on てき aparece en 汽笛 (きてき, sirena de barco o tren) y 警笛 (けいてき, bocina; sirena de alarma).'
   similares: [宙, 油, 抽]
@@ -362,11 +362,10 @@
   componentes_nombres: {月: carne}
   semantico: 月 (carne)
   fonetico: 复 (フク)
-  mnemo_significado: 'La carne (月) que guarda el alimento tras su regreso (复) del mercado diario es tu abdomen.'
+  mnemo_significado: 'Al regreso (复) de un gran banquete, la parte de carne (月) que más se hincha es tu abdomen.'
   ejemplos: [[空腹, くうふく, hambre; estómago vacío], [腹痛, ふくつう, dolor de estómago], [腹部, ふくぶ, abdomen]]
-  ejemplos2: [[腹, はら, vientre; barriga], [腹一杯, はらいっぱい, hasta llenarse], [裏腹, うらはら, opuesto; contrario]]
-  notas: 'En algunos compuestos suena ぷく
- (満腹 まんぷく, saciedad; 山腹 さんぷく, ladera). La palabra cotidiana お腹 se lee おなか (estómago; vientre).'
+  ejemplos2: [[腹, はら, vientre; barriga], [腹一杯, はらいっぱい, con el estómago lleno], [裏腹, うらはら, opuesto; contrario]]
+  notas: 'En algunos compuestos suena ぷく (満腹 まんぷく, saciedad; 山腹 さんぷく, ladera). La palabra cotidiana お腹 se lee おなか (estómago; vientre).'
   similares: [復, 複, 履]
 
 題:
@@ -377,15 +376,14 @@
   motivo_lectura: 'だい es la única lectura del kanji.'
   componentes: [是, 頁]
   semantico: 頁 (cabeza)
-  mnemo_significado: 'Abordar con rectitud (是) lo que lleva la cabeza (頁) ayuda a centrarse en el tema.'
-  ejemplos: [[宿題, しゅくだい, tarea escolar; deberes], [課題, かだい, tarea; cuestión], [主題, しゅだい, tema principal]]
+  mnemo_significado: 'En la cabeza (頁) de la hoja se escribe con rectitud (是) el título que anuncia el tema.'
+  ejemplos: [[宿題, しゅくだい, tarea escolar], [課題, かだい, tarea asignada; desafío], [主題, しゅだい, tema principal]]
   notas: 'También muy frecuente en 問題 (もんだい, problema; pregunta) y 話題 (わだい, tema de conversación).'
   similares: [提, 堤, 顕]
 
 随:
   significado: ir con
   secundarios: [seguir, acompañar]
-  aceptadas_extra: [obedecer]
   lectura: ずい
   motivo_lectura: 'ずい es prácticamente la única lectura en uso moderno.'
   componentes: [陏, ⻌]
@@ -438,7 +436,7 @@
 剖:
   significado: diseccionar
   secundarios: [dividir, analizar]
-  aceptadas_extra: [abrir, seccionar]
+  aceptadas_extra: [seccionar]
   lectura: ぼう
   motivo_lectura: 'ぼう es la única lectura del kanji.'
   componentes: [咅, 刂]
@@ -478,7 +476,7 @@
 惨:
   significado: lamentable
   secundarios: [trágico, desastroso]
-  aceptadas_extra: [deplorable, miserable, cruel]
+  aceptadas_extra: [deplorable, miserable]
   lectura: さん
   motivo_lectura: 'さん es la lectura más frecuente en compuestos (悲惨, 惨事, 惨劇).'
   componentes: [忄, 参]
@@ -497,7 +495,7 @@
   lectura2: ま.う
   motivo_lectura: 'ぶ es muy productiva en compuestos (舞台, 舞踊); ま(う) es el verbo cotidiano «bailar; revolotear».'
   componentes: [丿, 一, 舛]
-  mnemo_significado: 'Como bajando por un tobogán (丿) de uno (一) en uno, los pies opuestos (舛) giran al compás para bailar.'
+  mnemo_significado: 'Bajan por el tobogán (丿) de uno (一) en uno y, al llegar abajo, sus pies opuestos (舛) se ponen a bailar.'
   ejemplos: [[舞台, ぶたい, escenario], [舞踊, ぶよう, danza; baile], [歌舞伎, かぶき, teatro kabuki]]
   ejemplos2: [[舞う, まう, bailar; revolotear], [見舞う, みまう, visitar a un enfermo], [振る舞う, ふるまう, comportarse; agasajar]]
   notas: 'El sustantivo 舞 se lee まい (danza tradicional), como en 獅子舞 (ししまい, danza del león).'
@@ -557,8 +555,8 @@
 
 旋:
   significado: rotar
-  secundarios: [girar, melodía]
-  aceptadas_extra: [dar vueltas, rotación]
+  secundarios: [girar, dar vueltas]
+  aceptadas_extra: [rotación]
   lectura: せん
   motivo_lectura: 'せん es la única lectura en uso moderno.'
   componentes: [方, 𠂉, 疋]
@@ -570,7 +568,7 @@
 
 蚊:
   significado: mosquito
-  secundarios: [zancudo]
+  aceptadas_extra: [zancudo]
   lectura: か
   motivo_lectura: 'か es la única lectura frecuente y es la palabra cotidiana «mosquito».'
   componentes: [虫, 文]
@@ -604,7 +602,7 @@
   componentes: [女, 兼]
   fonetico: 兼 (ケン)
   mnemo_significado: 'A una mujer (女) que debe compaginar (兼) tres empleos, tanto trabajo le empieza a desagradar.'
-  ejemplos: [[嫌う, きらう, desagradar; detestar], [嫌い, きらい, que no gusta; antipatía], [大嫌い, だいきらい, odiar; detestar]]
+  ejemplos: [[嫌う, きらう, desagradar; detestar], [嫌い, きらい, que no gusta; antipatía], [大嫌い, だいきらい, detestado; que no se soporta]]
   ejemplos2: [[嫌悪, けんお, aversión; repugnancia], [嫌疑, けんぎ, sospecha], [自己嫌悪, じこけんお, autodesprecio]]
   notas: 'También son muy frecuentes いや en 嫌 (いや, desagradable; no querer) y げん en 機嫌 (きげん, estado de ánimo; humor).'
   similares: [謙, 兼, 廉]
@@ -631,7 +629,7 @@
   componentes: [人, 二, 二, 月]
   componentes_nombres: {月: carne}
   semantico: 月 (carne)
-  mnemo_significado: 'Una persona (人) con dos (二) pares de costillas a cada lado sobre la carne (月) sostiene su columna vertebral.'
+  mnemo_significado: 'Una persona (人) con dos (二) y dos (二) costillas a cada lado, sobre la carne (月), forma la columna vertebral.'
   mnemo_lectura: El calor agobiante de la sequía te encorva la columna vertebral → せき.
   ejemplos: [[脊髄, せきずい, médula espinal], [脊椎, せきつい, columna vertebral]]
   notas: 'El kanji habitual para «espalda» en el habla diaria es 背 (せ).'
@@ -648,7 +646,7 @@
   semantico: 糸 (hilo)
   fonetico: 此 (シ)
   mnemo_significado: 'Si tiñes esto (此), un delicado hilo (糸) de seda, queda de color morado.'
-  ejemplos: [[紫外線, しがいせん, rayos ultravioleta], [紫紺, しこん, azul violáceo]]
+  ejemplos: [[紫外線, しがいせん, rayos ultravioleta], [紫紺, しこん, morado azulado]]
   ejemplos2: [[紫, むらさき, morado; púrpura], [紫色, むらさきいろ, color morado]]
   similares: [雌, 緊]
 
@@ -675,13 +673,13 @@
   componentes: [山, 宗]
   mnemo_significado: 'En la cima de una montaña (山), los fieles de una religión (宗) acuden a venerar el santuario.'
   ejemplos: [[崇拝, すうはい, veneración; adoración], [崇高, すうこう, sublime; noble]]
-  notas: 'No debe confundirse con 祟 (たた.る, maldecir), un kanji distinto que tiene 出 en lugar de 山 arriba.'
+  notas: 'No debe confundirse con 祟 (たた.る, maldecir; no es Jōyō), que lleva 出 sobre 示, sin 山 ni 宀.'
   similares: [宗, 祭, 察]
 
 瓶:
   significado: botella
-  secundarios: [frasco, florero]
-  aceptadas_extra: [jarra, tarro, envase de vidrio]
+  secundarios: [frasco, tarro]
+  aceptadas_extra: [botellas, envase de vidrio]
   lectura: びん
   motivo_lectura: 'びん es la lectura cotidiana y domina todo el uso frecuente.'
   componentes: [并, 瓦]
@@ -715,7 +713,7 @@
   semantico: 扌 (mano)
   fonetico: 昜 (ヨウ)
   mnemo_significado: 'Con la mano (扌) alzada hacia el sol radiante (昜), haces fuerza para elevar la bandera.'
-  ejemplos: [[旗揚げ, はたあげ, izado de bandera; fundación], [揚げ物, あげもの, fritura], [水揚げ, みずあげ, desembarque de pesca; ingresos]]
+  ejemplos: [[揚げる, あげる, elevar; izar; freír], [揚げ物, あげもの, fritura], [水揚げ, みずあげ, descarga (de un barco); captura]]
   ejemplos2: [[高揚, こうよう, exaltación; aumento del ánimo], [掲揚, けいよう, izado de una bandera], [浮揚, ふよう, flotación; levitación]]
   notas: '揚げる (あげる) se usa tanto para «izar; desembarcar» como para «freír en abundante aceite» (揚げ物). También aparece en 抑揚 (よくよう, entonación).'
   similares: [陽, 場, 湯]
@@ -735,7 +733,6 @@
 
 煙:
   significado: humo
-  secundarios: [fumar]
   aceptadas_extra: [humareda]
   lectura: えん
   lectura2: けむり
@@ -797,5 +794,5 @@
   semantico: 酉 (tinaja)
   mnemo_significado: 'Sacas licor de la tinaja (酉) con un cucharón (勺) para servir una bebida a los invitados.'
   ejemplos: [[晩酌, ばんしゃく, copa nocturna durante la cena], [媒酌, ばいしゃく, mediación matrimonial], [情状酌量, じょうじょうしゃくりょう, consideración de atenuantes]]
-  notas: 'El verbo kun 酌む (くむ, servir bebida; tener en cuenta) suele escribirse hoy en kana o con 汲む.'
+  notas: 'El verbo kun 酌む (くむ) significa «servir sake» y, en sentido figurado, «tener en cuenta» (気持ちを酌む).'
   similares: [約, 釣, 酔]
