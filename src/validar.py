@@ -88,7 +88,7 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
         reg = sorted({m.group(0).lower() for t in visible if isinstance(t, str) for m in REGIONAL.finditer(t)})
         if reg:
             errs.append(f"{k}: palabras regionales en texto visible {reg}; usa español neutro (pueden ir en aceptadas_extra)")
-        if c.get("lectura2") and str(c["lectura2"]).endswith(".つ"):
+        if c.get("lectura2") and k in "一二三四五六七八九十幾" and str(c["lectura2"]).endswith("つ"):
             errs.append(f"{k}: «lectura2» es el contador 〜つ; va en notas, no como tarjeta")
         if c.get("fonetico") and not c.get("motivo_lectura"):
             warns.append(f"{k}: «fonetico» sin justificar; inclúyelo solo si el componente da la misma on en ≥ 2 kanji Jōyō")
