@@ -1,5 +1,5 @@
 Tarea: escribir el contenido curado de un lote de 60 kanji para un mazo de Anki de kanji en español (estilo WaniKani, respuestas escritas).
-Proyecto: /Users/hectoraguerobrisso/.t3/scratch/2026-12-03-usa-council-proyecto-mazo-definitivo-49bbcb5b/kanji-es
+Proyecto: la raíz del repositorio (`kanji-es/`)
 Tu lote: NN, el número que te indica el mensaje (sustituye NN por él en todas las rutas). Trabaja solo en tu archivo.
 
 Lee primero:

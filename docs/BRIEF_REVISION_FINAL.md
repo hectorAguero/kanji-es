@@ -4,7 +4,7 @@ Eres revisor de un mazo de Anki de los 2.136 kanji Jōyō en español (estilo Wa
 
 ## Contexto
 
-- Proyecto: `/Users/hectoraguerobrisso/.t3/scratch/2026-12-03-usa-council-proyecto-mazo-definitivo-49bbcb5b/kanji-es`
+- Proyecto: `la raíz del repositorio (`kanji-es/`)`
 - Reglas de contenido: `docs/GUIA_DE_CURACION.md` (léela entera primero).
 - Tabla global de significados principales: `data/curado/significados.yaml`.
 - Contenido curado: `data/curado/kanji/lote-01.yaml` … `lote-36.yaml` (60 kanji cada uno; el 36 tiene 6) y `data/curado/componentes/`.

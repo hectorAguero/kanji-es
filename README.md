@@ -4,9 +4,19 @@ Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el ingl�
 
 > **Estado: 1.0 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.130 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los 36 lotes. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
 
+## Capturas
+
+| Anverso: escribes el significado | Reverso: correcto, componentes y mnemotecnia | Lectura: el rōmaji se convierte en kana |
+| :---: | :---: | :---: |
+| <img src="docs/capturas/1-anverso-significado.png" width="260" alt="Anverso de la tarjeta de significado de 語 con «idioma» escrito"> | <img src="docs/capturas/2-reverso-significado.png" width="260" alt="Reverso de 語: correcto, sinónimos, componentes 言 y 吾, pista fonética y mnemotecnia"> | <img src="docs/capturas/3-anverso-lectura.png" width="260" alt="Anverso de la tarjeta de lectura on'yomi de 語 con «go» convertido en ご"> |
+| **Reverso de lectura: audio y palabras de ejemplo** | **Kanji parecido: te dice cuál era** | **Modo oscuro** |
+| <img src="docs/capturas/4-reverso-lectura.png" width="260" alt="Reverso de lectura de 語 con botón de audio y ejemplos 日本語, 英語 y 単語"> | <img src="docs/capturas/5-kanji-parecido.png" width="260" alt="林 respondido con «bosque»: incorrecto, «bosque» es 森"> | <img src="docs/capturas/6-modo-oscuro.png" width="260" alt="Reverso de lectura de 話 en modo oscuro"> |
+
+Capturas del simulador del revisor en tamaño de móvil (`node tests/capturas.mjs`). El botón azul de audio representa el reproductor de Anki, que el simulador no tiene; en cada aplicación se ve con su propio estilo.
+
 ## Instalación (3 pasos)
 
-1. Descarga `dist/kanji-es.apkg` (50 MB, con audio).
+1. Descarga [`dist/kanji-es.apkg`](https://github.com/hectorAguero/kanji-es/raw/main/dist/kanji-es.apkg) (50 MB, con audio).
 2. Ábrelo con Anki (doble clic, o **Archivo → Importar**).
 3. Estudia el mazo **Kanji ES › Jōyō**.
 
@@ -98,6 +108,7 @@ bash src/descargar_fuentes.sh             # descarga KANJIDIC2, KanjiVG, JMdict�
 .venv/bin/python src/build.py             # valida todo, ordena y genera dist/kanji-es.apkg
 .venv/bin/python src/build.py --prototipo # solo el prototipo de 30 kanji
 .venv/bin/python tests/test_mazo.py       # importa en Anki y genera el simulador
+node tests/capturas.mjs                   # capturas del README (tras test_mazo.py kanji-es.apkg)
 npm install && npm test                   # lógica de validación + pruebas en Chrome
 ```
 

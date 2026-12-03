@@ -850,7 +850,11 @@ def main() -> int:
         f"Kanji en español, con respuestas escritas. {sum(1 for it in items.values() if it['tipo'] == 'kanji')} kanji y "
         f"{sum(1 for it in items.values() if it['tipo'] == 'componente')} componentes. "
         "Escribe la respuesta y pulsa Enter. On'yomi (音): lectura de origen chino, habitual en compuestos. "
-        "Kun'yomi (訓): lectura japonesa, habitual sola o con okurigana. Más información en el README del proyecto."))
+        "Kun'yomi (訓): lectura japonesa, habitual sola o con okurigana. "
+        "Proyecto y README: https://github.com/hectorAguero/kanji-es<br><br>"
+        "Licencia: CC BY-SA 4.0 (contenido) y MIT (plantillas). Fuentes: KANJIDIC2 y JMdict (EDRDG), JmdictFurigana, "
+        "KanjiVG (Ulrich Apel y colaboradores), kanji-frequency (scriptin), listas JLPT de Jonathan Waller. "
+        "Audio: Kanji alive (CC BY 4.0), Tofugu / WaniKani (CC BY-SA 4.0) y VOICEVOX:冥鳴ひまり."))
 
     records = []
     for pos, x in enumerate(order, start=1):
