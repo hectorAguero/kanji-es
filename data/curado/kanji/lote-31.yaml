@@ -80,12 +80,12 @@
   similares: [頭, 額]
 
 覧:
-  significado: contemplación
-  secundarios: [vistazo]
-  aceptadas_extra: [contemplar, observación]
+  significado: vistazo
+  secundarios: [mirar, lista, contemplación]
+  aceptadas_extra: [ojeada]
   lectura: らん
   componentes: [臣, 𠂉, 見]
-  mnemo_significado: 'El súbdito (臣), con su sombrerito (𠂉), se sienta a ver (見) el paisaje en silenciosa contemplación.'
+  mnemo_significado: 'El súbdito (臣), con su sombrerito (𠂉), se asoma a ver (見) el paisaje y le echa un vistazo.'
   ejemplos: [[展覧会, てんらんかい, exposición], [一覧, いちらん, lista; vistazo general], [ご覧, ごらん, (honorífico) mirar; vea usted]]
   notas: 'ご覧ください (ごらんください) es la forma cortés de «mire; vea». 博覧会 (はくらんかい) es «feria; exposición universal».'
   similares: [監, 賢]

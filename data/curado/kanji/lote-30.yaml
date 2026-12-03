@@ -52,15 +52,14 @@
   similares: [酔, 酬, 昨]
 
 寧:
-  significado: más bien
-  secundarios: [tranquilo, cortés]
-  aceptadas_extra: [mejor dicho]
+  significado: cortés
+  secundarios: [esmerado, tranquilo]
   lectura: ねい
   motivo_lectura: 'ねい es la lectura de 丁寧, la palabra más frecuente con este kanji; むしろ suele escribirse en hiragana.'
   componentes: [寍, 丁]
-  mnemo_significado: '¿Fiesta en el barrio (丁)? Yo me quedo en mi hogar tranquilo (寍), más bien.'
+  mnemo_significado: '¿Fiesta en el barrio (丁)? Desde mi hogar tranquilo (寍) respondo a la invitación con una nota muy cortés.'
   ejemplos: [[丁寧, ていねい, cortés; esmerado], [丁寧語, ていねいご, lenguaje cortés]]
-  notas: 'El sentido «más bien» es el de 寧ろ (むしろ, más bien; antes bien), que casi siempre se escribe en hiragana.'
+  notas: '寧ろ (むしろ, más bien; antes bien) casi siempre se escribe en hiragana. 安寧 (あんねい, paz; orden público) conserva el sentido «tranquilo».'
   similares: [密, 寡]
 
 朕:
@@ -357,14 +356,14 @@
   similares: [罪, 署, 置]
 
 箇:
-  significado: unidad de cómputo
+  significado: contador general
   secundarios: [lugar]
   aceptadas_extra: [contador]
   lectura: か
   motivo_lectura: 'か es la lectura de las palabras frecuentes (箇所, 箇条).'
   componentes: [竹, 固]
   semantico: 竹 (bambú)
-  mnemo_significado: 'Tablillas de bambú (竹) que se dejan endurecer (固) y se cuentan una a una: cada una es una unidad de cómputo.'
+  mnemo_significado: 'Tablillas de bambú (竹) que se dejan endurecer (固) sirven para contar cualquier cosa, una a una: son un contador general.'
   ejemplos: [[箇所, かしょ, lugar; punto; parte], [箇条, かじょう, artículo; punto (de una lista)], [箇月, かげつ, (número de) meses]]
   notas: 'Como contador suele escribirse ヶ o か: 3ヶ月 (さんかげつ, tres meses).'
   similares: [個, 固, 筒]
@@ -398,14 +397,14 @@
 
 煩:
   significado: molestar
-  secundarios: [preocuparse, molesto]
+  secundarios: [inquietarse, molesto]
   aceptadas_extra: [fastidiar, importunar]
-  lectura: わずら.う
-  motivo_lectura: 'わずら(う) «preocuparse; sufrir» es la kun propuesta y tiene ejemplos frecuentes; el verbo «molestar» 煩わす y el adjetivo 煩わしい comparten la misma raíz わずら. はん y ぼん solo aparecen en 煩雑 y 煩悩 (notas).'
+  lectura: わずら.わす
+  motivo_lectura: 'わずら(わす) «molestar» es el verbo que coincide con el significado; 煩わしい «molesto» y わずら(う) «preocuparse» comparten la raíz y van en notas, igual que はん y ぼん (solo en 煩雑 y 煩悩).'
   componentes: [火, 頁]
   mnemo_significado: 'Una cabeza (頁) que arde como el fuego (火) de tantas preocupaciones: cualquier cosa la puede molestar.'
-  ejemplos: [[煩う, わずらう, preocuparse; atormentarse], [煩い, わずらい, preocupación; inquietud]]
-  notas: 'De la misma raíz: 煩わす (わずらわす, molestar; causar molestias) y 煩わしい (わずらわしい, molesto). On: 煩雑 (はんざつ, engorroso), 煩悩 (ぼんのう, deseos mundanos). うるさい a veces se escribe 煩い.'
+  ejemplos: [[煩わす, わずらわす, molestar; causar molestias], [手を煩わす, てをわずらわす, molestar a alguien (pidiéndole ayuda)]]
+  notas: 'De la misma raíz: 煩わしい (わずらわしい, molesto; engorroso), 煩う (わずらう, preocuparse; atormentarse), 煩い (わずらい, preocupación). On: 煩雑 (はんざつ, engorroso), 煩悩 (ぼんのう, deseos mundanos). うるさい a veces se escribe 煩い.'
   similares: [頃, 傾]
 
 慮:
@@ -535,14 +534,14 @@
   similares: [核, 刻, 劾]
 
 輩:
-  significado: gente del grupo
+  significado: camarada
   secundarios: [compañero]
   aceptadas_extra: [camaradas, compañeros]
   lectura: はい
   motivo_lectura: 'はい/ぱい es la lectura de casi todas las palabras (先輩, 後輩); la comparte con 俳 y 排.'
   componentes: [非, 車]
   fonetico: 非 (ハイ)
-  mnemo_significado: 'Aunque alguno sea negativo (非), todos suben al mismo vehículo (車): es la gente del grupo.'
+  mnemo_significado: 'Aunque alguno sea negativo (非), todos suben al mismo vehículo (車): cada uno es un camarada.'
   ejemplos: [[先輩, せんぱい, compañero veterano; superior], [後輩, こうはい, compañero más nuevo], [年輩, ねんぱい, edad madura]]
   notas: 'Tras ん suena ぱい (先輩 せんぱい). 輩出 (はいしゅつ) es «dar muchas figuras destacadas».'
   similares: [非, 悲, 排]

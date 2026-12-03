@@ -314,14 +314,15 @@
   similares: [術, 街]
 
 隻:
-  significado: embarcación
-  secundarios: [contador de barcos, uno de un par]
+  significado: contador de barcos
+  secundarios: [uno de un par]
+  aceptadas_extra: [contador de buques, contador de embarcaciones]
   lectura: せき
   motivo_lectura: 'せき es la única lectura del kanji.'
   componentes: [隹, 又]
-  mnemo_significado: 'Un pajarito (隹) posado en la proa y además (又) nadie más a bordo: es una sola embarcación.'
-  ejemplos: [[隻眼, せきがん, tuerto], [数隻, すうせき, varios barcos]]
-  notas: 'Se usa sobre todo como contador de barcos grandes: 一隻 (いっせき, un barco).'
+  mnemo_significado: 'Un pajarito (隹) se posa en cada proa que llega y además (又) lleva la cuenta: un barco, dos barcos… es el contador de barcos.'
+  ejemplos: [[一隻, いっせき, un barco], [数隻, すうせき, varios barcos]]
+  notas: 'Cuenta sobre todo barcos grandes. El sentido «uno de un par» aparece en 隻眼 (せきがん, tuerto).'
   similares: [双]
 
 怨:

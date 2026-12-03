@@ -347,16 +347,16 @@
   similares: [卒, 玄]
 
 盛:
-  significado: auge
-  secundarios: [prosperar, servir (comida), amontonar]
-  aceptadas_extra: [apogeo, prosperidad]
+  significado: amontonar
+  secundarios: [servir (comida), auge, prosperar]
+  aceptadas_extra: [apogeo]
   lectura: も.る
   lectura2: せい
-  motivo_lectura: 'も(る) es la más frecuente (盛る, 盛り上がる, 大盛り); せい da el sentido de «auge» (全盛, 盛大) y la comparte con 成, 城 y 誠.'
+  motivo_lectura: 'も(る) «amontonar; servir» es la más frecuente (盛る, 盛り上がる, 大盛り); せい da el sentido de «auge» (全盛, 盛大) y la comparte con 成, 城 y 誠.'
   componentes: [成, 皿]
   fonetico: 成 (セイ)
-  mnemo_significado: 'Lograr (成) llenar el plato (皿) hasta arriba cada día es señal de que el negocio vive su auge.'
-  ejemplos: [[盛る, もる, servir (comida); amontonar], [大盛り, おおもり, ración grande], [盛り上がる, もりあがる, animarse; crecer]]
+  mnemo_significado: 'Para lograr (成) un plato (皿) bien colmado, hay que amontonar la comida hasta arriba.'
+  ejemplos: [[盛る, もる, amontonar; servir (comida)], [大盛り, おおもり, ración grande], [盛り上がる, もりあがる, animarse; crecer]]
   ejemplos2: [[全盛, ぜんせい, apogeo], [盛大, せいだい, grandioso; espléndido], [最盛期, さいせいき, época de máximo auge]]
   notas: 'También さか: 盛ん (さかん, próspero; activo), 盛り (さかり, plenitud). 繁盛 (はんじょう, prosperidad de un negocio) se lee じょう.'
   similares: [成, 城, 誠]
@@ -627,14 +627,14 @@
   similares: [衣, 衰, 衷]
 
 坪:
-  significado: área de tatami
-  secundarios: [tsubo]
+  significado: tsubo
+  aceptadas_extra: [dos tatamis]
   lectura: つぼ
   motivo_lectura: 'つぼ es la única lectura en uso.'
   componentes: [土, 平]
-  mnemo_significado: 'Un trozo de tierra (土) plano (平) en el que caben justo dos tatamis: un área de tatami.'
+  mnemo_significado: 'En un trozo de tierra (土) de suelo plano (平) caben unos dos tatamis. Esa superficie es un tsubo.'
   ejemplos: [[坪, つぼ, tsubo (unidad de superficie)], [建坪, たてつぼ, superficie construida]]
-  notas: 'El tsubo equivale a unos 3,3 m², el tamaño de dos tatamis; aún se usa al hablar de casas y terrenos.'
+  notas: 'Un tsubo equivale a unos 3,3 m², aproximadamente dos tatamis. Aún se usa al hablar de casas y terrenos.'
   similares: [平, 評]
 
 針:

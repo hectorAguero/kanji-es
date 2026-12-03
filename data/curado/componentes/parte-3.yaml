@@ -45,7 +45,7 @@
 陏:
   nombre: cuesta abajo
   aceptadas: [cuesta abajo, cuesta]
-  descripcion: Colina 阝 a la izquierda de 有 (tener). Aparece dentro de 随 (seguir) y en la parte superior de 堕 (caer).
+  descripcion: Colina 阝 a la izquierda de 有 (tener). Aparece dentro de 随 (seguir la corriente) y en la parte superior de 堕 (caer).
   mnemotecnia: Junto a una colina (阝), alguien que tiene (有) prisa sigue el camino cuesta abajo y acaba rodando.
   svg_de: 随
 豦:
@@ -345,7 +345,7 @@
 敫:
   nombre: rompiente
   aceptadas: [rompiente]
-  descripcion: Blanco 白 sobre dirección 方, con 攵 (golpear) a la derecha. Parte derecha de 激 (violento).
+  descripcion: Blanco 白 sobre dirección 方, con 攵 (golpear) a la derecha. Parte derecha de 激 (impetuoso).
   mnemotecnia: 'Espuma blanca (白) que va en una dirección (方) y golpea (攵) las rocas: la ola rompiente.'
   svg_de: 激
 寍:

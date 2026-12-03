@@ -29,14 +29,14 @@
   similares: [浸, 寝]
 
 態:
-  significado: modo de ser
-  secundarios: [actitud, estado, aspecto]
-  aceptadas_extra: [forma de ser, comportamiento, condición]
+  significado: actitud
+  secundarios: [estado, modo de ser, aspecto]
+  aceptadas_extra: [forma de ser, comportamiento]
   lectura: たい
   motivo_lectura: 'たい domina casi por completo en compuestos frecuentes (態度, 状態, 生態).'
   componentes: [能, 心]
   semantico: 心 (corazón)
-  mnemo_significado: 'La capacidad (能) que cada cual lleva en el corazón (心) moldea su modo de ser.'
+  mnemo_significado: 'La capacidad (能) que cada cual lleva en el corazón (心) se nota por fuera en su actitud.'
   ejemplos: [[態度, たいど, actitud; comportamiento], [状態, じょうたい, estado; condición], [生態, せいたい, modo de vida; ecología]]
   notas: 'En 容態 (ようだい, estado de salud) sonoriza a だい. El adverbio わざと (a propósito) a veces se escribe 態と.'
   similares: [能, 熊]

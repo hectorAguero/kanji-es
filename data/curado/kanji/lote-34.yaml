@@ -186,12 +186,13 @@
   similares: [渇, 掲, 喝]
 
 薦:
-  significado: postular
+  significado: recomendar candidatos
   secundarios: [recomendar, proponer]
+  aceptadas_extra: [postular, nominar]
   lectura: せん
   motivo_lectura: 'せん es la lectura de casi todas las palabras (推薦); すす(める) se deja en las notas.'
   componentes: [艹, 广, 灬]
-  mnemo_significado: 'En el cobertizo (广), la mejor hierba (艹), secada junto al fuego (灬), va a concurso: el granjero la quiere postular como el mejor forraje.'
+  mnemo_significado: 'En el cobertizo (广) se elige la mejor hierba (艹), secada junto al fuego (灬), para el concurso de forraje: hay que recomendar candidatos.'
   ejemplos: [[推薦, すいせん, recomendación], [自薦, じせん, autocandidatura], [他薦, たせん, recomendación de otros]]
   notas: 'Kun: 薦める (すすめる, recomendar a alguien). Suena igual que 勧める (aconsejar) y 進める (hacer avanzar).'
 

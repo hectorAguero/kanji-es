@@ -86,13 +86,12 @@
 
 拶:
   significado: saludo
-  secundarios: [saludar]
   lectura: さつ
   motivo_lectura: 'さつ es la única lectura en uso, casi exclusivamente en 挨拶.'
   componentes: [扌, 巛, 夕]
-  mnemo_significado: 'Al atardecer (夕), junto al río (巛), levantas la mano (扌) para hacer un saludo.'
+  mnemo_significado: 'Al atardecer (夕), junto al río (巛), la mano (扌) alzada deja algo que se da y se recibe: un saludo.'
   ejemplos: [[挨拶, あいさつ, saludo], [挨拶状, あいさつじょう, carta de saludo]]
-  notas: 'Solo se usa en 挨拶 (あいさつ), junto con 挨.'
+  notas: 'Solo se usa en 挨拶 (あいさつ), junto con 挨 (en este mazo, el verbo «saludar»).'
   similares: [挨]
 
 埋:

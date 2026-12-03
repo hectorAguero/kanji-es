@@ -147,13 +147,13 @@
   similares: [通, 踊]
 
 涯:
-  significado: horizonte
-  secundarios: [límite, confín]
+  significado: confín
+  secundarios: [límite, horizonte]
   aceptadas_extra: [confines]
   lectura: がい
   motivo_lectura: 'がい es la única lectura en uso, sobre todo en 生涯.'
   componentes: [氵, 厓]
-  mnemo_significado: 'Desde lo alto del despeñadero (厓) se ve el agua (氵) del mar extenderse hasta el horizonte.'
+  mnemo_significado: 'Desde lo alto del despeñadero (厓) se ve el agua (氵) del mar extenderse hasta el último confín.'
   mnemo_lectura: 'Desde el acantilado, alguien toca una gaita mirando al mar → がい.'
   ejemplos: [[生涯, しょうがい, toda la vida; vida entera], [生涯教育, しょうがいきょういく, educación permanente]]
   notas: 'También 天涯 (てんがい, confines del mundo).'
@@ -235,17 +235,16 @@
   aceptadas_extra: [músculos]
   lectura: すじ
   lectura2: きん
-  motivo_lectura: 'すじ (fibra, línea, trama) es la lectura más frecuente; きん aporta el sentido «músculo» (筋肉, 腹筋).'
+  motivo_lectura: 'すじ (músculo, tendón, fibra, línea) es la lectura más frecuente; きん da los compuestos de «músculo» (筋肉, 腹筋).'
   componentes: [竹, 肋]
   mnemo_significado: 'Fibras tensas como bambú (竹) sobre las costillas (肋): así se marca el músculo.'
-  ejemplos: [[筋, すじ, fibra; tendón; línea], [筋道, すじみち, lógica; hilo (del razonamiento)], [大筋, おおすじ, líneas generales]]
+  ejemplos: [[筋, すじ, 'músculo; tendón; fibra'], [筋道, すじみち, lógica; hilo (del razonamiento)], [大筋, おおすじ, líneas generales]]
   ejemplos2: [[筋肉, きんにく, músculo], [腹筋, ふっきん, músculos abdominales], [筋力, きんりょく, fuerza muscular]]
   notas: 'Como sufijo, 筋 (すじ) indica fuente o ámbito: 消息筋 (しょうそくすじ, fuentes bien informadas).'
 
 耕:
   significado: cultivar
-  secundarios: [arar, labrar]
-  aceptadas_extra: [cultivo]
+  secundarios: [arar, labrar, cultivo]
   lectura: こう
   motivo_lectura: 'こう es la lectura de los compuestos (耕作, 農耕); たがや(す) es el verbo suelto.'
   componentes: [耒, 井]

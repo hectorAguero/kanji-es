@@ -193,19 +193,18 @@
   similares: [扇, 戻, 排]
 
 絡:
-  significado: entrelazar
+  significado: entrelazarse
   secundarios: [enredarse, conectar]
-  aceptadas_extra: [entrelazarse, enredar]
   lectura: らく
   lectura2: から.む
   motivo_lectura: 'らく es la lectura de 連絡, palabra muy frecuente; から(む) «enredarse, entrelazarse» es el verbo que da el significado.'
   componentes: [糸, 各]
   fonetico: 各 (ラク)
   semantico: 糸 (hilo)
-  mnemo_significado: 'Cada uno (各) de los hilos (糸) se cruza con los demás hasta entrelazar una red.'
+  mnemo_significado: 'Cada uno (各) de los hilos (糸) se cruza con los demás hasta entrelazarse en una red.'
   ejemplos: [[連絡, れんらく, contacto; comunicar], [脈絡, みゃくらく, coherencia; hilo lógico], [短絡, たんらく, cortocircuito; conclusión precipitada]]
   ejemplos2: [[絡む, からむ, enredarse; entrelazarse; implicarse], [絡み合う, からみあう, entrelazarse; enmarañarse], [絡み, からみ, relación; vínculo]]
-  notas: 'Pareja intransitiva: 絡まる (からまる, quedar enredado). 各 da らく también en 酪 (酪農 らくのう, ganadería lechera).'
+  notas: 'Familia de から(む): 絡まる (からまる, quedar enredado) y 絡める (からめる, enredar algo; vincular). 各 da らく también en 酪 (酪農 らくのう, ganadería lechera).'
   similares: [給, 終, 格]
 
 裂:
@@ -717,13 +716,13 @@
   similares: [冒, 幅, 帳]
 
 准:
-  significado: rango adjunto
+  significado: adjunto
   secundarios: [ratificar, semi]
-  aceptadas_extra: [adjunto, asociado]
+  aceptadas_extra: [asociado]
   lectura: じゅん
   motivo_lectura: 'じゅん es la única lectura en uso.'
   componentes: [冫, 隹]
-  mnemo_significado: 'Un pajarito (隹) espera sobre el hielo (冫) al lado del jefe: aún solo tiene rango adjunto.'
+  mnemo_significado: 'Un pajarito (隹) espera sobre el hielo (冫) al lado del jefe: aún es solo su adjunto.'
   ejemplos: [[批准, ひじゅん, ratificación (de un tratado)], [准将, じゅんしょう, comodoro; general de brigada], [准教授, じゅんきょうじゅ, profesor asociado]]
   notas: 'Funciona como prefijo «semi-, adjunto»: 准看護師 (じゅんかんごし, enfermero auxiliar).'
   similares: [準, 推, 唯]

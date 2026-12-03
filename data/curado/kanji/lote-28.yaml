@@ -357,14 +357,14 @@
   similares: [純, 屯]
 
 賃:
-  significado: importe
-  secundarios: [tarifa, alquiler, salario]
-  aceptadas_extra: [precio]
+  significado: alquiler
+  secundarios: [salario, tarifa]
+  aceptadas_extra: [renta, arriendo]
   lectura: ちん
   motivo_lectura: 'ちん es la única lectura del kanji.'
   componentes: [任, 貝]
   semantico: 貝 (concha)
-  mnemo_significado: 'Asumir la responsabilidad (任) de un trabajo te da derecho a cobrar en conchas (貝) el importe acordado.'
+  mnemo_significado: 'Asumir la responsabilidad (任) de una casa ajena te obliga a pagar cada mes en conchas (貝) el alquiler.'
   ejemplos: [[家賃, やちん, alquiler (de vivienda)], [運賃, うんちん, tarifa de transporte], [賃金, ちんぎん, salario]]
   notas: '賃貸 (ちんたい) es alquiler de inmuebles: 賃貸住宅 (vivienda de alquiler).'
   similares: [貸, 貨, 任]

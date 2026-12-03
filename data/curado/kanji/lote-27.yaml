@@ -367,15 +367,15 @@
   similares: [喝, 褐, 掲]
 
 喚:
-  significado: hacer venir
-  secundarios: [llamar, gritar]
-  aceptadas_extra: [convocar, citar]
+  significado: llamar a voces
+  secundarios: [llamar, gritar, convocar]
+  aceptadas_extra: [hacer venir, citar]
   lectura: かん
   motivo_lectura: 'かん es la lectura de los compuestos (喚起, 召喚); わめ(く) va en notas.'
   componentes: [口, 奐]
   fonetico: 奐 (カン)
   semantico: 口 (boca)
-  mnemo_significado: 'Alguien con disfraz (奐) abre la boca (口) y grita tu nombre por la plaza: te quiere hacer venir.'
+  mnemo_significado: 'Alguien con disfraz (奐) abre bien la boca (口) para llamar a voces a su amigo desde la otra punta de la plaza.'
   ejemplos: [[喚起, かんき, suscitar; llamar (la atención)], [召喚, しょうかん, citación; convocatoria], [喚問, かんもん, citación (a declarar)]]
   notas: 'Kun: 喚く (わめく, gritar; vociferar).'
   similares: [換]
@@ -639,15 +639,14 @@
   similares: [復, 腹, 覆]
 
 棋:
-  significado: ajedrez japonés
-  secundarios: [shogi]
-  aceptadas_extra: [go]
+  significado: juego de tablero
+  secundarios: [shogi, go]
   lectura: き
   motivo_lectura: 'き (ぎ en 将棋) es la única lectura del kanji.'
   componentes: [木, 其]
   fonetico: 其 (キ)
   semantico: 木 (árbol)
-  mnemo_significado: 'Las piezas talladas en madera de árbol (木) se guardan en una cesta (其) junto al tablero del ajedrez japonés.'
+  mnemo_significado: 'En una cesta (其) guardas las fichas de shogi, talladas en madera de árbol (木), y las piedras de go: todo listo para un juego de tablero.'
   ejemplos: [[将棋, しょうぎ, shogi (ajedrez japonés)], [棋士, きし, jugador profesional de shogi o go]]
   similares: [基, 期, 旗]
 

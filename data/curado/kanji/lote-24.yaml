@@ -82,15 +82,15 @@
   similares: [逐, 隊, 墜]
 
 栽:
-  significado: plantar a mano
-  secundarios: [cultivar, plantación]
-  aceptadas_extra: [sembrar, plantar]
+  significado: cultivo
+  secundarios: [cultivar, plantar, plantación]
+  aceptadas_extra: [cultivos]
   lectura: さい
   motivo_lectura: 'さい es la única lectura y la comparte con su componente fonético 𢦏 (como en 裁 y 載).'
   componentes: [𢦏, 木]
   semantico: 木 (árbol)
   fonetico: 𢦏 (サイ)
-  mnemo_significado: 'Con una cuchilla (𢦏) de jardín podas las raíces de un árbol (木) joven antes de volverlo a plantar a mano.'
+  mnemo_significado: 'Con una cuchilla (𢦏) de jardín podas un árbol (木) joven y lo cuidas día a día: así avanza el cultivo.'
   ejemplos: [[栽培, さいばい, cultivo], [盆栽, ぼんさい, bonsái], [植栽, しょくさい, plantación de árboles]]
   similares: [裁, 載, 歳]
 
@@ -382,15 +382,15 @@
   similares: [提, 堤, 顕]
 
 随:
-  significado: ir con
+  significado: seguir la corriente
   secundarios: [seguir, acompañar]
   lectura: ずい
   motivo_lectura: 'ずい es prácticamente la única lectura en uso moderno.'
   componentes: [陏, ⻌]
   semantico: ⻌ (carretera)
-  mnemo_significado: 'Cuesta abajo (陏) por la carretera (⻌), las ruedas giran solas sin esfuerzo para ir con la corriente.'
+  mnemo_significado: 'Cuesta abajo (陏) por la carretera (⻌), las ruedas giran solas sin esfuerzo: basta con seguir la corriente.'
   ejemplos: [[随時, ずいじ, en cualquier momento; según convenga], [随筆, ずいひつ, ensayo literario], [随分, ずいぶん, bastante; sumamente]]
-  notas: 'También aparece en 随所 (ずいしょ, por todas partes) y 随意 (ずいい, voluntario; opcional).'
+  notas: 'También aparece en 追随 (ついずい, seguir a otro; ir a la zaga), 随所 (ずいしょ, por todas partes) y 随意 (ずいい, voluntario; opcional).'
   similares: [堕, 髄, 隊]
 
 触:
@@ -447,14 +447,13 @@
   similares: [部, 陪, 倍]
 
 館:
-  significado: recinto
-  secundarios: [edificio público, pabellón]
-  aceptadas_extra: [mansión, edificio]
+  significado: edificio público
+  secundarios: [edificio, recinto, pabellón]
   lectura: かん
   motivo_lectura: 'かん es casi la única lectura en uso y viene del componente fonético 官 (como en 管 y 棺).'
   componentes: [飠, 官]
   fonetico: 官 (カン)
-  mnemo_significado: 'Un funcionario (官) organiza el servicio de comida (飠) para quienes visitan el gran recinto.'
+  mnemo_significado: 'Un funcionario (官) organiza el servicio de comida (飠) para todos los que visitan el gran edificio público.'
   ejemplos: [[図書館, としょかん, biblioteca], [映画館, えいがかん, cine; sala de cine], [旅館, りょかん, posada tradicional japonesa]]
   notas: 'También es muy habitual en 美術館 (びじゅつかん, museo de arte), 水族館 (すいぞくかん, acuario) y 大使館 (たいしかん, embajada). La lectura kun やかた (mansión) es literaria.'
   similares: [官, 管, 棺]

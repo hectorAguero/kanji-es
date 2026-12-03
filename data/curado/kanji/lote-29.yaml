@@ -191,16 +191,17 @@
   similares: [踊, 跳]
 
 漫:
-  significado: desbordado
-  secundarios: [disperso, sin rumbo]
-  aceptadas_extra: [desenfrenado]
+  significado: sin rumbo
+  secundarios: [disperso, desbordado]
+  aceptadas_extra: [a la deriva]
   lectura: まん
   motivo_lectura: 'まん es la única lectura en uso; el componente 曼 da まん también en 慢.'
   componentes: [氵, 曼]
   semantico: 氵 (agua)
   fonetico: 曼 (マン)
-  mnemo_significado: 'El agua (氵) de la bañera del holgazán (曼) sigue corriendo hasta que todo queda desbordado.'
+  mnemo_significado: 'El agua (氵) arrastra la balsa del holgazán (曼), que se deja llevar sin rumbo río abajo.'
   ejemplos: [[漫画, まんが, cómic; manga], [漫才, まんざい, dúo cómico; comedia a dúo], [散漫, さんまん, disperso; poco concentrado]]
+  notas: 'También 漫然 (まんぜん, sin propósito; distraídamente).'
   similares: [慢]
 
 樹:
@@ -515,13 +516,12 @@
   similares: [峰, 縫]
 
 審:
-  significado: deliberación formal
+  significado: escrutinio
   secundarios: [juicio, examinar, arbitrar]
-  aceptadas_extra: [deliberación]
   lectura: しん
   motivo_lectura: 'しん es la única lectura.'
   componentes: [宀, 番]
-  mnemo_significado: 'Bajo el tejado (宀) del tribunal, cada uno espera su turno (番) para hablar en la deliberación formal.'
+  mnemo_significado: 'Bajo el tejado (宀) del tribunal, cada caso espera su turno (番) para pasar un escrutinio minucioso.'
   ejemplos: [[審判, しんぱん, árbitro; juicio], [審査, しんさ, evaluación; examen], [不審, ふしん, sospechoso; duda]]
   similares: [番, 藩]
 
@@ -677,14 +677,14 @@
   similares: [節, 軌]
 
 激:
-  significado: intensificarse
-  secundarios: [intenso, violento, agitarse]
-  aceptadas_extra: [recrudecerse]
+  significado: impetuoso
+  secundarios: [intenso, violento, intensificarse]
+  aceptadas_extra: [vehemente]
   lectura: げき
-  motivo_lectura: 'げき domina ampliamente; はげ(しい) «intenso» va en notas porque no coincide con el verbo principal.'
+  motivo_lectura: 'げき domina ampliamente en los compuestos (刺激, 感激, 急激); la kun はげ(しい) «intenso; violento» va en notas.'
   componentes: [氵, 敫]
   semantico: 氵 (agua)
-  mnemo_significado: 'El agua (氵) choca contra el rompiente (敫) y las olas no dejan de intensificarse.'
+  mnemo_significado: 'El agua (氵) choca contra el rompiente (敫) con un oleaje impetuoso que no se detiene.'
   ejemplos: [[刺激, しげき, estímulo], [感激, かんげき, emoción profunda], [急激, きゅうげき, repentino; brusco]]
   notas: 'Kun: 激しい (はげしい, intenso; violento).'
   similares: [敷, 徹]

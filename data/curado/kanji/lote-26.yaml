@@ -164,15 +164,15 @@
   similares: [同, 銅, 洞]
 
 琴:
-  significado: arpa japonesa
+  significado: cítara japonesa
   secundarios: [koto]
-  aceptadas_extra: [arpa]
+  aceptadas_extra: [cítara]
   lectura: こと
   motivo_lectura: 'こと es la palabra «koto»; きん aparece en nombres de instrumentos (木琴) y va en notas.'
   componentes: [王, 王, 今]
-  mnemo_significado: 'Dos reyes (王王) se sientan ahora (今) a tocar juntos el arpa japonesa.'
-  mnemo_lectura: 'Una cotorra se posa en el arpa japonesa → こと.'
-  ejemplos: [[琴, こと, koto (arpa japonesa)], [竪琴, たてごと, arpa]]
+  mnemo_significado: 'Dos reyes (王王) se sientan ahora (今) a tocar juntos la cítara japonesa.'
+  mnemo_lectura: 'Una cotorra se posa en la cítara japonesa → こと.'
+  ejemplos: [[琴, こと, koto (cítara japonesa)], [竪琴, たてごと, arpa]]
   notas: 'La lectura きん aparece en 木琴 (もっきん, xilófono) y 琴線 (きんせん, fibra sensible).'
   similares: [珍, 今]
 

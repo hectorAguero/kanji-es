@@ -698,13 +698,13 @@
   similares: [沸, 払, 貴]
 
 罪:
-  significado: culpabilidad
-  secundarios: [delito, pecado]
-  aceptadas_extra: [culpa, crimen, falta]
+  significado: crimen
+  secundarios: [delito, pecado, culpabilidad]
+  aceptadas_extra: [crímenes]
   lectura: ざい
   motivo_lectura: 'ざい domina en compuestos jurídicos y cotidianos (犯罪, 謝罪, 無罪); la palabra suelta つみ va en notas.'
   componentes: [罒, 非]
-  mnemo_significado: 'Quedar atrapado en la red (罒) tras cometer un acto negativo (非) deja clara la culpabilidad.'
+  mnemo_significado: 'Quien comete un acto negativo (非) acaba atrapado en la red (罒) de la justicia: eso le pasa a quien comete un crimen.'
   ejemplos: [[犯罪, はんざい, delito; crimen], [謝罪, しゃざい, disculpa formal], [無罪, むざい, inocencia; sin culpa]]
   notas: 'La palabra suelta 罪 se lee つみ (pecado; delito; culpa), como en 無実の罪 (むじつのつみ, acusación falsa).'
   similares: [非, 悲, 排]
