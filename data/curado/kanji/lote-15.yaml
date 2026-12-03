@@ -16,7 +16,7 @@
   fonetico: 皆 (カイ)
   mnemo_significado: La colina (⻖) tiene una escalera en la ladera. Al subirla, todos (皆) llegan a la misma planta.
   ejemplos: [[二階, にかい, segundo piso], [階段, かいだん, escalera], [段階, だんかい, etapa]]
-  notas: Se usa como contador de pisos, por ejemplo en 一階 (いっかい, planta baja).
+  notas: Se usa como contador de pisos; en Japón el nivel de la calle es 一階 (いっかい, primer piso o planta baja).
 但:
   significado: sin embargo
   secundarios: [pero, con la salvedad de que]
@@ -45,7 +45,7 @@
   componentes: [千, 土]
   mnemo_significado: Hay mil (千) hilos atados a una cuerda sobre la tierra (土), todos listos para colgar.
   ejemplos: [[垂れる, たれる, colgar; gotear], [垂れ幕, たれまく, pancarta colgante]]
-  ejemplos2: [[垂直, すいちょく, vertical], [懸垂, けんすい, dominadas]]
+  ejemplos2: [[垂直, すいちょく, vertical], [懸垂, けんすい, dominadas (ejercicio en barra)]]
   notas: 垂らす (たらす) es la forma transitiva y puede significar dejar caer un líquido gota a gota.
 奏:
   significado: interpretar música
@@ -134,7 +134,7 @@
   lectura: しか
   componentes: [广, 比]
   mnemo_significado: Bajo el cobertizo (广) puedes comparar (比) dos pares de patas delgadas. Todas son del mismo ciervo.
-  ejemplos: [[鹿, しか, ciervo], [牡鹿, おじか, ciervo macho]]
+  ejemplos: [[鹿, しか, ciervo], [子鹿, こじか, cervatillo]]
   notas: En 馬鹿 (ばか, tonto) el carácter se lee か.
 掛:
   significado: suspender
@@ -350,7 +350,6 @@
   lectura: せい
   componentes: [文, 二]
   mnemo_significado: Un mismo texto (文) está sobre dos (二) atriles. Las dos personas que lo tienen delante empiezan a leer al unísono.
-  mnemo_lectura: Seis voces entonan la misma nota al unísono → せい.
   ejemplos: [[一斉, いっせい, simultaneidad], [斉唱, せいしょう, canto al unísono]]
   similares: [斎]
 済:
@@ -551,7 +550,7 @@
   secundarios: [costumbre, secular]
   lectura: ぞく
   componentes: [亻, 谷]
-  mnemo_significado: Una persona (亻) grita una grosería en el valle (谷) y el eco se la devuelve. Ahora se oye el doble de vulgar.
+  mnemo_significado: Una persona (亻) canta una canción popular en el valle (谷). El eco la lleva por todo el pueblo hasta que la canta todo el mundo y se vuelve vulgar.
   ejemplos: [[俗語, ぞくご, expresión coloquial], [通俗的, つうぞくてき, popular; vulgar], [世俗, せぞく, mundo secular; vida mundana]]
   notas: En textos budistas, 俗 (ぞく) también puede referirse a una persona laica.
   similares: [浴, 欲]

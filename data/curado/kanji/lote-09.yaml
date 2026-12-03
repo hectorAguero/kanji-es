@@ -3,7 +3,7 @@
 
 集:
   significado: reunir
-  secundarios: [coleccionar, reunirse]
+  secundarios: [coleccionar]
   aceptadas_extra: [juntar]
   lectura: しゅう
   lectura2: あつ.める
@@ -33,7 +33,7 @@
   componentes: [月, 卩, 又]
   mnemo_significado: A la luz de la luna (月), alguien arrodillado (卩) dobla su camisa. Lleva además (又) unos pantalones en su pila de ropa.
   ejemplos: [[服, ふく, ropa], [制服, せいふく, uniforme], [服装, ふくそう, manera de vestir]]
-  notas: En expresiones como 克服 (こくふく, superación de una dificultad), 服 aporta la idea de vencer o someter.
+  notas: En compuestos como 克服 (こくふく, superación) y 服従 (ふくじゅう, obediencia), 服 aporta la idea de someter u obedecer.
 
 置:
   significado: colocar
@@ -86,10 +86,13 @@
   significado: sufrimiento
   secundarios: [dolor, amargo]
   lectura: く
+  lectura2: くる.しい
+  motivo_lectura: く domina en compuestos (苦痛, 苦労). くる(しい) es el adjetivo básico del sufrimiento.
   componentes: [艹, 古]
   mnemo_significado: En un huerto antiguo (古), asoma una hierba (艹) entre las piedras. Cuidarla en plena sequía es un sufrimiento.
   ejemplos: [[苦痛, くつう, dolor], [苦悩, くのう, angustia], [苦労, くろう, penalidades]]
-  notas: 苦しい (くるしい) puede expresar dolor o angustia. 苦い (にがい) se refiere al sabor amargo.
+  ejemplos2: [[苦しい, くるしい, doloroso; angustioso], [苦しみ, くるしみ, sufrimiento]]
+  notas: 苦い (にがい) se refiere al sabor amargo.
   similares: [若, 草]
 
 快:
@@ -99,7 +102,7 @@
   lectura: かい
   componentes: [忄, 夬]
   mnemo_significado: Una ficha en forma de corazón (忄) encaja justo en la muesca (夬) del rompecabezas. Oír ese clic resulta agradable.
-  mnemo_lectura: Para el «caimán», tomar el sol en la orilla es agradable → かい.
+  mnemo_lectura: Para el caimán, tomar el sol en la orilla es agradable → かい.
   ejemplos: [[愉快, ゆかい, agradable], [不快, ふかい, desagradable], [快晴, かいせい, cielo completamente despejado]]
   notas: 快い (こころよい) significa «agradable». En 快速 (かいそく) se destaca la rapidez.
   similares: [決, 怪]
@@ -143,7 +146,7 @@
   componentes: [戸, 方]
   fonetico: 方 (ボウ)
   mnemo_significado: La dirección (方) que marca el último giro del pasillo te lleva hasta la puerta (戸) de una pequeña cámara.
-  ejemplos: [[心房, しんぼう, aurícula del corazón], [工房, こうぼう, taller], [暖房, だんぼう, calefacción]]
+  ejemplos: [[暖房, だんぼう, calefacción], [冷房, れいぼう, aire acondicionado], [工房, こうぼう, taller]]
   notas: 房 (ふさ) puede ser un racimo de uvas, un mechón de pelo o una borla.
   similares: [坊, 防]
 
@@ -169,7 +172,7 @@
   motivo_lectura: こん aparece en compuestos como 困難 y 貧困. El verbo cotidiano こまる significa «estar en apuros».
   componentes: [囗, 木]
   mnemo_significado: Un árbol (木) crece dentro de un recinto (囗) tan estrecho que no puede extender sus ramas. Así cualquiera acaba por estar en apuros.
-  mnemo_lectura: El camión de limpieza va a estar en apuros con todo ese «confeti» → こん.
+  mnemo_lectura: El camión de limpieza va a estar en apuros con todo ese confeti → こん.
   ejemplos: [[困難, こんなん, dificultad], [貧困, ひんこん, pobreza], [困惑, こんわく, desconcierto]]
   ejemplos2: [[困る, こまる, estar en apuros], [困り果てる, こまりはてる, quedarse sin saber qué hacer]]
   similares: [囚, 因]
@@ -205,7 +208,7 @@
   motivo_lectura: きょう es la única lectura del paquete y la comparte con 脅, que también lleva 劦.
   componentes: [十, 劦]
   fonetico: 劦 (キョウ)
-  mnemo_significado: La balanza marca diez (十) y hacen falta tres fuerzas (劦) para levantarlo. Cada una tira de su cuerda, todas a la vez, para cooperar.
+  mnemo_significado: La balanza marca diez (十) y hacen falta tres fuerzas (劦) para levantar el peso. Cada una tira de su cuerda, todas a la vez, para cooperar.
   ejemplos: [[協力, きょうりょく, colaboración], [協会, きょうかい, asociación], [協議, きょうぎ, deliberación conjunta]]
   similares: [脅]
 
@@ -216,8 +219,8 @@
   lectura: ぐ
   componentes: [目, 八]
   mnemo_significado: Un ojo (目) escoge entre las ocho (八) piezas desplegadas debajo. Busca la que le servirá de herramienta.
-  mnemo_lectura: Cada quien ordena las herramientas a su «gusto» → ぐ.
-  ejemplos: [[道具, どうぐ, herramienta], [家具, かぐ, muebles], [絵の具, えのぐ, pintura para pintar cuadros]]
+  mnemo_lectura: Una funda con forma de gusano guarda cada herramienta → ぐ.
+  ejemplos: [[道具, どうぐ, herramienta], [家具, かぐ, muebles], [絵の具, えのぐ, pinturas de artista]]
   notas: 具 (ぐ) también puede nombrar los ingredientes que se añaden a una sopa o a un plato similar.
   similares: [真, 貝]
 
@@ -234,16 +237,14 @@
 
 並:
   significado: alinear
-  secundarios: [alinearse, corriente]
+  secundarios: [corriente]
   aceptadas_extra: [poner en fila]
   lectura: なら.べる
-  lectura2: へい
-  motivo_lectura: ならべる es el verbo básico para alinear o poner cosas en fila. へい aparece en compuestos como 並行 y 並列.
+  motivo_lectura: Se cambia la propuesta な(み) por なら(べる), el verbo básico para alinear o poner cosas en fila. へい aparece en compuestos menos básicos y va en las notas.
   componentes: [八, 一, 业]
   mnemo_significado: Ocho (八) macetas esperan junto a la valla (业). El trazo de uno (一) marca dónde las vas a alinear.
   ejemplos: [[並べる, ならべる, alinear; poner en fila], [並べ替える, ならべかえる, reordenar]]
-  ejemplos2: [[並行, へいこう, marcha en paralelo], [並列, へいれつ, disposición en paralelo]]
-  notas: Su pareja intransitiva es 並ぶ (ならぶ, ponerse en fila; alinearse), como en 立ち並ぶ (たちならぶ, estar en hilera). 並み (なみ) indica lo corriente o habitual.
+  notas: Su pareja intransitiva es 並ぶ (ならぶ, ponerse en fila; alinearse), como en 立ち並ぶ (たちならぶ, estar en hilera). 並み (なみ) indica lo corriente o habitual. En compuestos se lee へい, como en 並行 (へいこう, marcha en paralelo).
 
 束:
   significado: ramo
@@ -274,7 +275,7 @@
   motivo_lectura: ばん aparece en más palabras frecuentes que はん, entre ellas 看板 y 黒板. いた es la palabra suelta para «tabla».
   componentes: [木, 反]
   mnemo_significado: Pon la corteza del árbol (木) hacia el lado opuesto (反) al que vas a pulir. La cara lisa será la superficie de la tabla.
-  mnemo_lectura: El «banco» del jardín está hecho con una sola tabla → ばん.
+  mnemo_lectura: El banco del jardín está hecho con una sola tabla → ばん.
   ejemplos: [[黒板, こくばん, pizarra], [看板, かんばん, letrero], [基板, きばん, placa de circuito impreso]]
   ejemplos2: [[板, いた, tabla], [薄板, うすいた, tabla delgada], [板ガラス, いたガラス, vidrio plano]]
   notas: También se lee はん en 合板 (ごうはん, madera contrachapada) y ぱん en 鉄板 (てっぱん, plancha de hierro).
@@ -308,7 +309,6 @@
   lectura: いと
   componentes: []
   mnemo_significado: Arriba hay un pequeño ovillo cruzado. Abajo, tres cabos cortos cuelgan como hebras sueltas de hilo.
-  mnemo_lectura: Para el bordado más «bonito», elige bien el hilo → いと.
   ejemplos: [[糸, いと, hilo], [毛糸, けいと, hilo de lana para tejer], [糸口, いとぐち, cabo del hilo]]
   notas: En compuestos como 綿糸 (めんし, hilo de algodón), se lee し.
   similares: [系, 索]
@@ -342,10 +342,13 @@
   secundarios: [unir, concluir]
   aceptadas_extra: [amarrar, anudar]
   lectura: けつ
+  lectura2: むす.ぶ
+  motivo_lectura: けつ domina en compuestos (結果, 結論). むす(ぶ) es el verbo básico «atar».
   componentes: [糸, 吉]
   mnemo_significado: Pasa el hilo (糸) por el amuleto de buena suerte (吉). Junta los dos cabos que vas a atar.
   ejemplos: [[結果, けっか, resultado], [結婚, けっこん, matrimonio], [結論, けつろん, conclusión]]
-  notas: 結ぶ (むすぶ) significa «atar» o «unir». けつ se vuelve けっ en palabras como 結果 (けっか).
+  ejemplos2: [[結ぶ, むすぶ, atar; unir], [結び目, むすびめ, nudo]]
+  notas: けつ se vuelve けっ en palabras como 結果 (けっか).
 
 終:
   significado: acabar
@@ -401,13 +404,11 @@
   secundarios: [cama, lecho]
   aceptadas_extra: [suelo]
   lectura: ゆか
-  lectura2: しょう
-  motivo_lectura: ゆか es la palabra «piso». しょう conserva la lectura productiva de compuestos como 起床 y 病床.
+  motivo_lectura: Se cambia la propuesta しょう por ゆか, la palabra básica «piso»; しょう solo aparece en compuestos menos básicos y va en las notas.
   componentes: [广, 木]
   mnemo_significado: Bajo el cobertizo (广), la madera de un árbol (木) descansa en tablones. Al encajarlos uno junto a otro, forman el piso.
   ejemplos: [[床, ゆか, piso], [床下, ゆかした, debajo del piso]]
-  ejemplos2: [[起床, きしょう, acto de levantarse de la cama], [病床, びょうしょう, cama de un enfermo], [臨床, りんしょう, práctica clínica]]
-  notas: La lectura とこ aparece en 床屋 (とこや, barbería) y en 床の間 (とこのま, espacio para adornos en una sala tradicional).
+  notas: En compuestos se lee しょう, como en 起床 (きしょう, acto de levantarse de la cama), 臨床 (りんしょう, práctica clínica). La lectura とこ aparece en 床屋 (とこや, barbería) y en 床の間 (とこのま, espacio para adornos en una sala tradicional).
   similares: [座]
 
 厄:
@@ -486,10 +487,12 @@
   significado: asiento
   secundarios: [sentarse, constelación]
   lectura: ざ
+  lectura2: すわ.る
+  motivo_lectura: ざ domina en compuestos (座席, 星座). すわ(る) es el verbo básico «sentarse».
   componentes: [广, 坐]
   mnemo_significado: Bajo un cobertizo (广) hay dos viajeros sentados (坐). Se juntan un poco para dejarte un asiento.
   ejemplos: [[座席, ざせき, asiento], [座敷, ざしき, habitación con tatami], [星座, せいざ, constelación]]
-  notas: El verbo 座る (すわる) significa «sentarse».
+  ejemplos2: [[座る, すわる, sentarse], [居座る, いすわる, quedarse sin irse]]
   similares: [床, 庫]
 
 叫:
@@ -531,7 +534,7 @@
   lectura: でん
   componentes: [雨, 日]
   mnemo_significado: Debajo de la lluvia (雨), el cuadro del día (日) tiene una línea que lo atraviesa y se curva al salir. Parece un cable por el que corre la electricidad.
-  mnemo_lectura: El taladro del «dentista» funciona con electricidad → でん.
+  mnemo_lectura: El taladro del dentista funciona con electricidad → でん.
   ejemplos: [[電気, でんき, electricidad], [電車, でんしゃ, tren eléctrico], [停電, ていでん, apagón]]
   similares: [雷, 雲]
 
@@ -550,16 +553,14 @@
 
 尽:
   significado: agotar
-  secundarios: [esmerarse, consumirse]
+  secundarios: [esmerarse]
   aceptadas_extra: [consumir por completo]
   lectura: つ.くす
-  lectura2: じん
-  motivo_lectura: つくす es el verbo transitivo «agotar». じん aparece en compuestos como 尽力 y 無尽蔵.
+  motivo_lectura: Se cambia la propuesta つ(きる) por つ(くす), el verbo transitivo «agotar». じん aparece en compuestos menos básicos y va en las notas.
   componentes: [尺, 冫]
-  mnemo_significado: Mira la escala (尺) de la hielera. Quedan dos trozos de hielo (冫) en el fondo y la reserva se va a agotar.
+  mnemo_significado: Mira la escala (尺) del recipiente del hielo. Quedan dos trozos de hielo (冫) en el fondo y la reserva se va a agotar.
   ejemplos: [[尽くす, つくす, agotar], [論じ尽くす, ろんじつくす, debatir a fondo]]
-  ejemplos2: [[尽力, じんりょく, dedicación], [無尽蔵, むじんぞう, inagotable], [理不尽, りふじん, injustificado o irracional]]
-  notas: 尽きる (つきる) es intransitivo y significa «agotarse». 燃え尽きる (もえつきる) significa «consumirse por completo».
+  notas: 尽きる (つきる) es intransitivo y significa «agotarse». 燃え尽きる (もえつきる) significa «consumirse por completo». En compuestos se lee じん, como en 尽力 (じんりょく, dedicación), 理不尽 (りふじん, injustificado o irracional).
   similares: [尺, 昼]
 
 単:
@@ -569,7 +570,7 @@
   lectura: たん
   componentes: [⺍, 甲]
   mnemo_significado: Dibuja un caparazón (甲) y pon tres chispas (⺍) encima. Ya tienes un dibujo simple.
-  mnemo_lectura: El dibujo es «tan» simple que puedes copiarlo de memoria → たん.
+  mnemo_lectura: El dibujo es tan simple que puedes copiarlo de memoria → たん.
   ejemplos: [[簡単, かんたん, sencillo], [単純, たんじゅん, simple], [単位, たんい, unidad de medida]]
   notas: En 単語 (たんご, palabra) y 単一 (たんいつ, único), aparece la idea de una sola unidad.
   similares: [戦, 甲]
@@ -580,7 +581,7 @@
   lectura: せん
   componentes: [単, 戈]
   mnemo_significado: En una vitrina de museo hay una sola alabarda (戈). Es una pieza de aspecto simple (単) que quedó como recuerdo de la guerra.
-  mnemo_lectura: Volvieron a abrir la «senda» que cerraron durante la guerra → せん.
+  mnemo_lectura: Volvieron a abrir la senda que cerraron durante la guerra → せん.
   ejemplos: [[戦争, せんそう, guerra], [作戦, さくせん, estrategia], [終戦, しゅうせん, fin de la guerra]]
   notas: 戦う (たたかう) significa «luchar». 戦 (いくさ) es otra palabra para «guerra» o «batalla».
   similares: [単, 戯]
@@ -604,7 +605,7 @@
   componentes: [女, 少]
   mnemo_significado: Una mujer (女) añade un poco (少) de pimienta al helado. Lo prueba y se sorprende de su sabor peculiar.
   ejemplos: [[妙, みょう, raro], [奇妙, きみょう, extraño], [絶妙, ぜつみょう, de gran maestría]]
-  notas: En 微妙 (びみょう, sutil o delicado), 妙 se lee みょう; び es la lectura de 微.
+  notas: En 微妙 (びみょう) significa «sutil; delicado» (y en lenguaje coloquial, «dudoso; regular»).
   similares: [秒, 抄]
 
 怪:

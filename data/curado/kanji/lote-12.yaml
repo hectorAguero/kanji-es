@@ -7,7 +7,7 @@
   componentes: [勹, 日]
   mnemo_significado: Mete una hoja por cada día (日) en el envoltorio (勹) y ciérralo cuando junte diez días.
   ejemplos: [[上旬, じょうじゅん, primeros diez días del mes], [中旬, ちゅうじゅん, del día 11 al 20 del mes], [下旬, げじゅん, del día 21 al fin del mes]]
-  notas: En 旬 (しゅん) se refiere a la temporada en que un alimento está en su mejor momento.
+  notas: Leído しゅん, 旬 se refiere a la temporada en que un alimento está en su mejor momento.
 
 個:
   significado: individuo
@@ -24,10 +24,14 @@
   significado: esforzarse
   aceptadas_extra: [poner empeño]
   lectura: つと.める
+  lectura2: ど
+  motivo_lectura: つと(める) es el verbo «esforzarse»; ど se necesita para 努力, la palabra más frecuente con este kanji.
   componentes: [奴, 力]
+  fonetico: 奴 (ド)
   mnemo_significado: En un escenario, quien interpreta al esclavo (奴) pone toda su fuerza (力) en alzar un saco. Hasta para mover el de utilería tiene que esforzarse.
   ejemplos: [[努める, つとめる, esforzarse por], [努めて, つとめて, en lo posible]]
-  notas: La lectura ど aparece en 努力 (どりょく, esfuerzo). 勤める también se lee つとめる y significa trabajar para una organización.
+  ejemplos2: [[努力, どりょく, esfuerzo], [努力家, どりょくか, persona muy esforzada]]
+  notas: 勤める también se lee つとめる y significa trabajar para una organización.
   similares: [怒]
 
 沙:
@@ -283,12 +287,13 @@
   significado: ocupado
   aceptadas_extra: [ocupada, atareado, atareada]
   lectura: ぼう
-  motivo_lectura: ぼう aparece en 多忙 y 繁忙, y la comparte con 亡.
+  lectura2: いそが.しい
+  motivo_lectura: ぼう aparece en 多忙 y 繁忙, y la comparte con 亡. いそが(しい) es el adjetivo básico «ocupado».
   componentes: [忄, 亡]
   fonetico: 亡 (ボウ)
   mnemo_significado: Un relojero siente un vuelco en el corazón (忄) cuando ve que sus relojes empiezan a fallecer (亡) uno tras otro. Va a estar muy ocupado.
   ejemplos: [[多忙, たぼう, muy ocupado], [繁忙, はんぼう, gran actividad; mucho trabajo]]
-  notas: El adjetivo de uso cotidiano es 忙しい (いそがしい, ocupado).
+  ejemplos2: [[忙しい, いそがしい, ocupado]]
   similares: [忘, 怖]
 
 迫:
@@ -299,7 +304,7 @@
   motivo_lectura: はく aparece en 迫力 y comparte la lectura con 白. En compuestos como 切迫 se realiza como ぱく.
   componentes: [白, ⻌]
   fonetico: 白 (ハク)
-  mnemo_significado: Un bus blanco (白) ya asoma por la carretera (⻌). Aún hay viajeros guardando las maletas y el conductor los empieza a apremiar.
+  mnemo_significado: Un autobús blanco (白) ya asoma por la carretera (⻌). Aún hay viajeros guardando las maletas y el conductor los empieza a apremiar.
   ejemplos: [[切迫, せっぱく, urgencia; inminencia], [緊迫, きんぱく, tensión], [迫力, はくりょく, fuerza expresiva; impacto]]
   notas: En 締め切りが迫る (しめきりがせまる), 迫る indica que se acerca la fecha límite.
   similares: [泊, 追]
@@ -615,7 +620,7 @@
   secundarios: [pecho, mama]
   lectura: にゅう
   componentes: [孚, 乙]
-  mnemo_significado: La madre de la granja tiene dos encargos. Primero va a incubar (孚) los huevos y en segundo lugar (乙) lleva al establo un balde para la leche.
+  mnemo_significado: La madre de la granja tiene dos encargos. Primero va a incubar (孚) los huevos y en segundo lugar (乙) lleva al establo un recipiente para la leche.
   ejemplos: [[牛乳, ぎゅうにゅう, leche de vaca], [母乳, ぼにゅう, leche materna], [乳製品, にゅうせいひん, productos lácteos]]
   notas: 乳 también se lee ちち cuando va solo. En 乳首 (ちくび, pezón) se lee ち.
   similares: [孔, 乱]

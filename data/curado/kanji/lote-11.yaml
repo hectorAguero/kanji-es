@@ -10,7 +10,7 @@
   motivo_lectura: 'ふ(る) es la más frecuente y es el verbo básico «agitar, sacudir». しん aparece en compuestos más técnicos (振動).'
   componentes: [扌, 辰]
   mnemo_significado: 'Una mano (扌) agarra por la cola al dragón zodiacal (辰) y no para de sacudir.'
-  ejemplos: [[振る, ふる, agitar; sacudir; mover la mano], [振り返る, ふりかえる, voltearse a mirar; repasar], [振り込み, ふりこみ, transferencia bancaria]]
+  ejemplos: [[振る, ふる, agitar; sacudir; mover la mano], [振り返る, ふりかえる, mirar atrás; repasar], [振り込み, ふりこみ, transferencia bancaria]]
   notas: 'On: しん en 振動 (しんどう, vibración) y 不振 (ふしん, mala racha; estancamiento); el sonido しん lo comparte con 震 y 唇, que también llevan 辰. En compuestos ふり suena ぶり: 身振り (みぶり, gesto).'
   similares: [震, 娠]
 
@@ -70,7 +70,7 @@
   lectura: ころ
   motivo_lectura: 'ころ/ごろ es prácticamente la única lectura en uso; ころ es la palabra suelta.'
   componentes: [匕, 頁]
-  mnemo_significado: 'Con la cuchara (匕) en la mano, tu cabeza (頁) calcula cuándo estará lista la sopa: alrededor de.'
+  mnemo_significado: 'Con la cuchara (匕) en la mano, tu cabeza (頁) calcula que la sopa estará lista alrededor de las ocho.'
   mnemo_lectura: 'Alrededor de las ocho empieza el ensayo del coro → ころ.'
   ejemplos: [[頃, ころ, época; momento], [子供の頃, こどものころ, la infancia], [若い頃, わかいころ, la juventud]]
   notas: 'Con horas y fechas suena ごろ: 三時頃 (さんじごろ, alrededor de las tres), 今頃 (いまごろ, a estas horas). Tras una descripción suele ser ころ: 若い頃 (わかいころ), 子供の頃. También ごろ en 日頃 (ひごろ, habitualmente) y 近頃 (ちかごろ, últimamente).'
@@ -182,7 +182,7 @@
   componentes: [亻, 更]
   mnemo_significado: 'Una persona (亻) decide renovar (更) su casa por pura conveniencia: todo queda más práctico.'
   mnemo_lectura: '«¡Ven, que aquí está todo a mano!»: eso sí es conveniente → べん.'
-  ejemplos: [[便利, べんり, conveniente; práctico], [不便, ふべん, incómodo; poco práctico], [便所, べんじょ, retrete]]
+  ejemplos: [[便利, べんり, conveniente; práctico], [不便, ふべん, incómodo; poco práctico], [便宜, べんぎ, conveniencia; facilidad]]
   notas: 'También びん «envío; vuelo»: 郵便 (ゆうびん, correo), 航空便 (こうくうびん, correo aéreo). たよ(り) significa «noticias; carta»: 便り (たより).'
   similares: [使, 更]
 
@@ -286,7 +286,7 @@
   mnemo_significado: 'Un tambor blanco (白) sobre un soporte de árbol (木), y a los lados dos trocitos de hielo (冫) que tintinean: tocar música así es divertido.'
   ejemplos: [[音楽, おんがく, música], [楽器, がっき, instrumento musical], [楽譜, がくふ, partitura]]
   ejemplos2: [[楽しい, たのしい, divertido; agradable], [楽しみ, たのしみ, placer; ilusión]]
-  notas: 'らく significa «cómodo; fácil»: 楽 (らく), 気楽 (きらく, despreocupado). Del mismo kun: 楽しむ (たのしむ, disfrutar), 楽しみ (たのしみ, ilusión; ganas).'
+  notas: 'らく significa «cómodo; fácil»: 楽 (らく), 気楽 (きらく, despreocupado). Del mismo kun: 楽しむ (たのしむ, disfrutar).'
   similares: [薬, 率]
 
 路:
@@ -478,15 +478,15 @@
 
 豆:
   significado: legumbre
-  secundarios: [frijol, haba]
-  aceptadas_extra: [legumbres, judía, poroto]
+  secundarios: [haba, grano]
+  aceptadas_extra: [legumbres, frijol, judía, poroto]
   lectura: とう
   lectura2: まめ
-  motivo_lectura: 'とう es la lectura de los compuestos (豆腐, 納豆); まめ es la palabra básica «legumbre, frijol».'
+  motivo_lectura: 'とう es la lectura de los compuestos (豆腐, 納豆); まめ es la palabra básica «legumbre».'
   componentes: [口]
   mnemo_significado: 'Una tapa arriba, una boca (口) de olla en medio y un pie abajo: la olla donde se cuece la legumbre.'
   ejemplos: [[豆腐, とうふ, tofu], [納豆, なっとう, soya fermentada], [豆乳, とうにゅう, bebida de soya]]
-  ejemplos2: [[豆, まめ, frijol; legumbre], [枝豆, えだまめ, edamame (soya verde)]]
+  ejemplos2: [[豆, まめ, legumbre; grano], [枝豆, えだまめ, edamame (soya verde)]]
   notas: 'En 大豆 (だいず, soya) se lee ず.'
   similares: [登, 頭]
 
@@ -579,7 +579,6 @@
   motivo_lectura: 'えだ es prácticamente la única lectura en uso.'
   componentes: [木, 支]
   mnemo_significado: 'Lo que el árbol (木) extiende para apoyar (支) hojas y frutos: la rama.'
-  mnemo_lectura: 'Con la edad, al árbol le salen más y más ramas → えだ.'
   ejemplos: [[枝, えだ, rama], [小枝, こえだ, ramita], [枝豆, えだまめ, edamame (soya verde)]]
   notas: 'En 爪楊枝 (つまようじ, palillo de dientes) se lee じ.'
   similares: [技, 支, 肢]
@@ -607,7 +606,7 @@
 
 移:
   significado: trasladar
-  secundarios: [mover, mudarse]
+  secundarios: [mover]
   aceptadas_extra: [traslado]
   lectura: い
   motivo_lectura: 'い es la más productiva (移動, 移転). うつ(す) «trasladar» no tiene un segundo ejemplo frecuente y va en las notas.'
@@ -624,7 +623,7 @@
   motivo_lectura: 'ぼつ/ぼっ es la única lectura en uso.'
   componentes: [氵, 殳]
   mnemo_significado: 'Una vara (殳) que se suelta en el agua (氵) empieza a sumergirse hasta el fondo.'
-  ejemplos: [[沈没, ちんぼつ, naufragio; hundimiento], [没頭, ぼっとう, concentrarse por completo], [没収, ぼっしゅう, confiscación]]
+  ejemplos: [[沈没, ちんぼつ, naufragio; hundimiento], [没頭, ぼっとう, inmersión total; dedicación plena], [没収, ぼっしゅう, confiscación]]
   similares: [設, 投]
 
 茶:
@@ -670,7 +669,7 @@
   motivo_lectura: 'たい es con mucho la lectura más frecuente (携帯, 地帯).'
   componentes: [丗, 冖, 巾]
   mnemo_significado: 'Una peineta (丗) arriba, una cubierta (冖) en medio y un paño (巾) abajo: así se ajusta el kimono con su cinturón.'
-  ejemplos: [[携帯, けいたい, llevar consigo; teléfono celular], [地帯, ちたい, zona], [熱帯, ねったい, trópico]]
+  ejemplos: [[携帯, けいたい, llevar consigo; teléfono portátil], [地帯, ちたい, zona], [熱帯, ねったい, trópico]]
   notas: 'おび es la faja del kimono: 帯 (おび). お(びる) significa «llevar; tener un matiz»: 帯びる (おびる).'
   similares: [滞, 常]
 
