@@ -73,7 +73,7 @@ test('lecturas: 休 (きゅう / やす(む))', () => {
   assert.equal(KZ.evalReading('やすめる', d, 1).status, 'warn'); // válida pero no objetivo
   assert.equal(KZ.evalReading('きゅ', d, 1).status, 'wrong');
   assert.equal(KZ.evalReading('kyu', d, 1).status, 'wrong'); // vocal larga obligatoria
-  assert.equal(KZ.evalReading('やす', d, 2).status, 'correct');
+  assert.equal(KZ.evalReading('やす', d, 2).status, 'warn'); // solo la raíz: falta el okurigana
   assert.equal(KZ.evalReading('yasumu', d, 2).status, 'correct');
   assert.equal(KZ.evalReading('kyuu', d, 2).status, 'warn');
   assert.equal(KZ.evalReading('descansar', d, 1).status, 'warn'); // escribió el significado
@@ -107,6 +107,16 @@ test('lecturas: una vocal larga no vale por una corta', () => {
   assert.equal(KZ.evalReading('カー', d, 1).status, 'wrong');
   assert.equal(KZ.evalReading('kaa', d, 1).status, 'wrong');
   assert.equal(KZ.evalReading('-bi', d, 1).status, 'warn'); // afijo válido, no objetivo
+});
+
+test('lecturas: variantes con cambio de sonido tienen su propio aviso', () => {
+  const d = readingData({ on: ['ニ', 'ジ'], kun: ['ふた', 'ふた(つ)', 'ふたた(び)'], r1: 'に', types: ['on'], variants: ['ぷた'] });
+  d.baseReadings = {}; ['ニ', 'ジ', 'ふた', 'ふた(つ)', 'ふたた(び)'].forEach((r) => readingForms(r).forEach((f) => { d.baseReadings[f] = 1; }));
+  d.variants = ['ぷた'];
+  const r = KZ.evalReading('ぷた', d, 1);
+  assert.equal(r.status, 'warn');
+  assert.match(r.msg, /cambio de sonido/);
+  assert.doesNotMatch(KZ.evalReading('ふた', d, 1).msg, /cambio de sonido/);
 });
 
 test('lecturas: macrones', () => {
@@ -160,6 +170,8 @@ test('significados: una posible errata avisa (no se da por buena)', () => {
   assert.equal(KZ.evalMeaning('descansa', d).status, 'warn');
   assert.equal(KZ.evalMeaning('despojado', meaningData(['despejado'])).status, 'warn');
   assert.equal(KZ.evalMeaning('personal', meaningData(['persona'])).status, 'warn');
+  assert.equal(KZ.evalMeaning('montana', meaningData(['montaña'])).status, 'warn'); // la ñ no es una tilde
+  assert.equal(KZ.evalMeaning('MONTAÑA', meaningData(['montaña'])).status, 'correct');
   const s = meaningData(['boca']);
   assert.equal(KZ.evalMeaning('bica', s).status, 'wrong'); // palabra corta: sin tolerancia
   assert.equal(KZ.evalMeaning('bocas', s).status, 'wrong');

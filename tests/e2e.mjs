@@ -133,6 +133,15 @@ await typeAndEnter('jin');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«jin» → じん es correcta');
 await page.screenshot({ path: path.join(shots, '06-reverso-lectura.png'), fullPage: true });
 
+await open('川 · 2 · Lectura');
+ok(await page.$('.kz-rtype') === null, 'con una sola tarjeta de lectura, el anverso no dice si es on\'yomi o kun\'yomi');
+
+await open('晴 · 2 · Lectura');
+await typeAndEnter('ha');
+ok(await state() === 'question' && (await text('#kz-msg')).includes('okurigana'), '晴: solo la raíz «は» avisa y pide la forma completa');
+await typeAndEnter('hareru');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '晴: «hareru» es correcta');
+
 await open('人 · 3 · Segunda lectura');
 ok((await text('.kz-rtype')).includes("kun'yomi"), 'la segunda tarjeta de 人 pide la kun\'yomi (anversos distintos)');
 await typeAndEnter('hito');

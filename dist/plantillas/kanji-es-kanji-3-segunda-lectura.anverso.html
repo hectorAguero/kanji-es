@@ -38,7 +38,9 @@
     return s.replace(ARTICLES, '');
   }
 
-  function stripAccents(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function stripAccents(s) {
+    return s.normalize('NFD').replace(/n\u0303/g, '\u00f1').replace(/N\u0303/g, '\u00d1').replace(/[\u0300-\u036f]/g, '');
+  }
 
   function damerau1(a, b) {
     // ¿distancia Damerau-Levenshtein <= 1?
@@ -248,7 +250,13 @@
           anyIn(cands, [kataToHira(romajiToKana(stripAccents(mc), true)), kataToHira(romajiToKana(mc, true))]))
         meaningSeen = true;
     }
-    if (anyIn(cands, target.forms)) return { status: 'correct' };
+    var full = target.forms.filter(function (f) {
+      return !target.forms.some(function (g) { return g !== f && g.indexOf(f) === 0; });
+    });
+    if (anyIn(cands, full)) return { status: 'correct' };
+    if (anyIn(cands, target.forms))
+      return { status: 'warn', msg: 'Falta el okurigana: escribe la palabra completa (' + full.join(' / ') + ').',
+        msgBack: 'Solo la raíz; se pedía la palabra completa.' };
     if (meaningSeen)
       return { status: 'warn', msg: 'Eso es el significado. Aquí se pide la lectura.',
         msgBack: 'Escribiste el significado; se pedía la lectura.' };
@@ -257,6 +265,9 @@
     if (other && anyIn(cands, other.forms))
       return { status: 'warn', msg: 'Es correcta, pero en esta tarjeta se pide la ' + label + '.',
         msgBack: 'Es la otra lectura objetivo; aquí se pedía la ' + label + '.' };
+    if (!anyKey(cands, d.baseReadings || d.validReadings) && anyIn(cands, d.variants || []))
+      return { status: 'warn', msg: 'Esa forma, con cambio de sonido, solo aparece en compuestos. Aquí se pide la lectura base (' + label + ').',
+        msgBack: 'Es una forma con cambio de sonido de una lectura de este kanji, no la que se pedía.' };
     if (anyKey(cands, d.validReadings))
       return { status: 'warn', msg: 'Es una lectura válida de este kanji, pero aquí se pide otra (' + label + ').',
         msgBack: 'Es una lectura válida, pero no la que se pedía.' };
@@ -280,6 +291,8 @@
       ambig: v.ambig || []
     };
     var valid = allReadingForms(on.concat(kun));
+    d.baseReadings = allReadingForms(on.concat(kun));
+    d.variants = v.variants || [];
     (v.variants || []).forEach(function (x) { valid[x] = 1; });
     d.validReadings = valid;
     var types = v.types || [];
