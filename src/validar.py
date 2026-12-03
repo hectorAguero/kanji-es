@@ -133,6 +133,10 @@ def check_kanji_file(path: Path) -> tuple[list, list]:
                     nouns = {oku[:-1] + U2I.get(oku[-1], ""), oku[:-1] if oku.endswith("る") else None} if oku else set()
                     if all("ぁ" <= ch <= "ゟ" for ch in rest) and rest != oku and rest not in nouns and rest[-1] in "うくぐすつぬぶむるい":
                         errs.append(f"{k}: el ejemplo {e[0]} es otro verbo/adjetivo, no {k}{oku} ({target}); va en notas")
+        for f in ("secundarios", "aceptadas_extra"):
+            for x in c.get(f) or []:
+                if not isinstance(x, str) or re.search(r"[\[\]{}<>\u3040-\u30ff\u4e00-\u9fff]", x) or not x.strip():
+                    errs.append(f"{k}: «{f}» tiene un valor mal formado: {x!r}")
         main = {build.fold(x) for x in [c.get("significado") or ""] + list(c.get("secundarios") or []) if isinstance(x, str)}
         dup = [x for x in c.get("aceptadas_extra") or [] if isinstance(x, str) and build.fold(x) in main]
         if dup:
