@@ -75,7 +75,7 @@ Rechazado, con motivo:
 
 ## Comparación ciega con otro prototipo (GPT Sol, Gemini 4 Neon, Claude Fable 5.2)
 
-Se compararon dos `.apkg` del mismo encargo sin decir a los revisores cuál era cuál: este mazo (mazo-2) y otro prototipo de 30 kanji (mazo-1). Los revisores puntuaron la versión de `109ca00`.
+Se compararon dos `.apkg` del mismo encargo sin decir a los revisores cuál era cuál: este mazo (mazo-2) y otro prototipo de 30 kanji (mazo-1). Los revisores puntuaron la versión de `366966d` (antes de la ronda 3).
 
 | Revisor | mazo-1 | este mazo | Ganador |
 | --- | --- | --- | --- |
@@ -93,5 +93,5 @@ Adoptado después de la comparación (`9df9e62`, `c07d0be` y siguiente):
 
 No adoptado, con motivo:
 - **Segundas tarjetas para 体 (からだ) y 土 (つち):** no llegan al umbral de uso en compuestos; la palabra suelta se explica en las notas y se aprende como vocabulario.
-- **Formulario propio con botón «Comprobar» en todas las plataformas (idea de mazo-1):** duplicaría la caja de respuesta en AnkiDroid y AnkiMobile. Se mantiene la caja nativa; en el móvil, la tecla Intro del teclado da el mismo aviso con reintento.
+- **Formulario propio con botón «Comprobar» en todas las plataformas (idea de mazo-1):** duplicaría la caja de respuesta en AnkiDroid y AnkiMobile. Se mantiene la caja nativa; en el móvil, la tecla Intro del teclado debería dar el mismo aviso con reintento (sin verificar en un dispositivo real).
 - **Preset de opciones propio y formato `.anki21`:** genanki no los genera. El orden ya funciona con las opciones por defecto (orden de recogida «Mazo»). Se revisará al construir el mazo completo.
