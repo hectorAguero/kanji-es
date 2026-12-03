@@ -54,22 +54,19 @@
   motivo_lectura: 止まる es el verbo básico para detenerse. し se usa en compuestos como 停止 y 中止.
   componentes: [卜]
   mnemo_significado: La varita (卜) se alza justo donde acaba el camino, sobre la raya de abajo. Al llegar a la raya te toca parar.
-  ejemplos: [[止まる, とまる, detenerse], [立ち止まる, たちとまる, detenerse al caminar], [通行止め, つうこうどめ, cierre al tránsito]]
+  ejemplos: [[止まる, とまる, pararse], [立ち止まる, たちどまる, detenerse al caminar]]
   ejemplos2: [[停止, ていし, detención; suspensión], [中止, ちゅうし, cancelación; interrupción], [禁止, きんし, prohibición]]
-  notas: "止める (とめる) es parar algo. Para algo que cesa por sí solo, como la lluvia, se usa 止む (やむ)."
+  notas: 止める (とめる) significa «parar algo» y da lugar a 通行止め (つうこうどめ, cierre al tránsito). Para algo que cesa por sí solo, como la lluvia, se usa 止む (やむ).
   similares: [上, 正]
 正:
   significado: correcto
   secundarios: [justo, recto]
   aceptadas_extra: [correcta, acertado]
   lectura: せい
-  lectura2: ただ.しい
-  motivo_lectura: せい es productiva en compuestos como 正解. 正しい es el adjetivo básico para algo correcto.
   componentes: [一, 止]
   mnemo_significado: En el número uno (一) del examen, el lápiz acaba de parar (止) sobre la casilla de lo correcto.
   ejemplos: [[正解, せいかい, respuesta correcta], [修正, しゅうせい, corrección], [正式, せいしき, formal; oficial]]
-  ejemplos2: [[正しい, ただしい, correcto; justo]]
-  notas: "También しょう en 正午 (しょうご, mediodía) y 正月 (しょうがつ, Año Nuevo)."
+  notas: 正しい (ただしい) es el adjetivo «correcto». También se lee しょう en 正午 (しょうご, mediodía) y 正月 (しょうがつ, Año Nuevo).
   similares: [止, 生]
 性:
   significado: naturaleza
@@ -160,7 +157,7 @@
   componentes: []
   mnemo_significado: Bajo una tapa en punta hay un cofre lleno de monedas. Las dos marcas inclinadas brillan sobre el dinero.
   ejemplos: [[金額, きんがく, cantidad de dinero], [金庫, きんこ, caja fuerte], [金属, きんぞく, metal]]
-  ejemplos2: [[お金, おかね, dinero], [金持ち, かねもち, persona rica], [大金, おおがね, gran suma de dinero]]
+  ejemplos2: [[お金, おかね, dinero], [金持ち, かねもち, persona rica]]
   notas: "金 (きん) también significa oro. La lectura かな aparece en 金具 (かなぐ, herraje)."
 西:
   significado: oeste
@@ -270,7 +267,7 @@
   componentes: [氵, 夬]
   mnemo_significado: En la compuerta del agua (氵) hay una muesca (夬) para la palanca. Cuánta agua dejar pasar es algo que tienes que decidir.
   ejemplos: [[決定, けってい, decisión], [解決, かいけつ, solución], [決勝, けっしょう, final (de una competición)]]
-  ejemplos2: [[決める, きめる, decidir; elegir], [決まる, きまる, quedar decidido]]
+  ejemplos2: [[決める, きめる, decidir; elegir], [決め手, きめて, factor decisivo]]
   notas: "決める indica que alguien decide. 決まる indica que algo queda decidido."
   similares: [快]
 夫:
@@ -322,7 +319,7 @@
   componentes: [儿]
   mnemo_significado: Las piernas (儿) sostienen el cuerpo inclinado hacia delante, listo para llegar antes.
   ejemplos: [[先週, せんしゅう, la semana pasada], [先月, せんげつ, el mes pasado], [先生, せんせい, maestro; profesor]]
-  ejemplos2: [[先に, さきに, antes; primero], [真っ先, まっさき, lo primero de todo], [勤め先, つとめさき, lugar de trabajo]]
+  ejemplos2: [[先に, さきに, antes; primero], [真っ先, まっさき, lo primero de todo]]
   notas: "En 先のこと (さきのこと), 先 indica lo que queda por delante en el tiempo, es decir, el futuro."
   similares: [光, 充]
 家:
@@ -336,7 +333,7 @@
   mnemo_significado: Un jabalí (豕) duerme bajo el tejado (宀) y asoma el hocico por la entrada de su casa.
   mnemo_lectura: «El jabalí duerme en casa» → か.
   ejemplos: [[家族, かぞく, familia], [家具, かぐ, muebles], [家事, かじ, tareas domésticas]]
-  ejemplos2: [[家, いえ, casa; familia], [我が家, わがいえ, mi casa; nuestro hogar], [家出, いえで, huida de casa]]
+  ejemplos2: [[家, いえ, casa; familia], [持ち家, もちいえ, vivienda propia], [家出, いえで, huida de casa]]
   notas: "Como sufijo, 〜家 (か) puede indicar una profesión, como en 作家 (さっか, escritor). También や en 家賃 (やちん, alquiler) y け en 王家 (おうけ, familia real)."
   similares: [豪]
 古:
@@ -378,8 +375,8 @@
   lectura: はん
   componentes: [丶, 二, 十]
   mnemo_significado: El tallo de diez (十) corta por el centro las rayas de dos (二). El punto (丶) de arriba señala el corte por la mitad.
-  ejemplos: [[半, はん, mitad; media (hora)], [後半, こうはん, segunda mitad], [前半, ぜんぱん, primera mitad]]
-  notas: "はん suena ぱん en 前半 (ぜんぱん). 半ば (なかば) significa «a mitad de» o «en parte»."
+  ejemplos: [[半, はん, mitad; media (hora)], [後半, こうはん, segunda mitad], [前半, ぜんはん, primera mitad]]
+  notas: 半ば (なかば) significa «a mitad de» o «en parte».
   similares: [平]
 回:
   significado: vez
@@ -455,7 +452,7 @@
   aceptadas_extra: [relacionado con, referente a]
   lectura: てき
   componentes: [白, 勺]
-  mnemo_significado: En una etiqueta en blanco (白) dibujas un cucharón (勺). La pegas en todo lo que tiene que ver con la cocina. Es la etiqueta «relativo a».
+  mnemo_significado: Dibuja un cucharón (勺) en una hoja en blanco (白). Métela en el archivo de todo lo relativo a la cocina y recuerda la expresión «relativo a».
   ejemplos: [[法的, ほうてき, jurídico; relativo a la ley], [知的, ちてき, intelectual], [劇的, げきてき, dramático; espectacular]]
   notas: "〜的 (てき) forma adjetivos. La palabra 的 (まと) es el blanco al que se apunta."
 信:
@@ -481,8 +478,8 @@
   lectura: ゆう
   componentes: [日, 丨]
   mnemo_significado: En pleno día (日) aparece una sombra en el reloj de sol. Levantas la mirada y ves el palo (丨) que la proyecta. Esa es la razón.
-  ejemplos: [[理由, りゆう, razón; motivo], [自由, じゆう, libertad; libre], [経由, けいゆう, vía; paso por]]
-  notas: "由来 (ゆらい) significa origen o procedencia y usa la lectura ゆ."
+  ejemplos: [[理由, りゆう, razón; motivo], [自由, じゆう, libertad; libre], [不自由, ふじゆう, incomodidad; falta de libertad]]
+  notas: Se lee ゆ en 由来 (ゆらい, origen) y 経由 (けいゆ, vía; paso por).
   similares: [甲, 申, 田]
 式:
   significado: fórmula
@@ -533,13 +530,13 @@
   notas: "位 (くらい) indica rango. Después de una cantidad, くらい o ぐらい equivale a «aproximadamente»."
   similares: [住]
 丁:
-  significado: manzana urbana
-  secundarios: [distrito]
-  aceptadas_extra: [cuadra]
+  significado: barrio
+  secundarios: [distrito, manzana urbana]
+  aceptadas_extra: [vecindario]
   lectura: ちょう
   componentes: [一, 亅]
-  mnemo_significado: Uno (一) es el tramo recto de la calle. En su extremo, un gancho (亅) marca el giro para bordear la manzana urbana.
-  ejemplos: [[丁目, ちょうめ, distrito numerado de un barrio], [包丁, ほうちょう, cuchillo de cocina], [丁度, ちょうど, exactamente; justo]]
+  mnemo_significado: El uno (一) dibuja una calle recta. En un extremo, el gancho (亅) marca el giro por donde entras en el barrio.
+  ejemplos: [[丁目, ちょうめ, sector numerado de un barrio], [包丁, ほうちょう, cuchillo de cocina], [丁度, ちょうど, exactamente; justo]]
   notas: "〜丁目 se usa en direcciones. 〜丁 también sirve para contar ciertos utensilios. 丁寧 (ていねい, cortés; cuidadoso) usa la lectura てい."
   similares: [了, 可]
 町:
@@ -550,7 +547,7 @@
   motivo_lectura: 町 (まち) es la palabra para una localidad o zona urbana. ちょう aparece en 町内 y 町長, y coincide con la lectura de 丁.
   componentes: [田, 丁]
   fonetico: 丁 (チョウ)
-  mnemo_significado: Junto al arrozal (田) aparece la primera manzana urbana (丁). Las calles empiezan ahí y forman la localidad.
+  mnemo_significado: Junto al arrozal (田) aparece el primer barrio (丁). Con los años sus calles se extienden hasta formar una localidad.
   ejemplos: [[町, まち, localidad; pueblo], [町並み, まちなみ, paisaje urbano], [町中, まちなか, centro de la localidad]]
   ejemplos2: [[町内, ちょうない, barrio; vecindario], [町長, ちょうちょう, alcalde de un municipio]]
   notas: "En nombres de municipios o barrios, 町 puede leerse まち o ちょう según el lugar."
@@ -561,20 +558,18 @@
   aceptadas_extra: [factible, realizable]
   lectura: か
   componentes: [丁, 口]
-  mnemo_significado: En la esquina de la manzana urbana (丁), una boca (口) en la ventanilla pregunta si se puede pasar. La respuesta es «sí, es posible».
+  mnemo_significado: En el barrio (丁), una boca (口) de un túnel comunica dos calles que parecían separadas. Ahora cruzar a la otra calle es posible.
   ejemplos: [[可能, かのう, posible], [許可, きょか, permiso], [不可欠, ふかけつ, indispensable]]
   similares: [何, 司]
 打:
   significado: golpear
   aceptadas_extra: [pegar, dar golpes]
   lectura: う.つ
-  lectura2: だ
-  motivo_lectura: 打つ es el verbo básico para dar un golpe. だ tiene un uso similar y aparece en compuestos como 打撃 y 打撲.
+  motivo_lectura: El paquete propone だ, pero う(つ) es el verbo básico que expresa «golpear».
   componentes: [扌, 丁]
-  mnemo_significado: En el mapa de la manzana urbana (丁), el gancho marca el portal correcto. Levantas la mano (扌) y solo queda golpear.
-  mnemo_lectura2: «Dale con los nudillos a la puerta» → だ.
+  mnemo_significado: Vas de puerta en puerta por el barrio (丁). Para llamar sin timbre, levanta la mano (扌) y prepárate para golpear.
   ejemplos: [[打つ, うつ, golpear; teclear], [打ち込む, うちこむ, clavar; dedicarse de lleno]]
-  ejemplos2: [[打撃, だげき, golpe; revés], [打撲, だぼく, contusión], [安打, あんだ, batazo válido (béisbol)]]
+  notas: Se lee だ en 打撃 (だげき, golpe; revés) y 打撲 (だぼく, contusión).
   similares: [持]
 号:
   significado: número

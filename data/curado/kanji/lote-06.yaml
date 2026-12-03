@@ -22,7 +22,6 @@
   lectura: い
   componentes: [匸, 矢]
   mnemo_significado: En el escondite (匸) hay una flecha (矢) que señala el único botiquín del campamento. Allí atiende el médico.
-  mnemo_lectura: En toda la «isla» solo hay un médico → い.
   ejemplos: [[医者, いしゃ, médico], [医学, いがく, medicina (disciplina)], [医療, いりょう, atención médica]]
 
 例:
@@ -65,12 +64,10 @@
 弓:
   significado: arco
   lectura: ゆみ
-  lectura2: きゅう
-  motivo_lectura: ゆみ es el nombre del objeto. きゅう aparece en 弓道 y otros compuestos relacionados con el tiro con arco.
   componentes: []
   mnemo_significado: Sigue el contorno escalonado hasta el gancho de abajo e imagina que la madera se curva para formar un arco.
   ejemplos: [[弓, ゆみ, arco], [弓矢, ゆみや, arco y flecha]]
-  ejemplos2: [[弓道, きゅうどう, tiro con arco japonés], [洋弓, ようきゅう, arco de estilo occidental]]
+  notas: きゅう aparece en 弓道 (きゅうどう, tiro con arco japonés).
   similares: [引]
 
 引:
@@ -79,7 +76,7 @@
   aceptadas_extra: [jalar]
   lectura: ひ.く
   componentes: [弓, 丨]
-  mnemo_significado: Junto al arco (弓) hay un palo (丨) recto como una cuerda tensa. En el extremo del palo cuelga una etiqueta que dice «tirar de».
+  mnemo_significado: El palo (丨) parece la cuerda recta del arco (弓). Al tensarla con dos dedos haces el movimiento que significa «tirar de».
   ejemplos: [[引く, ひく, tirar de; restar], [引き出し, ひきだし, cajón], [引き分け, ひきわけ, empate]]
   notas: En 引用 (いんよう, cita) e 引力 (いんりょく, atracción) se usa la on'yomi いん.
   similares: [弓]
@@ -103,7 +100,7 @@
   motivo_lectura: ふ predomina en compuestos como 政府 y también se lee así el componente 付.
   componentes: [广, 付]
   fonetico: 付 (フ)
-  mnemo_significado: Bajo un cobertizo (广) hay un mapa con un botón que dice «adjuntar» (付). El sello que se adjunta al mapa dice «prefectura urbana».
+  mnemo_significado: Bajo el cobertizo (广), ves a un funcionario adjuntar (付) un mapa a la carpeta de su prefectura urbana.
   ejemplos: [[政府, せいふ, gobierno], [府立, ふりつ, a cargo de una prefectura urbana], [幕府, ばくふ, gobierno de un shogun]]
   notas: 大阪府 y 京都府 son las dos prefecturas japonesas que se designan oficialmente con 府.
 
@@ -149,7 +146,7 @@
   secundarios: [ausencia, nada]
   lectura: む
   componentes: [丿, 一, 灬]
-  mnemo_significado: Mira el tobogán (丿) número uno (一). Debajo hay cuatro marcas donde se apagó el fuego (灬). El cartel que indica lo que falta empieza por «sin».
+  mnemo_significado: El tobogán (丿) número uno (一) queda a oscuras. Mira el fuego (灬) apagado e imagina que las luces se apagan al decir «sin».
   mnemo_lectura: Te quedas «mudo», sin palabras → む.
   ejemplos: [[無言, むごん, silencio; sin decir nada], [無限, むげん, infinito; sin límite], [無効, むこう, inválido; sin efecto]]
   notas: 無事 (ぶじ, sin novedad; a salvo) usa ぶ. 無い (ない, no haber) suele escribirse en kana.
@@ -204,7 +201,6 @@
   componentes: [走, 己]
   fonetico: 己 (キ)
   mnemo_significado: Tu reflejo, tu propio yo (己), se ve en la pista con ganas de correr (走). Para salir a entrenar, lo primero es levantarse.
-  mnemo_lectura: Con «quince» despertadores sonando a la vez, toca levantarse → き.
   ejemplos: [[起床, きしょう, acción de levantarse de la cama], [起源, きげん, origen], [再起, さいき, recuperación; regreso]]
   ejemplos2: [[起きる, おきる, levantarse; despertarse], [早起き, はやおき, madrugar], [起き上がる, おきあがる, incorporarse]]
   notas: 起こる (おこる) significa «ocurrir». 起こす (おこす) puede significar «despertar a alguien» o «causar algo».
@@ -230,15 +226,14 @@
   notas: きみ puede sonar cercano o condescendiente según quién lo diga y a quién. くん se usa sobre todo con chicos y hombres jóvenes.
 
 居:
-  significado: quedarse
-  secundarios: [estar, residir]
-  aceptadas_extra: [permanecer]
+  significado: estar
+  secundarios: [quedarse, residir]
   lectura: い.る
   lectura2: きょ
-  motivo_lectura: い(る) es el verbo básico para indicar la presencia de alguien. きょ tiene un uso parecido en compuestos, en particular los relacionados con la vivienda.
+  motivo_lectura: い(る) es el verbo básico para indicar la presencia de alguien. きょ aparece en compuestos relacionados con la vivienda.
   componentes: [尸, 古]
-  mnemo_significado: Bajo un toldo (尸) hay un banco antiguo (古) a la sombra. Quien se sienta ahí quiere quedarse.
-  ejemplos: [[居間, いま, sala de estar], [居眠り, いねむり, dormitar; cabecear]]
+  mnemo_significado: El banco antiguo (古) bajo el toldo (尸) es el lugar donde tu vecino suele estar.
+  ejemplos: [[居間, いま, sala de estar], [居眠り, いねむり, dormitar; cabecear], [居残る, いのこる, quedarse después de la hora]]
   ejemplos2: [[同居, どうきょ, convivencia; vivir juntos], [住居, じゅうきょ, vivienda], [居住, きょじゅう, residencia; residir]]
   notas: El verbo いる («estar», para seres animados) normalmente se escribe en kana. Su grafía en kanji es 居る.
   similares: [局, 屋]
@@ -249,7 +244,7 @@
   lectura2: ふゆ
   motivo_lectura: とう aparece en compuestos como 冬季. ふゆ es la palabra básica para la estación y se usa en 冬休み.
   componentes: [夂, 冫]
-  mnemo_significado: Unos pies cansados (夂) se deslizan sobre dos marcas de hielo (冫). La vereda se ha congelado en pleno invierno.
+  mnemo_significado: Unos pies cansados (夂) se deslizan sobre dos marcas de hielo (冫). El sendero se ha congelado en pleno invierno.
   ejemplos: [[冬季, とうき, temporada de invierno], [冬眠, とうみん, hibernación], [越冬, えっとう, pasar el invierno]]
   ejemplos2: [[冬, ふゆ, invierno], [冬休み, ふゆやすみ, vacaciones de invierno], [真冬, まふゆ, pleno invierno]]
   similares: [条]
@@ -258,22 +253,18 @@
   significado: llegar
   secundarios: [alcanzar, desembocar]
   lectura: し
-  lectura2: いた.る
-  motivo_lectura: し aparece en compuestos como 至急. いた(る) expresa la idea central de llegar a un punto o a un resultado.
   componentes: [厶, 土]
   mnemo_significado: El triángulo (厶) de una cometa baja hasta tocar la tierra (土). Mirabas el suelo esperando verla llegar.
   ejemplos: [[至急, しきゅう, con urgencia], [必至, ひっし, inevitable], [至福, しふく, felicidad plena]]
-  ejemplos2: [[至る, いたる, llegar; alcanzar], [至る所, いたるところ, por todas partes]]
-  notas: En 冬至 (とうじ, solsticio de invierno), し se sonoriza a じ.
+  notas: 至る (いたる) significa «llegar» o «alcanzar». En 冬至 (とうじ, solsticio de invierno), し suena じ.
 
 屋:
-  significado: techo
-  secundarios: [establecimiento, vendedor]
-  aceptadas_extra: [tejado]
+  significado: establecimiento
+  secundarios: [tienda, techo, vendedor]
   lectura: や
   componentes: [尸, 至]
-  mnemo_significado: Bajo un toldo (尸) te recibe un felpudo que dice «llegar» (至). Tras el camino bajo la lluvia, por fin tienes techo.
-  ejemplos: [[屋根, やね, techo; tejado], [本屋, ほんや, librería], [小屋, こや, cabaña]]
+  mnemo_significado: Tras caminar bajo la lluvia, ves un toldo (尸) sobre la entrada de una librería. Acabas de llegar (至) al establecimiento.
+  ejemplos: [[本屋, ほんや, librería], [酒屋, さかや, tienda de bebidas alcohólicas], [屋根, やね, techo; tejado]]
   notas: Como sufijo や indica a menudo un comercio o a quien se dedica a él. おく aparece en 屋上 (おくじょう, azotea) y 屋外 (おくがい, al aire libre).
   similares: [室, 居, 局]
 
@@ -289,22 +280,20 @@
   significado: par
   secundarios: [doble]
   lectura: そう
-  lectura2: ふた
-  motivo_lectura: そう domina en compuestos como 双方. ふた aporta la idea de «dos juntos» en palabras como 双子.
   componentes: [又, 又]
   mnemo_significado: Las dos figuras son iguales. Pon «además» (又) junto a otro «además» y ya tienes un par.
   ejemplos: [[双方, そうほう, ambas partes], [双眼鏡, そうがんきょう, binoculares], [双生児, そうせいじ, gemelos]]
-  ejemplos2: [[双子, ふたご, gemelos], [双葉, ふたば, dos primeras hojas de un brote]]
+  notas: ふた aparece en 双子 (ふたご, gemelos) y 双葉 (ふたば, primeras dos hojas de un brote).
   similares: [又]
 
 阪:
   significado: cuesta
   secundarios: [pendiente]
   lectura: はん
-  motivo_lectura: はん se lee en 阪神 y otros nombres de la región de Kansai. さか queda en notas porque el único ejemplo frecuente es 大阪.
+  motivo_lectura: はん aparece en nombres como 阪神 y 京阪. Para la palabra corriente さか se usa 坂.
   componentes: [⻖, 反]
-  mnemo_significado: Al pie de la colina (⻖) un letrero indica el camino «opuesto» (反). Para seguirlo hay que subir la cuesta.
-  ejemplos: [[阪神, はんしん, zona de Osaka y Kobe]]
+  mnemo_significado: Al pie de la colina (⻖) todos bajan. Tú vas en sentido opuesto (反) y subes la cuesta.
+  ejemplos: [[阪神, はんしん, zona de Osaka y Kobe], [京阪, けいはん, zona de Kioto y Osaka]]
   notas: 大阪 (おおさか, Osaka) usa さか. Para escribir «cuesta» como palabra corriente, lo habitual es 坂 (さか).
   similares: [坂]
 
@@ -324,18 +313,15 @@
   lectura: う
   componentes: [宀, 于]
   mnemo_significado: Cuelgas un traje de astronauta en el perchero (于) bajo el tejado (宀). Lo necesitarás cuando salgas al espacio exterior.
-  mnemo_lectura: El «universo» se abre ante ti cuando sales al espacio exterior → う.
   ejemplos: [[宇宙, うちゅう, universo; espacio], [宇宙開発, うちゅうかいはつ, exploración y desarrollo espacial], [宇宙飛行士, うちゅうひこうし, astronauta]]
 
 竹:
   significado: bambú
   lectura: たけ
-  lectura2: ちく
-  motivo_lectura: たけ es el nombre de la planta. ちく tiene un uso parecido en vocabulario frecuente y aparece en compuestos como 竹林 y 爆竹.
   componentes: []
   mnemo_significado: Los dos trazos largos bajan como tallos rectos. Arriba salen hojas cortas hacia los lados de cada tallo de bambú.
   ejemplos: [[竹, たけ, bambú], [竹細工, たけざいく, artesanía de bambú], [竹の子, たけのこ, brote de bambú]]
-  ejemplos2: [[竹林, ちくりん, bosque de bambú], [爆竹, ばくちく, petardo]]
+  notas: ちく aparece en 竹林 (ちくりん, bosque de bambú) y 爆竹 (ばくちく, petardo).
 
 勝:
   significado: ganar
@@ -367,7 +353,7 @@
   lectura: く
   componentes: [勹, 口]
   mnemo_significado: Del envoltorio (勹) asoma una boca (口) de juguete. Al apretarla, dice una sola frase.
-  mnemo_lectura: Sobre la «cuna» hay un letrero con una frase → く.
+  mnemo_lectura: Desde la cuna, un bebé dice su primera frase → く.
   ejemplos: [[句, く, frase; verso], [俳句, はいく, haiku (poema breve)], [文句, もんく, queja; expresión]]
   similares: [匂]
 
@@ -376,7 +362,7 @@
   secundarios: [departamento, emisora]
   lectura: きょく
   componentes: [尸, 句]
-  mnemo_significado: Debajo del toldo (尸) hay un cartel con la frase (句) «Aquí se entregan los formularios». Has encontrado la oficina.
+  mnemo_significado: Bajo el toldo (尸), repites la frase (句) que ensayaste para pedir el formulario. Te lo entregan en la oficina.
   ejemplos: [[局, きょく, oficina; departamento], [薬局, やっきょく, farmacia], [結局, けっきょく, al final; a fin de cuentas]]
   notas: En 放送局 (ほうそうきょく) designa una emisora de radio o televisión.
   similares: [居, 屋]
@@ -402,13 +388,11 @@
 河:
   significado: gran río
   lectura: か
-  lectura2: かわ
-  motivo_lectura: か aparece en compuestos como 河川 y coincide con 可. かわ es la lectura nativa de «río» y se ve en 河岸.
+  motivo_lectura: か aparece en compuestos como 河川 y se lee igual que el componente 可 (か).
   componentes: [氵, 可]
   fonetico: 可 (カ)
-  mnemo_significado: Tres gotas de agua (氵) junto a un cartel que dice «posible» (可) anuncian que el cauce se puede cruzar. Frente a ti corre un gran río.
+  mnemo_significado: Las gotas de agua (氵) se juntan hasta formar una corriente tan ancha que solo es posible (可) cruzarla por un puente. Así imaginas un gran río.
   ejemplos: [[河川, かせん, ríos y corrientes fluviales], [河口, かこう, desembocadura], [銀河, ぎんが, galaxia; Vía Láctea]]
-  ejemplos2: [[河岸, かわぎし, orilla de un río], [天の河, あまのかわ, Vía Láctea]]
   notas: La palabra cotidiana かわ se escribe normalmente 川. En compuestos como 銀河 la か puede sonar が.
   similares: [何, 可]
 
@@ -425,13 +409,12 @@
   significado: trato
   secundarios: [relación, mediación]
   lectura: なか
-  lectura2: ちゅう
-  motivo_lectura: なか nombra la relación entre personas. ちゅう aparece sobre todo en palabras de mediación como 仲介 y coincide con 中.
+  motivo_lectura: なか nombra la relación entre personas. En 仲介, la lectura ちゅう coincide con la de 中.
   componentes: [亻, 中]
   fonetico: 中 (チュウ)
   mnemo_significado: Una persona (亻) se pone en el medio (中) y ayuda a los dos vecinos a escucharse. Así mejoran su trato.
   ejemplos: [[仲, なか, trato; relación], [仲間, なかま, compañero; grupo], [仲良し, なかよし, amigos íntimos]]
-  ejemplos2: [[仲介, ちゅうかい, mediación; intermediación], [仲裁, ちゅうさい, arbitraje; mediación]]
+  notas: Se lee ちゅう en 仲介 (ちゅうかい, mediación) y 仲裁 (ちゅうさい, arbitraje).
   similares: [中, 沖]
 
 札:
@@ -462,7 +445,7 @@
   secundarios: [reducir]
   lectura: さつ
   componentes: [乂, 木, 殳]
-  mnemo_significado: El aspa (乂) señala la copa del árbol (木). La vara (殳) sostiene un cartel que advierte sobre el hongo que lo podría matar.
+  mnemo_significado: El aspa (乂) marca una rama enferma del árbol (木). Apoyas una vara (殳) en la rama y descubres el hongo que lo puede matar.
   ejemplos: [[殺人, さつじん, homicidio; asesinato], [殺菌, さっきん, eliminación de microorganismos], [殺虫剤, さっちゅうざい, insecticida]]
   notas: 殺す (ころす) es el verbo «matar». さつ puede reducirse a さっ, como en 殺菌. En 相殺 (そうさい, compensación) se lee さい.
 
@@ -483,20 +466,19 @@
   componentes: []
   mnemo_significado: Dos palos verticales dan la espalda uno al otro y las rayas se alejan hacia fuera. Los dos lados se niegan a acercarse y el resultado es negativo.
   ejemplos: [[非公式, ひこうしき, no oficial], [非公開, ひこうかい, privado; no público], [非常, ひじょう, emergencia; extraordinario]]
-  notas: Como prefijo marca negación en muchas palabras. En 是非 (ぜひ, sin falta), 非 se sonoriza a び.
+  notas: Como prefijo marca negación en muchas palabras. En 是非 (ぜひ, sin falta) conserva la lectura ひ.
   similares: [羽]
 
 池:
   significado: estanque
   secundarios: [depósito de agua]
   lectura: ち
-  lectura2: いけ
-  motivo_lectura: ち aparece en compuestos comunes como 電池 y 貯水池. いけ es la palabra básica para «estanque».
+  motivo_lectura: ち aparece en compuestos como 電池 y 貯水池 y coincide con la lectura de 地, que también contiene 也.
   componentes: [氵, 也]
   fonetico: 也 (チ en 地 y 池)
   mnemo_significado: Junto a las gotas de agua (氵) se ve un escorpión (也) con la cola levantada. Se asoma por la orilla del estanque.
   ejemplos: [[電池, でんち, pila; batería], [乾電池, かんでんち, pila seca], [貯水池, ちょすいち, embalse]]
-  ejemplos2: [[池, いけ, estanque]]
+  notas: La palabra suelta 池 (いけ) significa «estanque».
   similares: [地, 他]
 
 奴:
@@ -505,7 +487,7 @@
   lectura: ど
   motivo_lectura: ど se usa en 奴隷, que expresa el significado principal. やつ tiene un uso coloquial distinto y se recoge en notas.
   componentes: [女, 又]
-  mnemo_significado: En un museo, una mujer (女) lee un cartel con «además» (又) subrayado. «Además de trabajar sin paga, vivía sin libertad». El retrato muestra a un esclavo.
+  mnemo_significado: En un museo, una mujer (女) abre un registro antiguo. Además (又) del nombre y la edad, allí consta que esa persona era un esclavo.
   ejemplos: [[奴隷, どれい, esclavo; esclava], [売国奴, ばいこくど, traidor a su país]]
   notas: 奴 (やつ) es una manera familiar y a menudo despectiva de decir «ese tipo» o «esa persona».
   similares: [好, 如]
@@ -514,12 +496,10 @@
   significado: cola
   secundarios: [extremo final, popa]
   lectura: び
-  lectura2: お
-  motivo_lectura: び es la más frecuente en compuestos como 末尾 y 船尾. お nombra la cola de un animal.
   componentes: [尸, 毛]
   mnemo_significado: Debajo del toldo (尸) asoma un mechón de pelo (毛) que se mueve de un lado al otro. El perro escondido está moviendo la cola.
   ejemplos: [[末尾, まつび, parte final (de un texto)], [船尾, せんび, popa], [尾翼, びよく, cola de un avión]]
-  ejemplos2: [[尾, お, cola], [尾根, おね, cresta de una montaña]]
+  notas: 尾 (お) nombra la cola de un animal. También se lee お en 尾根 (おね, cresta de una montaña).
   similares: [毛, 屈]
 
 志:
@@ -577,7 +557,7 @@
   motivo_lectura: えい es la lectura de los compuestos frecuentes y también se lee así 映, que comparte el componente 央.
   componentes: [艹, 央]
   fonetico: 央 (エイ en 英 y 映)
-  mnemo_significado: Debajo de la hierba (艹), en el centro (央) del mapa de un jardín, hay un letrero que dice «Welcome». Está escrito en inglés.
+  mnemo_significado: Un jardinero recorta la hierba (艹) en el centro (央) del jardín para formar la palabra «Welcome». Desde arriba se lee en inglés.
   ejemplos: [[英語, えいご, inglés (idioma)], [英文, えいぶん, texto en inglés], [英雄, えいゆう, héroe]]
   notas: En 英語, 英 alude al inglés. En 英雄 (héroe), aporta la idea de sobresalir.
   similares: [央, 映]
@@ -596,28 +576,25 @@
   notas: 歩む (あゆむ) también significa «caminar» y puede referirse al avance en sentido figurado. 歩合 (ぶあい, comisión) usa ぶ.
 
 里:
-  significado: legua japonesa
-  secundarios: [aldea, lugar natal]
-  aceptadas_extra: [ri]
-  lectura: り
-  motivo_lectura: り nombra la unidad de distancia y aparece en 千里. La lectura さと queda en notas porque se usa para la aldea o el lugar natal.
+  significado: poblado
+  secundarios: [lugar natal, legua japonesa]
+  aceptadas_extra: [aldea]
+  lectura: さと
+  motivo_lectura: さと expresa «poblado» y «lugar natal». La propuesta り nombra una unidad de distancia.
   componentes: [日]
-  mnemo_significado: Al caer el día (日), llegas a un poste de camino con dos barras en la base. El poste marca una legua japonesa.
-  ejemplos: [[里, り, legua japonesa], [千里, せんり, mil leguas; gran distancia], [一里塚, いちりづか, mojón que marca una legua]]
-  notas: Una 里 japonesa de uso tradicional equivale a unos 3,93 km. Como さと, el kanji alude a un poblado o al lugar natal, por ejemplo en 里帰り (さとがえり, visita al hogar familiar).
+  mnemo_significado: Al caer el día (日), se iluminan las ventanas del cuadrado de arriba. Abajo, los caminos se cruzan entre las casas del poblado.
+  ejemplos: [[人里, ひとざと, lugar habitado], [山里, やまざと, aldea de montaña], [里帰り, さとがえり, visita al hogar familiar]]
+  notas: Como り, 里 designa una unidad japonesa de distancia de unos 3,93 km. En 千里 (せんり, mil leguas), sugiere una distancia enorme.
   similares: [重, 野]
 
 野:
   significado: campo
   secundarios: [llanura, silvestre]
   lectura: や
-  lectura2: の
-  motivo_lectura: や aparece en compuestos de uso diario como 野菜. の es la palabra para un terreno abierto y se usa en 野原.
   componentes: [里, 予]
-  mnemo_significado: Con una señal de legua japonesa (里) marcas de antemano (予) lo que vas a caminar por el terreno que se abre delante. Todo ese espacio es campo.
+  mnemo_significado: Desde el poblado (里) preparas de antemano (予) el recorrido que harás a pie. Las casas quedan atrás y delante se abre el campo.
   ejemplos: [[野菜, やさい, verdura; hortaliza], [分野, ぶんや, ámbito; campo de actividad], [野外, やがい, al aire libre]]
-  ejemplos2: [[野, の, campo], [野原, のはら, campo abierto], [野宿, のじゅく, pasar la noche al aire libre]]
-  notas: En 分野 (ぶんや), «campo» se usa en sentido figurado para un ámbito de estudio o actividad.
+  notas: 野 (の) significa «campo abierto», como en 野原 (のはら). En 分野 (ぶんや), «campo» alude a un ámbito de estudio o actividad.
   similares: [里]
 
 理:
@@ -629,7 +606,7 @@
   componentes: [王, 里]
   componentes_nombres: {王: joya}
   fonetico: 里 (リ)
-  mnemo_significado: El rey (王) coloca una joya en un mapa a escala de una legua japonesa (里) por cuadro. Para calcular qué camino es más corto, cuenta los cuadros y usa la lógica.
+  mnemo_significado: En el mapa del poblado (里) hay tres caminos. Solo uno lleva a la joya (王). Para elegirlo, compara las pistas y usa la lógica.
   ejemplos: [[理由, りゆう, razón; motivo], [理解, りかい, comprensión; entender], [原理, げんり, principio fundamental]]
   notas: En palabras como 修理 (しゅうり, reparación) aparece la idea de poner algo en orden.
   similares: [埋, 里]
@@ -642,7 +619,7 @@
   lectura2: おも.い
   motivo_lectura: じゅう es la más productiva en compuestos como 重要. おも(い) es el adjetivo básico para algo que pesa mucho.
   componentes: [千, 里]
-  mnemo_significado: El número mil (千) corona el poste que marca la legua japonesa (里). Intenta levantarlo y sentirás que es pesado.
+  mnemo_significado: Mil (千) ladrillos forman una maqueta del poblado (里). Prueba a levantarla y verás que el conjunto es pesado.
   ejemplos: [[重要, じゅうよう, importante], [重大, じゅうだい, grave; importante], [体重, たいじゅう, peso corporal]]
   ejemplos2: [[重い, おもい, pesado; grave], [重さ, おもさ, peso]]
   notas: 貴重 (きちょう, valioso) usa ちょう. 重ねる (かさねる) significa «apilar» o «superponer».

@@ -22,7 +22,7 @@
   lectura2: い.く
   motivo_lectura: 'こう es la más productiva (銀行, 旅行); い(く) «ir» es uno de los verbos más básicos, así que se añade como segunda tarjeta.'
   componentes: [彳]
-  mnemo_significado: 'El paso (彳) de la izquierda se acerca a un poste a la derecha, con dos brazos y un gancho. Es el cartel que señala adónde ir.'
+  mnemo_significado: El primer paso (彳) te lleva hasta una esquina, dibujada como dos brazos a la derecha. Ahí decides adónde ir.
   ejemplos: [[銀行, ぎんこう, banco], [旅行, りょこう, viaje], [行動, こうどう, acción; conducta]]
   ejemplos2: [[行く, いく, ir], [行き先, いきさき, destino]]
   notas: 'También ぎょう: 行事 (ぎょうじ, evento), 行列 (ぎょうれつ, cola; fila). ゆ(く) es una variante de 行く: 行き (ゆき, ida). おこな(う) significa «realizar»: 行う (おこなう).'
@@ -260,7 +260,7 @@
   lectura2: あと
   motivo_lectura: 'ご es la más frecuente en compuestos (午後, 最後); あと «después» es la palabra suelta. こう, también frecuente, va en las notas.'
   componentes: [彳, 幺, 夂]
-  mnemo_significado: 'Pasos (彳) lentos, con un hilillo (幺) enredado en los pies cansados (夂): siempre llega después que los demás.'
+  mnemo_significado: Un hilillo (幺) enredado en los pies cansados (夂) te obliga a ir paso (彳) a paso. Todos llegan primero y tú llegas después.
   ejemplos: [[午後, ごご, tarde (p. m.)], [最後, さいご, final; último], [今後, こんご, de ahora en adelante]]
   ejemplos2: [[後, あと, después; luego], [後回し, あとまわし, dejar para después]]
   notas: 'También こう: 後半 (こうはん, segunda mitad), 後輩 (こうはい, compañero más joven). うし(ろ) significa «detrás»: 後ろ (うしろ).'
@@ -514,7 +514,7 @@
   lectura2: とお.る
   motivo_lectura: 'つう es la más productiva (交通, 普通). とお(る) es el verbo básico «pasar por».'
   componentes: [甬, ⻌]
-  mnemo_significado: 'Un tubo (甬) cubre la carretera (⻌) como un túnel. Para llegar al otro lado, los autos tienen que pasar por el tubo.'
+  mnemo_significado: Un tubo (甬) cubre la carretera (⻌) como un túnel. Un auto entra por un extremo y sale por el otro. Eso es «pasar por».
   ejemplos: [[交通, こうつう, tráfico; transporte], [普通, ふつう, normal; corriente], [通学, つうがく, ir a la escuela]]
   ejemplos2: [[通る, とおる, pasar por], [通り, とおり, calle; avenida], [大通り, おおどおり, avenida principal]]
   notas: 'かよ(う) significa «ir y venir con regularidad»: 通う (かよう). Como sufijo, 〜通り (どおり) es «tal como»: 文字通り (もじどおり, literalmente).'
@@ -667,7 +667,7 @@
   lectura: しゃ
   motivo_lectura: 'しゃ es con mucho la más frecuente (会社, 社会).'
   componentes: [礻, 土]
-  mnemo_significado: 'Un altar (礻) sobre la tierra (土): el santuario donde los empleados de la empresa van a pedir suerte.'
+  mnemo_significado: Un altar (礻) sobre la tierra (土) recibe ofrendas de todos los empleados. Vienen a pedir suerte para su empresa.
   ejemplos: [[会社, かいしゃ, empresa], [社会, しゃかい, sociedad], [社長, しゃちょう, presidente de empresa]]
   notas: 'En 神社 (じんじゃ, santuario sintoísta) suena じゃ. La kun やしろ también significa «santuario».'
   similares: [礼]
