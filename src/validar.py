@@ -1,0 +1,180 @@
+"""Valida un archivo curado del mazo completo antes de construir el mazo.
+
+Uso:
+  python src/validar.py data/curado/kanji/lote-07.yaml       # un lote de kanji
+  python src/validar.py data/curado/componentes/parte-1.yaml # componentes
+  python src/validar.py data/curado/radicales.yaml           # los 214 radicales
+
+Aplica las mismas comprobaciones que src/build.py (lecturas en KANJIDIC2, ejemplos en JMdict con la
+lectura correcta, componentes definidos, choques de significados) más reglas de contenido de
+docs/GUIA_DE_CURACION.md. Sale con código 1 si hay errores; los avisos no bloquean.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import tempfile
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build  # noqa: E402
+
+KANJI_KEYS = {"significado", "secundarios", "aceptadas_extra", "lectura", "lectura2", "motivo_lectura",
+              "componentes", "componentes_nombres", "fonetico", "semantico", "origen",
+              "mnemo_significado", "mnemo_lectura", "mnemo_lectura2", "ejemplos", "ejemplos2",
+              "notas", "similares", "variantes_extra"}
+COMP_KEYS = {"nombre", "aceptadas", "descripcion", "mnemotecnia", "svg_de"}
+ETYMO = re.compile(r"etimol|originalmente (significaba|era)|en (el )?chino antiguo|antiguamente significaba|procede del dibujo", re.I)
+KANA = re.compile(r"^[ぁ-ゟ゠-ヿ・ー]+$")
+
+
+def text_problems(where: str, field: str, v, errs: list, maxlen: int) -> None:
+    if v is None:
+        return
+    if not isinstance(v, str):
+        errs.append(f"{where}: «{field}» debe ser texto")
+        return
+    if "{{" in v or "}}" in v or "<" in v:
+        errs.append(f"{where}: «{field}» contiene llaves dobles o HTML")
+    if len(v) > maxlen:
+        errs.append(f"{where}: «{field}» es demasiado largo ({len(v)} > {maxlen} caracteres)")
+
+
+def check_kanji_file(path: Path) -> tuple[list, list]:
+    errs, warns = [], []
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    pkt_path = build.BUILD / "paquetes" / f"{path.stem}.json"
+    pkt = {x["kanji"]: x for x in json.loads(pkt_path.read_text(encoding="utf-8"))} if pkt_path.exists() else {}
+    if pkt:
+        missing = [k for k in pkt if k not in data]
+        extra = [k for k in data if k not in pkt]
+        if missing:
+            errs.append(f"Faltan {len(missing)} kanji del paquete: {''.join(missing)}")
+        if extra:
+            errs.append(f"Kanji que no son de este lote: {''.join(extra)}")
+    for k, c in data.items():
+        if not isinstance(c, dict):
+            errs.append(f"{k}: la entrada no es un diccionario")
+            continue
+        unknown = set(c) - KANJI_KEYS
+        if unknown:
+            errs.append(f"{k}: claves desconocidas {sorted(unknown)}")
+        for f in ("significado", "lectura", "mnemo_significado"):
+            if not c.get(f):
+                errs.append(f"{k}: falta «{f}»")
+        if not isinstance(c.get("componentes"), list):
+            errs.append(f"{k}: «componentes» debe ser una lista (vacía si no se descompone)")
+        text_problems(k, "significado", c.get("significado"), errs, 40)
+        for f, n in (("mnemo_significado", 260), ("mnemo_lectura", 220), ("mnemo_lectura2", 220),
+                     ("motivo_lectura", 300), ("notas", 400), ("origen", 160)):
+            text_problems(k, f, c.get(f), errs, n)
+        for f in ("mnemo_significado", "mnemo_lectura", "mnemo_lectura2"):
+            if c.get(f) and ETYMO.search(c[f]):
+                errs.append(f"{k}: «{f}» presenta la mnemotecnia como etimología; lo histórico va en «origen»")
+        for f in ("secundarios", "aceptadas_extra", "similares"):
+            if c.get(f) is not None and not isinstance(c[f], list):
+                errs.append(f"{k}: «{f}» debe ser una lista")
+        for f in ("lectura", "lectura2"):
+            v = c.get(f)
+            if v and not KANA.match(str(v).replace(".", "")):
+                errs.append(f"{k}: «{f}» debe ir en kana (con punto antes del okurigana): {v}")
+        exs = c.get("ejemplos") or []
+        if len(exs) < 2:
+            warns.append(f"{k}: solo {len(exs)} ejemplo(s) para la lectura objetivo")
+        if c.get("lectura2") and not c.get("ejemplos2"):
+            errs.append(f"{k}: tiene «lectura2» pero no «ejemplos2»")
+        for f in ("ejemplos", "ejemplos2"):
+            for e in c.get(f) or []:
+                if not (isinstance(e, list) and len(e) == 3 and all(isinstance(x, str) and x for x in e)):
+                    errs.append(f"{k}: ejemplo mal formado {e} (debe ser [palabra, lectura, significado])")
+        names = c.get("componentes_nombres") or {}
+        if set(names) - set(c.get("componentes") or []):
+            errs.append(f"{k}: «componentes_nombres» nombra algo que no está en «componentes»")
+        if pkt.get(k):
+            kvg = {x["c"] for x in pkt[k]["componentes_kanjivg"]}
+            other = [x for x in c.get("componentes") or [] if x not in kvg]
+            if other:
+                warns.append(f"{k}: componentes distintos de KanjiVG {other} (KanjiVG: {sorted(kvg)})")
+
+    # Comprobaciones del build sobre todo lo curado hasta ahora (incluido este archivo).
+    build.PARTIAL = True
+    build.errors.clear()
+    build.warnings.clear()
+    src, vocab, cur, rad = build.load()  # incluye este archivo (está en data/curado/kanji/)
+    if path.parent != build.CURADO / "kanji":
+        errs.append(f"El lote debe estar en {build.CURADO / 'kanji'}")
+    items = build.build_items(src, vocab, cur, rad)
+    build.collisions(items)
+    mine = set(data)
+    pat = re.compile("|".join(re.escape(k) for k in mine)) if mine else None
+    for e in build.errors:
+        if pat and pat.search(e) and "radical nº" not in e:
+            errs.append(e)
+    for w in build.warnings:
+        if pat and pat.search(w):
+            warns.append(w)
+    return errs, warns
+
+
+def check_comp_file(path: Path) -> tuple[list, list]:
+    errs, warns = [], []
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    tmp = Path(tempfile.mkdtemp())
+    for ch, c in data.items():
+        if not isinstance(c, dict):
+            errs.append(f"{ch}: la entrada no es un diccionario")
+            continue
+        unknown = set(c) - COMP_KEYS
+        if unknown:
+            errs.append(f"{ch}: claves desconocidas {sorted(unknown)}")
+        for f in ("nombre", "aceptadas", "mnemotecnia", "svg_de"):
+            if not c.get(f):
+                errs.append(f"{ch}: falta «{f}»")
+        if c.get("aceptadas") and (not isinstance(c["aceptadas"], list) or c.get("nombre") not in c["aceptadas"]):
+            errs.append(f"{ch}: «aceptadas» debe ser una lista que incluya el nombre")
+        text_problems(ch, "nombre", c.get("nombre"), errs, 30)
+        text_problems(ch, "descripcion", c.get("descripcion"), errs, 220)
+        text_problems(ch, "mnemotecnia", c.get("mnemotecnia"), errs, 200)
+        if c.get("mnemotecnia") and ETYMO.search(c["mnemotecnia"]):
+            errs.append(f"{ch}: la mnemotecnia se presenta como etimología")
+        if c.get("svg_de") and not build.component_svg(ch, c["svg_de"], tmp / "x.svg"):
+            errs.append(f"{ch}: no se puede extraer del SVG de {c['svg_de']}")
+    return errs, warns
+
+
+def check_radicals(path: Path) -> tuple[list, list]:
+    errs = []
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    missing = [n for n in range(1, 215) if n not in data]
+    if missing:
+        errs.append(f"Faltan radicales: {missing}")
+    for n, r in data.items():
+        if not (isinstance(r, dict) and r.get("forma") and r.get("nombre")):
+            errs.append(f"Radical {n}: faltan «forma» o «nombre»")
+    return errs, []
+
+
+def main() -> int:
+    if len(sys.argv) != 2:
+        print(__doc__)
+        return 2
+    path = Path(sys.argv[1]).resolve()
+    if path.name == "radicales.yaml":
+        errs, warns = check_radicals(path)
+    elif path.parent.name == "componentes":
+        errs, warns = check_comp_file(path)
+    else:
+        errs, warns = check_kanji_file(path)
+    for w in warns:
+        print("AVISO", w)
+    for e in errs:
+        print("ERROR", e)
+    print(f"{len(errs)} errores, {len(warns)} avisos")
+    return 1 if errs else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

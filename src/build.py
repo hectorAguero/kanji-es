@@ -25,7 +25,7 @@ BUILD = ROOT / "build"
 DIST = ROOT / "dist"
 TPL = ROOT / "src" / "templates"
 KVG = ROOT / "sources" / "kvg" / "kanji"
-VERSION = "0.2.0-prototipo"
+VERSION = "0.3.0"
 
 # Identificadores estables: no cambiarlos nunca o se perdería la correspondencia con el progreso.
 MODEL_KANJI_ID = 1764219001
@@ -39,6 +39,11 @@ HIRA_TO_KATA = {v: k for k, v in KATA_TO_HIRA.items()}
 VOICE = dict(zip("かきくけこさしすせそたちつてとはひふへほ", "がぎぐげござじずぜぞだぢづでどばびぶべぼ"))
 VOICE_P = dict(zip("はひふへほ", "ぱぴぷぺぽ"))
 
+# PARTIAL: validación de un lote suelto; los kanji Jōyō aún sin curar cuentan como definidos.
+PARTIAL = False
+CURADO = ROOT / "data" / "curado"
+ESTADO_PROTOTIPO = "Revisado (prototipo)"
+ESTADO_LOTE = "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo"
 errors: list[str] = []
 warnings: list[str] = []
 checks: list[str] = []
@@ -70,6 +75,11 @@ def forms(r: str) -> set[str]:
 
 def strip_accents(s: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def fold(s: str) -> str:
+    """Clave de comparación de significados: sin tildes ni ñ (como compara la tarjeta)."""
+    return strip_accents(norm_meaning(s))
 
 
 def norm_meaning(s: str) -> str:
@@ -187,8 +197,25 @@ def component_svg(comp: str, parent: str, out: Path, color: str = "#ffffff") -> 
 def load():
     src = json.loads((BUILD / "kanji_fuentes.json").read_text(encoding="utf-8"))
     vocab = json.loads((BUILD / "vocab_index.json").read_text(encoding="utf-8"))
-    cur = yaml.safe_load((ROOT / "data" / "curado" / "prototipo.yaml").read_text(encoding="utf-8"))
-    rad = yaml.safe_load((ROOT / "data" / "curado" / "radicales.yaml").read_text(encoding="utf-8"))
+    cur = yaml.safe_load((CURADO / "prototipo.yaml").read_text(encoding="utf-8"))
+    for c in cur["kanji"].values():
+        c["_estado"], c["_lote"] = ESTADO_PROTOTIPO, "prototipo"
+    # Componentes y kanji del mazo completo, en archivos por lote. El prototipo tiene prioridad.
+    for f in sorted((CURADO / "componentes").glob("*.yaml")):
+        for ch, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items():
+            cur["componentes"].setdefault(ch, c)
+    for f in sorted((CURADO / "kanji").glob("*.yaml")):
+        for k, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items():
+            if k in cur["kanji"]:
+                if cur["kanji"][k]["_lote"] != "prototipo":
+                    errors.append(f"{k}: definido en dos lotes ({cur['kanji'][k]['_lote']} y {f.stem})")
+                continue
+            c["_estado"], c["_lote"] = c.get("estado") or ESTADO_LOTE, f.stem
+            cur["kanji"][k] = c
+    # Un carácter que ya es kanji del mazo no se repite como componente (舌 en el prototipo).
+    for ch in [ch for ch in cur["componentes"] if ch in cur["kanji"]]:
+        del cur["componentes"][ch]
+    rad = yaml.safe_load((CURADO / "radicales.yaml").read_text(encoding="utf-8"))
     return src, vocab, cur, rad
 
 
@@ -257,10 +284,12 @@ def build_items(src, vocab, cur, rad):
         if not r:
             errors.append(f"{k}: falta el nombre del radical nº {s['radical_clasico']}")
         for comp in c.get("componentes") or []:
-            if comp not in kanji_cur and comp not in comps:
+            if comp == k:
+                errors.append(f"{k}: se incluye a sí mismo como componente")
+            elif comp not in kanji_cur and comp not in comps and not (PARTIAL and comp in kd):
                 errors.append(f"{k}: el componente {comp} no está definido")
         for sk in c.get("similares") or []:
-            if sk not in kanji_cur:
+            if sk not in kanji_cur and not (PARTIAL and sk in kd):
                 errors.append(f"{k}: el kanji similar {sk} no está en el mazo")
         items[k] = {"tipo": "kanji", "k": k, "cur": c, "src": s, "acc": acc, "targets": targets, "types": types,
                     "variants": variants, "ex1": ex1, "ex2": ex2, "rad": r}
@@ -272,13 +301,24 @@ def build_items(src, vocab, cur, rad):
 
 def collisions(items):
     seen: dict[str, list[str]] = {}
+    primary: dict[str, list[str]] = {}
     for it in items.values():
-        for a in it["acc"]:
-            seen.setdefault(norm_meaning(a), []).append(f"{it['k']}({it['tipo'][0]})")
+        for a in dict.fromkeys(fold(x) for x in it["acc"]):
+            seen.setdefault(a, []).append(f"{it['k']}({it['tipo'][0]})")
+        if it["tipo"] == "kanji":
+            primary.setdefault(fold(it["acc"][0]), []).append(it["k"])
+    for a, ks in primary.items():
+        if len(ks) > 1:
+            errors.append(f"Significado principal repetido: «{a}» → {ks}")
     for a, ks in seen.items():
         kanji_only = [x for x in ks if x.endswith("(k)")]
         if len(kanji_only) > 1:
-            errors.append(f"Respuesta aceptada compartida por varios kanji: «{a}» → {kanji_only}")
+            owners = primary.get(a, [])
+            others = [x for x in kanji_only if x[:-3] not in owners]
+            if owners and others:
+                errors.append(f"«{a}» es el significado principal de {owners[0]} y también se acepta en {others}")
+            elif not owners:
+                warnings.append(f"Respuesta secundaria compartida por varios kanji: «{a}» → {kanji_only}")
         elif len(ks) > 1:
             warnings.append(f"Respuesta compartida entre kanji y componente (tarjetas distintas, sin conflicto): «{a}» → {ks}")
     # Formas sin tilde que coinciden con otra respuesta aceptada de otro elemento.
@@ -465,7 +505,7 @@ def kanji_record(items, k, level, ambig):
         "Sinónimos personales": "",
         "Fuentes": SOURCES_KANJI,
         "Licencia": LICENSE,
-        "Estado de revisión": "Revisado (prototipo)",
+        "Estado de revisión": c.get("_estado", ESTADO_LOTE),
         "Datos de validación": safe_json(val),
     }
     return rec

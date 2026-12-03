@@ -156,10 +156,10 @@ def reading_usage(joyo: dict, pri: dict) -> tuple[dict[str, dict], dict]:
                 continue
             r = hira(rt)
             usage[ruby][r] += p["score"]
-            examples[ruby][r].append((p["score"], item["text"], item["reading"], p["spa"], p["id"]))
+            examples[ruby][r].append((p["score"], item["text"], item["reading"], p["spa"], p["eng"], p["id"]))
     out = {}
     for k in joyo:
-        ex = {r: [dict(palabra=t, lectura=rd, es=s, jmdict=i) for _, t, rd, s, i in sorted(v, key=lambda x: (-x[0], len(x[1])))[:6]]
+        ex = {r: [dict(palabra=t, lectura=rd, es=s, en=e, jmdict=i, puntos=sc) for sc, t, rd, s, e, i in sorted(v, key=lambda x: (-x[0], len(x[1])))[:8]]
               for r, v in examples[k].items()}
         out[k] = {"uso_lecturas": dict(usage[k].most_common()), "ejemplos_por_lectura": ex}
     return out, index
