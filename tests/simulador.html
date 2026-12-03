@@ -13,7 +13,7 @@
  <select id="sim-card"></select>
  <button id="sim-prev">◀</button><button id="sim-next">▶</button>
  <label><input type="checkbox" id="sim-night"> Modo oscuro</label>
- <select id="sim-plat"><option value="desktop">Anki Desktop (pycmd)</option><option value="android">AnkiDroid (buttonAnswerEase)</option><option value="ios">AnkiMobile (sin API)</option></select>
+ <select id="sim-plat"><option value="desktop">Anki Desktop (pycmd)</option><option value="android">AnkiDroid (buttonAnswerEase)</option><option value="ios">AnkiMobile (sin API)</option><option value="web">AnkiWeb (sin caja nativa)</option></select>
 </div>
 <div id="qa"></div>
 <div id="sim-bottom"></div>
@@ -37,14 +37,16 @@ function setQA(h){
 function platform(){
   var p = document.getElementById('sim-plat').value;
   delete window.pycmd; delete window.buttonAnswerEase1; delete window.buttonAnswerEase2; delete window.buttonAnswerEase3; delete window.buttonAnswerEase4;
-  document.documentElement.className = p === 'ios' ? 'iphone' : p === 'android' ? 'android' : 'mac';
+  document.documentElement.className = p === 'ios' ? 'iphone' : p === 'android' ? 'android' : p === 'web' ? '' : 'mac';
   if (p === 'desktop') window.pycmd = function(c){ log('pycmd(' + c + ')'); if (c === 'ans') showAnswer(); else if (c.indexOf('ease') === 0) answered(+c.slice(4)); };
   if (p === 'android') [1,2,3,4].forEach(function(n){ window['buttonAnswerEase' + n] = function(){ log('buttonAnswerEase' + n + '()'); answered(n); }; });
 }
 var typed = '';
 function showQuestion(){
   state = 'question'; platform();
-  var c = CARDS[cur]; setQA(c.q);
+  var c = CARDS[cur];
+  var web = document.getElementById('sim-plat').value === 'web';
+  setQA(web ? c.q.replace(/<center>\s*<input type=text id=typeans[^>]*><\/center>/, '') : c.q);
   var i = document.getElementById('typeans'); if (i) i.focus();
   document.getElementById('sim-bottom').innerHTML = '<button onclick="showAnswer()">Mostrar respuesta</button>';
   document.getElementById('sim-card').value = cur;
@@ -54,7 +56,8 @@ function showAnswer(){
   var i = document.getElementById('typeans'); typed = i ? i.value : '';
   state = 'answer';
   var c = CARDS[cur];
-  setQA(c.a.replace(/\[\[type:.+?\]\]/, compare(c.expected, typed)));
+  var web = document.getElementById('sim-plat').value === 'web';
+  setQA(c.a.replace(/\[\[type:.+?\]\]/, web ? '' : compare(c.expected, typed)));
   var names = ['Otra vez','Difícil','Bien','Fácil'];
   document.getElementById('sim-bottom').innerHTML = names.map(function(n,k){ return '<button onclick="answered(' + (k+1) + ')">' + n + '</button>'; }).join('');
 }

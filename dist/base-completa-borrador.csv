@@ -1,12 +1,12 @@
 Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lectura_objetivo_propuesta,lectura_objetivo_2_propuesta,uso_lecturas,componentes_kanjivg,fonetico_kanjivg,jlpt_waller,freq_prensa,estado,orden_propuesto,nivel_propuesto
-人,K-04eba,1,2,ジン、ニン,ひと、-り、-と,persona,persona,じん,にん,"{""じん"": 784, ""にん"": 483, ""ひと"": 200}",,,5,7,borrador automático (sin revisar),1,1
+人,K-04eba,1,2,ジン、ニン,ひと、-り、-と,persona,persona,じん,,"{""じん"": 784, ""にん"": 483, ""ひと"": 200}",,,5,7,borrador automático (sin revisar),1,1
 日,K-065e5,1,4,ニチ、ジツ,ひ、-び、-か,día,día; solar; Japón; sol; rayo de sol,にち,ひ,"{""にち"": 398, ""ひ"": 250, ""じつ"": 183}",,,5,1,borrador automático (sin revisar),2,1
 大,K-05927,1,3,ダイ、タイ,おお-、おお(きい)、-おお(いに),grande,grande; muy; mucho,だい,おお,"{""だい"": 546, ""たい"": 397, ""おお"": 360}",,,5,8,borrador automático (sin revisar),3,1
 一,K-04e00,1,1,イチ、イツ,ひと-、ひと(つ),uno,uno; 1,いち,,"{""いち"": 1292, ""ひと"": 160, ""いつ"": 75}",,,5,41,borrador automático (sin revisar),4,1
 上,K-04e0a,1,3,ジョウ、ショウ、シャン,うえ、-うえ、うわ-、かみ、あ(げる)、-あ(げる)、あ(がる)、-あ(がる)、あ(がり)、-あ(がり)、のぼ(る)、のぼ(り)、のぼ(せる)、のぼ(す)、たてまつ(る),arriba,arriba; encima; parte superior; cima; superficie,じょう,あ(げる),"{""じょう"": 462, ""あ"": 348, ""うわ"": 52, ""うえ"": 45, ""のぼ"": 31, ""かみ"": 30, ""しょう"": 10}",卜 一,,5,21,borrador automático (sin revisar),5,1
 行,K-0884c,2,6,コウ、ギョウ、アン,い(く)、ゆ(く)、-ゆ(き)、-ゆき、-い(き)、-いき、おこな(う)、おこ(なう),ir,ir; fila; línea (texto); ocurrencia; conducta; realizar; llevar a cabo; ocurrir,こう,,"{""こう"": 547, ""ぎょう"": 140, ""ゆ"": 99, ""い"": 73, ""おこな"": 12, ""あん"": 4}",彳,,5,14,borrador automático (sin revisar),6,1
 子,K-05b50,1,3,シ、ス、ツ,こ、-こ、ね,chiquillo,chiquillo; niño,し,こ,"{""し"": 441, ""こ"": 208, ""す"": 26, ""ね"": 2}",,,5,72,borrador automático (sin revisar),7,1
-月,K-06708,1,4,ゲツ、ガツ,つき,mes,mes; luna,げつ,がつ,"{""げつ"": 190, ""がつ"": 114, ""つき"": 69}",,,5,3,borrador automático (sin revisar),8,1
+月,K-06708,1,4,ゲツ、ガツ,つき,mes,mes; luna,げつ,つき,"{""げつ"": 190, ""がつ"": 114, ""つき"": 69}",,,5,3,borrador automático (sin revisar),8,1
 手,K-0624b,1,4,シュ、ズ,て、て-、-て、た-,mano,mano,て,,"{""て"": 827, ""しゅ"": 201, ""た"": 4}",,,4,27,borrador automático (sin revisar),9,1
 生,K-0751f,1,5,セイ、ショウ,い(きる)、い(かす)、い(ける)、う(まれる)、うま(れる)、う(まれ)、うまれ、う(む)、お(う)、は(える)、は(やす)、き、なま、なま-、な(る)、な(す)、む(す)、-う,vida,vida; nacimiento; vivir; existir; nacer; dar a luz; puro; crudo,せい,,"{""せい"": 570, ""しょう"": 102, ""い"": 95, ""なま"": 45, ""う"": 28, ""は"": 16, ""き"": 13, ""お"": 8, ""な"": 7}",,,5,31,borrador automático (sin revisar),10,1
 入,K-05165,1,2,ニュウ、ジュ,い(る)、-い(る)、-い(り)、い(れる)、-い(れ)、はい(る),entrar,entrar; insertar; admitir; introducir; meter,にゅう,い(る),"{""にゅう"": 415, ""い"": 292, ""はい"": 32, ""じゅ"": 2}",,,5,71,borrador automático (sin revisar),11,1
@@ -25,7 +25,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 自,K-081ea,2,6,ジ、シ,みずか(ら)、おの(ずから)、おの(ずと),uno mismo,uno mismo; por sí mismo; auto-,じ,,"{""じ"": 608, ""し"": 40, ""みずか"": 7, ""おの"": 2}",目,,4,79,borrador automático (sin revisar),24,1
 力,K-0529b,1,2,リョク、リキ、リイ,ちから,potencia,potencia; poder; fuerza; energía; vigor; énfasis,りょく,,"{""りょく"": 467, ""りき"": 83, ""ちから"": 37}",,,4,176,borrador automático (sin revisar),25,1
 代,K-04ee3,3,5,ダイ、タイ,か(わる)、かわ(る)、かわ(り)、か(わり)、-がわ(り)、-が(わり)、か(える)、よ、しろ,generación,generación; reinado; sustituir; reemplazar; relevar,だい,,"{""だい"": 342, ""か"": 39, ""たい"": 18, ""よ"": 17, ""しろ"": 6}",亻 弋,弋,4,109,borrador automático (sin revisar),26,1
-後,K-05f8c,2,9,ゴ、コウ,のち、うし(ろ)、うしろ、あと、おく(れる),después,después; atrás; detrás; retrasarse,ご,こう,"{""ご"": 146, ""こう"": 138, ""あと"": 61, ""うし"": 29, ""のち"": 3, ""おく"": 2}",彳 幺 夂,,5,23,borrador automático (sin revisar),27,1
+後,K-05f8c,2,9,ゴ、コウ,のち、うし(ろ)、うしろ、あと、おく(れる),después,después; atrás; detrás; retrasarse,ご,あと,"{""ご"": 146, ""こう"": 138, ""あと"": 61, ""うし"": 29, ""のち"": 3, ""おく"": 2}",彳 幺 夂,,5,23,borrador automático (sin revisar),27,1
 川,K-05ddd,1,3,セン,かわ,arroyo,arroyo; río,かわ,,"{""かわ"": 103, ""せん"": 28}",,,5,130,borrador automático (sin revisar),28,1
 学,K-05b66,1,8,ガク,まな(ぶ),estudio,estudio; aprendizaje; ciencia; estudiar,がく,,"{""がく"": 890, ""まな"": 8}",⺍ 冖 子,,5,69,borrador automático (sin revisar),29,1
 三,K-04e09,1,3,サン、ゾウ,み、み(つ)、みっ(つ),tres,tres; 3,さん,,"{""さん"": 309, ""み"": 29, ""みっ"": 9}",一 一 一,,5,232,borrador automático (sin revisar),30,1
@@ -43,7 +43,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 事,K-04e8b,3,8,ジ、ズ,こと、つか(う)、つか(える),cosa,cosa; hecho; asunto; acción,じ,,"{""じ"": 591, ""こと"": 119}",口 ⺕ 亅,,4,10,borrador automático (sin revisar),42,2
 合,K-05408,2,6,ゴウ、ガッ、カッ,あ(う)、-あ(う)、あ(い)、あい-、-あ(い)、-あい、あ(わす)、あ(わせる)、-あ(わせる),adecuado,adecuado; apropiado; correcto; sentar bien; ser adecuado; ser correcto; hacer juego,あ(う),ごう,"{""あ"": 388, ""ごう"": 326, ""あい"": 119, ""がっ"": 65, ""かっ"": 5}",人 一 口,,3,30,borrador automático (sin revisar),43,2
 同,K-0540c,2,6,ドウ,おな(じ),mismo,mismo; igual; compañero; idéntico; similar,どう,,"{""どう"": 478, ""おな"": 11}",冂 一 口,,4,18,borrador automático (sin revisar),44,2
-世,K-04e16,3,5,セイ、セ、ソウ,よ,generación,generación; mundo; edad,せ,せい,"{""せ"": 174, ""せい"": 105, ""よ"": 35}",廿,,4,195,borrador automático (sin revisar),45,2
+世,K-04e16,3,5,セイ、セ、ソウ,よ,generación,generación; mundo; edad,せ,,"{""せ"": 174, ""せい"": 105, ""よ"": 35}",廿,,4,195,borrador automático (sin revisar),45,2
 水,K-06c34,1,4,スイ,みず、みず-,agua,agua,すい,みず,"{""すい"": 593, ""みず"": 183}",,,5,219,borrador automático (sin revisar),46,2
 明,K-0660e,2,8,メイ、ミョウ、ミン,あ(かり)、あか(るい)、あか(るむ)、あか(らむ)、あき(らか)、あ(ける)、-あ(け)、あ(く)、あ(くる)、あ(かす),luz,luz; brillo; claridad; listo; inteligente; claro; luminoso; iluminar; aclarar,めい,,"{""めい"": 280, ""あ"": 62, ""みょう"": 33, ""あき"": 7, ""あか"": 7}",日 月,,4,54,borrador automático (sin revisar),47,2
 化,K-05316,3,4,カ、ケ,ば(ける)、ば(かす)、ふ(ける)、け(する),cambiar,cambiar; transformarse; modificarse; disfrazarse,か,,"{""か"": 400, ""け"": 20, ""ば"": 17}",亻 匕,,3,203,borrador automático (sin revisar),48,2
@@ -60,7 +60,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 少,K-05c11,2,4,ショウ,すく(ない)、すこ(し),poco,poco; pequeño; un poco; apenas,しょう,,"{""しょう"": 111, ""すく"": 23, ""すこ"": 13}",小 丿,,4,280,borrador automático (sin revisar),59,2
 十,K-05341,1,2,ジュウ、ジッ、ジュッ,とお、と、そ,diez,diez; 10,じゅう,,"{""じゅう"": 284, ""そ"": 25, ""じっ"": 12, ""と"": 9, ""じゅっ"": 9, ""とお"": 8}",,,5,553,borrador automático (sin revisar),60,2
 天,K-05929,1,4,テン,あまつ、あめ、あま-,paraíso,paraíso; cielo; imperial,てん,,"{""てん"": 315, ""あま"": 13}",一 大,,5,305,borrador automático (sin revisar),61,2
-万,K-04e07,2,3,マン、バン,よろず,diez mil,diez mil; muchos,まん,ばん,"{""まん"": 88, ""ばん"": 75, ""よろず"": 2}",一,,5,124,borrador automático (sin revisar),62,2
+万,K-04e07,2,3,マン、バン,よろず,diez mil,diez mil; muchos,まん,,"{""まん"": 88, ""ばん"": 75, ""よろず"": 2}",一,,5,124,borrador automático (sin revisar),62,2
 部,K-090e8,3,11,ブ,-べ,sección,sección; departamento; parte; copia,ぶ,,"{""ぶ"": 374}",咅 ⻏,立口/否V,3,37,borrador automático (sin revisar),63,2
 発,K-0767a,3,9,ハツ、ホツ,た(つ)、あば(く)、おこ(る)、つか(わす)、はな(つ),abrir,abrir; exponer; suceder,はつ,,"{""はつ"": 550, ""ほつ"": 48}",癶 二 儿,癶,4,15,borrador automático (sin revisar),64,2
 東,K-06771,2,8,トウ,ひがし,Este,Este,とう,ひがし,"{""とう"": 138, ""ひがし"": 59}",木 日,,5,25,borrador automático (sin revisar),65,2
@@ -69,7 +69,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 公,K-0516c,2,4,コウ、ク,おおやけ,público,público; imparcial; oficial,こう,,"{""こう"": 503, ""く"": 3, ""おおやけ"": 2}",八 厶,,4,118,borrador automático (sin revisar),68,2
 死,K-06b7b,3,6,シ,し(ぬ)、し(に-),muerte,muerte; morir,し,,"{""し"": 290}",歹 匕,,4,55,borrador automático (sin revisar),69,2
 土,K-0571f,1,3,ド、ト,つち,suelo,suelo; tierra; Turquía,ど,,"{""ど"": 236, ""つち"": 34, ""と"": 11}",,,5,389,borrador automático (sin revisar),70,2
-地,K-05730,2,6,チ、ジ,,suelo,suelo; tierra; terreno; posición,ち,じ,"{""ち"": 674, ""じ"": 204}",土 也,也,4,24,borrador automático (sin revisar),71,2
+地,K-05730,2,6,チ、ジ,,suelo,suelo; tierra; terreno; posición,ち,,"{""ち"": 674, ""じ"": 204}",土 也,也,4,24,borrador automático (sin revisar),71,2
 社,K-0793e,2,7,シャ,やしろ,compañía,compañía; asociación; sociedad; santuario shintoísta,しゃ,,"{""しゃ"": 430, ""やしろ"": 4}",礻 土,土,4,19,borrador automático (sin revisar),72,2
 工,K-05de5,2,3,コウ、ク、グ,,construcción,construcción; fabricación; obrero,こう,,"{""こう"": 224, ""く"": 33}",,,4,322,borrador automático (sin revisar),73,3
 太,K-0592a,2,4,タイ、タ,ふと(い)、ふと(る),grande,grande; gordo; grueso; engordar,たい,ふと(い),"{""たい"": 78, ""ふと"": 27, ""た"": 4}",大 丶,,3,382,borrador automático (sin revisar),74,3
@@ -80,9 +80,9 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 定,K-05b9a,3,8,テイ、ジョウ,さだ(める)、さだ(まる)、さだ(か),determinar,determinar; establecer; decidir,てい,,"{""てい"": 474, ""じょう"": 48, ""さだ"": 24}",宀 疋,正,3,38,borrador automático (sin revisar),79,3
 高,K-09ad8,2,10,コウ,たか(い)、たか、-だか、たか(まる)、たか(める),alto,alto; caro; sobresaliente; elevar; levantar,こう,たか(い),"{""こう"": 374, ""たか"": 167}",亠 口 冋,,5,51,borrador automático (sin revisar),80,3
 在,K-05728,5,6,ザイ,あ(る),existir,existir; pueblo natal; alrededores; ser,ざい,,"{""ざい"": 195, ""あ"": 12}",亻 土,,3,168,borrador automático (sin revisar),81,3
-台,K-053f0,2,5,ダイ、タイ,うてな、われ、つかさ,estante,estante; banco; tribuna; pedestal; contador para maquinas y vehículos,だい,たい,"{""だい"": 136, ""たい"": 52}",厶 口,厶,4,65,borrador automático (sin revisar),82,3
+台,K-053f0,2,5,ダイ、タイ,うてな、われ、つかさ,estante,estante; banco; tribuna; pedestal; contador para maquinas y vehículos,だい,,"{""だい"": 136, ""たい"": 52}",厶 口,厶,4,65,borrador automático (sin revisar),82,3
 止,K-06b62,2,4,シ,と(まる)、-ど(まり)、と(める)、-と(める)、-ど(め)、とど(める)、とど(め)、とど(まる)、や(める)、や(む)、-や(む)、よ(す)、-さ(す)、-さ(し),parar,parar; cesar; dejar de hacer; detenerse; pararse; detener,と(まる),し,"{""と"": 89, ""し"": 87, ""や"": 5, ""よ"": 2, ""とど"": 2}",卜,,4,133,borrador automático (sin revisar),83,3
-正,K-06b63,1,5,セイ、ショウ,ただ(しい)、ただ(す)、まさ、まさ(に),correcto,correcto; justo; arreglar; enderezar,せい,しょう,"{""せい"": 239, ""しょう"": 78, ""ただ"": 6, ""まさ"": 4}",一 止,,4,175,borrador automático (sin revisar),84,3
+正,K-06b63,1,5,セイ、ショウ,ただ(しい)、ただ(す)、まさ、まさ(に),correcto,correcto; justo; arreglar; enderezar,せい,,"{""せい"": 239, ""しょう"": 78, ""ただ"": 6, ""まさ"": 4}",一 止,,4,175,borrador automático (sin revisar),84,3
 性,K-06027,5,8,セイ、ショウ,さが,sexo,sexo; género; naturaleza; temperamento,せい,,"{""せい"": 400, ""しょう"": 45}",忄 生,生,3,76,borrador automático (sin revisar),85,3
 氏,K-06c0f,4,4,シ,うじ、-うじ,apellido,apellido; clan; señor,し,うじ,"{""し"": 38, ""うじ"": 13}",,,1,52,borrador automático (sin revisar),86,3
 民,K-06c11,4,5,ミン,たみ,gente,gente; pueblo,みん,,"{""みん"": 416, ""たみ"": 5}",氏,,3,83,borrador automático (sin revisar),87,3
@@ -105,7 +105,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 京,K-04eac,2,8,キョウ、ケイ、キン,みやこ,capital,capital,きょう,,"{""きょう"": 49, ""けい"": 13}",亠 口 小,,4,49,borrador automático (sin revisar),104,3
 有,K-06709,3,6,ユウ、ウ,あ(る),existir,existir; poseer; tener; ser,ゆう,,"{""ゆう"": 305, ""あ"": 31, ""う"": 13}",月,,4,290,borrador automático (sin revisar),105,3
 決,K-06c7a,3,7,ケツ,き(める)、-ぎ(め)、き(まる)、さ(く),decidir,decidir; fijar; quedar decidido,けつ,,"{""けつ"": 251, ""き"": 72}",氵 夬,夬,3,58,borrador automático (sin revisar),106,3
-夫,K-0592b,4,4,フ、フウ、ブ,おっと、それ,marido,marido; hombre; esposo,ふ,ふう,"{""ふ"": 46, ""ふう"": 20, ""おっと"": 7}",大,,3,497,borrador automático (sin revisar),107,3
+夫,K-0592b,4,4,フ、フウ、ブ,おっと、それ,marido,marido; hombre; esposo,ふ,,"{""ふ"": 46, ""ふう"": 20, ""おっと"": 7}",大,,3,497,borrador automático (sin revisar),107,3
 身,K-08eab,3,7,シン,み,cuerpo,cuerpo; uno mismo; posición,しん,み,"{""しん"": 230, ""み"": 168}",,,,328,borrador automático (sin revisar),108,3
 与,K-04e0e,8,3,ヨ,あた(える)、あずか(る)、くみ(する)、ともに,otorgar,otorgar; conceder; proveer; unir fuerzas,よ,,"{""よ"": 73, ""あた"": 7}",一,,3,363,borrador automático (sin revisar),109,4
 五,K-04e94,1,4,ゴ,いつ、いつ(つ),cinco,cinco; 5,ご,,"{""ご"": 91, ""いつ"": 18}",二,,5,506,borrador automático (sin revisar),110,4
@@ -130,7 +130,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 予,K-04e88,3,4,ヨ、シャ,あらかじ(め),de antemano,de antemano; previo,よ,,"{""よ"": 177, ""あらかじ"": 2}",マ 了,,3,132,borrador automático (sin revisar),129,4
 売,K-058f2,2,7,バイ,う(る)、う(れる),vender,vender; ensanchar; propagar; ser vendido,ばい,う(る),"{""ばい"": 143, ""う"": 132}",士 冖 儿,,4,29,borrador automático (sin revisar),130,4
 位,K-04f4d,4,7,イ,くらい、ぐらい,grado,grado; posición; aproximadamente; trono,い,,"{""い"": 138, ""くらい"": 10}",亻 立,,3,161,borrador automático (sin revisar),131,4
-丁,K-04e01,3,2,チョウ、テイ、チン、トウ、チ,ひのと,barrio,barrio; distrito; hoja,ちょう,てい,"{""ちょう"": 30, ""てい"": 16}",一 亅,,1,766,borrador automático (sin revisar),132,4
+丁,K-04e01,3,2,チョウ、テイ、チン、トウ、チ,ひのと,barrio,barrio; distrito; hoja,ちょう,,"{""ちょう"": 30, ""てい"": 16}",一 亅,,1,766,borrador automático (sin revisar),132,4
 町,K-0753a,1,7,チョウ,まち,pueblo,pueblo; ciudad; bloque; calle,まち,ちょう,"{""まち"": 63, ""ちょう"": 49}",田 丁,丁,4,211,borrador automático (sin revisar),133,4
 可,K-053ef,5,5,カ、コク,-べ(き)、-べ(し),bueno,bueno; aprobación; posible; poder hacer,か,,"{""か"": 122}",丁 口,,,237,borrador automático (sin revisar),134,4
 打,K-06253,3,5,ダ、ダース,う(つ)、う(ち-)、ぶ(つ),golpear,golpear; pegar,だ,う(つ),"{""だ"": 162, ""う"": 154}",扌 丁,丁,3,271,borrador automático (sin revisar),135,4
@@ -152,7 +152,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 和,K-0548c,3,8,ワ、オ、カ,やわ(らぐ)、やわ(らげる)、なご(む)、なご(やか)、あ(える),armonía,armonía; paz; estilo japonés; suavizar; calmar; tranquilo; armonioso,わ,,"{""わ"": 245, ""なご"": 9, ""やわ"": 8, ""か"": 6, ""お"": 4, ""あ"": 2}",禾 口,禾,3,226,borrador automático (sin revisar),151,5
 連,K-09023,4,10,レン,つら(なる)、つら(ねる)、つ(れる)、-づ(れ),unir,unir; acompañar; estar junto; grupo; agrupar,れん,,"{""れん"": 259, ""つ"": 51, ""つら"": 9}",車 ⻌,,3,46,borrador automático (sin revisar),152,5
 光,K-05149,2,6,コウ,ひか(る)、ひかり,rayo,rayo; luz; paisaje; honor; brillar; brillo,こう,,"{""こう"": 138, ""ひか"": 11, ""ひかり"": 7}",⺌ 兀,,3,498,borrador automático (sin revisar),153,5
-示,K-0793a,5,5,ジ、シ,しめ(す),mostrar,mostrar; enseñar; indicar; revelar,じ,し,"{""じ"": 93, ""し"": 31, ""しめ"": 19}",,,3,254,borrador automático (sin revisar),154,5
+示,K-0793a,5,5,ジ、シ,しめ(す),mostrar,mostrar; enseñar; indicar; revelar,じ,,"{""じ"": 93, ""し"": 31, ""しめ"": 19}",,,3,254,borrador automático (sin revisar),154,5
 形,K-05f62,2,7,ケイ、ギョウ,かた、-がた、かたち、なり,forma,forma; figura; tipo,けい,かた,"{""けい"": 184, ""かた"": 62, ""ぎょう"": 24, ""かたち"": 10}",开 彡,幵,3,427,borrador automático (sin revisar),155,5
 又,K-053c8,8,2,ユウ,また、また-、また(の-),otra vez,otra vez; además; por otra parte; otro; distinto,また,,"{""また"": 7}",,,1,807,borrador automático (sin revisar),156,5
 度,K-05ea6,3,9,ド、ト、タク,たび、-た(い),grado,grado; vez; veces,ど,,"{""ど"": 319, ""たび"": 25, ""たく"": 10, ""と"": 3}",广 廿 又,庶1T,4,91,borrador automático (sin revisar),157,5
@@ -161,7 +161,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 及,K-053ca,8,3,キュウ,およ(ぶ)、およ(び)、および、およ(ぼす),alcanzar,alcanzar; llegar a; y; tocar; extenderse; causar,きゅう,およ(ぶ),"{""きゅう"": 28, ""およ"": 19}",丿 又,,1,467,borrador automático (sin revisar),160,5
 受,K-053d7,3,8,ジュ,う(ける)、-う(け)、う(かる),recipiente,recipiente; acepción; aceptar; recibir; tomar; aprobar examen,じゅ,う(ける),"{""じゅ"": 152, ""う"": 122}",⺤ 冖 又,舟T,3,123,borrador automático (sin revisar),161,5
 必,K-05fc5,4,5,ヒツ,かなら(ず),sin falta,sin falta; necesariamente; inevitable; ciertamente,ひつ,,"{""ひつ"": 95, ""かなら"": 14}",心 丿,,3,458,borrador automático (sin revisar),162,5
-吉,K-05409,8,6,キチ、キツ,よし,buena suerte,buena suerte; alegría; felicitaciones,きち,きつ,"{""きち"": 11, ""きつ"": 5}",士 口,,1,490,borrador automático (sin revisar),163,5
+吉,K-05409,8,6,キチ、キツ,よし,buena suerte,buena suerte; alegría; felicitaciones,きち,,"{""きち"": 11, ""きつ"": 5}",士 口,,1,490,borrador automático (sin revisar),163,5
 放,K-0653e,3,8,ホウ,はな(す)、-っぱな(し)、はな(つ)、はな(れる)、こ(く)、ほう(る),dejar libre,dejar libre; soltar; liberar; emitir; separarse; abandonar,ほう,,"{""ほう"": 178, ""はな"": 33}",方 攵,方,3,108,borrador automático (sin revisar),164,5
 州,K-05dde,3,6,シュウ、ス,す,estado,estado; provincia; banco de arena,しゅう,,"{""しゅう"": 42, ""す"": 2}",丶 川 丶 丶,,2,172,borrador automático (sin revisar),165,5
 友,K-053cb,2,4,ユウ,とも,amigo,amigo; compañero,ゆう,,"{""ゆう"": 73, ""とも"": 20}",𠂇 又,,5,703,borrador automático (sin revisar),166,5
@@ -181,10 +181,10 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 原,K-0539f,2,10,ゲン,はら,origen,origen; pradera; prado; campo,げん,,"{""げん"": 292, ""はら"": 30}",厂 CDP-8BC4,,3,164,borrador automático (sin revisar),180,5
 比,K-06bd4,5,4,ヒ,くら(べる),comparación,comparación; proporción; relación; Filipinas; comparar,ひ,,"{""ひ"": 64, ""くら"": 16}",匕,,2,507,borrador automático (sin revisar),181,6
 収,K-053ce,6,4,シュウ,おさ(める)、おさ(まる),ingresar,ingresar; obtener; recibir; almacenar; aceptar; ser obtenido; ser pagado,しゅう,,"{""しゅう"": 199, ""おさ"": 16}",丨 又,,3,327,borrador automático (sin revisar),182,6
-画,K-0753b,2,8,ガ、カク、エ、カイ,えが(く)、かく(する)、かぎ(る)、はかりごと、はか(る),dibujo,dibujo; trazo; puntuar; interrumpir,が,かく,"{""が"": 192, ""かく"": 82}",一 由 凵,,4,258,borrador automático (sin revisar),183,6
+画,K-0753b,2,8,ガ、カク、エ、カイ,えが(く)、かく(する)、かぎ(る)、はかりごと、はか(る),dibujo,dibujo; trazo; puntuar; interrumpir,が,,"{""が"": 192, ""かく"": 82}",一 由 凵,,4,258,borrador automático (sin revisar),183,6
 任,K-04efb,5,6,ニン,まか(せる)、まか(す),responsabilidad,responsabilidad; deber; confiar a; dejar a cargo de,にん,,"{""にん"": 253, ""まか"": 7}",亻 壬,壬,3,199,borrador automático (sin revisar),184,6
 要,K-08981,4,9,ヨウ,い(る)、かなめ,necesidad,necesidad; punto central; esencia; necesitar,よう,,"{""よう"": 220, ""い"": 8, ""かなめ"": 7}",覀 女,,3,236,borrador automático (sin revisar),185,6
-治,K-06cbb,4,8,ジ、チ,おさ(める)、おさ(まる)、なお(る)、なお(す),reinar,reinar; gobernar; política; curar; calmar; curarse,じ,ち,"{""じ"": 100, ""ち"": 100, ""なお"": 10, ""おさ"": 8}",氵 台,台,3,285,borrador automático (sin revisar),186,6
+治,K-06cbb,4,8,ジ、チ,おさ(める)、おさ(まる)、なお(る)、なお(す),reinar,reinar; gobernar; política; curar; calmar; curarse,じ,,"{""じ"": 100, ""ち"": 100, ""なお"": 10, ""おさ"": 8}",氵 台,台,3,285,borrador automático (sin revisar),186,6
 始,K-059cb,3,8,シ,はじ(める)、-はじ(める)、はじ(まる),comenzar,comenzar; empezar; empezar (trans.); empezar (intrans.),し,はじ(める),"{""し"": 82, ""はじ"": 39}",女 台,台,4,266,borrador automático (sin revisar),187,6
 存,K-05b58,6,6,ソン、ゾン,ながら(える)、あ(る)、たも(つ)、と(う),existir,existir; proteger; conocer; suponer,そん,,"{""そん"": 143}",亻 子,,3,539,borrador automático (sin revisar),188,6
 再,K-0518d,5,6,サイ、サ,ふたた(び),de nuevo,de nuevo; otra vez; re-; repetidamente,さい,,"{""さい"": 154, ""さ"": 9, ""ふたた"": 7}",一 冉,,2,205,borrador automático (sin revisar),189,6
@@ -212,7 +212,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 右,K-053f3,1,5,ウ、ユウ,みぎ,derecha,derecha,う,みぎ,"{""う"": 70, ""みぎ"": 43, ""ゆう"": 9}",丆 口,,5,689,borrador automático (sin revisar),211,6
 早,K-065e9,1,6,ソウ、サッ,はや(い)、はや、はや-、はや(まる)、はや(める)、さ-,temprano,temprano; rápido; pronto; apresurarse; precipitarse; acelerar,はや(い),そう,"{""はや"": 98, ""そう"": 59, ""さっ"": 9, ""さ"": 8}",日 十,,4,448,borrador automático (sin revisar),212,6
 乙,K-04e59,8,1,オツ、イツ,おと-、きのと,segundo,segundo; duplicado; extraño; ingenioso; elegante,おつ,,"{""おつ"": 7}",,,1,822,borrador automático (sin revisar),213,6
-九,K-04e5d,1,2,キュウ、ク,ここの、ここの(つ),nueve,nueve; 9,きゅう,く,"{""きゅう"": 36, ""く"": 35, ""ここの"": 19}",丿 乙,,5,404,borrador automático (sin revisar),214,6
+九,K-04e5d,1,2,キュウ、ク,ここの、ここの(つ),nueve,nueve; 9,きゅう,ここの,"{""きゅう"": 36, ""く"": 35, ""ここの"": 19}",丿 乙,,5,404,borrador automático (sin revisar),214,6
 七,K-04e03,1,2,シチ,なな、なな(つ)、なの,siete,siete; 7,しち,なな,"{""しち"": 62, ""なな"": 44, ""なの"": 12}",一 乙,,5,759,borrador automático (sin revisar),215,6
 切,K-05207,2,4,セツ、サイ,き(る)、-き(る)、き(り)、-き(り)、-ぎ(り)、き(れる)、-き(れる)、き(れ)、-き(れ)、-ぎ(れ),cortar,cortar; urgente; apremiante; completo; cortar bien; agotarse,き(る),,"{""き"": 421, ""せつ"": 76, ""さい"": 7}",七 刀,七,4,323,borrador automático (sin revisar),216,6
 丸,K-04e38,2,3,ガン,まる、まる(める)、まる(い),redondo,redondo; circular; círculo; redondear,まる,,"{""まる"": 74, ""がん"": 11}",九 丶,,2,667,borrador automático (sin revisar),217,7
@@ -264,7 +264,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 思,K-0601d,2,9,シ,おも(う)、おもえら(く)、おぼ(す),pensar,pensar; considerar,おも(う),し,"{""おも"": 150, ""し"": 66}",田 心,,4,409,borrador automático (sin revisar),263,8
 犬,K-072ac,1,4,ケン,いぬ、いぬ-,perro,perro,けん,いぬ,"{""けん"": 27, ""いぬ"": 21}",大 丶,,4,786,borrador automático (sin revisar),264,8
 状,K-072b6,5,7,ジョウ,,estado,estado; condición; circunstancias; situación,じょう,,"{""じょう"": 156}",⺦ 犬,丬,3,287,borrador automático (sin revisar),265,8
-何,K-04f55,2,7,カ,なに、なん、なに-、なん-,qué,qué,なん,なに,"{""なん"": 137, ""なに"": 92, ""か"": 8}",亻 可,可,5,614,borrador automático (sin revisar),266,8
+何,K-04f55,2,7,カ,なに、なん、なに-、なん-,qué,qué,なん,,"{""なん"": 137, ""なに"": 92, ""か"": 8}",亻 可,可,5,614,borrador automático (sin revisar),266,8
 呼,K-0547c,6,8,コ,よ(ぶ),llamar,llamar; aspirar,よ(ぶ),こ,"{""よ"": 75, ""こ"": 38}",口 乎,乎,3,478,borrador automático (sin revisar),267,8
 応,K-05fdc,5,7,オウ、ヨウ、-ノウ,あた(る)、まさに、こた(える),contestar,contestar; responder; aceptar; apropiado; adecuado,おう,,"{""おう"": 137, ""こた"": 14}",广 心,广/雁V,1,328,borrador automático (sin revisar),268,8
 司,K-053f8,4,5,シ,つかさど(る),dirigir,dirigir; gobernar; ordenar,し,,"{""し"": 89, ""つかさど"": 2}",一 口,,1,508,borrador automático (sin revisar),269,8
@@ -322,7 +322,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 技,K-06280,5,7,ギ,わざ,habilidad,habilidad; arte; técnica,ぎ,,"{""ぎ"": 118, ""わざ"": 12}",扌 支,支,2,357,borrador automático (sin revisar),321,9
 保,K-04fdd,5,9,ホ、ホウ,たも(つ),garantizar,garantizar; mantener; preservar; proteger; apoyar,ほ,,"{""ほ"": 298, ""たも"": 7, ""ほう"": 5}",亻 呆,呆,1,210,borrador automático (sin revisar),322,9
 功,K-0529f,4,5,コウ、ク,いさお,logro,logro; méritos; éxito; servicio,こう,,"{""こう"": 46}",工 力,工,1,622,borrador automático (sin revisar),323,9
-仁,K-04ec1,6,4,ジン、ニ、ニン,,humanidad,humanidad; benevolencia; bondad; caridad,じん,にん,"{""じん"": 9, ""にん"": 5, ""に"": 4}",亻 二,二,1,722,borrador automático (sin revisar),324,9
+仁,K-04ec1,6,4,ジン、ニ、ニン,,humanidad,humanidad; benevolencia; bondad; caridad,じん,,"{""じん"": 9, ""にん"": 5, ""に"": 4}",亻 二,二,1,722,borrador automático (sin revisar),324,9
 急,K-06025,3,9,キュウ,いそ(ぐ)、いそ(ぎ)、せ(く),prisa,prisa; urgencia; apresurarse; darse prisa,きゅう,,"{""きゅう"": 204, ""いそ"": 19, ""せ"": 2}",𠂊 ⺕ 心,,4,253,borrador automático (sin revisar),325,10
 医,K-0533b,3,7,イ,い(やす)、い(する)、くすし,doctor,doctor; médico; medicina; curar,い,,"{""い"": 165}",匸 矢,,4,498,borrador automático (sin revisar),326,10
 例,K-04f8b,4,8,レイ,たと(える),ejemplo,ejemplo; normal; comparar; ilustrar,れい,,"{""れい"": 157, ""たと"": 17}",亻 列,列,3,409,borrador automático (sin revisar),327,10
@@ -391,7 +391,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 城,K-057ce,4,9,ジョウ、セイ,しろ,castillo,castillo,じょう,しろ,"{""じょう"": 37, ""しろ"": 12, ""せい"": 2}",土 成,成,2,445,borrador automático (sin revisar),390,11
 育,K-080b2,3,8,イク,そだ(つ)、そだ(ち)、そだ(てる)、はぐく(む),educar,educar; criar; ser educado; crecer,いく,,"{""いく"": 124, ""そだ"": 23, ""はぐく"": 2}",亠 厶 月,,3,460,borrador automático (sin revisar),391,11
 皮,K-076ae,3,5,ヒ,かわ,pellejo,pellejo; piel; cuero; pelaje,ひ,かわ,"{""ひ"": 55, ""かわ"": 29}",,,2,789,borrador automático (sin revisar),392,11
-彼,K-05f7c,8,8,ヒ,かれ、かの、か(の),eso,eso; aquello; otra persona,かれ,かの,"{""かれ"": 12, ""かの"": 7, ""ひ"": 6}",彳 皮,皮,3,738,borrador automático (sin revisar),393,11
+彼,K-05f7c,8,8,ヒ,かれ、かの、か(の),eso,eso; aquello; otra persona,かれ,ひ,"{""かれ"": 12, ""かの"": 7, ""ひ"": 6}",彳 皮,皮,3,738,borrador automático (sin revisar),393,11
 波,K-06ce2,3,8,ハ,なみ,onda,onda; ola; Polonia,は,なみ,"{""は"": 97, ""なみ"": 43}",氵 皮,皮,2,384,borrador automático (sin revisar),394,11
 完,K-05b8c,4,7,カン,,perfección,perfección; conclusión; final,かん,,"{""かん"": 108}",宀 元,元,3,502,borrador automático (sin revisar),395,11
 院,K-09662,3,10,イン,,institución,institución; templo; hospital,いん,,"{""いん"": 183}",⻖ 完,完,4,152,borrador automático (sin revisar),396,11
@@ -400,11 +400,11 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 意,K-0610f,3,13,イ,,idea,idea; sentimiento; razón; intención,い,,"{""い"": 438}",音 心,,4,191,borrador automático (sin revisar),399,12
 労,K-052b4,4,7,ロウ,ろう(する)、いたわ(る)、いた(ずき)、ねぎら、つか(れる)、ねぎら(う),trabajo duro,trabajo duro; cansancio; compensación,ろう,,"{""ろう"": 197, ""いたわ"": 2}",⺍ 冖 力,,3,490,borrador automático (sin revisar),400,12
 進,K-09032,3,11,シン,すす(む)、すす(める),avanzar,avanzar; progresar; adelantar; ascender,しん,,"{""しん"": 237, ""すす"": 19}",隹 ⻌,,3,233,borrador automático (sin revisar),401,12
-如,K-05982,8,6,ジョ、ニョ,ごと(し),análogo,análogo; parecido; tal como; igual a; obedecer,じょ,にょ,"{""じょ"": 17, ""にょ"": 9, ""ごと"": 2}",女 口,女,1,809,borrador automático (sin revisar),402,12
+如,K-05982,8,6,ジョ、ニョ,ごと(し),análogo,análogo; parecido; tal como; igual a; obedecer,じょ,,"{""じょ"": 17, ""にょ"": 9, ""ごと"": 2}",女 口,女,1,809,borrador automático (sin revisar),402,12
 限,K-09650,5,9,ゲン,かぎ(る)、かぎ(り)、-かぎ(り),limitar,limitar; restringir; confinar,げん,,"{""げん"": 142, ""かぎ"": 27}",⻖ 艮,艮,3,398,borrador automático (sin revisar),403,12
 数,K-06570,2,13,スウ、ス、サク、ソク、シュ,かず、かぞ(える)、しばしば、せ(める)、わずらわ(しい),número,número; cifra; contar,すう,,"{""すう"": 382, ""かず"": 50, ""す"": 23, ""しゅ"": 11, ""かぞ"": 9, ""さく"": 3}",娄 攵,,3,147,borrador automático (sin revisar),404,12
 我,K-06211,6,7,ガ,われ、わ、わ(が-)、わが-,yo,yo; uno mismo; ego,わ,が,"{""わ"": 37, ""が"": 24, ""われ"": 18, ""わが"": 2}",丿 戈 亅,,1,661,borrador automático (sin revisar),405,12
-衣,K-08863,4,6,イ、エ,ころも、きぬ、-ぎ,prenda,prenda; ropas; vestidos,い,え,"{""い"": 79, ""え"": 24, ""きぬ"": 16, ""ころも"": 14}",亠,,2,774,borrador automático (sin revisar),406,12
+衣,K-08863,4,6,イ、エ,ころも、きぬ、-ぎ,prenda,prenda; ropas; vestidos,い,,"{""い"": 79, ""え"": 24, ""きぬ"": 16, ""ころも"": 14}",亠,,2,774,borrador automático (sin revisar),406,12
 表,K-08868,3,8,ヒョウ,おもて、-おもて、あらわ(す)、あらわ(れる)、あら(わす),superficie,superficie; tabla; diagrama; expresar; mostrar,ひょう,,"{""ひょう"": 190, ""おもて"": 39, ""あらわ"": 15, ""あら"": 4}",二 丨 衣,,3,43,borrador automático (sin revisar),407,12
 防,K-09632,5,7,ボウ,ふせ(ぐ),defender,defender; proteger; aguantar; prevenir; presa; banco,ぼう,,"{""ぼう"": 177, ""ふせ"": 5}",⻖ 方,方,2,359,borrador automático (sin revisar),408,12
 占,K-05360,8,5,セン,し(める)、うらな(う),adivinar,adivinar; pronosticar; ocupar; poseer; tomar,せん,し(める),"{""せん"": 34, ""し"": 20, ""うらな"": 15}",卜 口,,2,696,borrador automático (sin revisar),409,12
@@ -423,7 +423,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 沢,K-06ca2,8,7,タク,さわ、うるお(い)、うるお(す)、つや,pantano,pantano; brillo; beneficio; muchos,たく,さわ,"{""たく"": 20, ""さわ"": 10}",氵 尺,尺,1,424,borrador automático (sin revisar),422,12
 低,K-04f4e,4,7,テイ,ひく(い)、ひく(める)、ひく(まる),bajo,bajo; barato; humilde; pequeño; bajar; ser bajado,てい,,"{""てい"": 124, ""ひく"": 18}",亻 氏 一,,2,483,borrador automático (sin revisar),423,12
 産,K-07523,4,11,サン,う(む)、う(まれる)、うぶ-、む(す),producto,producto; producir; propiedad; dar a luz; nacer,さん,,"{""さん"": 400, ""う"": 5, ""うぶ"": 3}",立 生,,3,74,borrador automático (sin revisar),424,12
-客,K-05ba2,3,9,キャク、カク,,huésped,huésped; visitante; cliente,きゃく,かく,"{""きゃく"": 129, ""かく"": 105}",宀 各,各,3,311,borrador automático (sin revisar),425,12
+客,K-05ba2,3,9,キャク、カク,,huésped,huésped; visitante; cliente,きゃく,,"{""きゃく"": 129, ""かく"": 105}",宀 各,各,3,311,borrador automático (sin revisar),425,12
 周,K-05468,4,8,シュウ,まわ(り),circunferencia,circunferencia; vuelta; alrededores; difundir,しゅう,,"{""しゅう"": 69, ""まわ"": 7}",冂 吉,,2,431,borrador automático (sin revisar),426,12
 等,K-07b49,3,12,トウ,ひと(しい)、など、-ら,clase,clase; calidad; igual que; igual; etcétera,とう,,"{""とう"": 118, ""ひと"": 4, ""など"": 2}",竹 寺,寺,3,297,borrador automático (sin revisar),427,12
 容,K-05bb9,5,10,ヨウ,い(れる),contenido,contenido; figura; perdonar; fácil,よう,,"{""よう"": 153}",宀 谷,谷,3,100,borrador automático (sin revisar),428,12
@@ -441,7 +441,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 坂,K-05742,3,7,ハン,さか,cuesta,cuesta; pendiente,さか,,"{""さか"": 19}",土 反,反,2,651,borrador automático (sin revisar),440,13
 匹,K-05339,8,4,ヒツ,ひき,una persona,una persona; confrontar; equilibrar; contador de animales; contador de largo de telas,ひき,ひつ,"{""ひき"": 9, ""ひつ"": 7}",匸 儿,,2,811,borrador automático (sin revisar),441,13
 乏,K-04e4f,8,4,ボウ,とぼ(しい)、とも(しい),escaso,escaso; limitado; pobre; insuficiente,ぼう,,"{""ぼう"": 18, ""とぼ"": 5, ""とも"": 5}",丿 之,,1,824,borrador automático (sin revisar),442,13
-孔,K-05b54,8,4,コウ、ク,あな,cavidad,cavidad; agujero; raja; grieta,こう,く,"{""こう"": 6, ""く"": 5}",子 乙,,1,828,borrador automático (sin revisar),443,13
+孔,K-05b54,8,4,コウ、ク,あな,cavidad,cavidad; agujero; raja; grieta,こう,,"{""こう"": 6, ""く"": 5}",子 乙,,1,828,borrador automático (sin revisar),443,13
 秀,K-079c0,8,7,シュウ,ひい(でる),sobresaliente,sobresaliente; excelente; sobresalir; sobrepasar,しゅう,,"{""しゅう"": 19, ""ひい"": 3}",禾 乃,,1,649,borrador automático (sin revisar),444,13
 番,K-0756a,2,12,バン,つが(い),turno,turno; orden; observar; guardar; proteger,ばん,,"{""ばん"": 158}",釆 田,,3,255,borrador automático (sin revisar),445,13
 版,K-07248,5,8,ハン,,edición,edición; impresión,はん,,"{""はん"": 127}",片 反,反,2,380,borrador automático (sin revisar),446,13
@@ -488,7 +488,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 巡,K-05de1,8,6,ジュン,めぐ(る)、めぐ(り),patrullar,patrullar; circular; dar vueltas,じゅん,めぐ(る),"{""じゅん"": 44, ""めぐ"": 17}",巛 ⻌,,1,609,borrador automático (sin revisar),487,14
 尻,K-05c3b,8,5,コウ,しり,asentaderas,asentaderas; trasero; culo; parte trasera,しり,,"{""しり"": 13}",尸 九,,,787,borrador automático (sin revisar),488,14
 雨,K-096e8,1,8,ウ,あめ、あま-、-さめ,lluvia,lluvia,う,あめ,"{""う"": 83, ""あめ"": 44, ""あま"": 31}",,,5,362,borrador automático (sin revisar),489,14
-爪,K-0722a,8,4,ソウ,つめ、つま-,uña,uña; garra; zarpa,つめ,つま,"{""つめ"": 8, ""つま"": 3}",丿,,,830,borrador automático (sin revisar),490,14
+爪,K-0722a,8,4,ソウ,つめ、つま-,uña,uña; garra; zarpa,つめ,,"{""つめ"": 8, ""つま"": 3}",丿,,,830,borrador automático (sin revisar),490,14
 匂,K-05302,8,4,,にお(う)、にお(い)、にお(わせる),oler,oler; fragante; oloroso; brillante,にお(う),,"{""にお"": 7}",勹 匕,,,829,borrador automático (sin revisar),491,14
 伴,K-04f34,8,7,ハン、バン,ともな(う),seguidor,seguidor; acompañante; seguir; acompañar,はん,,"{""はん"": 24, ""ともな"": 6}",亻 半,半,1,612,borrador automático (sin revisar),492,14
 降,K-0964d,6,10,コウ、ゴ,お(りる)、お(ろす)、ふ(る)、ふ(り)、くだ(る)、くだ(す),caer,caer; bajar; descender; llover; rendirse; desde entonces; bajarse,こう,ふ(る),"{""こう"": 73, ""ふ"": 32, ""お"": 23}",⻖ 夅,夅,3,381,borrador automático (sin revisar),493,14
@@ -521,11 +521,11 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 巧,K-05de7,8,5,コウ,たく(み)、たく(む)、うま(い),habilidad,habilidad; destreza; ingenio; diestro; hábil; ingenioso,こう,たく(み),"{""こう"": 22, ""たく"": 7}",工 丂,丂,1,827,borrador automático (sin revisar),520,15
 困,K-056f0,6,7,コン,こま(る),dificultades,dificultades; preocupaciones; sufrir; afligirse; hallarse en apuros,こん,こま(る),"{""こん"": 24, ""こま"": 9}",囗 木,,3,701,borrador automático (sin revisar),521,15
 冗,K-05197,8,4,ジョウ,,superfluo,superfluo; sobrante; inutilidad; relajado; flojo,じょう,,"{""じょう"": 9}",冖 几,,1,827,borrador automático (sin revisar),522,15
-巻,K-05dfb,6,9,カン、ケン,ま(く)、まき、ま(き),enrollar,enrollar; rollo; volumen; tomo; liar,ま(く),まき,"{""ま"": 51, ""まき"": 34, ""かん"": 22, ""けん"": 4}",𠔉 己,𠔉V,2,619,borrador automático (sin revisar),523,15
+巻,K-05dfb,6,9,カン、ケン,ま(く)、まき、ま(き),enrollar,enrollar; rollo; volumen; tomo; liar,ま(く),かん,"{""ま"": 51, ""まき"": 34, ""かん"": 22, ""けん"": 4}",𠔉 己,𠔉V,2,619,borrador automático (sin revisar),523,15
 協,K-05354,4,8,キョウ,,cooperación,cooperación; colaboración,きょう,,"{""きょう"": 101}",十 劦,劦,2,204,borrador automático (sin revisar),524,15
 具,K-05177,3,8,グ,そな(える)、つぶさ(に),herramienta,herramienta; utensilio; ingredientes,ぐ,,"{""ぐ"": 138, ""そな"": 2}",目 八,,3,617,borrador automático (sin revisar),525,15
 真,K-0771f,3,10,シン,ま、ま-、まこと,verdad,verdad; realidad; puro; genuino; verdadero,しん,ま,"{""しん"": 121, ""ま"": 116}",十 具,,4,467,borrador automático (sin revisar),526,15
-並,K-04e26,6,8,ヘイ、ホウ,な(み)、なみ、なら(べる)、なら(ぶ)、なら(びに),alinear,alinear; corriente; normal; ordinario; alinearse; estar alineado,な(み),なら(べる),"{""な"": 51, ""なら"": 32, ""なみ"": 25, ""へい"": 16}",八 一 业,,2,608,borrador automático (sin revisar),527,15
+並,K-04e26,6,8,ヘイ、ホウ,な(み)、なみ、なら(べる)、なら(ぶ)、なら(びに),alinear,alinear; corriente; normal; ordinario; alinearse; estar alineado,な(み),へい,"{""な"": 51, ""なら"": 32, ""なみ"": 25, ""へい"": 16}",八 一 业,,2,608,borrador automático (sin revisar),527,15
 束,K-0675f,4,7,ソク,たば、たば(ねる)、つか、つか(ねる),manojo,manojo; legajo (papeles); haz (leños); gavilla; racimo; bobina,そく,たば,"{""そく"": 42, ""たば"": 23, ""つか"": 6}",木 口,,3,662,borrador automático (sin revisar),528,15
 段,K-06bb5,6,9,ダン、タン,,escalón,escalón; escalera; grado,だん,,"{""だん"": 149}",殳,,3,579,borrador automático (sin revisar),529,15
 板,K-0677f,3,8,ハン、バン,いた,tabla,tabla; tablero; placa,はん,いた,"{""はん"": 71, ""いた"": 35}",木 反,反,2,634,borrador automático (sin revisar),530,15
@@ -625,9 +625,9 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 固,K-056fa,4,8,コ,かた(める)、かた(まる)、かた(まり)、かた(い),endurecer,endurecer; fijar; terco; testarudo; originario de,こ,,"{""こ"": 89, ""かた"": 20}",囗 古,古,2,694,borrador automático (sin revisar),624,18
 弔,K-05f14,8,4,チョウ,とむら(う)、とぶら(う),condolencias,condolencias; luto; entierro; funeral; dar el pésame; enterrar,ちょう,,"{""ちょう"": 19, ""とむら"": 5, ""とぶら"": 3}",弓 丨,,1,818,borrador automático (sin revisar),625,18
 第,K-07b2c,3,11,ダイ、テイ,,número,número; prefijo ordinal; examen,だい,,"{""だい"": 86}",竹 弔 丿,,1,111,borrador automático (sin revisar),626,18
-弟,K-05f1f,2,7,テイ、ダイ、デ,おとうと,hermano menor,hermano menor,てい,で,"{""てい"": 45, ""で"": 18, ""だい"": 9, ""おとうと"": 7}",八 弔 丿,,4,743,borrador automático (sin revisar),627,18
+弟,K-05f1f,2,7,テイ、ダイ、デ,おとうと,hermano menor,hermano menor,てい,,"{""てい"": 45, ""で"": 18, ""だい"": 9, ""おとうと"": 7}",八 弔 丿,,4,743,borrador automático (sin revisar),627,18
 振,K-0632f,8,10,シン,ふ(る)、ふ(れる)、ふ(るう),sacudir,sacudir; ondear; agitar; vibrar; balancear,ふ(る),,"{""ふ"": 118, ""しん"": 35}",扌 辰,辰,1,543,borrador automático (sin revisar),628,18
-易,K-06613,5,8,エキ、イ,やさ(しい)、やす(い),fácil,fácil; simple; cambio; intercambio; adivinación; sencillo,い,えき,"{""い"": 33, ""えき"": 17, ""やさ"": 6, ""やす"": 2}",日 勿,,3,768,borrador automático (sin revisar),629,18
+易,K-06613,5,8,エキ、イ,やさ(しい)、やす(い),fácil,fácil; simple; cambio; intercambio; adivinación; sencillo,い,,"{""い"": 33, ""えき"": 17, ""やさ"": 6, ""やす"": 2}",日 勿,,3,768,borrador automático (sin revisar),629,18
 旨,K-065e8,8,6,シ,むね、うま(い),principio,principio; idea; significado; delicioso; habilidoso; es decir,し,,"{""し"": 23, ""むね"": 5, ""うま"": 2}",匕 日,,1,751,borrador automático (sin revisar),630,18
 指,K-06307,3,9,シ,ゆび、さ(す)、-さ(し),dedo,dedo; apuntar; señalar,し,ゆび,"{""し"": 137, ""ゆび"": 50, ""さ"": 21}",扌 旨,旨,3,186,borrador automático (sin revisar),631,18
 牙,K-07259,8,5,ガ、ゲ,きば、は,colmillo,colmillo,げ,きば,"{""げ"": 4, ""きば"": 3, ""が"": 2}",亅 丿,,,825,borrador automático (sin revisar),632,18
@@ -640,16 +640,16 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 従,K-05f93,6,10,ジュウ、ショウ、ジュ,したが(う)、したが(える)、より,seguir,seguir; obedecer; doblegar,じゅう,,"{""じゅう"": 65, ""したが"": 15, ""しょう"": 5, ""じゅ"": 2}",彳 疋,,1,562,borrador automático (sin revisar),639,18
 帆,K-05e06,8,6,ハン,ほ,vela de barco,vela de barco,ほ,はん,"{""ほ"": 11, ""はん"": 11}",巾 凡,凡,1,828,borrador automático (sin revisar),640,18
 妹,K-059b9,2,8,マイ,いもうと,hermana menor,hermana menor,まい,いもうと,"{""まい"": 17, ""いもうと"": 7}",女 未,未,4,765,borrador automático (sin revisar),641,18
-便,K-04fbf,4,9,ベン、ビン,たよ(り),conveniencia,conveniencia; excremento; noticias; correspondencia; carta,びん,べん,"{""びん"": 72, ""べん"": 62, ""たよ"": 14}",亻 更,,3,533,borrador automático (sin revisar),642,18
+便,K-04fbf,4,9,ベン、ビン,たよ(り),conveniencia,conveniencia; excremento; noticias; correspondencia; carta,びん,,"{""びん"": 72, ""べん"": 62, ""たよ"": 14}",亻 更,,3,533,borrador automático (sin revisar),642,18
 奇,K-05947,8,8,キ,く(しき)、あや(しい)、くし、めずら(しい),extraño,extraño; raro; sospechoso,き,,"{""き"": 72}",大 可,可,1,806,borrador automático (sin revisar),643,18
 呂,K-05442,8,7,ロ、リョ,せぼね,columna vertebral,columna vertebral; espinazo,ろ,,"{""ろ"": 16}",口 丿 口,,1,786,borrador automático (sin revisar),644,18
-宮,K-05bae,3,10,キュウ、グウ、ク、クウ,みや,príncipe,príncipe; familia imperial; santuario,ぐう,きゅう,"{""ぐう"": 35, ""きゅう"": 32, ""く"": 5, ""くう"": 4, ""みや"": 4}",宀 呂,,1,250,borrador automático (sin revisar),645,18
+宮,K-05bae,3,10,キュウ、グウ、ク、クウ,みや,príncipe,príncipe; familia imperial; santuario,ぐう,,"{""ぐう"": 35, ""きゅう"": 32, ""く"": 5, ""くう"": 4, ""みや"": 4}",宀 呂,,1,250,borrador automático (sin revisar),645,18
 朱,K-06731,8,6,シュ,あけ,bermellón,bermellón; rojo oscuro; antigua unidad monetaria,あけ,しゅ,"{""あけ"": 5, ""しゅ"": 3}",丿 未,,1,827,borrador automático (sin revisar),646,18
 卒,K-05352,4,8,ソツ、シュツ,そっ(する)、お(える)、お(わる)、ついに、にわか,graduación,graduación; soldado raso,そつ,,"{""そつ"": 43}",亠 从 十,,2,695,borrador automático (sin revisar),647,18
 劣,K-052a3,8,6,レツ,おと(る),debilidad,debilidad; inferioridad; mala calidad; ser inferior; ser peor,れつ,,"{""れつ"": 28, ""おと"": 7}",少 力,,1,813,borrador automático (sin revisar),648,18
-素,K-07d20,5,10,ソ、ス,もと,materia prima,materia prima; elemental; normal; usual,そ,す,"{""そ"": 130, ""す"": 57}",龶 糸,,1,688,borrador automático (sin revisar),649,19
+素,K-07d20,5,10,ソ、ス,もと,materia prima,materia prima; elemental; normal; usual,そ,,"{""そ"": 130, ""す"": 57}",龶 糸,,1,688,borrador automático (sin revisar),649,19
 旅,K-065c5,3,10,リョ,たび,viaje,viaje; trayecto; excursión,りょ,たび,"{""りょ"": 86, ""たび"": 39}",方 𠂉 亻,,4,596,borrador automático (sin revisar),650,19
-楽,K-0697d,2,13,ガク、ラク、ゴウ,たの(しい)、たの(しむ)、この(む),música,música; divertido; fácil; agradable; disfrutar; divertirse,がく,らく,"{""がく"": 123, ""らく"": 104, ""たの"": 23}",白 冫 木,,4,400,borrador automático (sin revisar),651,19
+楽,K-0697d,2,13,ガク、ラク、ゴウ,たの(しい)、たの(しむ)、この(む),música,música; divertido; fácil; agradable; disfrutar; divertirse,がく,,"{""がく"": 123, ""らく"": 104, ""たの"": 23}",白 冫 木,,4,400,borrador automático (sin revisar),651,19
 路,K-08def,3,13,ロ、ル,-じ、みち,camino,camino; ruta; carretera,ろ,,"{""ろ"": 161}",足 各,各,3,299,borrador automático (sin revisar),652,19
 孝,K-05b5d,6,7,コウ、キョウ,,devoción filial,devoción filial; deber filial,こう,,"{""こう"": 18, ""きょう"": 2}",耂 子,,,775,borrador automático (sin revisar),653,19
 教,K-06559,2,11,キョウ,おし(える)、おそ(わる),educación,educación; enseñanza; enseñar; instruir; ser enseñado,きょう,,"{""きょう"": 299, ""おし"": 18, ""おそ"": 4}",孝 攵,孝,4,206,borrador automático (sin revisar),654,19
@@ -657,7 +657,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 附,K-09644,8,8,フ,つ(ける)、つ(く),pegar,pegar; adjuntar; anexar; adherir,ふ,,"{""ふ"": 3}",⻖ 付,付,1,816,borrador automático (sin revisar),656,19
 且,K-04e14,8,5,ショ、ソ、ショウ,か(つ),además,además; también; al mismo tiempo,か(つ),,"{""か"": 4}",月 一,,1,829,borrador automático (sin revisar),657,19
 助,K-052a9,3,7,ジョ,たす(ける)、たす(かる)、す(ける)、すけ,ayudar,ayudar; rescatar; salvar; ser salvado; ser ayudado,じょ,,"{""じょ"": 112, ""たす"": 31, ""すけ"": 9}",且 力,且,3,501,borrador automático (sin revisar),658,19
-組,K-07d44,2,11,ソ,く(む)、くみ、-ぐみ,grupo,grupo; equipo; juntar; unir; agrupar,く(む),くみ,"{""く"": 86, ""くみ"": 80, ""そ"": 41}",糸 且,且,3,196,borrador automático (sin revisar),659,19
+組,K-07d44,2,11,ソ,く(む)、くみ、-ぐみ,grupo,grupo; equipo; juntar; unir; agrupar,く(む),そ,"{""く"": 86, ""くみ"": 80, ""そ"": 41}",糸 且,且,3,196,borrador automático (sin revisar),659,19
 査,K-067fb,5,9,サ,,investigar,investigar; examinar; inspeccionar,さ,,"{""さ"": 113}",木 且,且,2,140,borrador automático (sin revisar),660,19
 毒,K-06bd2,5,8,ドク,,veneno,veneno; venenoso,どく,,"{""どく"": 71}",龶 毋,,2,628,borrador automático (sin revisar),661,19
 設,K-08a2d,5,11,セツ,もう(ける),equipar,equipar; instalar; establecer; crear,せつ,,"{""せつ"": 140, ""もう"": 6}",言 殳,,2,190,borrador automático (sin revisar),662,19
@@ -684,7 +684,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 悪,K-060aa,3,11,アク、オ,わる(い)、わる-、あ(し)、にく(い)、-にく(い)、ああ、いずくに、いずくんぞ、にく(む),malo,malo; incorrecto; equivocado; odio; mal,あく,,"{""あく"": 192, ""わる"": 44, ""お"": 18, ""あ"": 6, ""にく"": 2}",亜 心,亜/亞,4,574,borrador automático (sin revisar),683,19
 帯,K-05e2f,4,10,タイ,お(びる)、おび,faja,faja; cinturón; zona; región; llevar; transportar; ceñirse,たい,,"{""たい"": 111, ""おび"": 6, ""お"": 4}",丗 冖 巾,,2,396,borrador automático (sin revisar),684,19
 黒,K-09ed2,2,11,コク,くろ、くろ(ずむ)、くろ(い),negro,negro; maldad,くろ,こく,"{""くろ"": 94, ""こく"": 65}",里 灬,,4,630,borrador automático (sin revisar),685,20
-寿,K-05bff,8,7,ジュ、ス、シュウ,ことぶき、ことぶ(く)、ことほ(ぐ),longevidad,longevidad; felicitaciones,じゅ,す,"{""じゅ"": 25, ""す"": 18, ""ことぶき"": 5}",三 丿 寸,工+一+吋V,,757,borrador automático (sin revisar),686,20
+寿,K-05bff,8,7,ジュ、ス、シュウ,ことぶき、ことぶ(く)、ことほ(ぐ),longevidad,longevidad; felicitaciones,じゅ,,"{""じゅ"": 25, ""す"": 18, ""ことぶき"": 5}",三 丿 寸,工+一+吋V,,757,borrador automático (sin revisar),686,20
 刺,K-0523a,8,8,シ,さ(す)、さ(さる)、さ(し)、さし、とげ,espina,espina; punzar; pinchar; apuñalar; tarjeta de visita,さ(す),し,"{""さ"": 32, ""し"": 28, ""さし"": 2, ""とげ"": 2}",朿 刂,朿,2,636,borrador automático (sin revisar),687,20
 旬,K-065ec,8,6,ジュン、シュン,,decamerón,decamerón; periodo de 10 días,じゅん,,"{""じゅん"": 33, ""しゅん"": 2}",勹 日,匀,1,677,borrador automático (sin revisar),688,20
 個,K-0500b,5,10,コ、カ,,individuo,individuo; individual; contador para objetos pequeños,こ,,"{""こ"": 85, ""か"": 5}",亻 固,固,2,512,borrador automático (sin revisar),689,20
@@ -693,8 +693,8 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 専,K-05c02,6,9,セン,もっぱ(ら),especialidad,especialidad; exclusivo; solamente; totalmente; enteramente,せん,,"{""せん"": 119, ""もっぱ"": 5}",由 寸,,2,581,borrador automático (sin revisar),692,20
 岐,K-05c90,4,7,キ、ギ,,bifurcación,bifurcación; división; dividir; partir,き,,"{""き"": 22}",山 支,支,1,662,borrador automático (sin revisar),693,20
 机,K-0673a,6,6,キ,つくえ,mesa,mesa; escritorio,つくえ,き,"{""つくえ"": 7, ""き"": 4}",木 几,几,2,819,borrador automático (sin revisar),694,20
-染,K-067d3,6,9,セン,そ(める)、そ(まる)、し(みる)、し(み),tinte,tinte; teñir; contagiar; colorear; manchar; mancha,せん,そ(める),"{""せん"": 47, ""そ"": 17, ""し"": 14}",氵 九 木,,1,429,borrador automático (sin revisar),695,20
-施,K-065bd,8,9,シ、セ,ほどこ(す),distribuir,distribuir; dar limosnas; administrar primeros auxilios,し,せ,"{""し"": 49, ""せ"": 22, ""ほどこ"": 8}",方 𠂉 也,也,1,314,borrador automático (sin revisar),696,20
+施,K-065bd,8,9,シ、セ,ほどこ(す),distribuir,distribuir; dar limosnas; administrar primeros auxilios,し,,"{""し"": 49, ""せ"": 22, ""ほどこ"": 8}",方 𠂉 也,也,1,314,borrador automático (sin revisar),695,20
+染,K-067d3,6,9,セン,そ(める)、そ(まる)、し(みる)、し(み),tinte,tinte; teñir; contagiar; colorear; manchar; mancha,せん,そ(める),"{""せん"": 47, ""そ"": 17, ""し"": 14}",氵 九 木,,1,429,borrador automático (sin revisar),696,20
 升,K-05347,8,4,ショウ,ます,caja para medir,caja para medir; unidad de capacidad (1.8 litros),ます,,"{""ます"": 3}",丿 廾,,1,,borrador automático (sin revisar),697,20
 飛,K-098db,4,9,ヒ,と(ぶ)、と(ばす)、-と(ばす),volar,volar; omitir,と(ぶ),ひ,"{""と"": 99, ""ひ"": 83}",升,,3,499,borrador automático (sin revisar),698,20
 昭,K-0662d,3,9,ショウ,,luminoso,luminoso; brillante,しょう,,"{""しょう"": 7}",日 召,召,1,701,borrador automático (sin revisar),699,20
@@ -704,7 +704,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 戒,K-06212,8,7,カイ,いまし(める),poner cuidado,poner cuidado; mandamiento; orden; ordenar; advertir; instruir,かい,,"{""かい"": 41, ""いまし"": 4}",戈 廾,,1,571,borrador automático (sin revisar),703,20
 抑,K-06291,8,7,ヨク,おさ(える),freno,freno; restricción; reprimir; restringir,よく,おさ(える),"{""よく"": 30, ""おさ"": 12}",扌 卩,,1,718,borrador automático (sin revisar),704,20
 称,K-079f0,8,10,ショウ,たた(える)、とな(える)、あ(げる)、かな(う)、はか(り)、はか(る)、ほめ(る),llamar,llamar; nombrar; alabar; apelativo; nombre,しょう,,"{""しょう"": 81}",禾 尓,尓,1,569,borrador automático (sin revisar),705,20
-娘,K-05a18,8,10,ジョウ,むすめ、こ,hija,hija; chica; muchacha,むすめ,こ,"{""むすめ"": 19, ""こ"": 7}",女 良,良,3,764,borrador automático (sin revisar),706,20
+娘,K-05a18,8,10,ジョウ,むすめ、こ,hija,hija; chica; muchacha,むすめ,,"{""むすめ"": 19, ""こ"": 7}",女 良,良,3,764,borrador automático (sin revisar),706,20
 異,K-07570,6,11,イ,こと、こと(なる)、け,raro,raro; extraño; inusual; diferente,い,,"{""い"": 155, ""こと"": 6}",田 共,,1,566,borrador automático (sin revisar),707,20
 宙,K-05b99,6,8,チュウ,,en el aire,en el aire; espacio; cielo; firmamento,ちゅう,,"{""ちゅう"": 50}",宀 由,由,1,570,borrador automático (sin revisar),708,20
 息,K-0606f,3,10,ソク,いき,respiración,respiración; aliento; hijo; interés (en dinero); tono,そく,いき,"{""そく"": 70, ""いき"": 42}",自 心,,3,675,borrador automático (sin revisar),709,20
@@ -714,7 +714,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 辛,K-08f9b,8,7,シン,から(い)、つら(い)、-づら(い)、かのと,amargo,amargo; duro; severo; salado; picante,から(い),しん,"{""から"": 27, ""しん"": 24, ""つら"": 4, ""かのと"": 2}",立 十,,2,807,borrador automático (sin revisar),713,20
 忙,K-05fd9,8,6,ボウ、モウ,いそが(しい)、せわ(しい)、おそ(れる)、うれえるさま,atareado,atareado; ocupado,ぼう,いそが(しい),"{""ぼう"": 12, ""いそが"": 6}",忄 亡,亡,3,825,borrador automático (sin revisar),714,20
 迫,K-08feb,8,8,ハク,せま(る),estrechar,estrechar; acercarse; atormentar; acosar; presionar,はく,,"{""はく"": 57, ""せま"": 10}",白 ⻌,白,1,688,borrador automático (sin revisar),715,20
-奉,K-05949,8,8,ホウ、ブ,たてまつ(る)、まつ(る)、ほう(ずる),ofrenda,ofrenda; servicial; ofrecer; reverenciar; obedecer,ほう,ぶ,"{""ほう"": 18, ""ぶ"": 6}",𡗗 丨,,1,818,borrador automático (sin revisar),716,20
+奉,K-05949,8,8,ホウ、ブ,たてまつ(る)、まつ(る)、ほう(ずる),ofrenda,ofrenda; servicial; ofrecer; reverenciar; obedecer,ほう,,"{""ほう"": 18, ""ぶ"": 6}",𡗗 丨,,1,818,borrador automático (sin revisar),716,20
 崎,K-05d0e,4,11,キ,さき、さい、みさき,promontorio,promontorio; cabo; espita,さき,,"{""さき"": 9}",山 奇,奇,1,292,borrador automático (sin revisar),717,20
 笑,K-07b11,4,10,ショウ,わら(う)、え(む),risa,risa; sonrisa; reír; sonreír,わら(う),しょう,"{""わら"": 33, ""しょう"": 25, ""え"": 15}",竹 夭,,3,757,borrador automático (sin revisar),718,20
 捕,K-06355,8,10,ホ,と(らえる)、と(らわれる)、と(る)、とら(える)、とら(われる)、つか(まえる)、つか(まる),atrapar,atrapar; capturar; coger; ser atrapado; ser capturado,ほ,と(らえる),"{""ほ"": 34, ""と"": 23, ""つか"": 8, ""とら"": 4}",扌 甫,甫,3,188,borrador automático (sin revisar),719,20
@@ -728,8 +728,8 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 后,K-0540e,6,6,コウ、ゴ,きさき,emperatriz,emperatriz; esposa del emperador,こう,,"{""こう"": 15, ""きさき"": 2}",厂 口,,1,819,borrador automático (sin revisar),727,21
 均,K-05747,5,7,キン,なら(す),nivel,nivel; promedio,きん,,"{""きん"": 66}",土 匀,匀,2,691,borrador automático (sin revisar),728,21
 昇,K-06607,8,8,ショウ,のぼ(る),elevar,elevar; levantar; alzar,しょう,,"{""しょう"": 45, ""のぼ"": 2}",日 升,升,2,564,borrador automático (sin revisar),729,21
-茂,K-08302,8,8,モ,しげ(る),frondoso,frondoso; exuberante; tupido; engordar; crecer (plantas); ser lujoso; hacerse frondoso; hacerse tupido,しげ(る),も,"{""しげ"": 8, ""も"": 3}",艹 戊,戊,1,730,borrador automático (sin revisar),730,21
-牧,K-07267,4,8,ボク,まき,pastorear,pastorear; pastar; pasto,ぼく,,"{""ぼく"": 38, ""まき"": 2}",牛 攵,,1,610,borrador automático (sin revisar),731,21
+牧,K-07267,4,8,ボク,まき,pastorear,pastorear; pastar; pasto,ぼく,,"{""ぼく"": 38, ""まき"": 2}",牛 攵,,1,610,borrador automático (sin revisar),730,21
+茂,K-08302,8,8,モ,しげ(る),frondoso,frondoso; exuberante; tupido; engordar; crecer (plantas); ser lujoso; hacerse frondoso; hacerse tupido,しげ(る),も,"{""しげ"": 8, ""も"": 3}",艹 戊,戊,1,730,borrador automático (sin revisar),731,21
 愛,K-0611b,4,13,アイ,いと(しい)、かな(しい)、め(でる)、お(しむ)、まな,amor,amor; afecto; favorito,あい,,"{""あい"": 170, ""いと"": 7, ""まな"": 2}",⺤ 冖 心 夂,旡,3,479,borrador automático (sin revisar),732,21
 球,K-07403,3,11,キュウ,たま,pelota,pelota; esfera,きゅう,,"{""きゅう"": 193, ""たま"": 4}",王 求,求,3,114,borrador automático (sin revisar),733,21
 席,K-05e2d,4,10,セキ,むしろ,asiento,asiento; plaza; posición,せき,,"{""せき"": 127}",广 廿 巾,庶1T,3,377,borrador automático (sin revisar),734,21
@@ -738,7 +738,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 拡,K-062e1,6,8,カク、コウ,ひろ(がる)、ひろ(げる)、ひろ(める),ensanchar,ensanchar; expandir; extender; aumentar; ampliar,かく,,"{""かく"": 40}",扌 広,広,1,609,borrador automático (sin revisar),737,21
 沿,K-06cbf,6,8,エン,そ(う)、-ぞ(い),seguir a lo largo de,seguir a lo largo de; bordear,えん,そ(う),"{""えん"": 30, ""そ"": 20}",氵 㕣,㕣,1,668,borrador automático (sin revisar),738,21
 季,K-05b63,4,8,キ,,estación del año,estación del año,き,,"{""き"": 67}",禾 子,,2,585,borrador automático (sin revisar),739,21
-姓,K-059d3,8,8,セイ、ショウ,,apellido,apellido,せい,しょう,"{""せい"": 21, ""しょう"": 13}",女 生,生,2,823,borrador automático (sin revisar),740,21
+姓,K-059d3,8,8,セイ、ショウ,,apellido,apellido,せい,,"{""せい"": 21, ""しょう"": 13}",女 生,生,2,823,borrador automático (sin revisar),740,21
 弥,K-05f25,8,8,ミ、ビ,や、いや、いよ(いよ)、わた(る),más aún,más aún; progresivamente,み,いや,"{""み"": 7, ""いや"": 5}",弓 尓,,1,801,borrador automático (sin revisar),741,21
 象,K-08c61,5,12,ショウ、ゾウ,かたど(る),imagen,imagen; imitar; forma; figura; elefante,しょう,,"{""しょう"": 114, ""ぞう"": 10}",𠂊 豕,,2,165,borrador automático (sin revisar),742,21
 汽,K-06c7d,2,7,キ,,vapor,vapor,き,,"{""き"": 15}",氵 气,气,1,814,borrador automático (sin revisar),743,21
@@ -759,7 +759,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 清,K-06e05,4,11,セイ、ショウ、シン,きよ(い)、きよ(まる)、きよ(める),puro,puro; claro; purificar; limpiar,せい,,"{""せい"": 76, ""きよ"": 8, ""しょう"": 4, ""しん"": 3}",氵 青,青,2,568,borrador automático (sin revisar),758,22
 然,K-07136,4,12,ゼン、ネン,しか、しか(り)、しか(し)、さ,de esa forma,de esa forma; en ese caso,ぜん,,"{""ぜん"": 168, ""ねん"": 24}",月 犬 灬,,3,564,borrador automático (sin revisar),759,22
 展,K-05c55,6,10,テン,,desplegar,desplegar; expandir; exhibir,てん,,"{""てん"": 66}",尸 廾,,1,515,borrador automático (sin revisar),760,22
-荒,K-08352,8,9,コウ,あ(らす)、あ(れる)、あら(い)、すさ(ぶ)、すさ(む)、あ(らし),áspero,áspero; tosco; rudo; salvaje; violento; desolarse; enfurecerse,あら(い),あ(らす),"{""あら"": 42, ""あ"": 27, ""こう"": 17}",艹 亡 川,,2,724,borrador automático (sin revisar),761,22
+荒,K-08352,8,9,コウ,あ(らす)、あ(れる)、あら(い)、すさ(ぶ)、すさ(む)、あ(らし),áspero,áspero; tosco; rudo; salvaje; violento; desolarse; enfurecerse,あら(い),こう,"{""あら"": 42, ""あ"": 27, ""こう"": 17}",艹 亡 川,,2,724,borrador automático (sin revisar),761,22
 廷,K-05ef7,8,7,テイ,,tribunales,tribunales; oficina pública,てい,,"{""てい"": 22}",壬 廴,壬,1,743,borrador automático (sin revisar),762,22
 伎,K-04f0e,8,6,ギ、キ,わざ、わざおぎ,habilidad,habilidad; técnica,き,,"{""き"": 7}",亻 支,,1,820,borrador automático (sin revisar),763,22
 恐,K-06050,8,10,キョウ,おそ(れる)、おそ(る)、おそ(ろしい)、こわ(い)、こわ(がる),miedo,miedo; temor; sobrecogimiento; tener miedo; temer; temible; pavoroso; espantoso,おそ(れる),きょう,"{""おそ"": 37, ""きょう"": 35}",工 凡 心,,3,643,borrador automático (sin revisar),764,22
@@ -773,8 +773,8 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 倒,K-05012,8,10,トウ,たお(れる)、-だお(れ)、たお(す)、さかさま、さかさ、さかしま,caida,caida; derribo; derrocar; hacer caer; derribar; caer; caerse,とう,たお(れる),"{""とう"": 63, ""たお"": 43}",亻 到,到,3,530,borrador automático (sin revisar),772,22
 沼,K-06cbc,8,8,ショウ,ぬま,pantano,pantano; lago; estanque,ぬま,しょう,"{""ぬま"": 23, ""しょう"": 15}",氵 召,召,1,780,borrador automático (sin revisar),773,22
 朴,K-06734,8,6,ボク,ほう、ほお、えのき,sencillo,sencillo; simple; honesto; natural,ぼく,,"{""ぼく"": 9}",木 卜,卜,1,804,borrador automático (sin revisar),774,22
-陸,K-09678,4,11,リク、ロク,おか,tierra,tierra,りく,,"{""りく"": 122, ""おか"": 7}",⻖ 坴,坴,2,244,borrador automático (sin revisar),775,22
-寄,K-05bc4,5,11,キ,よ(る)、-よ(り)、よ(せる),colaborar,colaborar; apoyarse en; acercarse; reunirse; arrimar; juntar,よ(る),き,"{""よ"": 121, ""き"": 56}",宀 奇,奇,3,606,borrador automático (sin revisar),776,22
+寄,K-05bc4,5,11,キ,よ(る)、-よ(り)、よ(せる),colaborar,colaborar; apoyarse en; acercarse; reunirse; arrimar; juntar,よ(る),き,"{""よ"": 121, ""き"": 56}",宀 奇,奇,3,606,borrador automático (sin revisar),775,22
+陸,K-09678,4,11,リク、ロク,おか,tierra,tierra,りく,,"{""りく"": 122, ""おか"": 7}",⻖ 坴,坴,2,244,borrador automático (sin revisar),776,22
 逆,K-09006,5,9,ギャク、ゲキ,さか、さか(さ)、さか(らう),reverso,reverso; inverso; opuesto; ir en contra; oponerse; desobedecer,ぎゃく,さか,"{""ぎゃく"": 82, ""さか"": 25}",屰 ⻌,1+4+2+屮,2,658,borrador automático (sin revisar),777,22
 登,K-0767b,3,12,トウ、ト、ドウ、ショウ、チョウ,のぼ(る)、あ(がる),ascensión,ascensión; escalada; subir; ascender; escalar,とう,,"{""とう"": 68, ""のぼ"": 12, ""と"": 7}",癶 豆,,3,431,borrador automático (sin revisar),778,22
 拝,K-062dd,6,8,ハイ,おが(む)、おろが(む),culto,culto; adoración; adorar; implorar; suplicar,はい,,"{""はい"": 37, ""おが"": 4}",扌 一 丰,,2,688,borrador automático (sin revisar),779,22
@@ -881,7 +881,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 汎,K-06c4e,8,6,ハン、ブ、フウ、ホウ、ホン,ただよ(う)、ひろ(い),,,はん,,"{""はん"": 8}",氵 凡,,,830,borrador automático (sin revisar),880,25
 歌,K-06b4c,2,14,カ,うた、うた(う),canción,canción; cantar,か,うた,"{""か"": 147, ""うた"": 55}",哥 欠,哥,4,479,borrador automático (sin revisar),881,25
 威,K-05a01,8,9,イ,おど(す)、おど(し)、おど(かす),dignidad,dignidad; majestad; amenazar; intimidar; fuerza,い,,"{""い"": 67}",戍 女,,1,785,borrador automático (sin revisar),882,25
-鹿,K-09e7f,4,11,ロク,しか、か,venado,venado; ciervo,しか,か,"{""しか"": 11, ""か"": 8}",广 比,,1,463,borrador automático (sin revisar),883,25
+鹿,K-09e7f,4,11,ロク,しか、か,venado,venado; ciervo,しか,,"{""しか"": 11, ""か"": 8}",广 比,,1,463,borrador automático (sin revisar),883,25
 掛,K-0639b,8,11,カイ、ケイ,か(ける)、-か(ける)、か(け)、-か(け)、-が(け)、か(かる)、-か(かる)、-が(かる)、か(かり)、-が(かり)、かかり、-がかり,colgar,colgar; suspender; enganchar; depender,か(ける),,"{""か"": 164}",扌 卦,卦,3,668,borrador automático (sin revisar),884,25
 致,K-081f4,8,10,チ,いた(す),hacer llegar,hacer llegar; invitar; causar; ejercer; hacer [humilde],ち,,"{""ち"": 66, ""いた"": 13}",至 攵,至,1,529,borrador automático (sin revisar),885,25
 祈,K-07948,8,8,キ,いの(る),rezo,rezo; oración; plegaria; rezar; orar; invocar,き,いの(る),"{""き"": 13, ""いの"": 11}",礻 斤,斤,2,781,borrador automático (sin revisar),886,25
@@ -919,7 +919,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 封,K-05c01,8,9,フウ、ホウ,,sello,sello; feudo; prevenir; sellar; cerrar,ふう,,"{""ふう"": 62, ""ほう"": 8}",圭 寸,,2,769,borrador automático (sin revisar),918,26
 看,K-0770b,6,9,カン,み(る),ver,ver; vigilar; cuidar; asistir,かん,,"{""かん"": 48, ""み"": 2}",手 目,,1,760,borrador automático (sin revisar),919,26
 勢,K-052e2,5,13,セイ、ゼイ,いきお(い)、はずみ,fuerza,fuerza; poder; influencia; vigor,せい,,"{""せい"": 154, ""いきお"": 7}",埶 力,,2,366,borrador automático (sin revisar),920,26
-畑,K-07551,3,9,,はた、はたけ、-ばたけ,campo,campo; campo de arroz,はた,はたけ,"{""はた"": 42, ""はたけ"": 28}",火 田,,,780,borrador automático (sin revisar),921,26
+畑,K-07551,3,9,,はた、はたけ、-ばたけ,campo,campo; campo de arroz,はた,,"{""はた"": 42, ""はたけ"": 28}",火 田,,,780,borrador automático (sin revisar),921,26
 吏,K-0540f,8,6,リ,,oficial del gobierno,oficial del gobierno; funcionario,り,,"{""り"": 3}",丈 口,,1,,borrador automático (sin revisar),922,26
 使,K-04f7f,3,8,シ,つか(う)、つか(い)、-つか(い)、-づか(い),usar,usar; manejar; emplear,し,つか(う),"{""し"": 113, ""つか"": 72}",亻 吏,,4,262,borrador automático (sin revisar),923,26
 想,K-060f3,3,13,ソウ、ソ,おも(う),concepto,concepto; idea; pensamiento,そう,,"{""そう"": 150, ""そ"": 4}",相 心,相,3,531,borrador automático (sin revisar),924,26
@@ -929,7 +929,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 刷,K-05237,4,8,サツ,す(る)、-ず(り)、-ずり、は(く),impreso,impreso; estampado; imprimir,さつ,す(る),"{""さつ"": 25, ""す"": 11}",尸 巾 刂,,2,779,borrador automático (sin revisar),928,26
 券,K-05238,6,8,ケン,,billete,billete; pagaré; certificado,けん,,"{""けん"": 102}",𠔉 刀,𠔉V,2,474,borrador automático (sin revisar),929,26
 拒,K-062d2,8,8,キョ、ゴ,こば(む),repeler,repeler; rehusar; rechazar; declinar,きょ,,"{""きょ"": 23, ""こば"": 5}",扌 巨,巨,1,699,borrador automático (sin revisar),930,26
-妄,K-05984,8,6,モウ、ボウ,みだ(りに),ilusión,ilusión; engaño; innecesariamente; arbitrariamente; sin razón,もう,ぼう,"{""もう"": 6, ""ぼう"": 6}",亡 女,亡,1,,borrador automático (sin revisar),931,26
+妄,K-05984,8,6,モウ、ボウ,みだ(りに),ilusión,ilusión; engaño; innecesariamente; arbitrariamente; sin razón,もう,,"{""もう"": 6, ""ぼう"": 6}",亡 女,亡,1,,borrador automático (sin revisar),931,26
 泳,K-06cf3,3,8,エイ,およ(ぐ),nadar,nadar,えい,およ(ぐ),"{""えい"": 20, ""およ"": 19}",氵 永,永,3,706,borrador automático (sin revisar),932,26
 狙,K-072d9,8,8,ソ、ショ,ねら(う)、ねら(い),apuntar a,apuntar a; dirigirse a; ver la situación,ねら(う),,"{""ねら"": 17, ""そ"": 5}",⺨ 且,,,747,borrador automático (sin revisar),933,26
 俊,K-04fca,8,9,シュン,,excelente,excelente; sobresaliente,しゅん,,"{""しゅん"": 9}",亻 夋,夋,1,746,borrador automático (sin revisar),934,26
@@ -984,8 +984,8 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 訪,K-08a2a,6,11,ホウ,おとず(れる)、たず(ねる)、と(う),visitar,visitar; hacer una visita,ほう,,"{""ほう"": 46, ""おとず"": 9, ""たず"": 7}",言 方,方,3,566,borrador automático (sin revisar),983,28
 享,K-04eab,8,8,キョウ、コウ,う(ける),recibir tratamiento,recibir tratamiento; recibir atención; conseguir; divertir,きょう,,"{""きょう"": 7}",亠 口 子,,1,816,borrador automático (sin revisar),984,28
 芽,K-082bd,4,8,ガ,め,brote,brote; germen,め,が,"{""め"": 24, ""が"": 13}",艹 牙,⽛V,1,822,borrador automático (sin revisar),985,28
-極,K-06975,4,12,キョク、ゴク,きわ(める)、きわ(まる)、きわ(まり)、きわ(み)、き(める)、-ぎ(め)、き(まる),polo terrestre o magnético,polo terrestre o magnético; muy; sumamente; extremadamente; alcanzar un extremo,きょく,ごく,"{""きょく"": 121, ""ごく"": 50, ""きわ"": 32}",木 亟,亟,2,660,borrador automático (sin revisar),986,28
-拍,K-062cd,8,8,ハク、ヒョウ,,aplaudir,aplaudir; batir palmas; marcar el ritmo (música),はく,ひょう,"{""はく"": 22, ""ひょう"": 12}",扌 白,白,1,800,borrador automático (sin revisar),987,28
+極,K-06975,4,12,キョク、ゴク,きわ(める)、きわ(まる)、きわ(まり)、きわ(み)、き(める)、-ぎ(め)、き(まる),polo terrestre o magnético,polo terrestre o magnético; muy; sumamente; extremadamente; alcanzar un extremo,きょく,,"{""きょく"": 121, ""ごく"": 50, ""きわ"": 32}",木 亟,亟,2,660,borrador automático (sin revisar),986,28
+拍,K-062cd,8,8,ハク、ヒョウ,,aplaudir,aplaudir; batir palmas; marcar el ritmo (música),はく,,"{""はく"": 22, ""ひょう"": 12}",扌 白,白,1,800,borrador automático (sin revisar),987,28
 冶,K-051b6,8,7,ヤ,い(る),fundición,fundición; fundir,や,,"{""や"": 2}",冫 台,,1,827,borrador automático (sin revisar),988,28
 剣,K-05263,8,10,ケン,つるぎ,sable,sable; espada; hoja de espada,けん,,"{""けん"": 36, ""つるぎ"": 5}",㑒 刂,僉V,1,818,borrador automático (sin revisar),989,28
 柱,K-067f1,3,9,チュウ,はしら,pilar,pilar; columna; poste,ちゅう,はしら,"{""ちゅう"": 20, ""はしら"": 17}",木 主,主,2,785,borrador automático (sin revisar),990,28
@@ -1002,13 +1002,13 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 推,K-063a8,6,11,スイ,お(す),presionar,presionar; empujar; conjeturar; suponer; adivinar; aconsejar; inferir; llegar a la conclusión,すい,,"{""すい"": 71, ""お"": 7}",扌 隹,隹,1,549,borrador automático (sin revisar),1001,28
 妥,K-059a5,8,7,ダ,,amable,amable; pacifico; tranquilo,だ,,"{""だ"": 18}",⺤ 女,,1,818,borrador automático (sin revisar),1002,28
 源,K-06e90,6,13,ゲン,みなもと,fuente,fuente; origen,げん,,"{""げん"": 86, ""みなもと"": 7}",氵 原,原,1,151,borrador automático (sin revisar),1003,28
-恵,K-06075,8,10,ケイ、エ,めぐ(む)、めぐ(み),favor,favor; bendición; gracia; bondad; ser bondadoso; favorecer,え,けい,"{""え"": 20, ""けい"": 14, ""めぐ"": 8}",由 心,,1,706,borrador automático (sin revisar),1004,28
+恵,K-06075,8,10,ケイ、エ,めぐ(む)、めぐ(み),favor,favor; bendición; gracia; bondad; ser bondadoso; favorecer,え,めぐ(む),"{""え"": 20, ""けい"": 14, ""めぐ"": 8}",由 心,,1,706,borrador automático (sin revisar),1004,28
 俺,K-04ffa,8,10,エン,おれ、われ,yo,yo; yo mismo,おれ,,"{""おれ"": 7}",亻 奄,,,816,borrador automático (sin revisar),1005,28
 俳,K-04ff3,6,10,ハイ,,haiku,haiku; actor; intérprete,はい,,"{""はい"": 24}",亻 非,非,1,664,borrador automático (sin revisar),1006,28
 抄,K-06284,8,7,ショウ,,extracto,extracto; selección; resumen; extirpar; extraer,しょう,,"{""しょう"": 6}",扌 少,少,1,825,borrador automático (sin revisar),1007,28
 鬼,K-09b3c,8,10,キ,おに、おに-,fantasma,fantasma; demonio; ogro,き,おに,"{""き"": 29, ""おに"": 11}",甶 儿 厶,,1,788,borrador automático (sin revisar),1008,28
-竜,K-07adc,8,10,リュウ、リョウ、ロウ,たつ、いせ,dragón,dragón,りゅう,たつ,"{""りゅう"": 21, ""たつ"": 9, ""りょう"": 5}",,,1,687,borrador automático (sin revisar),1009,29
-捜,K-0635c,8,10,ソウ、シュ、シュウ,さが(す),buscar,buscar; localizar; explorar; consultar el diccionario,そう,,"{""そう"": 25, ""さが"": 7}",扌 叟,叟V,2,337,borrador automático (sin revisar),1010,29
+捜,K-0635c,8,10,ソウ、シュ、シュウ,さが(す),buscar,buscar; localizar; explorar; consultar el diccionario,そう,,"{""そう"": 25, ""さが"": 7}",扌 叟,叟V,2,337,borrador automático (sin revisar),1009,29
+竜,K-07adc,8,10,リュウ、リョウ、ロウ,たつ、いせ,dragón,dragón,りゅう,たつ,"{""りゅう"": 21, ""たつ"": 9, ""りょう"": 5}",,,1,687,borrador automático (sin revisar),1010,29
 域,K-057df,6,11,イキ,,rango,rango; región; límite,いき,,"{""いき"": 85}",土 或,或,2,362,borrador automático (sin revisar),1011,29
 枠,K-067a0,8,8,,わく,marco,marco; armazón; rango; alcance,わく,,"{""わく"": 24}",木 卆,,1,702,borrador automático (sin revisar),1012,29
 営,K-055b6,5,12,エイ,いとな(む)、いとな(み),negocio,negocio; campamento; dirigir un negocio,えい,,"{""えい"": 149, ""いとな"": 10}",⺍ 冖 呂,,2,220,borrador automático (sin revisar),1013,29
@@ -1072,7 +1072,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 倍,K-0500d,3,10,バイ,,doble,doble; veces,ばい,,"{""ばい"": 34}",亻 咅,倍right,2,559,borrador automático (sin revisar),1071,30
 涙,K-06d99,8,10,ルイ、レイ,なみだ,lágrima,lágrima; compasión; consolación,なみだ,るい,"{""なみだ"": 18, ""るい"": 7}",氵 戻,,2,777,borrador automático (sin revisar),1072,30
 窓,K-07a93,6,11,ソウ、ス,まど、てんまど、けむだし,ventana,ventana; habitación,まど,そう,"{""まど"": 25, ""そう"": 19}",穴 厶 心,忩1,3,755,borrador automático (sin revisar),1073,30
-割,K-05272,6,12,カツ,わ(る)、わり、わ(り)、わ(れる)、さ(く),dividir,dividir; distribuir; proporción; separar; fracturar,わ(る),わり,"{""わ"": 84, ""わり"": 72, ""かつ"": 21, ""さ"": 2}",害 刂,害,3,517,borrador automático (sin revisar),1074,30
+割,K-05272,6,12,カツ,わ(る)、わり、わ(り)、わ(れる)、さ(く),dividir,dividir; distribuir; proporción; separar; fracturar,わ(る),,"{""わ"": 84, ""わり"": 72, ""かつ"": 21, ""さ"": 2}",害 刂,害,3,517,borrador automático (sin revisar),1074,30
 就,K-05c31,6,12,シュウ、ジュ,つ(く)、つ(ける),llegar al trabajo,llegar al trabajo; realizar; establecerse en; tomar posición; llevar a cabo,しゅう,,"{""しゅう"": 45, ""じゅ"": 3, ""つ"": 2}",京 尤,,1,504,borrador automático (sin revisar),1075,30
 散,K-06563,4,12,サン,ち(る)、ち(らす)、-ち(らす)、ち(らかす)、ち(らかる)、ち(らばる)、ばら、ばら(ける),esparcir,esparcir; dispersar; derramar; caer; esparcirse; estar desordenado,さん,,"{""さん"": 106, ""ち"": 25}",月 攵,,3,597,borrador automático (sin revisar),1076,30
 拾,K-062fe,3,9,シュウ、ジュウ,ひろ(う),recoger,recoger; colectar,ひろ(う),しゅう,"{""ひろ"": 13, ""しゅう"": 11}",扌 合,,2,816,borrador automático (sin revisar),1077,30
@@ -1094,7 +1094,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 玩,K-073a9,8,8,ガン,もちあそ(ぶ)、もてあそ(ぶ),jugar,jugar; juguete; tratar cuidadosamente,がん,,{},王 元,,,828,borrador automático (sin revisar),1093,31
 臭,K-081ed,8,9,シュウ,くさ(い)、-くさ(い)、にお(う)、にお(い),peste,peste; hedor; mal olor; apestar; oler mal,しゅう,くさ(い),"{""しゅう"": 32, ""くさ"": 15, ""にお"": 3}",自 大,,1,813,borrador automático (sin revisar),1094,31
 唯,K-0552f,8,11,ユイ、イ,ただ,solamente,solamente; meramente; simplemente,ゆい,,"{""ゆい"": 10}",口 隹,隹,1,792,borrador automático (sin revisar),1095,31
-執,K-057f7,8,11,シツ、シュウ,と(る),dirigir,dirigir; hacer negocios; tomar el control,しつ,しゅう,"{""しつ"": 60, ""しゅう"": 35, ""と"": 4}",幸 丸,,1,654,borrador automático (sin revisar),1096,31
+執,K-057f7,8,11,シツ、シュウ,と(る),dirigir,dirigir; hacer negocios; tomar el control,しつ,,"{""しつ"": 60, ""しゅう"": 35, ""と"": 4}",幸 丸,,1,654,borrador automático (sin revisar),1096,31
 削,K-0524a,8,9,サク,けず(る)、はつ(る)、そ(ぐ),cepillo,cepillo; cepillar; tallar; modelar,さく,けず(る),"{""さく"": 23, ""けず"": 14}",肖 刂,肖,1,656,borrador automático (sin revisar),1097,31
 殴,K-06bb4,8,8,オウ,なぐ(る),asaltar,asaltar; golpear; apalear,なぐ(る),おう,"{""なぐ"": 12, ""おう"": 4}",区 殳,区/區V,1,761,borrador automático (sin revisar),1098,31
 芯,K-082af,8,7,シン,,interior,interior; entrañas (cuerpo; cosa),しん,,"{""しん"": 6}",艹 心,,,830,borrador automático (sin revisar),1099,31
@@ -1124,7 +1124,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 峠,K-05ce0,8,9,,とうげ,puerto de montaña,puerto de montaña; desfiladero; esplendor; crisis,とうげ,,"{""とうげ"": 7}",山 上 下,,1,829,borrador automático (sin revisar),1123,32
 浴,K-06d74,4,10,ヨク,あ(びる)、あ(びせる),bañarse,bañarse; tomar un baño; ducharse; verter,よく,,"{""よく"": 51, ""あ"": 13}",氵 谷,谷,2,770,borrador automático (sin revisar),1124,32
 温,K-06e29,3,12,オン,あたた(か)、あたた(かい)、あたた(まる)、あたた(める)、ぬく,templado,templado; cálido; amable; afable; calentarse; calentar,おん,,"{""おん"": 117, ""あたた"": 14, ""ぬく"": 8}",氵 昷,温right,2,562,borrador automático (sin revisar),1125,32
-悔,K-06094,8,9,カイ,く(いる)、く(やむ)、くや(しい),arrepentirse,arrepentirse; lamentar; sentir; llevar luto; lamentable,く(いる),くや(しい),"{""く"": 16, ""くや"": 12, ""かい"": 5}",忄 毎,毎,1,798,borrador automático (sin revisar),1126,32
+悔,K-06094,8,9,カイ,く(いる)、く(やむ)、くや(しい),arrepentirse,arrepentirse; lamentar; sentir; llevar luto; lamentable,く(いる),かい,"{""く"": 16, ""くや"": 12, ""かい"": 5}",忄 毎,毎,1,798,borrador automático (sin revisar),1126,32
 采,K-091c7,8,8,サイ,と(る)、いろどり,forma,forma; apariencia; colorido,さい,,"{""さい"": 5}",⺤ 木,,1,826,borrador automático (sin revisar),1127,32
 胞,K-080de,8,9,ホウ,,estómago de la mujer,estómago de la mujer; placenta; vaina,ほう,,"{""ほう"": 35}",月 包,包,1,789,borrador automático (sin revisar),1128,32
 盾,K-076fe,8,9,ジュン,たて,escudo,escudo; pretexto,たて,じゅん,"{""たて"": 9, ""じゅん"": 7}",厂 十 目,,1,822,borrador automático (sin revisar),1129,32
@@ -1162,8 +1162,8 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 盗,K-076d7,8,11,トウ,ぬす(む)、ぬす(み),robo,robo; robar; ratear; sisar,とう,,"{""とう"": 50, ""ぬす"": 13}",次 皿,,3,596,borrador automático (sin revisar),1161,33
 善,K-05584,6,12,ゼン,よ(い)、い(い)、よ(く)、よし(とする),bondad,bondad; virtud,ぜん,,"{""ぜん"": 84, ""よ"": 4}",羊 口,,1,676,borrador automático (sin revisar),1162,33
 郊,K-090ca,8,9,コウ,,afueras,afueras; suburbios; área rural,こう,,"{""こう"": 18}",交 ⻏,交,2,777,borrador automático (sin revisar),1163,33
-敏,K-0654f,8,10,ビン,さとい,ingenioso,ingenioso; inteligente; ágil,びん,,"{""びん"": 26}",毎 攵,,1,776,borrador automático (sin revisar),1164,33
-症,K-075c7,8,10,ショウ,,síntoma,síntoma; señal; enfermedad,しょう,,"{""しょう"": 114}",疒 正,正,1,549,borrador automático (sin revisar),1165,33
+症,K-075c7,8,10,ショウ,,síntoma,síntoma; señal; enfermedad,しょう,,"{""しょう"": 114}",疒 正,正,1,549,borrador automático (sin revisar),1164,33
+敏,K-0654f,8,10,ビン,さとい,ingenioso,ingenioso; inteligente; ágil,びん,,"{""びん"": 26}",毎 攵,,1,776,borrador automático (sin revisar),1165,33
 頭,K-0982d,2,16,トウ、ズ、ト,あたま、かしら、-がしら、かぶり,cabeza,cabeza; principio; delantera,とう,,"{""とう"": 167, ""かしら"": 38, ""ず"": 26, ""あたま"": 16, ""と"": 5}",豆 頁,豆,3,401,borrador automático (sin revisar),1166,33
 策,K-07b56,6,12,サク,,esquema,esquema; plan; estrategia,さく,,"{""さく"": 95}",竹 朿,朿,1,417,borrador automático (sin revisar),1167,33
 歴,K-06b74,5,14,レキ、レッキ,,pasar,pasar; paso del tiempo,れき,,"{""れき"": 83}",厂 林 止,,2,614,borrador automático (sin revisar),1168,33
@@ -1171,10 +1171,10 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 眉,K-07709,8,9,ビ、ミ,まゆ,ceja,ceja; forma de la cabeza,まゆ,,"{""まゆ"": 8, ""び"": 2}",丿 目,,1,828,borrador automático (sin revisar),1170,33
 拐,K-062d0,8,8,カイ,,secuestrar,secuestrar; raptar,かい,,"{""かい"": 7}",扌 口 刀,,1,771,borrador automático (sin revisar),1171,33
 領,K-09818,5,14,リョウ,えり,punto clave,punto clave; control; controlar,りょう,,"{""りょう"": 135}",令 頁,令,2,249,borrador automático (sin revisar),1172,33
-普,K-0666e,8,12,フ,あまね(く)、あまねし,universal,universal; amplio; general; Prusia,ふ,,"{""ふ"": 54}",並 日,,2,693,borrador automático (sin revisar),1173,33
-弾,K-05f3e,8,12,ダン、タン,ひ(く)、-ひ(き)、はず(む)、たま、はじ(く)、はじ(ける)、ただ(す)、はじ(きゆみ),bala,bala; pelota; chasquido; golpe seco; chasquear; tocar (piano; guitarra; etc.),だん,,"{""だん"": 92, ""はず"": 10, ""はじ"": 5, ""ひ"": 5, ""たま"": 3}",弓 単,単,1,615,borrador automático (sin revisar),1174,33
+弾,K-05f3e,8,12,ダン、タン,ひ(く)、-ひ(き)、はず(む)、たま、はじ(く)、はじ(ける)、ただ(す)、はじ(きゆみ),bala,bala; pelota; chasquido; golpe seco; chasquear; tocar (piano; guitarra; etc.),だん,,"{""だん"": 92, ""はず"": 10, ""はじ"": 5, ""ひ"": 5, ""たま"": 3}",弓 単,単,1,615,borrador automático (sin revisar),1173,33
+普,K-0666e,8,12,フ,あまね(く)、あまねし,universal,universal; amplio; general; Prusia,ふ,,"{""ふ"": 54}",並 日,,2,693,borrador automático (sin revisar),1174,33
 虐,K-08650,8,9,ギャク,しいた(げる),tiranizar,tiranizar; oprimir,ぎゃく,,"{""ぎゃく"": 21, ""しいた"": 3}",虍,,1,759,borrador automático (sin revisar),1175,33
-脇,K-08107,8,10,キョウ,わき、わけ,axila,axila; sobaco; flanco; lado; lateral,わき,わけ,"{""わき"": 12, ""わけ"": 5}",月 劦,,,770,borrador automático (sin revisar),1176,33
+脇,K-08107,8,10,キョウ,わき、わけ,axila,axila; sobaco; flanco; lado; lateral,わき,,"{""わき"": 12, ""わけ"": 5}",月 劦,,,770,borrador automático (sin revisar),1176,33
 創,K-05275,6,12,ソウ、ショウ,つく(る)、はじ(める)、きず、けず(しける),fundar,fundar; comenzar; originar,そう,,"{""そう"": 82, ""つく"": 2}",倉 刂,倉,1,635,borrador automático (sin revisar),1177,33
 祉,K-07949,8,8,シ,,bienestar,bienestar; felicidad; bendición,し,,"{""し"": 14}",礻 止,止,1,780,borrador automático (sin revisar),1178,33
 恩,K-06069,6,10,オン,,gracia,gracia; bondad; favor; bendición; compasión,おん,,"{""おん"": 49}",因 心,因,1,804,borrador automático (sin revisar),1179,33
@@ -1193,7 +1193,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 侯,K-04faf,8,9,コウ,,marqués,marqués; señor feudal; daimyo,こう,,"{""こう"": 9}",亻 矢,,1,,borrador automático (sin revisar),1192,34
 桃,K-06843,8,10,トウ,もも,melocotonero,melocotonero; melocotón,もも,,"{""もも"": 10}",木 兆,兆,1,825,borrador automático (sin revisar),1193,34
 欲,K-06b32,6,11,ヨク,ほっ(する)、ほ(しい),anhelo,anhelo; ansia; deseo; querer; desear,よく,,"{""よく"": 66, ""ほ"": 12, ""ほっ"": 6}",谷 欠,谷,3,770,borrador automático (sin revisar),1194,34
-拭,K-062ed,8,9,ショク、シキ,ぬぐ(う)、ふ(く),barrer,barrer; fregar; limpiar,しょく,しき,"{""しょく"": 5, ""しき"": 5, ""ぬぐ"": 4, ""ふ"": 2}",扌 式,,,829,borrador automático (sin revisar),1195,34
+拭,K-062ed,8,9,ショク、シキ,ぬぐ(う)、ふ(く),barrer,barrer; fregar; limpiar,しょく,ぬぐ(う),"{""しょく"": 5, ""しき"": 5, ""ぬぐ"": 4, ""ふ"": 2}",扌 式,,,829,borrador automático (sin revisar),1195,34
 陥,K-09665,8,10,カン,おちい(る)、おとしい(れる),hundirse,hundirse; derrumbarse; caer; resbalarse; deslizarse,かん,,"{""かん"": 16, ""おちい"": 4}",⻖ 𠂊 旧,,1,778,borrador automático (sin revisar),1196,34
 貨,K-08ca8,4,11,カ,たから,dinero,dinero; moneda; bienes; artículos,か,,"{""か"": 71}",化 貝,化,2,706,borrador automático (sin revisar),1197,34
 砕,K-07815,8,9,サイ,くだ(く)、くだ(ける),destrozar,destrozar; romper; aplastar; despedazar,さい,くだ(く),"{""さい"": 17, ""くだ"": 6}",石 卆,卒/卆,1,814,borrador automático (sin revisar),1198,34
@@ -1207,12 +1207,12 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 勉,K-052c9,3,10,ベン,つと(める),esforzarse,esforzarse; ejercitarse,べん,,"{""べん"": 20}",免 力,免,4,813,borrador automático (sin revisar),1206,34
 港,K-06e2f,3,12,コウ,みなと,puerto,puerto; portuario,こう,,"{""こう"": 54, ""みなと"": 7}",氵 巷,巷,3,374,borrador automático (sin revisar),1207,34
 旺,K-065fa,8,8,オウ,さかん,floreciente,floreciente; exitoso; bello; vigoroso,おう,,"{""おう"": 4}",日 王,,1,827,borrador automático (sin revisar),1208,34
-拉,K-062c9,8,8,ラツ、ラ、ロウ,らっ(する)、ひし(ぐ)、くだ(く),,,ら,らつ,"{""ら"": 4, ""らつ"": 2}",扌 立,,,741,borrador automático (sin revisar),1209,34
+拉,K-062c9,8,8,ラツ、ラ、ロウ,らっ(する)、ひし(ぐ)、くだ(く),,,ら,,"{""ら"": 4, ""らつ"": 2}",扌 立,,,741,borrador automático (sin revisar),1209,34
 挟,K-0631f,8,9,キョウ、ショウ,はさ(む)、はさ(まる)、わきばさ(む)、さしはさ(む),insertar,insertar; interponer; intercalar; meter entre; unir (dos extremos),はさ(む),,"{""はさ"": 13, ""きょう"": 2}",扌 夹,夹,2,793,borrador automático (sin revisar),1210,34
 肺,K-080ba,6,9,ハイ,,pulmones,pulmones,はい,,"{""はい"": 17}",月 市,朮V/市,1,684,borrador automático (sin revisar),1211,34
 袋,K-0888b,8,11,タイ、ダイ,ふくろ,saco,saco; bolsa,ふくろ,,"{""ふくろ"": 32}",代 衣,代,2,717,borrador automático (sin revisar),1212,34
 確,K-078ba,5,15,カク、コウ,たし(か)、たし(かめる),seguro,seguro; cierto; genuino; capaz; asegurarse; afirmar,かく,,"{""かく"": 118, ""たし"": 19}",石 寉,寉,3,200,borrador automático (sin revisar),1213,34
-恥,K-06065,8,10,チ,は(じる)、はじ、は(じらう)、は(ずかしい),vergüenza,vergüenza; rubor; deshonra; deshonor; avergonzarse; sonrojarse; avergonzado,は(じる),はじ,"{""は"": 14, ""はじ"": 11, ""ち"": 7}",耳 心,耳,3,822,borrador automático (sin revisar),1214,34
+恥,K-06065,8,10,チ,は(じる)、はじ、は(じらう)、は(ずかしい),vergüenza,vergüenza; rubor; deshonra; deshonor; avergonzarse; sonrojarse; avergonzado,は(じる),ち,"{""は"": 14, ""はじ"": 11, ""ち"": 7}",耳 心,耳,3,822,borrador automático (sin revisar),1214,34
 茨,K-08328,4,9,シ、ジ,いばら、かや、くさぶき,espina,espina; zarza,し,,{},艹 次,,,675,borrador automático (sin revisar),1215,34
 赴,K-08d74,8,9,フ,おもむ(く),apresurarse,apresurarse; proceder; llegar a ser; convertirse en,ふ,,"{""ふ"": 9, ""おもむ"": 2}",走 卜,卜,1,828,borrador automático (sin revisar),1216,34
 捨,K-06368,6,11,シャ,す(てる),descartar,descartar; tirar; arrojar; abandonar; limosna; donación,す(てる),,"{""す"": 51, ""しゃ"": 7}",扌 舎,舎,2,804,borrador automático (sin revisar),1217,34
@@ -1230,7 +1230,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 唄,K-05504,8,10,バイ,うた、うた(う),canción,canción; balada (acompañada de shamisen),うた,,"{""うた"": 17}",口 貝,,1,826,borrador automático (sin revisar),1229,35
 洪,K-06d2a,8,9,コウ,,corriente,corriente; diluvio; inundación,こう,,"{""こう"": 7}",氵 共,共,1,792,borrador automático (sin revisar),1230,35
 朗,K-06717,6,10,ロウ,ほが(らか)、あき(らか),claro,claro; sereno; melodioso; sonoro,ろう,,"{""ろう"": 21, ""ほが"": 2}",良 月,良,1,778,borrador automático (sin revisar),1231,35
-泌,K-06ccc,8,8,ヒツ、ヒ,,rezumar,rezumar; secretar,ひつ,ひ,"{""ひつ"": 12, ""ひ"": 8}",氵 必,必,1,827,borrador automático (sin revisar),1232,35
+泌,K-06ccc,8,8,ヒツ、ヒ,,rezumar,rezumar; secretar,ひつ,,"{""ひつ"": 12, ""ひ"": 8}",氵 必,必,1,827,borrador automático (sin revisar),1232,35
 紹,K-07d39,8,11,ショウ,,presentar,presentar; heredar; suceder a,しょう,,"{""しょう"": 17}",糸 召,召,2,705,borrador automático (sin revisar),1233,35
 換,K-063db,8,12,カン,か(える)、-か(える)、か(わる),cambio,cambio; intercambio; intercambiar; sustituir; reemplazar; ser intercambiado; ser convertido,かん,か(える),"{""かん"": 54, ""か"": 50}",扌 奐,奐,2,631,borrador automático (sin revisar),1234,35
 詞,K-08a5e,6,12,シ,ことば,parte de oración,parte de oración; palabras; poesía,し,,"{""し"": 47, ""ことば"": 6}",言 司,司,2,801,borrador automático (sin revisar),1235,35
@@ -1325,9 +1325,9 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 逐,K-09010,8,10,チク,,perseguir,perseguir; cazar,ちく,,"{""ちく"": 21}",豕 ⻌,,1,828,borrador automático (sin revisar),1324,37
 凍,K-051cd,8,10,トウ,こお(る)、こご(える)、こご(る)、い(てる)、し(みる),helado,helado; congelado; helar; congelarse; helarse; entumecerse,とう,,"{""とう"": 28, ""こお"": 8, ""こご"": 2}",冫 東,東,2,736,borrador automático (sin revisar),1325,37
 浸,K-06d78,8,10,シン,ひた(す)、ひた(る)、つ(かる),empapar,empapar; remojar; humedecer,ひた(す),しん,"{""ひた"": 14, ""しん"": 13, ""つ"": 2}",氵 ⺕ 冖 又,,1,775,borrador automático (sin revisar),1326,37
-凄,K-051c4,8,10,セイ、サイ,さむ(い)、すご(い)、すさ(まじい),,,すご(い),すさ(まじい),"{""すご"": 6, ""すさ"": 2}",冫 妻,,,828,borrador automático (sin revisar),1327,37
+凄,K-051c4,8,10,セイ、サイ,さむ(い)、すご(い)、すさ(まじい),,,すご(い),,"{""すご"": 6, ""すさ"": 2}",冫 妻,,,828,borrador automático (sin revisar),1327,37
 卸,K-05378,8,9,シャ,おろ(す)、おろし、おろ(し),venta al por mayor,venta al por mayor,おろし,,"{""おろし"": 28, ""おろ"": 4}",午 卩,午,1,806,borrador automático (sin revisar),1328,37
-御,K-05fa1,8,12,ギョ、ゴ,おん-、お-、み-,prefijo honorífico,prefijo honorífico; manipular; gobernar,ご,ぎょ,"{""ご"": 46, ""ぎょ"": 22, ""おん"": 10, ""み"": 6, ""お"": 4}",彳 卸,,3,708,borrador automático (sin revisar),1329,37
+御,K-05fa1,8,12,ギョ、ゴ,おん-、お-、み-,prefijo honorífico,prefijo honorífico; manipular; gobernar,ご,,"{""ご"": 46, ""ぎょ"": 22, ""おん"": 10, ""み"": 6, ""お"": 4}",彳 卸,,3,708,borrador automático (sin revisar),1329,37
 斬,K-065ac,8,11,ザン、サン、セン、ゼン,き(る),cortar,cortar; decapitar; matar (a espada),ざん,き(る),"{""ざん"": 5, ""き"": 4}",車 斤,,,828,borrador automático (sin revisar),1330,37
 釣,K-091e3,8,11,チョウ,つ(る)、つ(り)、つ(り-),pescar con caña,pescar con caña; colgar; cambio (dinero),つ(る),,"{""つ"": 50}",金 勺,勺,1,821,borrador automático (sin revisar),1331,37
 勘,K-052d8,8,11,カン,,intuición,intuición; percepción,かん,,"{""かん"": 29}",甚 力,甚,1,808,borrador automático (sin revisar),1332,37
@@ -1392,7 +1392,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 販,K-08ca9,8,11,ハン,,vender,vender; comerciar; tratar con,はん,,"{""はん"": 63}",貝 反,反,2,416,borrador automático (sin revisar),1391,39
 項,K-09805,8,12,コウ,うなじ,párrafo,párrafo; cláusula; articulo; tema,こう,,"{""こう"": 30}",工 頁,工,1,646,borrador automático (sin revisar),1392,39
 曹,K-066f9,8,11,ソウ、ゾウ,,cadete,cadete; amigo,そう,,"{""そう"": 12}",曲 日,,1,819,borrador automático (sin revisar),1393,39
-蛇,K-086c7,8,11,ジャ、ダ、イ、ヤ,へび,serpiente,serpiente,じゃ,だ,"{""じゃ"": 25, ""だ"": 8, ""へび"": 7}",虫 它,也/它,1,815,borrador automático (sin revisar),1394,39
+蛇,K-086c7,8,11,ジャ、ダ、イ、ヤ,へび,serpiente,serpiente,じゃ,,"{""じゃ"": 25, ""だ"": 8, ""へび"": 7}",虫 它,也/它,1,815,borrador automático (sin revisar),1394,39
 撃,K-06483,8,15,ゲキ,う(つ),batida,batida; ataque; derrota; conquista; batir; atacar; derrotar; conquistar; disparar,げき,,"{""げき"": 141, ""う"": 13}",車 殳 手,,1,383,borrador automático (sin revisar),1395,39
 祥,K-07965,8,10,ショウ,さいわ(い)、きざ(し)、よ(い)、つまび(らか),suerte,suerte; buen augurio,しょう,,"{""しょう"": 14}",礻 羊,羊,1,780,borrador automático (sin revisar),1396,39
 姻,K-059fb,8,9,イン,,matrimonio,matrimonio; casarse,いん,,"{""いん"": 5}",女 因,因,1,811,borrador automático (sin revisar),1397,39
@@ -1416,7 +1416,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 班,K-073ed,6,10,ハン,,grupo,grupo; unidad; contador de grupos,はん,,"{""はん"": 12}",王 刂 王,,1,817,borrador automático (sin revisar),1415,40
 遂,K-09042,8,12,スイ,と(げる)、つい(に),consumar,consumar; llevar a cabo; cumplir,すい,と(げる),"{""すい"": 17, ""と"": 10, ""つい"": 5}",豕 ⻌,,1,711,borrador automático (sin revisar),1416,40
 栽,K-0683d,8,10,サイ,,plantación,plantación; siembra,さい,,"{""さい"": 13}",𢦏 木,土戈1,1,816,borrador automático (sin revisar),1417,40
-須,K-09808,8,12,ス、シュ,すべから(く)、すべし、ひげ、まつ、もち(いる)、もと(める),instante,instante; desear; anhelar; esperar,す,しゅ,"{""す"": 7, ""しゅ"": 6}",彡 頁,,1,762,borrador automático (sin revisar),1418,40
+須,K-09808,8,12,ス、シュ,すべから(く)、すべし、ひげ、まつ、もち(いる)、もと(める),instante,instante; desear; anhelar; esperar,す,,"{""す"": 7, ""しゅ"": 6}",彡 頁,,1,762,borrador automático (sin revisar),1418,40
 遣,K-09063,8,13,ケン,つか(う)、-つか(い)、-づか(い)、つか(わす)、や(る),enviar,enviar; despachar; dar; donar; obsequiar,つか(う),けん,"{""つか"": 39, ""けん"": 15}",中 ⻌,,1,589,borrador automático (sin revisar),1419,40
 啓,K-05553,8,11,ケイ,ひら(く)、さと(す),abrir,abrir; aclarar; revelar; decir,けい,,"{""けい"": 19}",戸 攵 口,,1,801,borrador automático (sin revisar),1420,40
 棒,K-068d2,6,12,ボウ,,barra,barra; vara; bastón; palo; sin variación; invariable,ぼう,,"{""ぼう"": 52}",木 奉,奉,2,808,borrador automático (sin revisar),1421,40
@@ -1435,7 +1435,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 握,K-063e1,8,12,アク,にぎ(る),agarrar,agarrar; coger; asir; empuñar; apretar con la mano,にぎ(る),あく,"{""にぎ"": 29, ""あく"": 20}",扌 屋,屋,1,756,borrador automático (sin revisar),1434,40
 笛,K-07b1b,3,11,テキ,ふえ,flauta,flauta,ふえ,てき,"{""ふえ"": 15, ""てき"": 7}",竹 由,由,1,813,borrador automático (sin revisar),1435,40
 塔,K-05854,8,12,トウ,,pagoda,pagoda; torre; capitel,とう,,"{""とう"": 21}",土 荅,荅,2,804,borrador automático (sin revisar),1436,40
-冥,K-051a5,8,10,メイ、ミョウ,くら(い),oscuro,oscuro; incomprensible; profundo; el más allá,みょう,めい,"{""みょう"": 4, ""めい"": 2}",冖 日 六,,,791,borrador automático (sin revisar),1437,40
+冥,K-051a5,8,10,メイ、ミョウ,くら(い),oscuro,oscuro; incomprensible; profundo; el más allá,みょう,,"{""みょう"": 4, ""めい"": 2}",冖 日 六,,,791,borrador automático (sin revisar),1437,40
 腹,K-08179,6,13,フク,はら,barriga,barriga; estómago,ふく,はら,"{""ふく"": 60, ""はら"": 38}",月 复,复,3,772,borrador automático (sin revisar),1438,40
 題,K-0984c,3,18,ダイ,,objeto,objeto; tema; materia,だい,,"{""だい"": 166}",是 頁,是,4,263,borrador automático (sin revisar),1439,40
 随,K-0968f,8,12,ズイ,まにま(に)、したが(う),seguir,seguir; acompañar; complacer; sin embargo; a pesar de todo,ずい,,"{""ずい"": 54}",陏 ⻌,陏1,1,812,borrador automático (sin revisar),1440,40
@@ -1450,7 +1450,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 粒,K-07c92,8,11,リュウ,つぶ,grano,grano; gota; contador para partículas diminutas,りゅう,つぶ,"{""りゅう"": 22, ""つぶ"": 17}",米 立,立,2,794,borrador automático (sin revisar),1449,41
 葛,K-0845b,8,11,カツ、カチ,つづら、くず,,,くず,かつ,"{""くず"": 4, ""つづら"": 4, ""かつ"": 4}",艹 曷,,,801,borrador automático (sin revisar),1450,41
 桁,K-06841,8,10,コウ,けた,,,けた,,"{""けた"": 4}",木 行,,,824,borrador automático (sin revisar),1451,41
-模,K-06a21,6,14,モ、ボ,,patrón,patrón; modelo; molde,も,ぼ,"{""も"": 63, ""ぼ"": 20}",木 莫,莫,1,415,borrador automático (sin revisar),1452,41
+模,K-06a21,6,14,モ、ボ,,patrón,patrón; modelo; molde,も,,"{""も"": 63, ""ぼ"": 20}",木 莫,莫,1,415,borrador automático (sin revisar),1452,41
 旋,K-065cb,8,11,セン,め(ぐる)、いばり,girar,girar; rotar; dar vueltas; regresar,せん,,"{""せん"": 28}",方 𠂉 疋,,1,740,borrador automático (sin revisar),1453,41
 蚊,K-0868a,8,10,ブン,か,mosquito,mosquito,か,ぶん,"{""か"": 10, ""ぶん"": 4}",虫 文,文,1,799,borrador automático (sin revisar),1454,41
 談,K-08ac7,3,15,ダン,,conversar,conversar; hablar,だん,,"{""だん"": 141}",言 炎,炎,3,540,borrador automático (sin revisar),1455,41
@@ -1490,7 +1490,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 僕,K-050d5,8,14,ボク,しもべ,yo (varón),yo (varón),ぼく,,"{""ぼく"": 13}",亻 菐,菐,1,795,borrador automático (sin revisar),1489,42
 娠,K-05a20,8,10,シン,,concepción,concepción; embarazo,しん,,"{""しん"": 7}",女 辰,辰,1,794,borrador automático (sin revisar),1490,42
 匿,K-0533f,8,10,トク,かくま(う),escondite,escondite; escondrijo; refugio,とく,,"{""とく"": 12}",匸 若,,1,812,borrador automático (sin revisar),1491,42
-貸,K-08cb8,5,12,タイ,か(す)、か(し-)、かし-,préstamo,préstamo; prestar; alquilar,か(す),かし,"{""か"": 34, ""かし"": 30, ""たい"": 22}",代 貝,代,4,777,borrador automático (sin revisar),1492,42
+貸,K-08cb8,5,12,タイ,か(す)、か(し-)、かし-,préstamo,préstamo; prestar; alquilar,か(す),たい,"{""か"": 34, ""かし"": 30, ""たい"": 22}",代 貝,代,4,777,borrador automático (sin revisar),1492,42
 逝,K-0901d,8,10,セイ,ゆ(く)、い(く),difunto,difunto; morir; fallecer,せい,,"{""せい"": 6}",折 ⻌,折,1,783,borrador automático (sin revisar),1493,42
 献,K-0732e,8,13,ケン、コン,たてまつ(る),oferta,oferta; ofrenda; dedicar; ofrecer; contador de bebidas,けん,,"{""けん"": 39, ""こん"": 6}",南 犬,南,1,730,borrador automático (sin revisar),1494,42
 概,K-06982,8,14,ガイ,おおむ(ね),aproximadamente,aproximadamente; generalmente; condición; situación,がい,,"{""がい"": 51}",木 既,既,1,767,borrador automático (sin revisar),1495,42
@@ -1508,8 +1508,8 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 挫,K-0632b,8,10,ザ、サ,くじ(く)、くじ(ける),aplastamiento,aplastamiento; torcedura; desaliento; desánimo; aplastar; arrugar; torcer; romper; desalentar; desanimar,ざ,,"{""ざ"": 11}",扌 坐,,,822,borrador automático (sin revisar),1507,42
 租,K-079df,8,10,ソ,,tarifa,tarifa; tributo; impuestos,そ,,"{""そ"": 7}",禾 且,且,1,829,borrador automático (sin revisar),1508,42
 猟,K-0731f,8,11,リョウ,かり、か(る),cazar,cazar; cacería,りょう,,"{""りょう"": 25, ""かり"": 3}",⺨ 鼡,鼡,1,824,borrador automático (sin revisar),1509,42
-緒,K-07dd2,8,14,ショ、チョ,お、いとぐち,principio,principio; comienzo; hilo; cordón; cuerda de instrumento musical,しょ,ちょ,"{""しょ"": 28, ""ちょ"": 16, ""お"": 5}",糸 者,者,3,753,borrador automático (sin revisar),1510,42
-隠,K-096a0,8,14,イン、オン,かく(す)、かく(し)、かく(れる)、よ(る),ocultar,ocultar; esconder; cubrir; esconderse; estar escondido,かく(す),いん,"{""かく"": 35, ""いん"": 14, ""おん"": 3}",⻖ ⺤ ⺕ 心,,1,731,borrador automático (sin revisar),1511,42
+隠,K-096a0,8,14,イン、オン,かく(す)、かく(し)、かく(れる)、よ(る),ocultar,ocultar; esconder; cubrir; esconderse; estar escondido,かく(す),いん,"{""かく"": 35, ""いん"": 14, ""おん"": 3}",⻖ ⺤ ⺕ 心,,1,731,borrador automático (sin revisar),1510,42
+緒,K-07dd2,8,14,ショ、チョ,お、いとぐち,principio,principio; comienzo; hilo; cordón; cuerda de instrumento musical,しょ,,"{""しょ"": 28, ""ちょ"": 16, ""お"": 5}",糸 者,者,3,753,borrador automático (sin revisar),1511,42
 傾,K-050be,8,13,ケイ,かたむ(く)、かたむ(ける)、かたぶ(く)、かた(げる)、かし(げる),apoyo,apoyo; inclinación; hundimiento; prejuicio; predisposición; apoyarse; inclinarse; hundirse; arruinar; estropear,けい,,"{""けい"": 30, ""かたむ"": 6, ""かたぶ"": 2, ""かし"": 2, ""かた"": 2}",亻 頃,頃,2,765,borrador automático (sin revisar),1512,42
 算,K-07b97,2,14,サン,そろ,cálculo,cálculo; cómputo; expectativas,さん,,"{""さん"": 194, ""そろ"": 3}",竹 目 廾,,2,468,borrador automático (sin revisar),1513,43
 幹,K-05e79,5,13,カン,みき,tronco del árbol,tronco del árbol; punto importante; base,かん,,"{""かん"": 41, ""みき"": 7}",𠦝 人 干,干,1,405,borrador automático (sin revisar),1514,43
@@ -1548,7 +1548,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 軟,K-08edf,8,11,ナン,やわ(らか)、やわ(らかい),suave,suave; flojo; débil,なん,,"{""なん"": 44, ""やわ"": 4}",車 欠,耎V/欠,2,809,borrador automático (sin revisar),1547,43
 粛,K-07c9b,8,11,シュク、スク,つつし(む),solemne,solemne; respetuoso; severo,しゅく,,"{""しゅく"": 25}",聿 米,,1,747,borrador automático (sin revisar),1548,43
 椅,K-06905,8,12,イ,,silla,silla; asiento,い,,"{""い"": 10}",木 奇,,,816,borrador automático (sin revisar),1549,44
-耗,K-08017,8,10,モウ、コウ,,disminuir,disminuir; decrecer; gastarse,もう,こう,"{""もう"": 12, ""こう"": 9}",耒 毛,毛,1,827,borrador automático (sin revisar),1550,44
+耗,K-08017,8,10,モウ、コウ,,disminuir,disminuir; decrecer; gastarse,もう,,"{""もう"": 12, ""こう"": 9}",耒 毛,毛,1,827,borrador automático (sin revisar),1550,44
 詳,K-08a73,8,13,ショウ,くわ(しい)、つまび(らか),detallado,detallado; minucioso,しょう,くわ(しい),"{""しょう"": 19, ""くわ"": 7}",言 羊,羊,1,705,borrador automático (sin revisar),1551,44
 偉,K-05049,8,12,イ,えら(い),admirable,admirable; notable; excelente,い,えら(い),"{""い"": 18, ""えら"": 8}",亻 韋,韋,3,784,borrador automático (sin revisar),1552,44
 誠,K-08aa0,6,13,セイ,まこと,sinceridad,sinceridad; confianza; verdad,せい,まこと,"{""せい"": 25, ""まこと"": 11}",言 成,成,1,741,borrador automático (sin revisar),1553,44
@@ -1602,7 +1602,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 累,K-07d2f,8,11,ルイ,,relación,relación; conexión; compromiso; apilar; repetidamente; una y otra vez,るい,,"{""るい"": 16}",田 糸,畾T,1,803,borrador automático (sin revisar),1601,45
 堪,K-0582a,8,12,カン、タン,た(える)、たま(る)、こら(える)、こた(える),resistir,resistir; aguantar; soportar; tolerar,たん,た(える),"{""たん"": 5, ""た"": 2, ""たま"": 2, ""かん"": 2}",土 甚,甚,1,826,borrador automático (sin revisar),1602,45
 誉,K-08a89,8,13,ヨ,ほま(れ)、ほ(める),reputación,reputación; honor; crédito; gloria,よ,,"{""よ"": 20, ""ほま"": 3}",⺍ 八 言,,1,720,borrador automático (sin revisar),1603,45
-興,K-08208,5,16,コウ、キョウ,おこ(る)、おこ(す),popularizarse,popularizarse; popularizar; interés; prosperar; poner en marcha; promover,こう,きょう,"{""こう"": 51, ""きょう"": 36, ""おこ"": 4}",𦥑 同 八,,1,609,borrador automático (sin revisar),1604,45
+興,K-08208,5,16,コウ、キョウ,おこ(る)、おこ(す),popularizarse,popularizarse; popularizar; interés; prosperar; poner en marcha; promover,こう,,"{""こう"": 51, ""きょう"": 36, ""おこ"": 4}",𦥑 同 八,,1,609,borrador automático (sin revisar),1604,45
 練,K-07df4,3,14,レン,ね(る)、ね(り),práctica,práctica; entrenamiento; ablandar; ejercitar,れん,ね(る),"{""れん"": 43, ""ね"": 14}",糸 東,東,2,657,borrador automático (sin revisar),1605,45
 堤,K-05824,8,12,テイ,つつみ,dique,dique; malecón; terraplén; escollo,てい,つつみ,"{""てい"": 13, ""つつみ"": 5}",土 是,是,1,800,borrador automático (sin revisar),1606,45
 硬,K-0786c,8,12,コウ,かた(い),rígido,rígido; duro; firme,こう,,"{""こう"": 51, ""かた"": 10}",石 更,更,2,781,borrador automático (sin revisar),1607,45
@@ -1629,7 +1629,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 軸,K-08ef8,8,12,ジク,,eje,eje; pivote; péndulo; mango,じく,,"{""じく"": 55}",車 由,由,1,812,borrador automático (sin revisar),1628,46
 圏,K-0570f,8,12,ケン,かこ(い),esfera,esfera; círculo; radio; rango,けん,,"{""けん"": 23}",囗 巻,巻,1,702,borrador automático (sin revisar),1629,46
 徴,K-05fb4,8,14,チョウ、チ,しるし,llamar,llamar; reunir; reclutar; signo; síntoma; efecto,ちょう,,"{""ちょう"": 54}",彳 山 王 攵,,1,734,borrador automático (sin revisar),1630,46
-唾,K-0553e,8,11,ダ、タ,つば、つばき,,,つば,つばき,"{""つば"": 4, ""つばき"": 4}",口 垂,,,829,borrador automático (sin revisar),1631,46
+唾,K-0553e,8,11,ダ、タ,つば、つばき,,,つば,,"{""つば"": 4, ""つばき"": 4}",口 垂,,,829,borrador automático (sin revisar),1631,46
 滑,K-06ed1,8,13,カツ、コツ,すべ(る)、なめ(らか),deslizar,deslizar; resbalar; deslizarse; resbalarse; suavidad,かつ,すべ(る),"{""かつ"": 29, ""すべ"": 24, ""こつ"": 11, ""なめ"": 6}",氵 骨,骨,1,738,borrador automático (sin revisar),1632,46
 塗,K-05857,8,13,ト,ぬ(る)、ぬ(り)、まみ(れる),pintar,pintar; embadurnar; untar; laquear; recubrir,ぬ(る),と,"{""ぬ"": 15, ""と"": 13}",涂 土,余,2,798,borrador automático (sin revisar),1633,46
 誰,K-08ab0,8,15,スイ,だれ、たれ、た,quién,quién; alguien,だれ,,"{""だれ"": 20}",言 隹,,,782,borrador automático (sin revisar),1634,46
@@ -1676,8 +1676,8 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 預,K-09810,6,13,ヨ,あず(ける)、あず(かる),depósito,depósito; confiar algo a alguien; dejar al cuidado de; quedarse al cuidado de,よ,あず(ける),"{""よ"": 33, ""あず"": 31}",予 頁,予,2,761,borrador automático (sin revisar),1675,47
 鈍,K-0920d,8,12,ドン,にぶ(い)、にぶ(る)、にぶ-、なま(る)、なまく(ら),torpe,torpe; pesado; embotado; obtuso; embotarse; atascarse,どん,にぶ(い),"{""どん"": 17, ""にぶ"": 10, ""なま"": 3}",金 屯,屯,2,823,borrador automático (sin revisar),1676,47
 賃,K-08cc3,6,13,チン,,salario,salario; sueldo; tarifa; cuota,ちん,,"{""ちん"": 64}",任 貝,任,1,759,borrador automático (sin revisar),1677,47
-稲,K-07a32,8,14,トウ、テ,いね、いな-,planta de arroz,planta de arroz,いな,いね,"{""いな"": 23, ""いね"": 11, ""とう"": 4}",禾 ⺤ 旧,,1,683,borrador automático (sin revisar),1678,47
-銭,K-092ad,6,14,セン、ゼン,ぜに、すき,moneda,moneda; dinero; céntimo de yen,せん,ぜに,"{""せん"": 22, ""ぜに"": 8}",金 戋,戋/戔V,1,776,borrador automático (sin revisar),1679,47
+銭,K-092ad,6,14,セン、ゼン,ぜに、すき,moneda,moneda; dinero; céntimo de yen,せん,ぜに,"{""せん"": 22, ""ぜに"": 8}",金 戋,戋/戔V,1,776,borrador automático (sin revisar),1678,47
+稲,K-07a32,8,14,トウ、テ,いね、いな-,planta de arroz,planta de arroz,いな,,"{""いな"": 23, ""いね"": 11, ""とう"": 4}",禾 ⺤ 旧,,1,683,borrador automático (sin revisar),1679,47
 貼,K-08cbc,8,12,テン、チョウ,は(る)、つ(く),pegar,pegar; engomar; aplicar,は(る),ちょう,"{""は"": 4, ""ちょう"": 2, ""てん"": 2}",貝 占,,,815,borrador automático (sin revisar),1680,47
 銃,K-09283,8,14,ジュウ,つつ,arma,arma; pistola; rifle,じゅう,,"{""じゅう"": 68}",金 充,充,1,614,borrador automático (sin revisar),1681,47
 豪,K-08c6a,8,14,ゴウ,えら(い),avasallador,avasallador; poderoso; vigoroso; sobresaliente,ごう,,"{""ごう"": 64}",亠 口 冖 豕,,1,657,borrador automático (sin revisar),1682,47
@@ -1728,7 +1728,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 樹,K-06a39,6,16,ジュ,き,árbol,árbol; vegetación; establecer,じゅ,,"{""じゅ"": 77, ""き"": 3}",木 壴 寸,,1,698,borrador automático (sin revisar),1727,48
 媛,K-05a9b,4,12,エン,ひめ,mujer bella,mujer bella; princesa,えん,,{},女 爰,,1,758,borrador automático (sin revisar),1728,48
 酸,K-09178,5,14,サン,す(い),ácido,ácido; agrio,さん,,"{""さん"": 94, ""す"": 8}",酉 夋,夋,1,765,borrador automático (sin revisar),1729,49
-跳,K-08df3,8,13,チョウ,は(ねる)、と(ぶ)、-と(び),volar,volar; brincar; saltar,と(ぶ),は(ねる),"{""と"": 24, ""は"": 13, ""ちょう"": 9}",足 兆,兆,1,811,borrador automático (sin revisar),1730,49
+跳,K-08df3,8,13,チョウ,は(ねる)、と(ぶ)、-と(び),volar,volar; brincar; saltar,と(ぶ),ちょう,"{""と"": 24, ""は"": 13, ""ちょう"": 9}",足 兆,兆,1,811,borrador automático (sin revisar),1730,49
 嘆,K-05606,8,13,タン,なげ(く)、なげ(かわしい),deplorar,deplorar; lamentar; suspirar; gemir; afligirse,たん,なげ(く),"{""たん"": 17, ""なげ"": 11}",口 艹 口 夫,,1,822,borrador automático (sin revisar),1731,49
 稚,K-07a1a,8,13,チ、ジ,いとけない、おさない、おくて、おでる,inmaduro,inmaduro; joven; niñez,ち,,"{""ち"": 19}",禾 隹,,1,807,borrador automático (sin revisar),1732,49
 維,K-07dad,8,14,イ,,soga,soga; cuerda; atar; énfasis,い,,"{""い"": 26}",糸 隹,隹,1,680,borrador automático (sin revisar),1733,49
@@ -1746,7 +1746,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 窟,K-07a9f,8,13,クツ、コツ,いわや、いはや、あな,,,くつ,,"{""くつ"": 4}",穴 屈,,,830,borrador automático (sin revisar),1745,49
 頑,K-09811,8,13,ガン,かたく(な),terco,terco; testarudo; firmemente,がん,,"{""がん"": 34, ""かたく"": 4}",元 頁,元,1,781,borrador automático (sin revisar),1746,49
 遍,K-0904d,8,12,ヘン,あまね(く),amplio,amplio; general; universal; contador de vueltas/veces,へん,,"{""へん"": 23}",扁 ⻌,扁,1,,borrador automático (sin revisar),1747,49
-漁,K-06f01,4,14,ギョ、リョウ,あさ(る),pesca,pesca,ぎょ,りょう,"{""ぎょ"": 56, ""りょう"": 32, ""あさ"": 2}",氵 魚,魚,2,711,borrador automático (sin revisar),1748,49
+漁,K-06f01,4,14,ギョ、リョウ,あさ(る),pesca,pesca,ぎょ,,"{""ぎょ"": 56, ""りょう"": 32, ""あさ"": 2}",氵 魚,魚,2,711,borrador automático (sin revisar),1748,49
 禅,K-07985,8,13,ゼン、セン,しずか、ゆず(る),Zen,Zen; meditación,ぜん,,"{""ぜん"": 29}",礻 単,単,1,826,borrador automático (sin revisar),1749,49
 蜂,K-08702,8,13,ホウ,はち,avispa,avispa; abeja; avispón,はち,ほう,"{""はち"": 6, ""ほう"": 2}",虫 夆,丰,,825,borrador automático (sin revisar),1750,49
 審,K-05be9,8,15,シン,つまび(らか)、つぶさ(に),claro,claro; detallado; completo; juicio; abreviatura de árbitro,しん,,"{""しん"": 90}",宀 番,,1,435,borrador automático (sin revisar),1751,49
@@ -1797,8 +1797,8 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 践,K-08df5,8,13,セン,ふ(む),pisar,pisar; dar un paso,せん,,"{""せん"": 7}",足 戋,戋/戔V,1,823,borrador automático (sin revisar),1796,50
 暦,K-066a6,8,14,レキ、リャク,こよみ,calendario,calendario; almanaque,れき,,"{""れき"": 24, ""こよみ"": 7}",厂 林 日,厤V1,1,812,borrador automático (sin revisar),1797,50
 罰,K-07f70,8,14,バツ、バチ、ハツ,ばっ(する),pena,pena; castigo,ばつ,,"{""ばつ"": 51, ""ばち"": 7}",罒 䚯,,1,709,borrador automático (sin revisar),1798,50
-酷,K-09177,8,14,コク,ひど(い),severidad,severidad; crueldad; atrocidad; injusticia,こく,,"{""こく"": 39, ""ひど"": 6}",酉 告,告,1,808,borrador automático (sin revisar),1799,50
-箇,K-07b87,8,14,カ、コ,,contador y enumerador para cosas,contador y enumerador para cosas,か,,"{""か"": 3}",竹 固,固,1,750,borrador automático (sin revisar),1800,50
+箇,K-07b87,8,14,カ、コ,,contador y enumerador para cosas,contador y enumerador para cosas,か,,"{""か"": 3}",竹 固,固,1,750,borrador automático (sin revisar),1799,50
+酷,K-09177,8,14,コク,ひど(い),severidad,severidad; crueldad; atrocidad; injusticia,こく,,"{""こく"": 39, ""ひど"": 6}",酉 告,告,1,808,borrador automático (sin revisar),1800,50
 離,K-096e2,8,19,リ,はな(れる)、はな(す),separarse,separarse; apartarse; separar; apartar,り,,"{""り"": 125, ""はな"": 30}",离 隹,离,1,450,borrador automático (sin revisar),1801,51
 煩,K-07169,8,13,ハン、ボン,わずら(う)、わずら(わす)、うるさ(がる)、うるさ(い),problema,problema; pega; preocupación; ansiedad; molestia; enfermedad; preocuparse; sufrir de; molestar; enfadar; causar problemas,わずら(う),はん,"{""わずら"": 9, ""はん"": 4, ""ぼん"": 3, ""うるさ"": 2}",火 頁,,1,830,borrador automático (sin revisar),1802,51
 慮,K-0616e,8,15,リョ,おもんぱく(る)、おもんぱか(る),prudencia,prudencia; consideración; deliberación; considerar; deliberar,りょ,,"{""りょ"": 47}",虍 思,虍,1,715,borrador automático (sin revisar),1803,51
@@ -1838,8 +1838,8 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 覧,K-089a7,6,17,ラン,み(る),ver,ver; mirar,らん,,"{""らん"": 55}",臣 𠂉 見,,1,650,borrador automático (sin revisar),1837,52
 慨,K-06168,8,13,ガイ,なげ(く),lamento,lamento; pena; entristecerse,がい,,"{""がい"": 14}",忄 既,既,1,826,borrador automático (sin revisar),1838,52
 嗣,K-055e3,8,13,シ,,heredero,heredero; sucesor,し,,{},口 冊 司,司,1,827,borrador automático (sin revisar),1839,52
-慄,K-06144,8,13,リツ,ふる(える)、おそ(れる)、おのの(く),,,りつ,,"{""りつ"": 2}",忄 栗,,,830,borrador automático (sin revisar),1840,52
-嗅,K-055c5,8,13,キュウ,か(ぐ),,,か(ぐ),,"{""か"": 2}",口 臭,,,828,borrador automático (sin revisar),1841,52
+嗅,K-055c5,8,13,キュウ,か(ぐ),,,か(ぐ),,"{""か"": 2}",口 臭,,,828,borrador automático (sin revisar),1840,52
+慄,K-06144,8,13,リツ,ふる(える)、おそ(れる)、おのの(く),,,りつ,,"{""りつ"": 2}",忄 栗,,,830,borrador automático (sin revisar),1841,52
 睦,K-07766,8,13,ボク、モク,むつ(まじい)、むつ(む)、むつ(ぶ),íntimo,íntimo; amistoso,ぼく,,"{""ぼく"": 2}",目 土 儿 土,,1,827,borrador automático (sin revisar),1842,52
 褐,K-08910,8,13,カツ,,marrón,marrón,かつ,,"{""かつ"": 7}",衤 曷,曷,1,830,borrador automático (sin revisar),1843,52
 暫,K-066ab,8,15,ザン,しばら(く),por poco tiempo,por poco tiempo; un rato; un momento,ざん,,"{""ざん"": 7, ""しばら"": 2}",斬 日,斬,1,753,borrador automático (sin revisar),1844,52
@@ -1879,7 +1879,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 鋭,K-092ed,8,15,エイ,するど(い),puntiagudo,puntiagudo; afilado; borde; violento,えい,,"{""えい"": 30, ""するど"": 7}",金 兌,兌V,2,822,borrador automático (sin revisar),1878,53
 遮,K-0906e,8,14,シャ,さえぎ(る),interceptar,interceptar; interrumpir; obstruir,しゃ,,"{""しゃ"": 16, ""さえぎ"": 4}",庶 ⻌,庶,1,784,borrador automático (sin revisar),1879,53
 喩,K-055a9,8,12,ユ,たと(える)、さと(す),ejemplo,ejemplo; persuasión; ejemplificar; dar ejemplo; persuadir,ゆ,,"{""ゆ"": 4}",口 兪,,,,borrador automático (sin revisar),1880,53
-餌,K-0990c,8,14,ジ、ニ,え、えば、えさ、もち,comida,comida; comida para animales; cebo; presa; tentación,えさ,え,"{""えさ"": 5, ""え"": 5}",⻞ 耳,,,829,borrador automático (sin revisar),1881,53
+餌,K-0990c,8,14,ジ、ニ,え、えば、えさ、もち,comida,comida; comida para animales; cebo; presa; tentación,えさ,,"{""えさ"": 5, ""え"": 5}",⻞ 耳,,,829,borrador automático (sin revisar),1881,53
 需,K-09700,8,14,ジュ,,demanda,demanda; petición; solicitud,じゅ,,"{""じゅ"": 45}",雨 而,,1,804,borrador automático (sin revisar),1882,53
 蔑,K-08511,8,14,ベツ,ないがしろ、なみ(する)、くらい、さげす(む),,,べつ,,"{""べつ"": 8, ""さげす"": 2}",艹 罒 戍,,,828,borrador automático (sin revisar),1883,53
 誕,K-08a95,6,15,タン,,natividad,natividad; nacimiento; nacer,たん,,"{""たん"": 22}",言 延,延,1,691,borrador automático (sin revisar),1884,53
@@ -1940,7 +1940,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 膚,K-0819a,8,15,フ,はだ,piel,piel; cutis; textura,ふ,,"{""ふ"": 14}",虍 胃,,2,817,borrador automático (sin revisar),1939,54
 憤,K-061a4,8,15,フン,いきどお(る),resentimiento,resentimiento; rabia; cólera; ira; encolerizarse; montar en cólera,ふん,いきどお(る),"{""ふん"": 10, ""いきどお"": 6}",忄 賁,賁,1,800,borrador automático (sin revisar),1940,54
 閲,K-095b2,8,15,エツ,けみ(する),inspección,inspección; revisión; examen; paso del tiempo,えつ,,"{""えつ"": 19}",門 兌,兌,1,711,borrador automático (sin revisar),1941,54
-嫡,K-05ae1,8,14,チャク、テキ,,hijo legítimo,hijo legítimo; descendiente directo; heredero,ちゃく,てき,"{""ちゃく"": 7, ""てき"": 4}",女 啇,啇,1,826,borrador automático (sin revisar),1942,54
+嫡,K-05ae1,8,14,チャク、テキ,,hijo legítimo,hijo legítimo; descendiente directo; heredero,ちゃく,,"{""ちゃく"": 7, ""てき"": 4}",女 啇,啇,1,826,borrador automático (sin revisar),1942,54
 漸,K-06f38,8,14,ゼン,ようや(く)、やや、ようよ(う)、すす(む),gradualmente,gradualmente; firmemente,ぜん,,"{""ぜん"": 10}",氵 斬,斬,1,,borrador automático (sin revisar),1943,54
 潰,K-06f70,8,15,カイ、エ,つぶ(す)、つぶ(れる)、つい(える),,,つぶ(す),かい,"{""つぶ"": 8, ""かい"": 4}",氵 貴,,,829,borrador automático (sin revisar),1944,54
 遷,K-09077,8,15,セン,うつ(る)、うつ(す)、みやこがえ,traslado,traslado; transferencia,せん,,"{""せん"": 16}",覀 大 己 ⻌,,1,829,borrador automático (sin revisar),1945,55
@@ -2017,7 +2017,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 諦,K-08ae6,8,16,テイ、タイ,あきら(める)、つまびらか、まこと,,,あきら(める),,"{""あきら"": 2}",言 帝,,,825,borrador automático (sin revisar),2016,56
 緯,K-07def,8,16,イ,よこいと、ぬき,latitud,latitud; paralelo de latitud,い,,"{""い"": 21}",糸 韋,韋,1,673,borrador automático (sin revisar),2017,57
 騎,K-09a0e,8,18,キ,,jinete,jinete; montar a caballo; contador para jinetes,き,,"{""き"": 26}",馬 奇,奇,1,513,borrador automático (sin revisar),2018,57
-競,K-07af6,4,20,キョウ、ケイ,きそ(う)、せ(る)、くら(べる),competir,competir; rivalizar; comparar,きょう,けい,"{""きょう"": 71, ""けい"": 22, ""せ"": 18, ""きそ"": 7}",立 兄 立 兄,,2,143,borrador automático (sin revisar),2019,57
+競,K-07af6,4,20,キョウ、ケイ,きそ(う)、せ(る)、くら(べる),competir,competir; rivalizar; comparar,きょう,,"{""きょう"": 71, ""けい"": 22, ""せ"": 18, ""きそ"": 7}",立 兄 立 兄,,2,143,borrador automático (sin revisar),2019,57
 臨,K-081e8,6,18,リン,のぞ(む),asistir,asistir; encontrar; encarar; enfrentarse; confrontar,りん,,"{""りん"": 49, ""のぞ"": 4}",臣 𠂉 品,,1,647,borrador automático (sin revisar),2020,57
 濁,K-06fc1,8,16,ダク、ジョク,にご(る)、にご(す),suciedad,suciedad; impureza; turbieza; ensuciar; tergiversar; enturbiar; ensuciarse; enturbiarse,にご(る),だく,"{""にご"": 12, ""だく"": 7}",氵 蜀,蜀,1,827,borrador automático (sin revisar),2021,57
 嘱,K-05631,8,15,ショク,しょく(する)、たの(む),confiar,confiar; solicitar; pedir; esperar,しょく,,"{""しょく"": 12}",口 属,属,1,818,borrador automático (sin revisar),2022,57
@@ -2040,14 +2040,14 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 摯,K-0646f,8,15,シ,いた(る)、つか(む)、にえ,,,し,,"{""し"": 4}",執 手,,,817,borrador automático (sin revisar),2039,57
 謙,K-08b19,8,17,ケン,へりくだ(る),modesto,modesto; humilde; condescendiente,けん,,"{""けん"": 9}",言 兼,兼,1,797,borrador automático (sin revisar),2040,57
 錬,K-0932c,8,16,レン,ね(る),forjar,forjar; refinar; disciplinar; pulir,れん,,"{""れん"": 15}",金 東,東,1,827,borrador automático (sin revisar),2041,57
-薪,K-085aa,8,16,シン,たきぎ、まき,leña,leña,まき,たきぎ,"{""まき"": 4, ""たきぎ"": 4, ""しん"": 3}",艹 新,新,1,822,borrador automático (sin revisar),2042,57
+薪,K-085aa,8,16,シン,たきぎ、まき,leña,leña,まき,しん,"{""まき"": 4, ""たきぎ"": 4, ""しん"": 3}",艹 新,新,1,822,borrador automático (sin revisar),2042,57
 鏡,K-093e1,4,19,キョウ、ケイ,かがみ,espejo,espejo; espéculo; lente,きょう,,"{""きょう"": 38}",金 竟,竟,1,783,borrador automático (sin revisar),2043,57
 戴,K-06234,8,17,タイ,いただ(く),poner encima,poner encima; coronar; recibir agradecidamente; comer; beber,たい,,"{""たい"": 6}",𢦏 異,,,829,borrador automático (sin revisar),2044,57
 購,K-08cfc,8,17,コウ,,suscripción,suscripción; compra,こう,,"{""こう"": 23}",貝 冓,冓,1,664,borrador automático (sin revisar),2045,57
 繰,K-07e70,8,19,ソウ,く(る),devanar,devanar; ovillar; pasar páginas,く(る),,"{""く"": 69}",糸 喿,品+木,1,653,borrador automático (sin revisar),2046,57
 鍋,K-0934b,8,17,カ,なべ,cazuela,cazuela; cacerola; fondo (cazuela); continuación de una mala situación,なべ,,"{""なべ"": 18}",金 咼,,,815,borrador automático (sin revisar),2047,57
 瞳,K-077b3,8,17,ドウ、トウ,ひとみ,pupila,pupila,ひとみ,どう,"{""ひとみ"": 6, ""どう"": 3}",目 童,,1,821,borrador automático (sin revisar),2048,57
-鋳,K-092f3,8,15,チュウ、イ、シュ、シュウ,い(る),fundir,fundir; acuñar,い,ちゅう,"{""い"": 12, ""ちゅう"": 4}",金 寿,寿,1,,borrador automático (sin revisar),2049,57
+鋳,K-092f3,8,15,チュウ、イ、シュ、シュウ,い(る),fundir,fundir; acuñar,い,,"{""い"": 12, ""ちゅう"": 4}",金 寿,寿,1,,borrador automático (sin revisar),2049,57
 憩,K-061a9,8,16,ケイ,いこ(い)、いこ(う),receso,receso; descanso; tranquilidad; reposo; tomarse un descanso,けい,いこ(い),"{""けい"": 11, ""いこ"": 9}",舌 息,舌,1,828,borrador automático (sin revisar),2050,57
 憾,K-061be,8,16,カン,うら(む),remordimiento,remordimiento; arrepentimiento,かん,,"{""かん"": 7}",忄 感,感,1,785,borrador automático (sin revisar),2051,57
 鎌,K-0938c,8,18,レン、ケン,かま,hoz,hoz; guadaña,かま,,"{""かま"": 6}",金 兼,,1,799,borrador automático (sin revisar),2052,57
@@ -2128,7 +2128,7 @@ Kanji,ID,grado,trazos,on,kun,significado_propuesto,significados_kanjidic_es,lect
 顧,K-09867,8,21,コ,かえり(みる),reflejarse,reflejarse; volverse hacia; mirar hacia atrás; reflexionar; repasar; revisar,こ,,"{""こ"": 35, ""かえり"": 4}",雇 頁,雇,1,729,borrador automático (sin revisar),2127,60
 欄,K-06b04,8,20,ラン,てすり,barandilla,barandilla; pasamanos; en blanco; espacio; columna (periódico),らん,,"{""らん"": 22}",木 闌,闌,1,803,borrador automático (sin revisar),2128,60
 謄,K-08b04,8,17,トウ,,transcribir,transcribir; copiar,とう,,"{""とう"": 6}",朕 言,朕1,1,,borrador automático (sin revisar),2129,60
-籠,K-07c60,8,22,ロウ、ル,かご、こ(める)、こも(る)、こ(む),cesto,cesto; canasta; palanquín; confinarse; recluirse; confinar; recluir; engatusar; seducir,かご,こ(める),"{""かご"": 2, ""こ"": 2}",竹 龍,,,816,borrador automático (sin revisar),2130,60
+籠,K-07c60,8,22,ロウ、ル,かご、こ(める)、こも(る)、こ(む),cesto,cesto; canasta; palanquín; confinarse; recluirse; confinar; recluir; engatusar; seducir,かご,,"{""かご"": 2, ""こ"": 2}",竹 龍,,,816,borrador automático (sin revisar),2130,60
 騰,K-09a30,8,20,トウ,あが(る)、のぼ(る),ascender,ascender; levantar,とう,,"{""とう"": 27}",月 駦,,1,802,borrador automático (sin revisar),2131,60
 韻,K-097fb,8,19,イン,,tono,tono; rima; ritmo; elegancia,いん,,"{""いん"": 10}",音 員,員,1,,borrador automático (sin revisar),2132,60
 醸,K-091b8,8,20,ジョウ,かも(す),elaborar,elaborar; preparar té; elaborar cerveza,じょう,,"{""じょう"": 12, ""かも"": 2}",酉 㐮,襄V,1,810,borrador automático (sin revisar),2133,60

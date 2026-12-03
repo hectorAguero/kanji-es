@@ -2,7 +2,7 @@
 
 Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el inglés. Escribes la respuesta y la tarjeta la corrige al estilo de WaniKani. No necesita complementos.
 
-> **Estado: prototipo 0.1.** Incluye 30 kanji representativos, sus 6 componentes y 81 tarjetas, todo revisado. El sistema ya procesa los 2.136 kanji Jōyō en un borrador automático (`dist/base-completa-borrador.*`). Ese contenido completo todavía **no** está revisado.
+> **Estado: prototipo 0.2.** Incluye 30 kanji representativos, sus 6 componentes y 81 tarjetas, todo revisado. El sistema ya procesa los 2.136 kanji Jōyō en un borrador automático (`dist/base-completa-borrador.*`). Ese contenido completo todavía **no** está revisado.
 
 ## Instalación (3 pasos)
 
@@ -28,9 +28,11 @@ Hay tres tipos de tarjeta por kanji y una por componente:
 3. El reverso muestra en verde o en rojo si has acertado, la respuesta correcta, la mnemotecnia y secciones desplegables con componentes, lecturas, ejemplos, trazos y datos.
 
 Reglas de corrección:
-- **Significados:** acepta todos los sinónimos de la lista. Ignora mayúsculas, artículos («el río»), signos y espacios de más. Acepta respuestas sin tilde, salvo cuando la tilde cambia la palabra (té/te, año/ano). Tolera una errata en palabras de 7 o más letras. No acepta coincidencias parciales: «todavía» no vale por «todavía no».
+- **Significados:** acepta todos los sinónimos de la lista. Ignora mayúsculas, artículos («el río»), signos y espacios de más. Acepta respuestas sin tilde, salvo cuando la tilde cambia la palabra (té/te, año/ano). Si parece una errata (una letra de diferencia en palabras de 7 o más letras), avisa y deja corregir; si la envías igualmente, decides tú. No acepta coincidencias parciales: «todavía» no vale por «todavía no».
 - **Lecturas:** hiragana, katakana y rōmaji son equivalentes. Si escribes otra lectura válida del kanji, como la kun'yomi cuando se pide la on'yomi, o una variante como にっ por にち, la tarjeta **avisa y deja reintentar** sin contarlo como fallo.
 - Si en la tarjeta de significado escribes una lectura, o al revés, también avisa y deja reintentar.
+- Si estás seguro de una respuesta que ha recibido un aviso, pulsa **Enter otra vez** para enviarla igualmente.
+- Las tarjetas de lectura indican si se pide la on'yomi o la kun'yomi. Cuando un kanji tiene dos tarjetas de lectura, una pide cada familia.
 - Si escribes el significado de un kanji parecido (por ejemplo 未 cuando se pide 末), la tarjeta lo marca como fallo y te dice cuál era.
 
 ### Calificación automática
@@ -40,6 +42,12 @@ Reglas de corrección:
 | **Anki Desktop** | Enter registra **Bien** | Enter registra **Otra vez** |
 | **AnkiDroid** | botón grande **Bien** | botón grande **Otra vez** |
 | **AnkiMobile (iOS)** y **AnkiWeb** | la tarjeta indica qué botón pulsar | la tarjeta indica qué botón pulsar |
+
+Cuando la respuesta queda en «decide tú» (por ejemplo, una posible errata), Desktop y AnkiMobile indican qué tecla o botón usar y AnkiDroid muestra «Otra vez» y «Bien».
+
+**AnkiDroid:** si la caja de respuesta aparece fuera de la tarjeta (modo clásico), el reverso evalúa igual, pero sin rōmaji en vivo ni avisos en el anverso. Para la experiencia completa, activa la opción de escribir la respuesta dentro de la tarjeta.
+
+**AnkiWeb:** no muestra la caja nativa; la tarjeta crea la suya. Escribe, pulsa Enter y luego «Mostrar respuesta».
 
 Los botones nativos de Anki (1-4) siguen funcionando siempre. Si la evaluación no te convence, pulsa «Contar como acierto» o «Contar como fallo», o usa directamente el botón que prefieras.
 

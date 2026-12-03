@@ -81,7 +81,11 @@ def main() -> int:
             "expected": expected,
             "due": card.due,
         })
-    check(len(referenced) == 36, f"se esperaban 36 archivos referenciados, hay {len(referenced)}")
+    # Tarjeta de otro mazo con respuesta escrita: el JS de Kanji ES no debe interferir con ella.
+    sim_cards.append({"label": "Otro mazo · Escribir", "q": "<p>Capital de Francia</p>" + INPUT_HTML,
+                      "a": "<p>Capital de Francia</p>[[type:Respuesta]]", "expected": "París", "due": 10**6})
+    # 30 diagramas de trazos + 6 componentes + 6 versiones oscuras de componentes no kanji para la lista de componentes
+    check(len(referenced) == 42, f"se esperaban 42 archivos referenciados, hay {len(referenced)}")
     check(all(c.due > 0 for c in cards), "hay tarjetas sin posición de estudio")
 
     # Primera tarjeta en el orden de estudio debe ser de un elemento sin dependencias

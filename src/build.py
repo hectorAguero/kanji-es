@@ -25,7 +25,7 @@ BUILD = ROOT / "build"
 DIST = ROOT / "dist"
 TPL = ROOT / "src" / "templates"
 KVG = ROOT / "sources" / "kvg" / "kanji"
-VERSION = "0.1.0-prototipo"
+VERSION = "0.2.0-prototipo"
 
 # Identificadores estables: no cambiarlos nunca o se perdería la correspondencia con el progreso.
 MODEL_KANJI_ID = 1764219001
@@ -150,8 +150,8 @@ def path_bbox(d: str) -> tuple[float, float, float, float]:
     return min(xs), min(ys), max(xs), max(ys)
 
 
-def component_svg(comp: str, parent: str, out: Path) -> bool:
-    """Extrae el grupo `comp` del SVG de KanjiVG de `parent` y lo recorta (trazos en blanco)."""
+def component_svg(comp: str, parent: str, out: Path, color: str = "#ffffff") -> bool:
+    """Extrae el grupo `comp` del SVG de KanjiVG de `parent` y lo recorta."""
     src = kvg_svg(parent)
     if not src:
         return False
@@ -160,10 +160,9 @@ def component_svg(comp: str, parent: str, out: Path) -> bool:
     ns = "{http://www.w3.org/2000/svg}"
     grp = None
     for g in root.iter(ns + "g"):
-        if g.get("kvg_element") == comp or g.get("kvg_original") == comp and g.get("kvg_element"):
-            if g.get("kvg_element") == comp:
-                grp = g
-                break
+        if g.get("kvg_element") == comp:
+            grp = g
+            break
     if grp is None:
         return False
     ds = [p.get("d") for p in grp.iter(ns + "path")]
@@ -178,7 +177,7 @@ def component_svg(comp: str, parent: str, out: Path) -> bool:
         "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
         "<!-- Derivado de KanjiVG (Ulrich Apel, CC BY-SA 3.0, https://kanjivg.tagaini.net) -->\n"
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" width="109" height="109">'
-        f'<g style="fill:none;stroke:#ffffff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;">{paths}</g></svg>\n',
+        f'<g style="fill:none;stroke:{color};stroke-width:4;stroke-linecap:round;stroke-linejoin:round;">{paths}</g></svg>\n',
         encoding="utf-8")
     return True
 
@@ -240,9 +239,11 @@ def build_items(src, vocab, cur, rad):
             if not (in_on or in_kun):
                 errors.append(f"{k}: la lectura objetivo {t} no figura en KANJIDIC2 ({s['on']} / {s['kun']})")
             types.append("on" if in_on else "kun")
+        if len(types) == 2 and types[0] == types[1]:
+            errors.append(f"{k}: las dos lecturas objetivo son {types[0]}'yomi; los anversos serían idénticos")
         # Variantes fonéticas observadas en palabras frecuentes (rendaku, geminación).
         observed = set(s["uso_lecturas"])
-        variants = sorted((variants_of(all_forms) & observed))
+        variants = sorted((variants_of(all_forms) & observed) | set(c.get("variantes_extra") or []))
         acc = [c["significado"]] + list(c.get("secundarios") or []) + list(c.get("aceptadas_extra") or [])
         if len({norm_meaning(a) for a in acc}) != len(acc):
             errors.append(f"{k}: respuestas aceptadas duplicadas {acc}")
@@ -351,8 +352,11 @@ def name_of(items, ch):
 def comp_html(items, k):
     parts = []
     for c in items[k]["cur"].get("componentes") or []:
-        kind = "kanji" if items.get(c, {}).get("tipo") == "kanji" else "comp"
-        parts.append(f'<span class="kz-c kz-c-{kind}">{ja(c)} {html.escape(name_of(items, c))}</span>')
+        if items.get(c, {}).get("tipo") == "kanji":
+            parts.append(f'<span class="kz-c kz-c-kanji">{ja(c)} {html.escape(name_of(items, c))}</span>')
+        else:  # imagen: los componentes poco comunes pueden faltar en las fuentes del sistema
+            img = f'<img class="kz-cimg" src="kvgc-{ord(c):05x}-n.svg" alt="{c}">'
+            parts.append(f'<span class="kz-c kz-c-comp">{img} {html.escape(name_of(items, c))}</span>')
     return " + ".join(parts) if parts else '<span class="kz-small">Carácter básico (no se descompone en este mazo).</span>'
 
 
@@ -563,31 +567,30 @@ def kanji_templates():
     m_answer = ('<div class="kz-main">{{Significado principal}}</div>'
                 '{{#Significados secundarios}}<div class="kz-sub">También: {{Significados secundarios}}</div>{{/Significados secundarios}}'
                 '{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}')
-    m_sections = (details("comp", "Componentes", COMP_BODY, open_=True)
+    m_sections = (details("m-comp", "Componentes", COMP_BODY, open_=True)
                   + details("m-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia de significado}}</div>', open_=True, cond="Mnemotecnia de significado")
-                  + similar + details("readings", "Lecturas", READINGS_BODY) + examples_all + strokes + notes + info)
+                  + similar + details("m-readings", "Lecturas", READINGS_BODY) + examples_all + strokes + notes + info)
 
     def r_answer(field):
         return (f'<div class="kz-main" lang="ja">{{{{{field}}}}}</div>'
-                '<div class="kz-sub"><span class="kz-tag" id="kz-rtype">lectura</span> · {{Significado principal}}</div>')
+                '<div class="kz-sub"><span class="kz-tag kz-rtype">lectura</span> · {{Significado principal}}</div>')
 
     def r_sections(mnemo, exfield):
         return (details(f"r-mnemo", "Mnemotecnia de lectura", f'<div class="kz-mnemo">{{{{{mnemo}}}}}</div>', open_=True, cond=mnemo)
                 + details("r-ex", "Palabras con esta lectura", f"{{{{{exfield}}}}}", open_=True, cond=exfield)
-                + details("readings", "Todas las lecturas", READINGS_BODY, open_=True)
-                + details("comp", "Componentes", COMP_BODY) + strokes + notes + info)
+                + details("r-readings", "Todas las lecturas", READINGS_BODY, open_=True)
+                + details("r-comp", "Componentes", COMP_BODY) + strokes + notes + info)
 
-    p_read = 'Lectura <span id="kz-rtype-q"></span>'
     return [
         {"name": "1 · Significado",
          "qfmt": front("meaning", 1, "Significado principal", "Significado"),
          "afmt": back("meaning", 1, "Significado principal", "Significado", m_answer, m_sections)},
         {"name": "2 · Lectura",
-         "qfmt": front("reading", 1, "Lectura objetivo", 'Lectura <span class="kz-tag" id="kz-rtype">…</span>'),
+         "qfmt": front("reading", 1, "Lectura objetivo", 'Lectura <span class="kz-tag kz-rtype">…</span>'),
          "afmt": back("reading", 1, "Lectura objetivo", 'Lectura', r_answer("Lectura objetivo"),
                       r_sections("Mnemotecnia de lectura", "Ejemplos de vocabulario"))},
         {"name": "3 · Segunda lectura",
-         "qfmt": "{{#Lectura objetivo 2}}" + front("reading", 2, "Lectura objetivo 2", 'Lectura <span class="kz-tag" id="kz-rtype">…</span>') + "{{/Lectura objetivo 2}}",
+         "qfmt": "{{#Lectura objetivo 2}}" + front("reading", 2, "Lectura objetivo 2", 'Lectura <span class="kz-tag kz-rtype">…</span>') + "{{/Lectura objetivo 2}}",
          "afmt": back("reading", 2, "Lectura objetivo 2", 'Lectura', r_answer("Lectura objetivo 2"),
                       r_sections("Mnemotecnia de lectura 2", "Ejemplos de vocabulario 2"))},
     ]
@@ -636,11 +639,12 @@ def main() -> int:
 
     # Niveles: bloques de 15 kanji (los componentes van en el nivel del primer kanji que los usa)
     level_of: dict[str, int] = {}
-    n_kanji = 0
+    kanji_order = [x for x in order if items[x]["tipo"] == "kanji"]
+    for i, x in enumerate(kanji_order):
+        level_of[x] = i // 15 + 1
     for x in order:
-        if items[x]["tipo"] == "kanji":
-            n_kanji += 1
-        level_of[x] = (max(n_kanji, 1) - 1) // 15 + 1
+        if items[x]["tipo"] == "componente":
+            level_of[x] = min((level_of[u] for u in users.get(x, [])), default=1)
 
     # Medios
     media_dir = BUILD / "media"
@@ -657,8 +661,9 @@ def main() -> int:
     for ch, it in items.items():
         if it["tipo"] == "componente":
             dst = media_dir / f"kvgc-{ord(ch):05x}.svg"
-            if component_svg(ch, it["cur"]["svg_de"], dst):
-                media.append(dst)
+            dst_n = media_dir / f"kvgc-{ord(ch):05x}-n.svg"  # trazo oscuro, para el texto
+            if component_svg(ch, it["cur"]["svg_de"], dst) and component_svg(ch, it["cur"]["svg_de"], dst_n, "#1d1d1f"):
+                media += [dst, dst_n]
                 comp_img[ch] = dst.name
             else:
                 errors.append(f"No se pudo extraer el componente {ch} del SVG de {it['cur']['svg_de']}")
@@ -678,7 +683,9 @@ def main() -> int:
         if it["tipo"] == "kanji":
             rec = kanji_record(items, x, level_of[x], ambig)
             model, fields = m_kanji, KANJI_FIELDS
-            tags = ["kanji-es", f"nivel::{level_of[x]:02d}", "kanji", f"jlpt::N{it['src']['jlpt_waller'] or 0}"]
+            tags = ["kanji-es", f"nivel::{level_of[x]:02d}", "kanji"]
+            if it["src"]["jlpt_waller"]:
+                tags.append(f"jlpt::N{it['src']['jlpt_waller']}")
         else:
             rec = comp_record(items, x, level_of[x], users.get(x, []), comp_img.get(x))
             model, fields = m_comp, COMP_FIELDS

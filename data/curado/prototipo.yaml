@@ -74,7 +74,7 @@ kanji:
     aceptadas_extra: ["3"]
     lectura: さん
     motivo_lectura: さん domina; み(っつ) va con el contador 〜つ.
-    componentes: [一]
+    componentes: [二, 一]
     mnemo_significado: Tres rayas = tres.
     ejemplos: [[三月, さんがつ, marzo], [三角, さんかく, triángulo]]
   口:
@@ -108,14 +108,14 @@ kanji:
     significado: luna
     secundarios: [mes]
     lectura: げつ
-    lectura2: がつ
-    motivo_lectura: げつ (lunes, meses relativos) y がつ (nombres de los meses) son las dos lecturas más frecuentes; つき es la palabra «luna».
+    lectura2: つき
+    motivo_lectura: げつ es la lectura más productiva (月曜日, 今月). Como segunda tarjeta se elige つき, la palabra «luna», y no がつ, porque dos tarjetas de on'yomi tendrían el mismo anverso; がつ queda como aviso y en las notas.
     componentes: []
     origen: Pictograma de una luna creciente.
     mnemo_significado: Una luna creciente cruzada por dos nubes; cada luna nueva marca un mes.
     ejemplos: [[月曜日, げつようび, lunes], [今月, こんげつ, este mes], [先月, せんげつ, el mes pasado]]
-    ejemplos2: [[一月, いちがつ, enero], [正月, しょうがつ, Año Nuevo]]
-    notas: 'がつ solo se usa en los nombres de los meses (一月 a 十二月). La palabra suelta 月 se lee つき (luna).'
+    ejemplos2: [[月, つき, luna], [月見, つきみ, contemplar la luna]]
+    notas: 'がつ se usa sobre todo en los nombres de los meses (一月 いちがつ a 十二月) y en expresiones como 正月 (しょうがつ, Año Nuevo) o 何月 (なんがつ, ¿qué mes?).'
     similares: [日]
   木:
     significado: árbol
@@ -134,15 +134,15 @@ kanji:
     secundarios: [gente]
     aceptadas_extra: [ser humano, humano]
     lectura: じん
-    lectura2: にん
-    motivo_lectura: じん (nacionalidades, 人口) y にん (contar personas, 人気) son las dos lecturas más productivas.
+    lectura2: ひと
+    motivo_lectura: じん es la más productiva (nacionalidades, 人口). Como segunda tarjeta se elige ひと, la palabra «persona», y no にん, porque dos tarjetas de on'yomi tendrían el mismo anverso; にん queda como aviso y en las notas.
     componentes: []
     origen: Pictograma de una persona de perfil.
     mnemo_significado: Dos piernas que caminan, una persona.
     mnemo_lectura: Cada persona con su gin-tonic → じん.
     ejemplos: [[日本人, にほんじん, japonés (persona)], [外国人, がいこくじん, extranjero], [人口, じんこう, población]]
-    ejemplos2: [[人気, にんき, popularidad], [人間, にんげん, ser humano], [三人, さんにん, tres personas]]
-    notas: La palabra suelta 人 se lee ひと («persona»).
+    ejemplos2: [[人, ひと, persona], [人々, ひとびと, la gente]]
+    notas: 'La otra on''yomi, にん, aparece al contar personas y en palabras como 人気 (にんき, popularidad) o 人間 (にんげん, ser humano).'
   大:
     significado: grande
     secundarios: [gran]
@@ -214,12 +214,12 @@ kanji:
   士:
     significado: samurái
     secundarios: [caballero]
-    aceptadas_extra: [samurai, guerrero]
+    aceptadas_extra: [guerrero]
     lectura: し
     motivo_lectura: し es prácticamente la única lectura en uso.
     componentes: []
-    mnemo_significado: Como tierra (土), pero la raya de arriba es la larga, como los hombros anchos de un samurái.
-    mnemo_lectura: «¡Sí, señor!», responde el samurái → し.
+    mnemo_significado: Un guerrero de hombros anchos; por eso la raya de arriba es más larga que la de abajo.
+    mnemo_lectura: El samurái pide silencio con un «¡shhh!» → し (suena «shi»).
     ejemplos: [[弁護士, べんごし, abogado], [武士, ぶし, guerrero samurái], [紳士, しんし, caballero]]
     notas: Hoy se usa sobre todo como sufijo de profesiones cualificadas (弁護士, 消防士).
     similares: [土]
@@ -266,6 +266,7 @@ kanji:
     lectura: きゅう
     lectura2: やす.む
     motivo_lectura: きゅう es la más productiva (休日, 休憩); やす(む) es un verbo básico, así que se añade como segunda tarjeta.
+    variantes_extra: [やすみ]
     componentes: [亻, 木]
     semantico: 亻 (persona) + 木 (árbol)
     mnemo_significado: Una persona (亻) apoyada en un árbol (木), descansando a la sombra.
@@ -317,7 +318,7 @@ kanji:
     mnemo_significado: El sol (日) y la luna (月) a la vez; todo está brillante.
     ejemplos: [[説明, せつめい, explicación], [発明, はつめい, invento], [明確, めいかく, claro; preciso]]
     ejemplos2: [[明るい, あかるい, luminoso; alegre]]
-    notas: 'Tiene muchas lecturas kun: あ(ける) amanecer, あき(らか) evidente. みょう aparece en 明日 (みょうにち).'
+    notas: 'Tiene muchas lecturas kun: あ(ける) amanecer, あき(らか) evidente. みょう aparece en 明日 leído みょうにち, forma formal de あした («mañana»).'
     similares: [日]
   青:
     significado: azul
@@ -367,7 +368,7 @@ kanji:
     motivo_lectura: げん es la más productiva en compuestos (言語, 方言); い(う) «decir» es un verbo básico.
     componentes: [口]
     mnemo_significado: Una boca (口) con líneas de palabras que salen por encima.
-    mnemo_lectura: Lo que dices está en tus genes → げん.
+    mnemo_lectura: En la guerra, lo que dice el general va a misa → げん (suena «guen», como en «guerra»).
     ejemplos: [[言語, げんご, lenguaje], [方言, ほうげん, dialecto], [発言, はつげん, declaración]]
     ejemplos2: [[言う, いう, decir]]
     notas: 'También ごん (伝言 でんごん, recado) y こと (言葉 ことば, palabra).'

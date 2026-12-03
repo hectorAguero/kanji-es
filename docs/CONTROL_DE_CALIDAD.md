@@ -1,4 +1,4 @@
-# Informe de control de calidad y limitaciones · prototipo 0.1
+# Informe de control de calidad y limitaciones · prototipo 0.2
 
 ## Comprobaciones automáticas
 
@@ -8,17 +8,18 @@ Se ejecutan en cada construcción. Si alguna falla, el mazo no se genera.
 | --- | --- | --- |
 | Hay exactamente 2.136 kanji Jōyō, sin duplicados | `extract.py`, `borrador_completo.py` | ✔ 2.136 únicos |
 | Cada lectura objetivo figura en KANJIDIC2 | `build.py` | ✔ 45 lecturas objetivo (30 + 15 segundas) |
+| Las dos lecturas objetivo de un kanji son de familias distintas (on/kun), para que los dos anversos no sean idénticos | `build.py`, `borrador_completo.py` | ✔ (corregidos 人 y 月, que pedían dos on'yomi) |
 | Cada palabra de ejemplo existe en JMdict, tiene marca de frecuencia y usa la lectura indicada del kanji (JmdictFurigana) | `build.py` | ✔ 2 ejemplos corregidos durante el desarrollo (日本 no segmenta 本; 話 sustantivo se lee はなし) |
 | Componentes, radicales y kanji parecidos definidos | `build.py` | ✔ |
 | Ninguna respuesta aceptada compartida entre dos kanji | `build.py` | ✔ (tres coincidencias entre kanji y componente: tarjetas distintas, sin conflicto) |
 | IDs y caracteres únicos | `build.py` | ✔ |
 | Ningún kanji antes que sus componentes | `build.py` | ✔ |
 | JS y CSS sin `{{` (Anki los tomaría como marcadores) | `build.py` | ✔ (se encontró y corrigió un comentario que rompía todas las plantillas) |
-| Lógica de validación: rōmaji, kana, normalización, tildes, erratas, avisos, kanji parecidos, lectura de la comparación nativa | `node --test tests/` | ✔ 11 pruebas |
-| Importación con la biblioteca oficial de Anki 26.09.5 en una colección nueva | `tests/test_mazo.py` | ✔ 36 notas, 81 tarjetas, 36 archivos multimedia presentes |
+| Lógica de validación: rōmaji, kana, normalización, tildes, erratas, avisos, kanji parecidos, lectura de la comparación nativa | `node --test tests/` | ✔ 15 pruebas |
+| Importación con la biblioteca oficial de Anki 26.09.5 en una colección nueva | `tests/test_mazo.py` | ✔ 36 notas, 81 tarjetas, 42 archivos multimedia presentes |
 | Todas las tarjetas se renderizan sin errores de plantilla | `tests/test_mazo.py` | ✔ 81/81 |
 | El anverso no muestra la respuesta | `tests/test_mazo.py` | ✔ (los datos de validación van en un bloque oculto) |
-| Flujo completo en Chrome (simulador del revisor): Enter vacío, aviso y reintento, acierto → Bien, fallo → Otra vez, corrección manual, rōmaji en vivo, AnkiDroid y AnkiMobile, modo oscuro, móvil sin desplazamiento horizontal, sin errores JS en las 81 tarjetas | `tests/e2e.mjs` | ✔ 30 comprobaciones |
+| Flujo completo en Chrome (simulador del revisor): Enter vacío, aviso y reintento, «Enter otra vez» para enviar un aviso, errata → «decide tú», acierto → Bien, fallo → Otra vez (también tras abrir secciones), corrección manual, rōmaji en vivo, significado escrito en la tarjeta de lectura, una tarjeta de otro mazo sin interferencias, AnkiDroid, AnkiMobile, AnkiWeb sin caja nativa, modo oscuro, móvil sin desplazamiento horizontal, sin errores JS en las 82 tarjetas | `tests/e2e.mjs` | ✔ 46 comprobaciones |
 
 ## Revisión lingüística manual (prototipo)
 
@@ -33,7 +34,7 @@ Se revisaron a mano los 30 kanji y los 6 componentes, contrastando con KANJIDIC2
 - **JLPT**: no existe lista oficial desde 2010. Los niveles son los de Jonathan Waller, una estimación comunitaria, y se muestran como «orientativo».
 - **Frecuencia de KANJIDIC2**: prensa de los años 90. Se complementa con prensa, Wikipedia y Aozora (scriptin). Las tres son de corpus escritos, no de habla.
 - **Componente fonético**: se indica solo cuando la relación de sonido es clara (青 en 晴 y 清, 吾 en 語). KanjiVG marca 舌 como fonético en 話, pero no se recoge porque no aporta la lectura わ.
-- **Borrador completo** (`dist/base-completa-borrador.*`): sin revisar. El significado propuesto es el primero de KANJIDIC2, que a menudo no es el mejor (月 → «mes», 言 → «palabras»). **73 kanji** no tienen significado en español en KANJIDIC2. Las lecturas y el orden propuestos salen del algoritmo. Comparado con la revisión manual del prototipo, la lectura principal coincide en 29 de 30 kanji y el par completo en 25 de 30. Las diferencias son decisiones pedagógicas: en 犬 se invirtió el orden a propósito, en 休 y 明 se añadió a mano la kun'yomi, y en 森 y 晴 se descartó la segunda lectura que proponía el algoritmo.
+- **Borrador completo** (`dist/base-completa-borrador.*`): sin revisar. El significado propuesto es el primero de KANJIDIC2, que a menudo no es el mejor (月 → «mes», 言 → «palabras»). **73 kanji** no tienen significado en español en KANJIDIC2. Las lecturas y el orden propuestos salen del algoritmo. Comparado con la revisión manual del prototipo, la lectura principal coincide en 29 de 30 kanji y el par completo en 25 de 30 (medido tras la regla de familias distintas). Las diferencias son decisiones pedagógicas: en 犬 se invirtió el orden a propósito, en 人, 休 y 明 se añadió a mano la kun'yomi, y en 森 y 晴 se descartó la segunda lectura que proponía el algoritmo.
 
 ## Limitaciones conocidas
 
@@ -41,8 +42,23 @@ Se revisaron a mano los 30 kanji y los 6 componentes, contrastando con KANJIDIC2
    - En Desktop, el comportamiento de Enter tras un fallo se basa en la lectura del código del revisor (26.09); no se ha observado en la interfaz real.
    - En AnkiDroid, el botón de calificación depende de `buttonAnswerEase1..4`, documentado en la wiki de AnkiDroid.
    - En el peor caso la tarjeta sigue funcionando y se califica a mano.
-2. **AnkiMobile y AnkiWeb** no permiten calificar desde la tarjeta: la tarjeta indica qué botón pulsar.
+2. **AnkiMobile y AnkiWeb** no permiten calificar desde la tarjeta: la tarjeta indica qué botón pulsar. AnkiWeb no muestra la caja `{{type:}}`: la tarjeta crea la suya y evalúa en el reverso lo que se escribió.
+   - **AnkiDroid en modo clásico** puede poner la caja de respuesta fuera de la tarjeta. Entonces no hay rōmaji en vivo ni aviso con reintento en el anverso, pero el reverso evalúa igual. Recomendación: activar en AnkiDroid la opción de escribir la respuesta dentro de la tarjeta.
+   - **Erratas:** una respuesta a una letra de distancia en palabras largas no se da por buena: avisa y, si se envía igualmente, el reverso pide decidir (sin calificación automática).
 3. **Notas y sinónimos personales** se sobrescriben si se actualiza la nota al importar una versión nueva (ver `ARQUITECTURA.md`).
 4. **Tipografía**: se usan las fuentes japonesas del sistema (Hiragino, Yu Gothic, Meiryo, Noto Sans CJK), con `lang="ja"` para forzar las variantes japonesas. Las imágenes de componentes son SVG, así que no dependen de la fuente. Un sistema sin fuentes japonesas, algo poco habitual, vería mal los kanji.
 5. **Orden de tarjetas nuevas**: depende de que el mazo use el orden de recogida «Mazo», que es el valor por defecto de Anki.
 6. **Kanji parecidos** en el mazo completo: falta una fuente abierta fiable. En el prototipo están curados a mano.
+7. **舌 en el mazo completo:** en el prototipo es un componente (`C-0820c`), pero es Jōyō. En el mazo completo será un kanji (`K-0820c`). Quien haya estudiado el prototipo verá una nota nueva; la de componente puede borrarse.
+
+## Revisión del council (GPT Sol y Gemini 4 Neon)
+
+| Ronda | GPT Sol | Gemini 4 Neon |
+| --- | --- | --- |
+| 1 | 6.5/10 | 7.5/10 |
+
+Ronda 1, aceptado y corregido: anversos idénticos en 人 y 月 (dos on'yomi), manejador de teclado global que afectaba a otros mazos, pérdida del foco tras abrir secciones, significado destrozado por la conversión a kana en la tarjeta de lectura, casos de rōmaji (nn, n', dzu, macrones, guiones), formas kun aceptadas en tarjetas on'yomi, tolerancia de erratas demasiado laxa, AnkiWeb sin caja de respuesta, botones en AnkiDroid cuando hay que decidir, estado de secciones compartido entre tarjetas, 三 antes de 二, límites de nivel, etiqueta jlpt::N0, contraste en modo oscuro, componentes sin glifo (龶), notas de 月 y 明, mnemotecnias de 言 y 士.
+
+Rechazado, con motivo:
+- **Mnemotecnia de lectura para las 45 lecturas:** la especificación pide priorizar mnemotecnias útiles sobre artificiales. Las lecturas muy frecuentes (いち, に, ひ…) se aprenden con el vocabulario.
+- **Aceptar «bosque» en 林:** la especificación pide distinguir kanji parecidos. 林 arboleda / 森 bosque se mantiene; «bosque» en 林 cuenta como fallo y explica que es 森.

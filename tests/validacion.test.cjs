@@ -23,13 +23,27 @@ test('rōmaji → kana', () => {
   const cases = {
     kyuu: 'きゅう', yasumu: 'やすむ', shinbun: 'しんぶん', gakkou: 'がっこう', kon: 'こん',
     "kon'ya": 'こんや', konnichiha: 'こんにちは', kann: 'かん', shinnen: 'しんねん', chotto: 'ちょっと', tsuki: 'つき', jin: 'じん', nin: 'にん',
-    hito: 'ひと', fuji: 'ふじ', matcha: 'まっちゃ', 'kyō': 'きょう', ou: 'おう', 'ō': 'おう',
-    nanni: 'なんに', sen: 'せん', zyu: 'じゅ', 'ichi-': 'いちー',
+    hito: 'ひと', fuji: 'ふじ', matcha: 'まっちゃ', ou: 'おう',
+    nanni: 'なんに', sen: 'せん', zyu: 'じゅ', 'ichi-': 'いちー', dzuki: 'づき', la: 'ぁ', ltsu: 'っ', nla: 'んぁ',
   };
   for (const [r, k] of Object.entries(cases)) assert.equal(romajiToKana(r, true), k, r);
   // Mientras se escribe, una «n» final no se convierte todavía (podría ser «na», «ni»…)
   assert.equal(romajiToKana('kan', false), 'かn');
   assert.equal(romajiToKana('kana', false), 'かな');
+  // «nn» al final, mientras se escribe, tampoco: puede ser «nne» (しんねん)
+  assert.equal(romajiToKana('shinn', false), 'しnn');
+  assert.equal(romajiToKana('shinne', false), 'しんね');
+  assert.equal(romajiToKana('shinn', true), 'しん');
+});
+
+test('vocales largas ambiguas y guiones de afijo', () => {
+  const { readingCandidates } = KZ._;
+  assert.ok(readingCandidates('ōkii').includes('おおきい'));
+  assert.ok(readingCandidates('ōkii').includes('おうきい'));
+  assert.deepEqual(readingCandidates('コー').sort(), ['こう', 'こお']);
+  assert.ok(readingCandidates('kyō').includes('きょう'));
+  assert.equal(normReading('-bi'), 'び');
+  assert.equal(normReading('あお-'), 'あお');
 });
 
 test('normalización de lecturas', () => {
@@ -63,6 +77,28 @@ test('lecturas: 休 (きゅう / やす(む))', () => {
   assert.equal(KZ.evalReading('descansar', d, 1).status, 'warn'); // escribió el significado
   assert.equal(KZ.evalReading('', d, 1).status, 'empty');
   assert.equal(KZ.evalReading('xyz', d, 1).status, 'warn'); // no es kana
+});
+
+test('lecturas: una on\'yomi no acepta el verbo kun con la misma raíz', () => {
+  const d = readingData({ on: ['シ'], kun: ['し(ぬ)', 'し(に-)'], r1: 'し', types: ['on'] });
+  d.r1 = { forms: readingForms('し', []), type: 'on' };
+  assert.equal(KZ.evalReading('shi', d, 1).status, 'correct');
+  assert.equal(KZ.evalReading('しぬ', d, 1).status, 'warn');
+});
+
+test('lecturas: significado escrito en la tarjeta de lectura (aunque se convierta a kana)', () => {
+  const d = readingData({ on: ['イチ', 'イツ'], kun: ['ひと-', 'ひと(つ)'], r1: 'いち', types: ['on'], accepted: ['uno', '1'] });
+  assert.equal(KZ.evalReading('uno', d, 1).status, 'warn');
+  assert.equal(KZ.evalReading('うの', d, 1).status, 'warn');
+  const p = readingData({ on: ['ケン'], kun: ['いぬ'], r1: 'いぬ', r2: 'けん', types: ['kun', 'on'], accepted: ['perro', 'can'] });
+  assert.equal(KZ.evalReading('ぺっろ', p, 1).status, 'warn'); // «perro» convertido en vivo
+});
+
+test('lecturas: macrones', () => {
+  const d = readingData({ on: ['ダイ', 'タイ'], kun: ['おお-', 'おお(きい)', '-おお(いに)'], r1: 'だい', r2: 'おお(きい)', types: ['on', 'kun'] });
+  assert.equal(KZ.evalReading('ōkii', d, 2).status, 'correct');
+  assert.equal(KZ.evalReading('ookii', d, 2).status, 'correct');
+  assert.equal(KZ.evalReading('おうきい', d, 2).status, 'wrong');
 });
 
 test('lecturas: variantes fonéticas avisan, no se aceptan', () => {
@@ -101,12 +137,14 @@ test('significados: tildes que cambian el significado', () => {
   assert.equal(KZ.evalMeaning('arbol', b).status, 'correct');
 });
 
-test('significados: erratas solo en palabras largas', () => {
+test('significados: una posible errata avisa (no se da por buena)', () => {
   const d = meaningData(['descansar']);
   const r = KZ.evalMeaning('descanasr', d);
-  assert.equal(r.status, 'correct');
+  assert.equal(r.status, 'warn');
   assert.ok(r.typo);
-  assert.equal(KZ.evalMeaning('descansa', d).status, 'correct'); // 1 letra menos en palabra de 9
+  assert.equal(KZ.evalMeaning('descansa', d).status, 'warn');
+  assert.equal(KZ.evalMeaning('despojado', meaningData(['despejado'])).status, 'warn');
+  assert.equal(KZ.evalMeaning('personal', meaningData(['persona'])).status, 'warn');
   const s = meaningData(['boca']);
   assert.equal(KZ.evalMeaning('bica', s).status, 'wrong'); // palabra corta: sin tolerancia
   assert.equal(KZ.evalMeaning('bocas', s).status, 'wrong');
@@ -119,7 +157,7 @@ test('significados: kanji parecidos y lecturas escritas por error', () => {
   });
   const r = KZ.evalMeaning('todavia no', d);
   assert.equal(r.status, 'wrong');
-  assert.match(r.msg, /未/);
+  assert.match(r.msgBack, /未/);
   assert.equal(KZ.evalMeaning('matsu', d).status, 'warn');
   assert.equal(KZ.evalMeaning('すえ', d).status, 'warn');
 });

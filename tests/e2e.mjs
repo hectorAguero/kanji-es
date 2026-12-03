@@ -88,24 +88,53 @@ await typeAndEnter('ki');
 ok(await state() === 'question', '木: escribir una lectura en la tarjeta de significado avisa y deja reintentar');
 ok((await text('#kz-msg')).includes('lectura'), 'mensaje: ' + (await text('#kz-msg')));
 
+await open('休 · 1 · Significado');
+await typeAndEnter('descanasr');
+ok(await state() === 'question' && (await text('#kz-msg')).includes('Casi'), 'posible errata: avisa y deja corregir');
+await page.keyboard.press('Enter');
+await new Promise((r) => setTimeout(r, 120));
+ok(await state() === 'answer', 'Enter otra vez con el mismo texto la envía igualmente');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-warn'), 'la errata queda como «decide tú», sin calificación automática');
+
+await open('末 · 1 · Significado');
+await typeAndEnter('perro');
+await page.click('details summary');
+await new Promise((r) => setTimeout(r, 80));
+ok(await page.evaluate(() => document.activeElement && document.activeElement.id === 'kz-trap'), 'tras abrir una sección, el foco vuelve al campo invisible');
+await resetEase();
+await page.keyboard.press('Enter');
+ok(await lastEase() === 1, 'y Enter sigue registrando «Otra vez»');
+
 console.log('Lectura (Desktop)');
 await open('人 · 2 · Lectura');
 await page.screenshot({ path: path.join(shots, '04-anverso-lectura.png') });
-ok((await text('#kz-rtype')).includes("on'yomi"), 'el anverso indica que se pide la on\'yomi');
+ok((await text('.kz-rtype')).includes("on'yomi"), 'el anverso indica que se pide la on\'yomi');
 await page.click('#typeans');
 await page.type('#typeans', 'ni');
 ok(await page.$eval('#typeans', (e) => e.value) === 'に', 'convierte rōmaji a kana mientras se escribe');
 await page.type('#typeans', 'n');
 await page.keyboard.press('Enter');
 await new Promise((r) => setTimeout(r, 120));
-ok(await state() === 'question', '人: «にん» (otra lectura objetivo) avisa y deja reintentar');
+ok(await state() === 'question', '人: «にん» (lectura válida no objetivo) avisa y deja reintentar');
 await page.screenshot({ path: path.join(shots, '05-aviso-lectura.png') });
 await typeAndEnter('jin');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«jin» → じん es correcta');
 await page.screenshot({ path: path.join(shots, '06-reverso-lectura.png'), fullPage: true });
 
+await open('人 · 3 · Segunda lectura');
+ok((await text('.kz-rtype')).includes("kun'yomi"), 'la segunda tarjeta de 人 pide la kun\'yomi (anversos distintos)');
+await typeAndEnter('hito');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«hito» → ひと es correcta');
+
+await open('木 · 2 · Lectura');
+await page.click('#typeans');
+await page.type('#typeans', 'arbol'); // se convierte en vivo a «あrぼl»; aun así se reconoce como significado
+await page.keyboard.press('Enter');
+await new Promise((r) => setTimeout(r, 120));
+ok(await state() === 'question' && (await text('#kz-msg')).includes('significado'), 'escribir el significado en la de lectura avisa: ' + (await text('#kz-msg')));
+
 await open('休 · 3 · Segunda lectura');
-ok((await text('#kz-rtype')).includes("kun'yomi"), 'la segunda tarjeta de 休 pide la kun\'yomi');
+ok((await text('.kz-rtype')).includes("kun'yomi"), 'la segunda tarjeta de 休 pide la kun\'yomi');
 await typeAndEnter('やすむ');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«やすむ» es correcta para やす(む)');
 
@@ -116,6 +145,19 @@ await typeAndEnter('にちx');
 ok(await state() === 'question', 'texto no convertible a kana avisa');
 await typeAndEnter('ni');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-wrong'), '«に» para 日 es incorrecta');
+
+console.log('Otro mazo');
+await open('人 · 2 · Lectura');
+await open('Otro mazo · Escribir');
+await page.click('#typeans');
+await page.type('#typeans', 'París');
+ok(await page.$eval('#typeans', (e) => e.value) === 'París', 'una tarjeta de otro mazo no recibe la conversión a kana');
+await page.keyboard.press('Enter');
+await new Promise((r) => setTimeout(r, 120));
+ok(await state() === 'answer', 'en otro mazo, Enter muestra la respuesta de forma nativa');
+await resetEase();
+await page.keyboard.press('Enter');
+ok(await lastEase() === 3, 'en otro mazo, Enter en el reverso sigue siendo «Bien» nativo');
 
 console.log('Componente');
 await open('亻 · Componente · Nombre');
@@ -130,10 +172,24 @@ await resetEase();
 ok(await page.$('.kz-go') !== null, 'AnkiDroid: botón de calificación automática');
 await page.click('.kz-go');
 ok(await lastEase() === 3, 'AnkiDroid: el botón llama a buttonAnswerEase3()');
+await open('休 · 1 · Significado', 'android');
+await typeAndEnter('descanasr');
+await page.keyboard.press('Enter');
+await new Promise((r) => setTimeout(r, 120));
+ok((await page.$$('.kz-go')).length === 2, 'AnkiDroid: si hay que decidir, muestra «Otra vez» y «Bien»');
 await open('山 · 1 · Significado', 'ios');
 await typeAndEnter('lago');
 ok(await page.$('.kz-go') === null && (await text('#kz-grade')).includes('Otra vez'), 'AnkiMobile: indica qué botón pulsar');
 ok(await page.evaluate(() => !document.getElementById('kz-trap')), 'AnkiMobile: sin campo invisible (no abre el teclado)');
+
+console.log('AnkiWeb (sin caja nativa)');
+await open('口 · 1 · Significado', 'web');
+ok(await page.$('input.kz-own-input') !== null, 'AnkiWeb: la tarjeta crea su propia caja');
+await typeAndEnter('boca');
+ok((await text('#kz-msg')).includes('Mostrar respuesta'), 'AnkiWeb: indica pulsar «Mostrar respuesta»');
+await page.click('#sim-bottom button');
+await new Promise((r) => setTimeout(r, 120));
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), 'AnkiWeb: el reverso evalúa la respuesta guardada');
 
 console.log('Visual');
 await page.select('#sim-plat', 'desktop');

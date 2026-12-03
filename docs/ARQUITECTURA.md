@@ -38,7 +38,10 @@ Cuando un componente es también un kanji Jōyō (口, 木, 日…), su tarjeta 
 2. En el reverso, el JS recupera lo tecleado a partir de la comparación que genera Anki: los `span.typeGood` y `span.typeBad` antes de `#typearrow`. Si no hay comparación, usa el valor guardado desde el anverso en `window` o `sessionStorage`. Después **reevalúa** con las reglas del mazo y oculta la comparación nativa.
 3. **Si el JS falla**, la comparación nativa queda visible. Esa es la alternativa basada en las respuestas escritas nativas de Anki.
 4. **Avisos sin penalización:** en el anverso, un manejador de `keydown` intercepta Enter cuando la respuesta está vacía, es otra lectura válida o es del tipo equivocado. Muestra el aviso y cancela el evento, de modo que el `_typeAnsPress()` de Anki no llega a mostrar la respuesta.
-5. **Rōmaji a kana** en vivo, respetando la composición del IME (`compositionstart` y `compositionend`).
+5. **Rōmaji a kana** en vivo, respetando la composición del IME (`compositionstart` y `compositionend`). Una «n» o «nn» final no se convierte hasta pulsar Enter. Los macrones (ō) y ー generan las dos lecturas posibles (おう/おお).
+6. **Un solo manejador de teclado** en `document`, que solo actúa si el evento ocurre dentro de la tarjeta Kanji ES en pantalla. Las tarjetas de otros mazos no se ven afectadas aunque el revisor reutilice la página.
+7. **Sin caja nativa** (AnkiWeb, o AnkiDroid con la caja fuera de la tarjeta): en AnkiWeb la tarjeta crea su propia caja y guarda lo escrito en `sessionStorage`; en AnkiDroid se evalúa en el reverso a partir de la comparación nativa.
+8. **Lecturas objetivo de familias distintas:** si un kanji tiene dos tarjetas de lectura, una pide la on'yomi y otra la kun'yomi. `build.py` rechaza dos de la misma familia porque los anversos serían idénticos.
 
 ### Calificación automática
 
@@ -47,8 +50,8 @@ Cuando un componente es también un kanji Jōyō (口, 木, 日…), su tarjeta 
   - `pycmd("easeN")` desde la tarjeta llama a `_answerCard(N)`.
   - Con el foco en un `<input>`, las teclas llegan a la página y no a los atajos de Qt: por eso el `focusout` de `reviewer.js` devuelve el foco a la ventana.
 
-  Con esto: en un **acierto** no se hace nada y Enter registra Bien. En un **fallo** se enfoca un campo invisible que traduce Enter o Espacio en `pycmd("ease1")` y las teclas 1-4 en `easeN`. Cualquier otra tecla quita el foco y devuelve los atajos nativos.
-- **AnkiDroid:** `buttonAnswerEase1()…4()`, funciones globales documentadas en la wiki de la API de JavaScript de AnkiDroid. Se muestran botones grandes «Bien» u «Otra vez».
+  Con esto: en un **acierto** no se hace nada y Enter registra Bien. En un **fallo** se enfoca un campo invisible que traduce Enter o Espacio en `pycmd("ease1")` y las teclas 1-4 en `easeN`. Cualquier otra tecla quita el foco y devuelve los atajos nativos. Un clic en la tarjeta (por ejemplo, al abrir una sección) vuelve a enfocar el campo; si el foco se pierde, la tarjeta avisa de que Enter vuelve a ser «Bien» y que «Otra vez» es la tecla 1.
+- **AnkiDroid:** `buttonAnswerEase1()…4()`, funciones globales documentadas en la wiki de la API de JavaScript de AnkiDroid. Se muestran botones grandes «Bien» u «Otra vez», o los dos cuando hay que decidir.
 - **AnkiMobile y AnkiWeb:** no exponen una API para responder desde la tarjeta. La tarjeta indica qué botón pulsar.
 - La calificación manual nunca se bloquea y FSRS no se toca.
 

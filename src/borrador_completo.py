@@ -40,11 +40,12 @@ def choose_readings(s: dict) -> tuple[str, str | None, dict]:
     ranked = score.most_common()
     best, nb = ranked[0]
     second = None
-    cands = [(r, n) for r, n in ranked[1:] if n >= 0.30 * nb]
+    # La segunda lectura debe ser de la otra familia (on/kun): dos lecturas de la misma familia
+    # darían dos anversos idénticos («¿on'yomi?») con respuestas distintas. Una lectura frecuente
+    # de la misma familia (人: にん) va a las notas durante la curación.
+    cands = [(r, n) for r, n in ranked[1:] if n >= 0.30 * nb and bases[r] != bases[best]]
     if cands:
-        top = cands[0][1]
-        other_family = [c for c in cands if bases[c[0]] != bases[best] and c[1] >= 0.9 * top]
-        second = (other_family or cands)[0][0]
+        second = cands[0][0]
 
     def fmt(r):
         return pretty_kun(full[r]) if bases[r] == "kun" and r in full else r
