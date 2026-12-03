@@ -1,4 +1,19 @@
-# Informe de control de calidad y limitaciones · prototipo 0.2
+# Informe de control de calidad y limitaciones · 1.0
+
+Las secciones «Mazo completo» y «Council final» describen la versión 1.0 (2.136 kanji). El resto del documento recoge las comprobaciones y decisiones del prototipo (30 kanji), que siguen vigentes.
+
+## Mazo completo (1.0)
+
+| Comprobación | Resultado |
+| --- | --- |
+| `validar.py` en los 36 lotes: lecturas contra KANJIDIC2, ejemplos en JMdict con la lectura objetivo, significado igual al de la tabla global, regionalismos, formato de ganchos, pistas fonéticas con familia real, pares transitivo/intransitivo | ✔ 0 errores en los 36 lotes |
+| `significados.py comprobar`: un significado principal único por kanji | ✔ 2.136 kanji, 0 duplicados |
+| `build.py`: sin respuestas compartidas entre kanji, orden de dependencias | ✔ 2.136 kanji, 359 componentes, 5.107 tarjetas, 2.854 imágenes, 6.166 clips de audio |
+| `tests/test_mazo.py kanji-es.apkg`: importación con la biblioteca oficial de Anki, plantillas, multimedia sin huecos ni sobrantes, anverso sin pistas | ✔ 2.612 tarjetas de lectura con audio automático en el reverso |
+| `node --test tests/` | ✔ 19 pruebas |
+
+Audio: 3.124 clips de Kanji alive y 118 de WaniKani (grabaciones humanas, acento de Tokio) y 2.924 sintetizados con VOICEVOX (voz «冥鳴ひまり»). Cada clip sintetizado se comprueba contra la lectura del ejemplo: si VOICEVOX leería la palabra escrita de otra forma, se sintetiza desde el kana.
+
 
 ## Comprobaciones automáticas
 
@@ -50,8 +65,10 @@ Se revisaron a mano los 30 kanji y los 6 componentes, contrastando con KANJIDIC2
 3. **Notas y sinónimos personales** se sobrescriben si se actualiza la nota al importar una versión nueva (ver `ARQUITECTURA.md`).
 4. **Tipografía**: se usan las fuentes japonesas del sistema (Hiragino, Yu Gothic, Meiryo, Noto Sans CJK), con `lang="ja"` para forzar las variantes japonesas. Las imágenes de componentes son SVG, así que no dependen de la fuente. Un sistema sin fuentes japonesas, algo poco habitual, vería mal los kanji.
 5. **Orden de tarjetas nuevas**: depende de que el mazo use el orden de recogida «Mazo», que es el valor por defecto de Anki.
-6. **Kanji parecidos** en el mazo completo: falta una fuente abierta fiable. En el prototipo están curados a mano.
-7. **舌 en el mazo completo:** en el prototipo es un componente (`C-0820c`), pero es Jōyō. En el mazo completo será un kanji (`K-0820c`). Quien haya estudiado el prototipo verá una nota nueva; la de componente puede borrarse.
+6. **Kanji parecidos**: no hay una fuente abierta fiable. En el mazo completo los propusieron los agentes que redactaron cada lote, a partir de la forma y de los componentes; pueden faltar pares.
+7. **舌:** en el prototipo es un componente (`C-0820c`); en el mazo completo es un kanji (`K-0820c`), porque es Jōyō. Quien haya estudiado el prototipo verá una nota nueva; la de componente puede borrarse.
+8. **Contenido redactado por IA:** 2.106 de los 2.136 kanji los redactaron modelos y los revisaron otros modelos, no una persona. El validador descarta los errores mecánicos; los de criterio (un significado discutible, una mnemotecnia floja) pueden quedar.
+9. **Audio sintetizado:** el acento tonal de VOICEVOX es bueno pero no perfecto en palabras poco comunes. Las grabaciones humanas tienen prioridad cuando existen.
 
 ## Revisión del council (GPT Sol y Gemini 4 Neon)
 
@@ -145,3 +162,33 @@ Pendiente: «An image is missing: kvg-04e09.svg» en el iPhone. El SVG está en 
 ## Tildes (decisión del usuario)
 
 Las tildes y la ñ nunca se exigen en los significados: «rio» = «río», «arból» = «árbol», «montana» = «montaña». Se eliminan los avisos de tilde ambigua (lista AMBIG), tilde mal colocada y ñ. Prima la comodidad al teclear sobre distinguir pares como té/te o año/ano.
+
+## Council final del mazo completo (lotes 17–36)
+
+Cada lote lo revisó un modelo distinto del que lo escribió: GPT Sol y Gemini Neon revisaron los lotes de Opus, y Opus revisó los de Neon (18, 20, 21 y 24). Formato del encargo: `docs/BRIEF_REVISION_FINAL.md`.
+
+| Lotes | Revisor | Puntuación | Correcciones aplicadas |
+| --- | --- | --- | --- |
+| 18, 20, 21, 24 | Claude Opus | 7,5/10 en los cuatro | 107 |
+| 17, 19, 22, 23 | GPT Sol | 8/10 | 32 (+ 4 en la ronda de significados) |
+| 25–27 | GPT Sol | 7,5/10 | 33 (+ 3 en la ronda de significados) |
+| 28–31 | Gemini Neon | 8/10 | 28 |
+| 32–36 | Gemini Neon | 8/10 | 22 (3 rechazadas) |
+
+Rechazadas, con motivo: 羨 (KANJIDIC2 no da うらや.ましい y 羨ましい no es ejemplo válido de うらや.む), 凝 (intercambiar las lecturas dejaría una kun que no expresa el significado principal), «agosto» como gancho de あご (la sílaba es *gos*; se usó «agotado»).
+
+Patrones encontrados y corregidos en todos los lotes revisados: reglas de sonorización «en compuestos suena…» que los propios ejemplos contradecían, ganchos de lectura con sílabas que no existen en la palabra española («ganas» para がん), 金 llamado «dinero» en objetos de metal, sustantivos glosados como verbos, regionalismos (el validador rechaza ahora también guindilla, prismáticos y jaleo).
+
+### Significados dudosos
+
+Sol y Neon votaron por separado 54 significados de la tabla global. Si los dos pedían cambiar, se cambió (eligiendo la redacción). Si no coincidían, decidió el coordinador:
+
+| Kanji | Antes | Ahora | Decisión |
+| --- | --- | --- | --- |
+| 涯 寧 隻 挨 坪 箇 喚 激 審 准 賃 虞 覧 栽 | horizonte, más bien, embarcación, acercarse a saludar, área de tatami, unidad de cómputo, hacer venir, intensificarse, deliberación formal, rango adjunto, importe, preocupación, contemplación, plantar a mano | confín, cortés, contador de barcos, saludar, tsubo, contador general, llamar a voces, impetuoso, escrutinio, adjunto, alquiler, posible riesgo, vistazo, cultivo | Los dos |
+| 盛 | auge | amontonar | La lectura que se enseña es も.る (盛る, 大盛り); «auge» queda como secundario con la lectura2 せい |
+| 漫 輩 薦 館 随 罪 態 | desbordado, gente del grupo, postular, recinto, ir con, culpabilidad, modo de ser | sin rumbo, camarada, recomendar candidatos, edificio público, seguir la corriente, crimen, actitud | Más natural y más cerca de las palabras frecuentes (漫画, 先輩, 推薦, 図書館, 追随, 犯罪, 態度) |
+| 琴 絡 棋 | arpa japonesa, entrelazar, ajedrez japonés | cítara japonesa, entrelazarse, juego de tablero | Propuestas de Sol en su lote |
+| 節 殿 苛 頓 慢 匿 遇 憂 棟 醸 栃 載 | — | sin cambio | Uno de los dos pedía mantener y el cambio propuesto no era claramente mejor |
+
+煩 mantiene «molestar», pero ahora enseña わずら.わす (煩わす), que sí expresa ese sentido.
