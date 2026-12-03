@@ -27,13 +27,11 @@
   secundarios: [marcharse, irse]
   aceptadas_extra: [pasada]
   lectura: きょ
-  lectura2: さ.る
-  motivo_lectura: きょ es la lectura on más productiva (去年, 死去); さ(る) es la lectura kun frecuente para «irse».
+  motivo_lectura: きょ es la lectura on más productiva (去年, 死去).
   componentes: [土, 厶]
   mnemo_significado: Sobre la tierra (土) queda un triángulo (厶) de polvo que dejó quien se fue al pasado.
   ejemplos: [[去年, きょねん, el año pasado], [死去, しきょ, fallecimiento], [消去, しょうきょ, borrado; eliminación]]
-  ejemplos2: [[去る, さる, irse; marcharse], [立ち去る, たちさる, alejarse; retirarse]]
-  notas: 'En 過去 (かこ, el pasado) se lee こ.'
+  notas: 'En 過去 (かこ, el pasado) se lee こ. Como verbo se lee さ(る): 去る (さる, marcharse) y 立ち去る (たちさる, alejarse).'
   similares: [法, 土]
 
 法:
@@ -80,7 +78,7 @@
   lectura2: あい
   motivo_lectura: そう es la lectura on principal (真相, 相続); あい es muy productiva en palabras básicas como 相手.
   componentes: [木, 目]
-  mnemo_significado: Un ojo (目) que observa un árbol (木) frente a frente establece un trato mutuo.
+  mnemo_significado: 'Un ojo (目) mira un árbol (木) y el árbol le devuelve la mirada: un intercambio de miradas mutuo.'
   ejemplos: [[相談, そうだん, consulta; conversación], [真相, しんそう, verdad; realidad], [相続, そうぞく, herencia; sucesión]]
   ejemplos2: [[相手, あいて, compañero; interlocutor], [相変わらず, あいかわらず, como siempre], [相性, あいしょう, compatibilidad; afinidad]]
   notas: 'Se lee しょう para cargos ministeriales: 首相 (しゅしょう, primer ministro), 外相 (がいしょう, ministro de Exteriores).'
@@ -106,7 +104,7 @@
   motivo_lectura: ぼ es la lectura on de los compuestos (祖母, 父母); はは es la palabra básica «madre» (nivel N5).
   componentes: [毋]
   origen: Pictograma de una mujer con dos puntos en el pecho.
-  mnemo_significado: La forma de madre (毋) con dos puntos en el pecho para alimentar a su bebé es una madre.
+  mnemo_significado: 'Parecido a 毋 (madre), pero en vez del trazo que lo atraviesa lleva dos puntos: el pecho que alimenta al bebé. Es una madre.'
   mnemo_lectura: Un bonito abrazo para tu madre → ぼ.
   ejemplos: [[祖母, そぼ, abuela], [父母, ふぼ, padre y madre], [母校, ぼこう, antigua escuela; alma máter]]
   ejemplos2: [[母, はは, madre], [母親, ははおや, madre], [母の日, ははのひ, Día de la Madre]]
@@ -232,7 +230,8 @@
   lectura: し
   motivo_lectura: し es con mucho la lectura más frecuente en compuestos.
   componentes: [十, 又]
-  mnemo_significado: Una cruz de diez (十) sostenida por una mano de además (又) abajo sirve para apoyar.
+  componentes_nombres: {又: mano}
+  mnemo_significado: Una mano (又) agarra desde abajo una rama en forma de diez (十) y la sostiene en alto para apoyar.
   ejemplos: [[支援, しえん, apoyo; asistencia], [支持, しじ, respaldo; apoyo], [支社, ししゃ, sucursal]]
   notas: 'Como verbo se lee ささ(える): 支える (ささえる, sostener). También aparece en 差し支え (さしつかえ, inconveniente).'
   similares: [友, 技]
@@ -269,9 +268,10 @@
   lectura2: う.ける
   motivo_lectura: じゅ domina en compuestos (受験, 受信); う(ける) es un verbo muy frecuente de nivel básico.
   componentes: [⺤, 冖, 又]
-  mnemo_significado: Una garra (⺤) entrega algo por encima de una cubierta (冖) y, además (又), la mano de abajo lo va a recibir.
+  componentes_nombres: {又: mano}
+  mnemo_significado: Una garra (⺤) entrega algo por encima de una cubierta (冖) y la mano (又) de abajo lo va a recibir.
   ejemplos: [[受験, じゅけん, presentarse a un examen], [受信, じゅしん, recepción de mensaje], [受話器, じゅわき, auricular del teléfono]]
-  ejemplos2: [[受ける, うける, recibir; rendir examen], [受け取る, うけとる, recibir; aceptar], [受け入れる, うけいれる, aceptar; acoger]]
+  ejemplos2: [[受ける, うける, recibir; presentarse a un examen], [受け取る, うけとる, recibir; aceptar], [受け入れる, うけいれる, aceptar; acoger]]
   notas: 'También se usa う(かる) «aprobar un examen» y 受付 (うけつけ, mostrador de recepción).'
   similares: [愛, 授]
 
@@ -308,7 +308,6 @@
   semantico: 攵 (golpe, acción)
   fonetico: 方 (ホウ)
   mnemo_significado: Con un golpe (攵) abres la jaula en una dirección (方) a los pájaros que quieres liberar.
-  mnemo_lectura: El componente 方 ya aporta la lectura ほう.
   ejemplos: [[解放, かいほう, liberación], [開放, かいほう, apertura; dejar abierto], [放送, ほうそう, emisión; transmisión]]
   notas: 'Como verbo se lee はな(す) «soltar» y はな(つ) «disparar; emitir».'
   similares: [方, 防]
@@ -349,7 +348,6 @@
   semantico: 刂 (espada, cortar)
   fonetico: 半 (ハン)
   mnemo_significado: Cortar justo por la mitad (半) con una espada (刂) para separar lo justo de lo injusto es emitir un juicio.
-  mnemo_lectura: El componente 半 ya te da la lectura はん.
   ejemplos: [[判断, はんだん, juicio; criterio], [判決, はんけつ, sentencia; fallo], [裁判, さいばん, juicio; proceso judicial]]
   notas: 'En compuestos puede sonar ばん (裁判 さいばん, 評判 ひょうばん) o ぱん (審判 しんぱん, árbitro).'
   similares: [半, 伴]
@@ -450,7 +448,6 @@
   semantico: 亻 (persona)
   fonetico: 士 (シ)
   mnemo_significado: Una persona (亻) que actúa como un samurái (士) leal a su señor se dedica a servir.
-  mnemo_lectura: El componente 士 ya se lee し.
   ejemplos: [[仕事, しごと, trabajo; empleo], [仕方, しかた, manera; método], [奉仕, ほうし, servicio voluntario]]
   notas: 'El verbo 仕える se lee つかえる (servir a alguien).'
   similares: [任, 住]
@@ -564,7 +561,6 @@
   semantico: 亻 (persona)
   fonetico: 壬 (ニン)
   mnemo_significado: Una persona (亻) que sostiene a un rey torcido (壬) carga sobre sus hombros toda la responsabilidad.
-  mnemo_lectura: El componente 壬 aporta la lectura にん (como en 妊).
   ejemplos: [[責任, せきにん, responsabilidad], [主任, しゅにん, jefe; encargado], [辞任, じにん, dimisión; renuncia]]
   notas: 'Como verbo se lee まか(せる): 任せる (まかせる, dejar a cargo de alguien).'
   similares: [仕, 住, 妊]
@@ -681,7 +677,6 @@
   componentes: [夕, 夕]
   semantico: 夕 + 夕
   mnemo_significado: Un atardecer (夕) tras otro atardecer (夕) que se acumulan sin parar hasta que ya es mucho.
-  mnemo_lectura: Hay tanto y tanto que es mucho → た.
   ejemplos: [[多数, たすう, gran número; mayoría], [多分, たぶん, probablemente], [多様, たよう, diverso; variado]]
   ejemplos2: [[多い, おおい, numeroso; abundante], [多く, おおく, mucho; gran cantidad], [数多く, かずおおく, en gran número]]
   similares: [夕, 名]
@@ -691,13 +686,11 @@
   secundarios: [recto, arreglar, enseguida]
   aceptadas_extra: [directa]
   lectura: ちょく
-  lectura2: なお.す
-  motivo_lectura: ちょく/ちょっ es la lectura on principal (直接, 直線); なお(す) «arreglar; corregir» es muy frecuente (見直す, 素直).
+  motivo_lectura: ちょく/ちょっ es la lectura on principal (直接, 直線, 直径).
   componentes: [十, 目]
   mnemo_significado: Diez (十) veces mira el ojo (目) apoyado en una escuadra en ángulo para trazar un camino recto y directo.
   ejemplos: [[直接, ちょくせつ, directo; inmediato], [直線, ちょくせん, línea recta], [直径, ちょっけい, diámetro]]
-  ejemplos2: [[直す, なおす, arreglar; corregir], [見直す, みなおす, revisar; reconsiderar], [素直, すなお, dócil; sincero]]
-  notas: 'También se lee じき en 正直 (しょうじき, honesto) y す(ぐ) en 直ぐ (すぐ, enseguida) y 真っ直ぐ (まっすぐ, todo recto).'
+  notas: 'Como verbo se lee なお(す) «arreglar; corregir»: 直す (なおす) y 見直す (みなおす, revisar). También se lee じき en 正直 (しょうじき, honesto) y aparece en 真っ直ぐ (まっすぐ, todo recto).'
   similares: [真, 値, 植]
 
 色:
@@ -705,11 +698,10 @@
   aceptadas_extra: [colores]
   lectura: しょく
   lectura2: いろ
-  motivo_lectura: しょく es la lectura on más productiva (特色, 灰色); いろ es la palabra básica N5 «color».
+  motivo_lectura: しょく es la lectura on más productiva en compuestos (特色, 着色); いろ es la palabra básica N5 «color» (茶色, 灰色).
   componentes: [𠂊, 巴]
   mnemo_significado: Un codo (𠂊) sujeta una culebra (巴) de escamas brillantes y llamativo color.
-  mnemo_lectura2: Un giro de pincel cambia cada color → いろ.
-  ejemplos: [[特色, とくしょく, característica distintiva], [緑色, りょくしょく, color verde], [顔色, がんしょく, semblante; tono de piel]]
+  ejemplos: [[特色, とくしょく, característica distintiva], [着色, ちゃくしょく, coloración], [染色, せんしょく, teñido]]
   ejemplos2: [[色, いろ, color], [茶色, ちゃいろ, marrón; café], [灰色, はいいろ, gris]]
   notas: 'También se lee しき en 色彩 (しきさい, colorido), 景色 (けしき, paisaje) y 色素 (しきそ, pigmento).'
   similares: [絶, 包]
@@ -723,7 +715,6 @@
   semantico: 攵 (golpe, acción)
   fonetico: 正 (セイ)
   mnemo_significado: Aplicar un golpe (攵) de autoridad para que todo siga lo correcto (正) es el ideal de la política.
-  mnemo_lectura: El componente 正 ya te da la lectura せい.
   ejemplos: [[政権, せいけん, gobierno; poder político], [行政, ぎょうせい, administración pública], [財政, ざいせい, finanzas públicas]]
   notas: 'Forma 政治 (せいじ, política). En japonés clásico o solemne se lee まつりごと.'
   similares: [正, 故]

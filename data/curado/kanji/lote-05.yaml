@@ -81,7 +81,7 @@
   secundarios: [corresponder, aceptar]
   aceptadas_extra: [contestar]
   lectura: おう
-  motivo_lectura: おう domina claramente en compuestos; のう aparece tras ん (反応) y la kun こた(える) es mucho menos frecuente.
+  motivo_lectura: おう domina claramente en compuestos; la kun こた(える) es mucho menos frecuente.
   componentes: [广, 心]
   semantico: 心 (corazón)
   mnemo_significado: Bajo un cobertizo (广) abres el corazón (心) para responder.
@@ -89,7 +89,7 @@
     - [応援, おうえん, apoyo; aliento]
     - [応対, おうたい, atención (al cliente); trato]
     - [一応, いちおう, en principio; más o menos]
-  notas: 'Tras ん suena のう: 反応 (はんのう, reacción), 順応 (じゅんのう, adaptación). La kun こた(える) «responder a expectativas» se usa en 応える (こたえる) y 手応え (てごたえ, sensación de resultado).'
+  notas: Se lee のう en 反応 (はんのう, reacción) y 順応 (じゅんのう, adaptación). La kun こた(える) «responder a expectativas» se usa en 応える (こたえる) y 手応え (てごたえ, sensación de resultado).
   similares: [広, 庁, 忘]
 
 司:
@@ -155,17 +155,18 @@
   similares: [日, 白, 旦]
 
 寸:
-  significado: dimensión
-  secundarios: [medida, pulgada, un poco]
+  significado: pulgada
+  secundarios: [medida, un poco]
+  aceptadas_extra: [pulgadas]
   lectura: すん
   motivo_lectura: すん es la única lectura del kanji.
   componentes: []
-  mnemo_significado: Una cruz con gancho y un punto abajo, como la marca en una regla que fija una dimensión.
+  mnemo_significado: Una cruz con gancho y un punto abajo, como la marca de una regla que señala una pulgada.
   ejemplos:
     - [寸法, すんぽう, medida; dimensiones]
     - [寸前, すんぜん, justo antes; al borde de]
     - [一寸, いっすん, un sun (unos 3 cm); un poco]
-  notas: 'Tradicionalmente un 寸 equivale a una décima parte de un shaku (unos 3 cm). Como componente en otros kanji suele evocar una mano o una medida.'
+  notas: El 寸 (sun) es una medida tradicional de unos 3 cm, la décima parte de un shaku; por eso se traduce como «pulgada». De ahí «medida» en 寸法 y «un poco» en 一寸.
   similares: [才, 村, 付]
 
 対:
@@ -175,7 +176,7 @@
   lectura: たい
   motivo_lectura: たい cubre casi todo el uso; つい solo aparece en unas pocas palabras con sentido de «par».
   componentes: [文, 寸]
-  mnemo_significado: Un texto (文) medido por su dimensión (寸) señala lo que está frente a ti.
+  mnemo_significado: Revisas pulgada (寸) a pulgada el texto (文) que tienes justo frente a ti.
   ejemplos:
     - [対応, たいおう, respuesta; correspondencia]
     - [絶対, ぜったい, absolutamente; sin falta]
@@ -191,7 +192,7 @@
   lectura2: ふ
   motivo_lectura: つ(ける)/つ(く) (y su variante づ) es la lectura más frecuente y el verbo básico; ふ es muy productiva en compuestos (付近, 寄付, 交付).
   componentes: [亻, 寸]
-  mnemo_significado: Una persona (亻) mide la dimensión (寸) exacta de una etiqueta que va a adjuntar.
+  mnemo_significado: Una persona (亻) deja una pulgada (寸) de margen en la hoja para adjuntar una nota.
   ejemplos:
     - [付き合い, つきあい, trato; relación social]
     - [気付く, きづく, darse cuenta; notar]
@@ -211,7 +212,7 @@
   lectura2: むら
   motivo_lectura: そん es la más frecuente en compuestos (農村, 漁村, 村長); むら es la palabra básica «aldea».
   componentes: [木, 寸]
-  mnemo_significado: Alrededor de un gran árbol (木) se mide la dimensión (寸) de las casas para fundar una aldea.
+  mnemo_significado: Alrededor de un gran árbol (木) se reparte la tierra pulgada (寸) a pulgada para fundar una aldea.
   mnemo_lectura2: Toda la aldea cabe dentro de esta muralla → むら.
   ejemplos:
     - [農村, のうそん, aldea agrícola; zona rural]
@@ -230,7 +231,7 @@
   lectura: だん
   motivo_lectura: だん domina ampliamente en palabras frecuentes; とん aparece casi solo en 布団 (futón) y compuestos afines.
   componentes: [囗, 寸]
-  mnemo_significado: Un recinto (囗) con una dimensión (寸) amplia acoge a todo el grupo.
+  mnemo_significado: 'Un recinto (囗) donde no queda ni una pulgada (寸) libre: lo llena todo un grupo.'
   ejemplos:
     - [団体, だんたい, organización; grupo]
     - [集団, しゅうだん, grupo; colectivo]
@@ -245,7 +246,7 @@
   lectura2: てら
   motivo_lectura: じ es la lectura más productiva en compuestos y nombres de templos (寺院, 古寺); てら es la palabra básica «templo».
   componentes: [土, 寸]
-  mnemo_significado: Sobre un terreno de tierra (土) trazado con la dimensión (寸) justa se construye un templo.
+  mnemo_significado: Sobre la tierra (土) se mide pulgada (寸) a pulgada el terreno donde se levanta un templo.
   mnemo_lectura2: Ir al templo es la mejor terapia → てら.
   ejemplos:
     - [寺院, じいん, templo budista]
@@ -263,12 +264,11 @@
   secundarios: [hora, momento, época]
   lectura: じ
   lectura2: とき
-  motivo_lectura: じ es con mucho la más productiva (時間, 時期, horas del día) y la predice el fonético 寺; とき es la palabra básica N5 «tiempo; momento».
+  motivo_lectura: じ es con mucho la más productiva (時間, 時期, horas del día); とき es la palabra básica N5 «tiempo; momento».
   componentes: [日, 寺]
   semantico: 日 (día)
   fonetico: 寺 (ジ)
   mnemo_significado: El paso del día (日) medido por las campanas del templo (寺) marca el tiempo.
-  mnemo_lectura: El componente 寺 (templo) ya te da la lectura → じ.
   ejemplos:
     - [時間, じかん, tiempo; hora]
     - [時期, じき, época; temporada]
@@ -304,7 +304,7 @@
   lectura: しゅ
   motivo_lectura: しゅ es la lectura más productiva en compuestos (保守, 守備); la kun まも(る) se usa como verbo y va en las notas.
   componentes: [宀, 寸]
-  mnemo_significado: Bajo un tejado (宀) vigilas cada dimensión (寸) del hogar que quieres proteger.
+  mnemo_significado: Bajo un tejado (宀) vigilas cada pulgada (寸) del hogar que quieres proteger.
   ejemplos:
     - [守備, しゅび, defensa]
     - [保守, ほしゅ, conservación; conservadurismo]
@@ -322,7 +322,6 @@
   semantico: 亻 (persona)
   fonetico: 共 (キョウ)
   mnemo_significado: Una persona (亻) reúne lo que tienen juntos (共) para tener algo que ofrecer.
-  mnemo_lectura: El componente 共 (juntos) ya te da la lectura → きょう.
   ejemplos:
     - [提供, ていきょう, oferta; suministro]
     - [供給, きょうきゅう, abastecimiento; suministro]
@@ -339,7 +338,6 @@
   motivo_lectura: ご es la más productiva en compuestos (相互, 交互); たが(い) es muy frecuente en el habla cotidiana (お互いに) y expresa directamente el significado principal.
   componentes: [二, 彑]
   mnemo_significado: Dos (二) barras paralelas se enganchan a través de un hocico (彑) en el centro, formando un vínculo recíproco.
-  mnemo_lectura: Goza de un trato recíproco → ご.
   ejemplos:
     - [相互, そうご, mutuo; recíproco]
     - [交互, こうご, alterno; alternado]
@@ -363,10 +361,7 @@
     - [牛肉, ぎゅうにく, carne de res]
     - [牛乳, ぎゅうにゅう, leche de vaca]
     - [和牛, わぎゅう, carne wagyu]
-  ejemplos2:
-    - [牛, うし, vaca; ganado bovino]
-    - [子牛, こうし, ternero]
-    - [乳牛, ちちうし, vaca lechera]
+  ejemplos2: [[牛, うし, vaca; ganado bovino], [子牛, こうし, ternero]]
   similares: [午, 失, 年]
 
 物:
@@ -451,13 +446,13 @@
   similares: [態, 熊, 罷]
 
 凡:
-  significado: corriente
-  secundarios: [ordinario, común]
-  aceptadas_extra: [mediocre, común y corriente]
+  significado: ordinario
+  secundarios: [común, corriente]
+  aceptadas_extra: [ordinaria, común y corriente]
   lectura: ぼん
   motivo_lectura: ぼん cubre casi todo el uso moderno; la kun およ(そ) suele escribirse en kana.
   componentes: [几, 丶]
-  mnemo_significado: 'Una simple mesita (几) con un solo punto (丶) encima: nada lujoso, algo de lo más corriente.'
+  mnemo_significado: 'Una simple mesita (几) con un solo punto (丶) encima: nada lujoso, algo de lo más ordinario.'
   ejemplos:
     - [平凡, へいぼん, común; ordinario]
     - [凡人, ぼんじん, persona común]
@@ -498,10 +493,7 @@
     - [去年, きょねん, el año pasado]
     - [学年, がくねん, año escolar; curso]
     - [少年, しょうねん, muchacho; joven]
-  ejemplos2:
-    - [年, とし, año; edad]
-    - [年上, としうえ, mayor (en edad)]
-    - [翌年, よくとし, el año siguiente]
+  ejemplos2: [[年, とし, año; edad], [年上, としうえ, mayor (en edad)], [年寄り, としより, persona mayor]]
   notas: 'En compuestos とし puede sonar どし (同い年 おないどし, de la misma edad). 今年 (ことし, este año) tiene lectura irregular.'
   similares: [午, 牛, 手]
 
@@ -547,11 +539,8 @@
     - [南極, なんきょく, Polo Sur; Antártida]
     - [南北, なんぼく, norte y sur]
     - [南部, なんぶ, región sur; parte meridional]
-  ejemplos2:
-    - [南, みなみ, sur]
-    - [南西, みなみにし, suroeste]
-    - [南東, みなみひがし, sureste]
-  notas: 'Los puntos cardinales compuestos admiten lectura on (南西 なんせい, 南東 なんとう) y también kun.'
+  ejemplos2: [[南, みなみ, sur], [南口, みなみぐち, salida sur (de una estación)], [南側, みなみがわ, lado sur]]
+  notas: 'Los puntos cardinales compuestos se leen con on: 南西 (なんせい, suroeste) y 南東 (なんとう, sureste).'
   similares: [幸, 献, 商]
 
 官:
@@ -620,7 +609,6 @@
   semantico: 亻 (persona)
   fonetico: 左 (サ)
   mnemo_significado: La persona (亻) que se coloca a tu izquierda (左) para echarte una mano es tu auxiliar.
-  mnemo_lectura: El componente 左 (izquierda) ya te da la lectura → さ.
   ejemplos:
     - [補佐, ほさ, asistencia; auxiliar]
     - [大佐, たいさ, coronel; capitán de navío]
@@ -661,14 +649,13 @@
   similares: [硫, 統, 充]
 
 弁:
-  significado: alegato
-  secundarios: [discurso, válvula, dialecto]
-  aceptadas_extra: [defensa]
+  significado: discurso
+  secundarios: [dialecto, válvula, alegato]
   lectura: べん
   motivo_lectura: べん cubre prácticamente todo el uso moderno del kanji.
   componentes: [厶, 廾]
-  mnemo_significado: Con un triángulo (厶) sobre dos manos juntas (廾) en actitud de diálogo, presentas tu alegato ante el tribunal.
-  mnemo_lectura: Ven a escuchar mi alegato → べん.
+  mnemo_significado: Sobre dos manos juntas (廾) que gesticulan asoma un triángulo (厶), la boca abierta de quien pronuncia un discurso.
+  mnemo_lectura: Ven a escuchar mi discurso → べん.
   ejemplos:
     - [弁護, べんご, defensa legal; abogacía]
     - [答弁, とうべん, respuesta formal; réplica]
@@ -751,7 +738,6 @@
   motivo_lectura: や es la más productiva en compuestos (今夜, 夜間, 徹夜); como segunda tarjeta se elige よる (en vez de よ) por ser la palabra básica N5 para «noche».
   componentes: [亠, 亻, 夕]
   mnemo_significado: Con un gorro (亠), una persona (亻) observa el atardecer (夕) estirándose hasta convertirse en noche.
-  mnemo_lectura: ¡Ya cayó la noche! → や.
   ejemplos:
     - [今夜, こんや, esta noche]
     - [夜間, やかん, horario nocturno; noche]
@@ -789,10 +775,7 @@
   motivo_lectura: とく (y su variante とっ) es la única lectura del kanji.
   componentes: [牛, 寺]
   mnemo_significado: 'Una vaca (牛) cuidada dentro de un templo (寺) no es cualquiera: es un animal especial.'
-  ejemplos:
-    - [特に, とくに, especialmente; en particular]
-    - [特殊, とくしゅ, especial; particular]
-    - [特急, とっきゅう, tren expreso limitado]
+  ejemplos: [[特に, とくに, especialmente; en particular], [特殊, とくしゅ, especial; particular], [特急, とっきゅう, tren expreso]]
   notas: 'Antes de consonante sorda suena とっ: 特許 (とっきょ, patente), 特権 (とっけん, privilegio), 特訓 (とっくん, entrenamiento intensivo).'
   similares: [持, 時, 待]
 
@@ -870,8 +853,7 @@
   lectura: や
   motivo_lectura: や es la lectura principal y la palabra «flecha»; la on し apenas aparece (一矢).
   componentes: [天]
-  mnemo_significado: Una pequeña pluma diagonal en la esquina del firmamento (天) lo transforma en una flecha.
-  mnemo_lectura: ¡Ya salió disparada la flecha! → や.
+  mnemo_significado: 'En una esquina del cielo (天) asoma una pluma inclinada: es la cola de una flecha.'
   ejemplos:
     - [矢, や, flecha]
     - [矢印, やじるし, flecha (símbolo)]
@@ -887,7 +869,6 @@
   motivo_lectura: ち es la lectura más productiva en compuestos (知識, 知恵, 承知); し(る) es el verbo básico N5–N4 «saber; conocer».
   componentes: [矢, 口]
   mnemo_significado: Cuando las palabras salen de tu boca (口) certeras como una flecha (矢), demuestras saber.
-  mnemo_lectura: Quien dice saber la verdad no chista → ち.
   ejemplos:
     - [知識, ちしき, conocimiento]
     - [知恵, ちえ, sabiduría; ingenio]
@@ -924,7 +905,6 @@
   semantico: 口 (boca)
   fonetico: 未 (ミ)
   mnemo_significado: Te llevas algo a la boca (口) que todavía no (未) has probado para descubrir su sabor.
-  mnemo_lectura: El componente 未 (todavía no) ya te da la lectura → み.
   ejemplos:
     - [意味, いみ, significado; sentido]
     - [興味, きょうみ, interés]
@@ -1005,7 +985,6 @@
   semantico: 力 (fuerza)
   fonetico: 工 (コウ)
   mnemo_significado: Cuando terminas una gran construcción (工) con toda tu fuerza (力), celebras un gran logro.
-  mnemo_lectura: El componente 工 (construcción) ya te da la lectura → こう.
   ejemplos:
     - [成功, せいこう, éxito; logro]
     - [功績, こうせき, mérito; hazaña]

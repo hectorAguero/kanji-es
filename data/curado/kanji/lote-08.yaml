@@ -11,7 +11,6 @@
   componentes: [片, 反]
   fonetico: 反 (ハン)
   mnemo_significado: 'Un fragmento (片) tallado al revés, en sentido opuesto (反), sirve de molde para imprimir una edición.'
-  mnemo_lectura: 'El componente 反 ya te da la lectura はん.'
   ejemplos: [[版, はん, edición; versión], [版画, はんが, grabado en madera], [初版, しょはん, primera edición]]
   notas: 'En compuestos suena también ぱん en 出版 (しゅっぱん, publicación) y ばん en 改訂版 (かいていばん, edición revisada).'
   similares: [板, 販]
@@ -84,7 +83,7 @@
   motivo_lectura: 'てん cubre casi todo el uso moderno (辞典, 古典, 典型).'
   componentes: [曲, 八]
   mnemo_significado: 'Una vieja melodía (曲) escrita en pergamino descansa sobre las patas de ocho (八), como un venerable texto clásico.'
-  mnemo_lectura: '«Ten este texto clásico y cuídalo bien» → てん.'
+  mnemo_lectura: Ten en tus manos este texto clásico y cuídalo bien → てん.
   ejemplos: [[辞典, じてん, diccionario], [古典, こてん, obra clásica; los clásicos], [典型, てんけい, modelo típico; arquetipo]]
   notas: 'También se lee でん en 経典 (きょうでん, escrituras budistas) y 香典 (こうでん, ofrenda monetaria en un funeral).'
   similares: [曲, 共]
@@ -123,7 +122,6 @@
   componentes: [口, 及]
   fonetico: 及 (キュウ)
   mnemo_significado: 'Con la boca (口) tratas de alcanzar (及) el aire y lo haces entrar al aspirar.'
-  mnemo_lectura: 'El componente 及 ya te da la lectura きゅう.'
   ejemplos: [[呼吸, こきゅう, respiración], [吸収, きゅうしゅう, absorción], [吸引, きゅういん, succión; aspiración]]
   ejemplos2: [[吸う, すう, inhalar; fumar], [吸い込む, すいこむ, inhalar; absorber], [吸い殻, すいがら, colilla]]
   similares: [級, 扱]
@@ -167,16 +165,16 @@
   similares: [以, 位]
 
 那:
-  significado: patrón
-  secundarios: [amo]
-  aceptadas_extra: [patrona]
+  significado: dueño
+  secundarios: [amo, patrón]
+  aceptadas_extra: [dueña]
   lectura: な
   motivo_lectura: 'な es la única lectura en uso en palabras modernas (旦那, 刹那).'
   componentes: [二, ⻏]
-  mnemo_significado: 'Alguien que gobierna dos (二) zonas de la aldea (⻏) es el patrón.'
-  mnemo_lectura: 'Nada se mueve en la aldea sin el permiso del patrón → な.'
-  ejemplos: [[旦那, だんな, marido; patrón], [刹那, せつな, instante; momento]]
-  notas: 'En japonés moderno aparece casi exclusivamente en 旦那 (だんな, marido; amo de la casa) y 刹那 (せつな, instante).'
+  mnemo_significado: Quien manda en dos (二) aldeas (⻏) a la vez es su dueño.
+  mnemo_lectura: Nada se mueve en la aldea sin el permiso del dueño → な.
+  ejemplos: [[旦那, だんな, marido; señor de la casa], [刹那, せつな, instante; momento]]
+  notas: En japonés moderno aparece casi exclusivamente en 旦那 (だんな, marido; dueño de la casa o del negocio) y 刹那 (せつな, instante).
   similares: [邦, 郡]
 
 戻:
@@ -191,17 +189,16 @@
   similares: [涙, 房]
 
 故:
-  significado: incidente
-  secundarios: [motivo, antiguo, difunto]
-  aceptadas_extra: [accidente, causa]
+  significado: motivo
+  secundarios: [incidente, difunto, antiguo]
+  aceptadas_extra: [causa, razón]
   lectura: こ
-  motivo_lectura: 'こ domina claramente (事故, 故障, 故意) y la predice el componente fonético 古; ゆえ es literaria.'
+  motivo_lectura: こ domina claramente (事故, 故障, 故意); ゆえ «motivo» es literaria y va en notas.
   componentes: [古, 攵]
   fonetico: 古 (コ)
-  mnemo_significado: 'Un objeto antiguo (古) que recibe un golpe (攵) se rompe y provoca un incidente.'
-  mnemo_lectura: 'El componente 古 ya te da la lectura こ.'
+  mnemo_significado: 'Un jarrón antiguo (古) aparece roto: buscas el golpe (攵) que lo rompió para entender el motivo.'
   ejemplos: [[事故, じこ, accidente; incidente], [故障, こしょう, avería; falla], [故意, こい, intención deliberada]]
-  notas: 'En registro formal se lee ゆえ («motivo; por lo tanto»): 故に (ゆえに, por consiguiente). En 故郷 (ふるさと, tierra natal) se lee ふる.'
+  notas: 'En registro formal se lee ゆえ «motivo; por lo tanto»: 故に (ゆえに, por consiguiente). La palabra entera 故郷 se lee ふるさと (tierra natal); también こきょう. 故人 (こじん) es «el difunto».'
   similares: [古, 放, 政]
 
 幸:
@@ -227,7 +224,6 @@
   componentes: [木, 各]
   fonetico: 各 (カク)
   mnemo_significado: 'En el bosque, cada uno (各) de los árboles (木) se clasifica según su altura y categoría.'
-  mnemo_lectura: 'El componente 各 ya te da la lectura かく.'
   ejemplos: [[価格, かかく, precio; valor], [合格, ごうかく, aprobar un examen], [資格, しかく, titulación; requisito]]
   notas: 'Suena かっ en 格好 (かっこう, aspecto; postura) y こう en 格子 (こうし, celosía; rejilla).'
   similares: [各, 略, 客]
@@ -248,11 +244,11 @@
   secundarios: [mendigar, rogar]
   aceptadas_extra: [implorar]
   lectura: こ.う
-  motivo_lectura: 'こ(う) es la lectura habitual (乞う, 乞食 こじき); こつ es solo una variante poco usada de 乞食.'
+  motivo_lectura: こ(う) es la lectura kun del verbo 乞う «suplicar».
   componentes: [𠂉, 乙]
   mnemo_significado: 'Alguien con un sombrerito (𠂉) doblado, relegado al segundo lugar (乙), extiende la mano para suplicar.'
-  ejemplos: [[乞食, こじき, mendigo], [乞う, こう, rogar; suplicar]]
-  notas: '乞食 también admite la lectura こつじき. En 雨乞い (あまごい, rogativa por la lluvia) suena ご.'
+  ejemplos: [[乞う, こう, rogar; suplicar], [雨乞い, あまごい, rogativa por la lluvia]]
+  notas: En 乞食 (こじき, mendigo) el こ es una lectura on (forma abreviada de こつ), no la del verbo 乞う. En 雨乞い (あまごい) el verbo suena ご.
   similares: [気, 乙]
 
 扱:
@@ -296,7 +292,7 @@
   motivo_lectura: 'しゅう es muy productiva en compuestos (今秋, 秋季); あき es la palabra básica «otoño».'
   componentes: [禾, 火]
   mnemo_significado: 'Cuando la espiga (禾) se tiñe del color rojo del fuego (火), ha llegado el otoño.'
-  ejemplos: [[今秋, こんしゅう, este otoño], [秋季, しゅうき, temporada de otoño], [秋風, しゅうふう, brisa otoñal]]
+  ejemplos: [[今秋, こんしゅう, este otoño], [秋季, しゅうき, temporada de otoño], [春夏秋冬, しゅんかしゅうとう, las cuatro estaciones]]
   ejemplos2: [[秋, あき, otoño], [秋風, あきかぜ, brisa de otoño], [秋晴れ, あきばれ, día despejado de otoño]]
   notas: 'En 春秋 (しゅんじゅう, primavera y otoño) suena じゅう.'
   similares: [和, 利]
@@ -309,7 +305,7 @@
   componentes: [𡗗, 日]
   mnemo_significado: 'El espantapájaros (𡗗) disfruta de un día (日) cálido en el campo al empezar la primavera.'
   ejemplos: [[青春, せいしゅん, juventud], [今春, こんしゅん, esta primavera], [春秋, しゅんじゅう, primavera y otoño]]
-  ejemplos2: [[春, はる, primavera], [来春, らいはる, la próxima primavera], [春先, はるさき, comienzo de la primavera]]
+  ejemplos2: [[春, はる, primavera], [春休み, はるやすみ, vacaciones de primavera], [春先, はるさき, comienzo de la primavera]]
   similares: [奏, 泰]
 
 師:
@@ -380,14 +376,14 @@
   secundarios: [reflejar]
   aceptadas_extra: [proyección, reflejarse]
   lectura: えい
-  lectura2: うつ.る
-  motivo_lectura: 'えい es muy productiva (映画, 映像, 上映); うつ(る)/うつ(す) son verbos habituales de proyección y reflejo.'
+  lectura2: うつ.す
+  motivo_lectura: えい es muy productiva (映画, 映像, 上映); うつ(す) «proyectar; reflejar» es el verbo que expresa el significado principal.
   componentes: [日, 央]
   fonetico: 央 (エイ)
   mnemo_significado: 'La luz del día (日) entra por el centro (央) de la lente con la imagen que va a proyectar.'
   ejemplos: [[映画, えいが, película; cine], [映像, えいぞう, imagen en pantalla; video], [上映, じょうえい, proyección de cine]]
-  ejemplos2: [[映る, うつる, reflejarse; aparecer en pantalla], [映す, うつす, proyectar; reflejar], [映し出す, うつしだす, proyectar en pantalla]]
-  notas: 'El componente 央 aporta la lectura えい tanto en 映 como en 英. También se lee は(える) en 映える (はえる, brillar; lucir bien).'
+  ejemplos2: [[映す, うつす, proyectar; reflejar], [映し出す, うつしだす, proyectar en pantalla]]
+  notas: El componente 央 aporta la lectura えい tanto en 映 como en 英. El intransitivo es 映る (うつる, reflejarse; aparecer en pantalla). También se lee は(える) en 映える (はえる, brillar; lucir bien).
   similares: [英, 暗]
 
 甘:
@@ -422,8 +418,8 @@
   componentes: [丶, 丶]
   mnemo_significado: 'Un mango en cruz con dos gotas como puntos (丶丶) dentro de la copa forma un cazo.'
   mnemo_lectura: 'En este cazo grande cabe todo el líquido → と.'
-  ejemplos: [[斗, と, to (medida de ~18 litros)]]
-  notas: 'Aparece también en 北斗七星 (ほくとしちせい, la Osa Mayor), llamada así por su forma de cazo.'
+  ejemplos: [[斗, と, to (medida de ~18 litros)], [北斗七星, ほくとしちせい, el Carro de la Osa Mayor]]
+  notas: Aparece también en 北斗七星 (ほくとしちせい, el Carro de la Osa Mayor), llamado así por su forma de cazo.
   similares: [十, 科, 料]
 
 科:
@@ -448,7 +444,7 @@
   componentes: [⺕, 女]
   mnemo_significado: 'Una mujer (女) que se arregla el cabello con un peine (⺕) adornado el día de su boda para ser esposa.'
   ejemplos: [[夫妻, ふさい, matrimonio; marido y mujer], [妻子, さいし, esposa e hijos], [良妻, りょうさい, buena esposa]]
-  ejemplos2: [[妻子, つまこ, esposa e hijos], [人妻, ひとづま, mujer casada], [新妻, にいづま, recién casada]]
+  ejemplos2: [[人妻, ひとづま, mujer casada], [新妻, にいづま, recién casada]]
   notas: 'La palabra suelta 妻 se lee つま (mi esposa). En compuestos suele sonorizarse a づま: 稲妻 (いなづま, relámpago).'
   similares: [凄, 事]
 
@@ -474,7 +470,7 @@
   componentes: [几, 虫]
   mnemo_significado: 'Un insecto (虫) se refugia bajo una mesita (几) para no salir volando con el viento.'
   ejemplos: [[強風, きょうふう, viento fuerte], [風景, ふうけい, paisaje], [風船, ふうせん, globo]]
-  ejemplos2: [[風, かぜ, viento], [北風, きたかぜ, viento del norte], [風向き, かぜむき, dirección del viento]]
+  ejemplos2: [[風, かぜ, viento], [北風, きたかぜ, viento del norte], [追い風, おいかぜ, viento a favor]]
   notas: 'En compuestos suena también ぷう en 扇風機 (せんぷうき, ventilador), ふ en 風呂 (ふろ, baño japonés) y かざ en 風上 (かざかみ, barlovento).'
   similares: [嵐, 凡]
 
@@ -548,7 +544,7 @@
   origen: 'Pictograma de gotas cayendo desde el cielo.'
   mnemo_significado: 'Un marco de ventana con cuatro gotas cayendo desde arriba: está cayendo lluvia.'
   ejemplos: [[雨天, うてん, tiempo lluvioso], [雨量, うりょう, precipitaciones; volumen de lluvia], [雨期, うき, temporada de lluvias]]
-  ejemplos2: [[雨, あめ, lluvia], [大雨, おおあめ, lluvia intensa], [小雨, こあめ, llovizna]]
+  ejemplos2: [[雨, あめ, lluvia], [大雨, おおあめ, lluvia intensa], [雨降り, あめふり, lluvia; día lluvioso]]
   notas: 'Al inicio de compuestos suele sonar あま (雨具 あまぐ, ropa de lluvia; 雨雲 あまぐも, nube de lluvia) y al final puede sonar さめ (小雨 こさめ, llovizna).'
   similares: [両, 雪, 電]
 
@@ -585,7 +581,6 @@
   componentes: [亻, 半]
   fonetico: 半 (ハン)
   mnemo_significado: 'Una persona (亻) que comparte contigo la mitad (半) del camino está ahí para acompañar.'
-  mnemo_lectura: 'El componente 半 ya te da la lectura はん.'
   ejemplos: [[同伴, どうはん, acompañamiento], [伴侶, はんりょ, compañero de vida; pareja], [随伴, ずいはん, seguimiento; acompañamiento]]
   notas: 'También se lee ばん en 伴奏 (ばんそう, acompañamiento musical) y ともな(う) en 伴う (ともなう, acompañar; acarrear).'
   similares: [判, 半, 畔]
@@ -623,7 +618,7 @@
   lectura: とう
   motivo_lectura: 'とう domina claramente en compuestos (電灯, 灯台, 灯油, 蛍光灯).'
   componentes: [火, 丁]
-  mnemo_significado: 'Un fuego (火) encendido en cada esquina de la manzana urbana (丁) ilumina la calle como una lámpara.'
+  mnemo_significado: Un fuego (火) encendido en cada esquina del barrio (丁) ilumina la calle como una lámpara.
   ejemplos: [[電灯, でんとう, luz eléctrica; lámpara], [灯台, とうだい, faro], [灯油, とうゆ, queroseno]]
   notas: 'Como palabra suelta se lee ひ (luz; lámpara) o あかり (luz), y el verbo es 灯す (ともす, encender una luz).'
   similares: [打, 訂, 町]
@@ -637,7 +632,6 @@
   componentes: [日, 生]
   fonetico: 生 (セイ)
   mnemo_significado: 'De la luz del día (日) que da vida (生) al universo nacen los brillos nocturnos de cada estrella.'
-  mnemo_lectura: 'El componente 生 ya te da la lectura せい.'
   ejemplos: [[衛星, えいせい, satélite], [火星, かせい, Marte], [惑星, わくせい, planeta]]
   ejemplos2: [[星, ほし, estrella], [星空, ほしぞら, cielo estrellado], [流れ星, ながれぼし, estrella fugaz]]
   notas: 'En compuestos ほし suele sonar ぼし: 流れ星 (ながれぼし, estrella fugaz), 黒星 (くろぼし, derrota; marca negra).'
@@ -711,15 +705,14 @@
   secundarios: [enfriar, helado]
   aceptadas_extra: [fría, fresco]
   lectura: れい
-  lectura2: ひ.える
-  motivo_lectura: 'れい domina en compuestos (冷蔵庫, 冷静, 冷凍) y la predice el fonético 令; ひ(える) agrupa varios verbos básicos de enfriamiento.'
+  lectura2: つめ.たい
+  motivo_lectura: れい domina en compuestos (冷蔵庫, 冷静, 冷凍); つめ(たい) es el adjetivo básico N5 «frío (al tacto)».
   componentes: [冫, 令]
   fonetico: 令 (レイ)
   mnemo_significado: 'Das la orden (令) de traer hielo (冫) para que todo se ponga bien frío.'
-  mnemo_lectura: 'El componente 令 ya te da la lectura れい.'
   ejemplos: [[冷蔵庫, れいぞうこ, refrigerador; nevera], [冷静, れいせい, calma; serenidad], [冷凍, れいとう, congelación]]
-  ejemplos2: [[冷える, ひえる, enfriarse], [冷やす, ひやす, enfriar], [冷や汗, ひやあせ, sudor frío]]
-  notas: 'También se lee つめ(たい) en 冷たい (つめたい, frío al tacto) y さ(める) en 冷める (さめる, enfriarse una bebida o el entusiasmo).'
+  ejemplos2: [[冷たい, つめたい, frío (al tacto); frío (de trato)], [冷たい戦争, つめたいせんそう, guerra fría (= 冷戦)]]
+  notas: También se lee ひ(える) en 冷える (ひえる, enfriarse) y 冷やす (ひやす, enfriar), y さ(める) en 冷める (さめる, enfriarse una bebida o el entusiasmo).
   similares: [令, 鈴, 零]
 
 材:
