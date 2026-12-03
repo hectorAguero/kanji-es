@@ -1,0 +1,709 @@
+# Componentes (no Jōyō), parte 1. Contenido original de Kanji ES (CC BY-SA 4.0).
+卜:
+  nombre: varita
+  aceptadas: [varita, adivinación]
+  descripcion: Trazo vertical con un trazo corto a la derecha. Es un kanji poco usado (adivinación) y aparece en 上, 下, 外 y 占.
+  mnemotecnia: Una varita clavada en el suelo con una cinta atada a un lado.
+  svg_de: 上
+彳:
+  nombre: paso
+  aceptadas: [paso, pasos]
+  descripcion: Mitad izquierda de 行 (ir). Se coloca a la izquierda del kanji (後, 待, 得, 役).
+  mnemotecnia: Dos personitas en fila, una detrás de otra, que avanzan paso a paso.
+  svg_de: 行
+凵:
+  nombre: caja abierta
+  aceptadas: [caja abierta, caja]
+  descripcion: Recipiente abierto por arriba. Va abajo o como marco inferior del kanji (出, 画, 凶).
+  mnemotecnia: 'Una caja sin tapa: todo lo que echas dentro se ve desde arriba.'
+  svg_de: 出
+亠:
+  nombre: gorro
+  aceptadas: [gorro, sombrero]
+  descripcion: Punto sobre una raya horizontal, en la parte superior del kanji (方, 文, 高, 京).
+  mnemotecnia: Un gorro con borla que cubre la cabeza del kanji.
+  svg_de: 方
+云:
+  nombre: nubecilla
+  aceptadas: [nubecilla, nube, decir]
+  descripcion: Kanji poco usado que significa «decir». Aparece en 会, 伝 y 転, y debajo de 雨 en 雲 (nube).
+  mnemotecnia: Dos rayas como el cielo y, debajo, una nubecilla enroscada que flota.
+  svg_de: 会
+耂:
+  nombre: anciano
+  aceptadas: [anciano, viejo]
+  descripcion: Forma superior de 老 (viejo). Va arriba, con un trazo largo que cae a la izquierda (者, 考, 孝).
+  mnemotecnia: Un anciano encorvado que apoya su bastón inclinado.
+  svg_de: 者
+冂:
+  nombre: portería
+  aceptadas: [portería, marco]
+  descripcion: 'Marco abierto por abajo: dos laterales y un techo que rodean el kanji (内, 同, 円, 両).'
+  mnemotecnia: 'Una portería de fútbol vista de frente: dos postes y el larguero arriba.'
+  svg_de: 内
+弋:
+  nombre: estaca
+  aceptadas: [estaca]
+  descripcion: 'Kanji poco usado: un gancho largo con un punto arriba a la derecha. Forma la derecha de 代 y el marco de 式.'
+  mnemotecnia: Una estaca curva clavada en el suelo, con una banderita (el punto) en la punta.
+  svg_de: 代
+夂:
+  nombre: pies cansados
+  aceptadas: [pies cansados, pies]
+  descripcion: Forma de tres trazos que suele ir arriba o en medio del kanji (各, 冬, 夏, 後). Parecida a 攵, pero sin el trazo superior.
+  mnemotecnia: Unas piernas cansadas que avanzan arrastrando los pies.
+  svg_de: 後
+幺:
+  nombre: hilillo
+  aceptadas: [hilillo, ovillo]
+  descripcion: Parte superior de 糸 (hilo). Aparece en 幼, 幻, 幾 y 後.
+  mnemotecnia: 'Un ovillo pequeño: dos vueltas de hilo retorcido.'
+  svg_de: 後
+⺍:
+  nombre: tres chispas
+  aceptadas: [tres chispas, chispas]
+  descripcion: Tres trazos cortos en la parte superior del kanji (学, 単, 覚, 営).
+  mnemotecnia: Tres chispas que saltan hacia arriba.
+  svg_de: 学
+冖:
+  nombre: cubierta
+  aceptadas: [cubierta, manta]
+  descripcion: Techo sin punto en la parte superior del kanji (学, 写, 軍, 冗). Se distingue de 宀, que lleva punto.
+  mnemotecnia: Una manta que cubre lo de abajo y cae por los dos lados.
+  svg_de: 学
+儿:
+  nombre: piernas
+  aceptadas: [piernas]
+  descripcion: Dos trazos separados en la parte inferior del kanji (見, 元, 先, 兄).
+  mnemotecnia: Dos piernas que sostienen todo lo que está encima.
+  svg_de: 見
+丨:
+  nombre: palo
+  aceptadas: [palo, barra]
+  descripcion: Trazo vertical simple que atraviesa o sostiene el kanji (中, 申, 旧).
+  mnemotecnia: Un palo recto clavado de arriba abajo.
+  svg_de: 不
+丿:
+  nombre: tobogán
+  aceptadas: [tobogán]
+  descripcion: Trazo que cae en curva de derecha a izquierda (千, 少, 失, 及).
+  mnemotecnia: Un tobogán que baja hacia la izquierda.
+  svg_de: 不
+⺌:
+  nombre: pequeño
+  aceptadas: [pequeño]
+  descripcion: 'Forma de 小 (pequeño) en la parte superior del kanji: un trazo central y dos a los lados (当, 光, 尚).'
+  mnemotecnia: 'Tres migajas pequeñas: una en medio y dos a los lados.'
+  svg_de: 当
+⺕:
+  nombre: peine
+  aceptadas: [peine]
+  descripcion: Tres rayas horizontales unidas por la derecha, como una E al revés (当, 争, 急, 雪).
+  mnemotecnia: Un peine de tres púas que apunta a la izquierda.
+  svg_de: 当
+乂:
+  nombre: aspa
+  aceptadas: [aspa, equis, cruz]
+  descripcion: Dos trazos cruzados en forma de X (文, 区, 図, 殺).
+  mnemotecnia: 'Un aspa: dos palos cruzados que marcan el sitio.'
+  svg_de: 文
+气:
+  nombre: aliento
+  aceptadas: [aliento, vapor, vaho]
+  descripcion: Kanji poco usado (aire, vapor). Forma el exterior de 気 (espíritu) y la derecha de 汽 (vapor).
+  mnemotecnia: Volutas de aliento que suben en el aire frío y una curva que se escapa a la derecha.
+  svg_de: 気
+亅:
+  nombre: gancho
+  aceptadas: [gancho]
+  descripcion: Trazo vertical que termina en un gancho hacia la izquierda (了, 丁, 事).
+  mnemotecnia: Un gancho de colgar abrigos.
+  svg_de: 事
+廿:
+  nombre: veinte
+  aceptadas: [veinte, '20']
+  descripcion: 'Kanji poco usado que significa «veinte»: dos 十 (diez) unidos por abajo. Aparece en 世, 度, 席 y 革.'
+  mnemotecnia: 'Dos cruces de diez (十) unidas por una raya: diez y diez, veinte.'
+  svg_de: 世
+匕:
+  nombre: cuchara
+  aceptadas: [cuchara, cucharilla]
+  descripcion: Kanji poco usado (cuchara). Suele ir a la derecha o abajo del kanji (化, 北, 比, 死).
+  mnemotecnia: 'Una cucharilla de lado: un palito inclinado y el mango curvo hacia la derecha.'
+  svg_de: 化
+乍:
+  nombre: serrucho
+  aceptadas: [serrucho, sierra]
+  descripcion: Kanji poco usado. Forma la derecha de 作, 昨, 詐 y 酢, que se leen サク o サ.
+  mnemotecnia: Un serrucho con los dientes hacia la derecha, listo para hacer cosas.
+  svg_de: 作
+戈:
+  nombre: alabarda
+  aceptadas: [alabarda]
+  descripcion: Kanji poco usado (alabarda, arma antigua de asta). Forma la parte derecha de 成, 我, 戦 y 戒.
+  mnemotecnia: 'Una alabarda: el asta curva, la cuchilla cruzada y una borla (el punto) en lo alto.'
+  svg_de: 成
+𠂊:
+  nombre: codo
+  aceptadas: [codo]
+  descripcion: Forma parecida a la katakana ク, en la parte superior del kanji (色, 争, 急, 角, 危).
+  mnemotecnia: Un codo doblado, como la katakana ク, que asoma por arriba.
+  svg_de: 成
+⻌:
+  nombre: carretera
+  aceptadas: [carretera, camino]
+  descripcion: Forma de 辵 (avanzar). Rodea el kanji por la izquierda y por abajo (通, 送, 道, 進).
+  mnemotecnia: Una carretera que baja por la izquierda y pasa por debajo, llevándose el kanji de viaje.
+  svg_de: 通
+甬:
+  nombre: tubo
+  aceptadas: [tubo]
+  descripcion: マ sobre 用 (usar). Forma la derecha de 通 y 痛 (leídos ツウ) y de 踊.
+  mnemotecnia: Un tubo hueco (用) con un tapón (マ) arriba; por dentro todo pasa.
+  svg_de: 通
+⻏:
+  nombre: aldea
+  aceptadas: [aldea, pueblo]
+  descripcion: Forma de 邑 (aldea) cuando va a la derecha del kanji (部, 都, 郡, 郎). A la izquierda, la misma forma es ⻖ (colina).
+  mnemotecnia: Una oreja grande a la derecha que escucha los rumores de la aldea.
+  svg_de: 部
+咅:
+  nombre: orador
+  aceptadas: [orador]
+  descripcion: 立 (levantarse) sobre 口 (boca). Forma la derecha de 部, 倍, 培, 陪 y 賠; en los cuatro últimos se lee バイ.
+  mnemotecnia: 'Alguien de pie (立) con la boca (口) abierta: un orador en plena charla.'
+  svg_de: 部
+癶:
+  nombre: carpa
+  aceptadas: [carpa]
+  descripcion: Forma de la parte superior de 発 y 登.
+  mnemotecnia: Una carpa de circo con las lonas abiertas hacia los lados, lista para el espectáculo.
+  svg_de: 発
+刂:
+  nombre: espada
+  aceptadas: [espada, cuchillo, sable]
+  descripcion: Forma lateral de 刀 (espada), a la derecha del kanji (別, 利, 判, 列).
+  mnemotecnia: 'Dos hojas de espada clavadas de pie a la derecha: una corta y otra larga.'
+  svg_de: 前
+厶:
+  nombre: triángulo
+  aceptadas: [triángulo, triangulito]
+  descripcion: Trazo en ángulo cerrado con un punto, como un triángulo pequeño (公, 台, 去, 私).
+  mnemotecnia: Un triangulito dibujado de dos trazos, como una montañita.
+  svg_de: 公
+歹:
+  nombre: esqueleto
+  aceptadas: [esqueleto, hueso]
+  descripcion: Parte izquierda de 死 (morir). También en 列, 残, 殊 y 殖.
+  mnemotecnia: 'Un trozo de esqueleto seco: una raya arriba y debajo un hueso con forma de 夕.'
+  svg_de: 死
+也:
+  nombre: escorpión
+  aceptadas: [escorpión]
+  descripcion: Kanji poco usado (partícula clásica). Forma la derecha de 地, 他, 池 y 施.
+  mnemotecnia: Un escorpión con la cola enroscada hacia arriba.
+  svg_de: 地
+礻:
+  nombre: altar
+  aceptadas: [altar, mostrar]
+  descripcion: Forma lateral de 示 (mostrar), a la izquierda del kanji. Aparece en kanji de dioses y ritos (社, 神, 祈, 祝).
+  mnemotecnia: Un altar pequeño visto de lado, con una ofrenda (el punto) encima.
+  svg_de: 社
+宀:
+  nombre: tejado
+  aceptadas: [tejado, techo]
+  descripcion: Tejado con un punto encima, en la parte superior del kanji (家, 安, 字, 守).
+  mnemotecnia: Un tejado a dos aguas con la chimenea en lo alto.
+  svg_de: 実
+𡗗:
+  nombre: espantapájaros
+  aceptadas: [espantapájaros]
+  descripcion: Tres rayas horizontales cruzadas por 人 (persona). Forma la parte superior de 春, 奏 y 泰, y la inferior de 実.
+  mnemotecnia: Una persona (人) con los brazos abiertos atravesando tres rayas, como un espantapájaros en el campo.
+  svg_de: 実
+疋:
+  nombre: pata
+  aceptadas: [pata]
+  descripcion: 'Cinco trazos: un gancho arriba y debajo una forma como la de la parte inferior de 足 (pie). Aparece en 定, 是, 疑 y 疎.'
+  mnemotecnia: Una pata con la rodilla doblada arriba y el pie apoyado en el suelo.
+  svg_de: 定
+冋:
+  nombre: ventanal
+  aceptadas: [ventanal]
+  descripcion: 'Marco 冂 con 口 dentro: la parte inferior de 高 y de 尚.'
+  mnemotecnia: 'Un marco grande con una ventanita dentro: el escaparate de una tienda.'
+  svg_de: 高
+忄:
+  nombre: corazón
+  aceptadas: [corazón]
+  descripcion: Forma lateral de 心 (corazón), a la izquierda del kanji. Aparece en muchos kanji de sentimientos (情, 快, 怖).
+  mnemotecnia: 'Un corazón de pie: el latido en el centro y una gota a cada lado.'
+  svg_de: 性
+廾:
+  nombre: manos juntas
+  aceptadas: [manos juntas, dos manos]
+  descripcion: Raya horizontal cruzada por dos trazos que bajan. Aparece en 井, 弁, 戒 y 昔.
+  mnemotecnia: Dos manos que levantan juntas una barra horizontal.
+  svg_de: 井
+昜:
+  nombre: sol radiante
+  aceptadas: [sol radiante]
+  descripcion: 日 (sol) sobre una raya y 勿. Aparece en 場, 陽, 湯, 揚 y 腸; en 陽 y 揚 se lee ヨウ.
+  mnemotecnia: El sol (日) sobre el horizonte, con rayos que caen en diagonal.
+  svg_de: 場
+夬:
+  nombre: muesca
+  aceptadas: [muesca]
+  descripcion: Forma la parte derecha de 決 (decidir) y de 快 (agradable).
+  mnemotecnia: Una figura grande (大) que carga un marco al que le falta un lado, como una muesca.
+  svg_de: 決
+豕:
+  nombre: jabalí
+  aceptadas: [jabalí, cerdo]
+  descripcion: Kanji poco usado (cerdo). Aparece en 家, 象, 隊 y 豚.
+  mnemotecnia: 'Un jabalí de pie: la cabeza arriba y el lomo y las patas en trazos curvos.'
+  svg_de: 家
+囗:
+  nombre: recinto
+  aceptadas: [recinto, cerco]
+  descripcion: Marco cerrado que rodea todo el kanji (国, 図, 囲, 困). Es más grande que 口 (boca).
+  mnemotecnia: Una cerca cuadrada que encierra todo lo que hay dentro.
+  svg_de: 回
+丂:
+  nombre: muelle
+  aceptadas: [muelle, resorte]
+  descripcion: Raya horizontal con un trazo quebrado debajo. Forma parte de 考, 巧 y 朽.
+  mnemotecnia: Una tabla de la que cuelga un muelle doblado.
+  svg_de: 考
+广:
+  nombre: cobertizo
+  aceptadas: [cobertizo]
+  descripcion: Techo con un punto que cubre el kanji por arriba y por la izquierda (広, 店, 庁, 座).
+  mnemotecnia: 'Un cobertizo: tejado con chimenea y una sola pared a la izquierda.'
+  svg_de: 広
+勺:
+  nombre: cucharón
+  aceptadas: [cucharón]
+  descripcion: Kanji poco usado (cucharón). Forma la derecha de 的, 約, 釣 y 酌.
+  mnemotecnia: Un cucharón curvo con una gota de sopa (el punto) dentro.
+  svg_de: 的
+マ:
+  nombre: ma
+  aceptadas: [ma, katakana ma]
+  descripcion: Igual que la katakana マ (ma). Va arriba en 予, 勇 y 疑, y abajo en 令.
+  mnemotecnia: 'Una katakana マ que se ha colado en el kanji: un trazo doblado y un punto debajo.'
+  svg_de: 予
+扌:
+  nombre: mano
+  aceptadas: [mano]
+  descripcion: Forma lateral de 手 (mano), a la izquierda del kanji. Aparece en muchos verbos de acción.
+  mnemotecnia: Una mano con los dedos extendidos que agarra lo que tiene a la derecha.
+  svg_de: 打
+勹:
+  nombre: envoltorio
+  aceptadas: [envoltorio, envolver]
+  descripcion: Trazo que se curva y envuelve lo que tiene debajo y a la derecha (包, 句, 旬).
+  mnemotecnia: Un brazo doblado que envuelve y abraza lo que lleva dentro.
+  svg_de: 別
+匸:
+  nombre: escondite
+  aceptadas: [escondite]
+  descripcion: Marco abierto por la derecha que rodea el kanji (区, 医, 匹, 匿).
+  mnemotecnia: Un rincón abierto a la derecha donde algo se esconde.
+  svg_de: 区
+毋:
+  nombre: madre
+  aceptadas: [madre]
+  descripcion: Forma de 母 (madre) con un solo trazo que la atraviesa en vez de los dos puntos. Aparece en 毎 y 毒, y arriba en 貫.
+  mnemotecnia: 'Una cuna con una barra que la cruza de lado a lado: la madre la mece.'
+  svg_de: 母
+禾:
+  nombre: espiga
+  aceptadas: [espiga, cereal]
+  descripcion: Kanji poco usado (planta de cereal). Suele ir a la izquierda (利, 私, 秋, 科) o arriba (委, 香).
+  mnemotecnia: 'Un árbol (木) con la punta doblada por el peso del grano: una espiga.'
+  svg_de: 利
+兀:
+  nombre: taburete
+  aceptadas: [taburete]
+  descripcion: Raya horizontal sobre dos piernas (儿). Forma la parte inferior de 光 y aparece en 微.
+  mnemotecnia: 'Un taburete: el asiento plano y dos patas abiertas.'
+  svg_de: 光
+开:
+  nombre: andamio
+  aceptadas: [andamio]
+  descripcion: Dos rayas horizontales cruzadas por dos trazos que bajan (形, 開, 刑, 研).
+  mnemotecnia: 'Un andamio: dos tablones horizontales sujetos por dos postes.'
+  svg_de: 形
+彡:
+  nombre: tres pelos
+  aceptadas: [tres pelos, pelos, mechones]
+  descripcion: Tres trazos inclinados en paralelo, casi siempre a la derecha del kanji (形, 杉, 彩, 影).
+  mnemotecnia: Tres mechones de pelo peinados en diagonal.
+  svg_de: 形
+厂:
+  nombre: acantilado
+  aceptadas: [acantilado, risco]
+  descripcion: Techo sin punto que cubre el kanji por arriba y por la izquierda (反, 原, 岸, 灰).
+  mnemotecnia: 'Un acantilado: una pared vertical con una cornisa arriba.'
+  svg_de: 反
+⺤:
+  nombre: garra
+  aceptadas: [garra, uñas]
+  descripcion: Forma de 爪 (garra) en la parte superior del kanji (受, 愛, 妥, 采).
+  mnemotecnia: Una garra con tres dedos que baja a agarrar lo que hay debajo.
+  svg_de: 受
+攵:
+  nombre: golpe
+  aceptadas: [golpe, golpear, golpecito]
+  descripcion: Forma de 攴 (golpear). Suele ir a la derecha del kanji (放, 政, 改, 数).
+  mnemotecnia: 'Una mano que da golpecitos con una vara: ¡tac, tac!'
+  svg_de: 放
+𠂇:
+  nombre: brazo
+  aceptadas: [brazo]
+  descripcion: Forma parecida a la katakana ナ en la parte superior de 友 (amigo).
+  mnemotecnia: Un brazo extendido que se cruza con otro para saludar.
+  svg_de: 友
+殳:
+  nombre: vara
+  aceptadas: [vara]
+  descripcion: Kanji poco usado (vara, arma de asta). Forma la derecha de 役, 投, 段, 設 y 殺.
+  mnemotecnia: Una mano (又) que sostiene una vara con la punta doblada (几) arriba.
+  svg_de: 役
+衤:
+  nombre: ropa
+  aceptadas: [ropa]
+  descripcion: Forma lateral de 衣 (ropa), a la izquierda del kanji (初, 補, 複, 裕). Tiene un trazo más que 礻.
+  mnemotecnia: Una camisa tendida, con una manga extra a la derecha.
+  svg_de: 初
+几:
+  nombre: mesita
+  aceptadas: [mesita, mesa baja]
+  descripcion: Dos trazos que forman un arco abierto por abajo (凡, 風, 机, 肌).
+  mnemotecnia: Una mesita baja vista de frente, con dos patas curvas.
+  svg_de: 処
+聿:
+  nombre: brocha
+  aceptadas: [brocha, pincel]
+  descripcion: Kanji poco usado (pincel). Aparece en 書, 建, 律 y 筆.
+  mnemotecnia: Una mano que sujeta una brocha vertical, con las cerdas abajo.
+  svg_de: 書
+壬:
+  nombre: rey torcido
+  aceptadas: [rey torcido]
+  descripcion: Kanji poco usado. Parecido a 王 (rey), pero con el trazo de arriba inclinado. Forma parte de 任 y 妊, que se leen ニン.
+  mnemotecnia: Un rey (王) con la corona torcida hacia la izquierda.
+  svg_de: 任
+覀:
+  nombre: tapadera
+  aceptadas: [tapadera, tapa]
+  descripcion: Forma de 襾 (cubrir), parecida a 西 (oeste). Va en la parte superior del kanji (要, 票, 覆).
+  mnemotecnia: Una tapadera de olla con dos asas que cubre lo de abajo.
+  svg_de: 要
+冉:
+  nombre: rejilla
+  aceptadas: [rejilla]
+  descripcion: Forma la parte inferior de 再 (de nuevo).
+  mnemotecnia: 'Una rejilla: un marco con barrotes horizontales y uno vertical.'
+  svg_de: 再
+巴:
+  nombre: culebra
+  aceptadas: [culebra, serpiente]
+  descripcion: Kanji poco usado (tomoe, figura en espiral). Forma la parte inferior de 色 y la derecha de 肥 y 把.
+  mnemotecnia: Una culebra enroscada con la cola hacia la derecha.
+  svg_de: 色
+𠂉:
+  nombre: sombrerito
+  aceptadas: [sombrerito]
+  descripcion: Trazo inclinado con una raya corta, en la parte superior del kanji (毎, 族, 旅, 乞).
+  mnemotecnia: Un sombrerito ladeado sobre la cabeza del kanji.
+  svg_de: 毎
+灬:
+  nombre: fuego
+  aceptadas: [fuego, llamas, cuatro puntos]
+  descripcion: Forma de 火 (fuego) en la parte inferior del kanji (点, 然, 無). La misma forma aparece en 馬, 鳥 y 魚.
+  mnemotecnia: Cuatro llamitas que arden debajo del kanji.
+  svg_de: 馬
+丆:
+  nombre: alero
+  aceptadas: [alero]
+  descripcion: Raya horizontal con un trazo que cae a la izquierda, en la parte superior de 右 (derecha).
+  mnemotecnia: 'Un alero: un tejadillo plano con una pared inclinada.'
+  svg_de: 右
+关:
+  nombre: antenas
+  aceptadas: [antenas]
+  descripcion: Dos puntos sobre 天 (cielo). Forma la derecha de 送 y 咲, y el interior de 関.
+  mnemotecnia: Un robot con dos antenas en la cabeza y los brazos abiertos.
+  svg_de: 送
+亦:
+  nombre: acróbata
+  aceptadas: [acróbata, también]
+  descripcion: Kanji poco usado (también). Forma la parte superior de 変 y 恋, y aparece en 跡 y 蛮.
+  mnemotecnia: Un acróbata con gorro (亠) y las piernas abiertas, con una gota de sudor a cada lado.
+  svg_de: 変
+龰:
+  nombre: talón
+  aceptadas: [talón]
+  descripcion: Parte inferior de 足 (pie) y de 走 (correr).
+  mnemotecnia: 'Un pie apoyado: el talón en el suelo y la punta estirada hacia la derecha.'
+  svg_de: 足
+卩:
+  nombre: arrodillado
+  aceptadas: [arrodillado]
+  descripcion: 'Dos trazos: uno en ángulo y uno vertical. Suele ir a la derecha (印, 即, 却) o abajo (命).'
+  mnemotecnia: Una persona arrodillada, vista de perfil, con las piernas dobladas.
+  svg_de: 命
+艹:
+  nombre: hierba
+  aceptadas: [hierba, hierbas]
+  descripcion: Forma de 艸 (hierba) en la parte superior del kanji. Abunda en nombres de plantas (花, 草, 葉, 芝).
+  mnemotecnia: Unas briznas de hierba que brotan encima del kanji.
+  svg_de: 花
+艮:
+  nombre: terco
+  aceptadas: [terco]
+  descripcion: 'Kanji poco usado: 良 (bueno) sin el punto de arriba. Aparece en 限, 根, 眼 y 退.'
+  mnemotecnia: 'Es 良 (bueno) sin su punto: le quitaron el adorno y se quedó quieto, terco.'
+  svg_de: 良
+⺷:
+  nombre: oveja
+  aceptadas: [oveja]
+  descripcion: Forma de 羊 (oveja) con el trazo vertical acortado, en la parte superior de 美.
+  mnemotecnia: Una oveja con cuernos que asoma por arriba.
+  svg_de: 美
+⺦:
+  nombre: tablón
+  aceptadas: [tablón, tabla]
+  descripcion: Forma de 爿 (tabla partida), a la izquierda de 状, 将 y 壮, y dentro de 寝.
+  mnemotecnia: Un tablón de madera puesto de pie, con dos trazos cortos que lo sujetan.
+  svg_de: 状
+乎:
+  nombre: eco
+  aceptadas: [eco]
+  descripcion: Kanji poco usado (partícula clásica). Forma la derecha de 呼 (llamar), que se lee コ como él.
+  mnemotecnia: 'Una voz que sale con dos chispas a los lados y baja por un gancho: el eco de quien llama.'
+  svg_de: 呼
+彑:
+  nombre: hocico
+  aceptadas: [hocico]
+  descripcion: Variante de 彐 en la parte superior de 互 (mutuo). También en 剝 y 彙.
+  mnemotecnia: Un hocico de perfil, con la boca abierta hacia la izquierda.
+  svg_de: 互
+勿:
+  nombre: banderines
+  aceptadas: [banderines, bandera]
+  descripcion: Kanji poco usado (no, prohibición). Forma la derecha de 物 y la parte inferior de 易.
+  mnemotecnia: Una bandera con flecos que ondean al viento.
+  svg_de: 物
+䏍:
+  nombre: luna puntiaguda
+  aceptadas: [luna puntiaguda]
+  descripcion: 'Forma la parte izquierda de 能 (habilidad): 厶 sobre 月.'
+  mnemotecnia: Un triangulito (厶) sobre la luna (月), como si llevara un gorro puntiagudo.
+  svg_de: 能
+㐬:
+  nombre: cascada
+  aceptadas: [cascada]
+  descripcion: 'Forma la parte derecha de 流 y 硫: un gorro (亠), un triangulito (厶) y tres trazos que caen.'
+  mnemotecnia: Algo con gorro que baja por una cascada de tres chorros.
+  svg_de: 流
+㝵:
+  nombre: tesoro
+  aceptadas: [tesoro]
+  descripcion: 'Forma la parte derecha de 得: 日 sobre una raya y 寸.'
+  mnemotecnia: El sol (日) sobre el horizonte ilumina una mano (寸) que agarra su tesoro.
+  svg_de: 得
+冫:
+  nombre: hielo
+  aceptadas: [hielo, dos gotas]
+  descripcion: 'Forma de 氷 (hielo): dos trazos a la izquierda (次, 冷) o abajo (冬) del kanji.'
+  mnemotecnia: 'Dos carámbanos de hielo: una gota menos que el agua (氵).'
+  svg_de: 次
+⺨:
+  nombre: perro
+  aceptadas: [perro]
+  descripcion: Forma lateral de 犬 (perro), a la izquierda del kanji. Aparece en kanji de animales (猫, 狩, 狂).
+  mnemotecnia: Un perro sentado de perfil, con la cola curva y las patas delante.
+  svg_de: 犯
+㔾:
+  nombre: hebilla
+  aceptadas: [hebilla]
+  descripcion: Variante de 卩 en la parte derecha de 犯.
+  mnemotecnia: Una hebilla de cinturón con el gancho hacia abajo.
+  svg_de: 犯
+呆:
+  nombre: pasmado
+  aceptadas: [pasmado]
+  descripcion: 'Kanji poco usado (quedarse pasmado): 口 (boca) sobre 木 (árbol). Forma la derecha de 保.'
+  mnemotecnia: 'Una boca (口) abierta en lo alto de un árbol (木): alguien que se queda pasmado.'
+  svg_de: 保
+氺:
+  nombre: manantial
+  aceptadas: [manantial, fuente]
+  descripcion: Forma de 水 (agua) cuando va abajo o dentro del kanji (求, 様, 泰, 膝).
+  mnemotecnia: 'Un manantial: un chorro en el centro y salpicaduras a los lados.'
+  svg_de: 求
+𠦝:
+  nombre: girasol
+  aceptadas: [girasol]
+  descripcion: '日 (sol) entre dos 十: parte izquierda de 朝, 乾, 幹 y 韓.'
+  mnemotecnia: 'Un girasol: la flor redonda (日) en un tallo con hojas arriba y abajo (十).'
+  svg_de: 朝
+习:
+  nombre: alita
+  aceptadas: [alita]
+  descripcion: Cada una de las dos mitades de 羽 (pluma).
+  mnemotecnia: Una alita con dos plumas cortas dentro.
+  svg_de: 羽
+乇:
+  nombre: anzuelo
+  aceptadas: [anzuelo]
+  descripcion: Forma parecida a 七 (siete) con un trazo inclinado encima. Forma parte de 宅 y 託, que se leen タク.
+  mnemotecnia: Un anzuelo colgado de un hilo, con la punta curvada hacia la derecha.
+  svg_de: 宅
+尹:
+  nombre: cetro
+  aceptadas: [cetro]
+  descripcion: Kanji poco usado (funcionario). Forma la parte superior de 君.
+  mnemotecnia: Una mano que sujeta un cetro inclinado.
+  svg_de: 君
+尸:
+  nombre: toldo
+  aceptadas: [toldo]
+  descripcion: Forma que cubre el kanji por arriba y por la izquierda (居, 屋, 局, 尾).
+  mnemotecnia: 'Un toldo con una barra que baja por la izquierda: debajo se refugia el resto.'
+  svg_de: 居
+⻖:
+  nombre: colina
+  aceptadas: [colina]
+  descripcion: Forma de 阜 (colina) cuando va a la izquierda del kanji (院, 限, 陸, 降). A la derecha, la misma forma es ⻏ (aldea).
+  mnemotecnia: Una colina escalonada a la izquierda, con dos terrazas.
+  svg_de: 阪
+于:
+  nombre: perchero
+  aceptadas: [perchero]
+  descripcion: 'Kanji poco usado (partícula clásica): dos rayas y un gancho vertical. Forma parte de 宇 y 芋.'
+  mnemotecnia: 'Un perchero: dos barras horizontales y un gancho que baja.'
+  svg_de: 宇
+劵:
+  nombre: puño
+  aceptadas: [puño]
+  descripcion: 'Forma la parte derecha de 勝 (ganar): arriba como en 券 y abajo 力 (fuerza).'
+  mnemotecnia: 'Dos puntos, unas rayas y un brazo fuerte (力) que se alza: el gesto del ganador.'
+  svg_de: 勝
+匚:
+  nombre: cajón
+  aceptadas: [cajón]
+  descripcion: Marco abierto por la derecha, como 匸. Aparece en 巨 y 匠.
+  mnemotecnia: Un cajón tumbado de lado, abierto hacia la derecha.
+  svg_de: 巨
+隹:
+  nombre: pajarito
+  aceptadas: [pajarito, pájaro, ave]
+  descripcion: Kanji poco usado (pájaro). Aparece a la derecha o arriba en muchos kanji (進, 集, 推, 雑).
+  mnemotecnia: Un pajarito de perfil, con las plumas del lomo en cuatro rayas.
+  svg_de: 進
+娄:
+  nombre: arrocera
+  aceptadas: [arrocera]
+  descripcion: '米 (arroz) sobre 女 (mujer): parte izquierda de 数 y derecha de 楼.'
+  mnemotecnia: Una mujer (女) que carga un saco de arroz (米) sobre la cabeza.
+  svg_de: 数
+廴:
+  nombre: paso largo
+  aceptadas: [paso largo]
+  descripcion: Rodea el kanji por la izquierda y por abajo, como ⻌ pero sin punto (建, 延, 廷).
+  mnemotecnia: Una pierna que da un paso largo y arrastra el pie por debajo.
+  svg_de: 建
+𠂤:
+  nombre: cajas apiladas
+  aceptadas: [cajas apiladas, pila]
+  descripcion: Dos cuadritos apilados con un trazo inclinado arriba. Aparece en 追 y en la parte superior de 阜.
+  mnemotecnia: Dos cajas apiladas con una ceja encima.
+  svg_de: 追
+朮:
+  nombre: rocío
+  aceptadas: [rocío]
+  descripcion: Como 木 (árbol) con un punto arriba a la derecha. Forma parte de 述 y 術, que se leen ジュツ.
+  mnemotecnia: Una gota de rocío (el punto) en una rama de un árbol (木).
+  svg_de: 述
+之:
+  nombre: zigzag
+  aceptadas: [zigzag]
+  descripcion: Kanji poco usado (partícula clásica). Forma la parte inferior de 芝 y aparece en 乏.
+  mnemotecnia: Un punto que baja por un camino en zigzag hasta el suelo.
+  svg_de: 乏
+乃:
+  nombre: cinta
+  aceptadas: [cinta]
+  descripcion: Kanji poco usado (partícula clásica). Forma la parte inferior de 秀.
+  mnemotecnia: Una cinta doblada dos veces, como un escalón.
+  svg_de: 秀
+釆:
+  nombre: huellas
+  aceptadas: [huellas]
+  descripcion: Como 米 (arroz) con un trazo inclinado encima. Forma la parte superior de 番 y la izquierda de 釈.
+  mnemotecnia: 'Granos de arroz (米) con una marca encima: las huellas de un pájaro que pasó por ahí.'
+  svg_de: 番
+酉:
+  nombre: tinaja
+  aceptadas: [tinaja]
+  descripcion: Kanji poco usado (el gallo del zodiaco). Va a la izquierda en kanji de bebidas y fermentación (酒, 酔, 酢, 酸).
+  mnemotecnia: Una tinaja con tapa y una raya que marca el nivel del sake.
+  svg_de: 配
+𠂢:
+  nombre: afluentes
+  aceptadas: [afluentes]
+  descripcion: Forma la parte derecha de 派 y 脈.
+  mnemotecnia: Un río que se divide en varios brazos, como ramas que se separan.
+  svg_de: 派
+𢆉:
+  nombre: yen
+  aceptadas: [yen]
+  descripcion: Forma la parte inferior de 幸 (felicidad). Se parece al símbolo del yen (¥).
+  mnemotecnia: 'El símbolo del yen (¥): un billete que trae felicidad.'
+  svg_de: 幸
+卬:
+  nombre: admirador
+  aceptadas: [admirador]
+  descripcion: Forma la parte derecha de 仰 y el interior de 迎.
+  mnemotecnia: 'Dos figuras: una de pie y otra arrodillada (卩) que la mira desde abajo.'
+  svg_de: 仰
+帚:
+  nombre: escoba
+  aceptadas: [escoba]
+  descripcion: Kanji poco usado (escoba). Forma la derecha de 帰, 婦 y 掃.
+  mnemotecnia: 'Una escoba boca abajo: el mango arriba y las cerdas atadas con un paño abajo.'
+  svg_de: 帰
+巛:
+  nombre: río
+  aceptadas: [río, ríos]
+  descripcion: Forma de 川 (río) con trazos ondulados (巡, 災, 拶).
+  mnemotecnia: 'Tres corrientes que serpentean: un río que fluye.'
+  svg_de: 巡
+夅:
+  nombre: peldaños
+  aceptadas: [peldaños]
+  descripcion: 'Forma la parte derecha de 降 (bajar): 夂 sobre una forma de escalones.'
+  mnemotecnia: Unos pies cansados (夂) que bajan una escalera peldaño a peldaño.
+  svg_de: 降
+戋:
+  nombre: doble filo
+  aceptadas: [doble filo]
+  descripcion: 'Forma simplificada de 戔: dos rayas cruzadas por un trazo de alabarda. Aparece en 残, 浅, 桟, 銭 y 践.'
+  mnemotecnia: 'Una alabarda (戈) con una raya extra: corta con doble filo.'
+  svg_de: 残
+允:
+  nombre: cabezón
+  aceptadas: [cabezón]
+  descripcion: Un triangulito (厶) sobre unas piernas (儿). Forma la parte inferior de 充.
+  mnemotecnia: Unas piernas (儿) que cargan una cabeza puntiaguda (厶) muy grande.
+  svg_de: 充
+罒:
+  nombre: red
+  aceptadas: [red]
+  descripcion: Forma de 网 (red) en la parte superior del kanji (置, 買, 罪, 署).
+  mnemotecnia: Una red de pesca extendida, con sus nudos en fila.
+  svg_de: 置

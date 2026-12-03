@@ -59,6 +59,20 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     (out / "componentes.json").write_text(json.dumps(comps, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    # Nombres ya fijados: componentes curados y significado principal de los kanji ya curados.
+    # Se regeneran antes de cada tanda para que las mnemotecnias usen los nombres del mazo.
+    names = {ch: c["nombre"] for ch, c in proto["componentes"].items()}
+    names.update({k: c["significado"] for k, c in proto["kanji"].items()})
+    for f in sorted((CURADO / "componentes").glob("*.yaml")):
+        names.update({ch: c["nombre"] for ch, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items()})
+    used_primary = {}
+    for f in sorted((CURADO / "kanji").glob("*.yaml")):
+        for k, c in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items():
+            names[k] = c["significado"]
+            used_primary[c["significado"]] = k
+    used_primary.update({c["significado"]: k for k, c in proto["kanji"].items()})
+    (out / "significados-usados.json").write_text(json.dumps(used_primary, ensure_ascii=False, indent=0), encoding="utf-8")
+
     # Lotes de kanji (sin los del prototipo, ya curados)
     todo = [k for k in order if k not in curated]
     n = 0
@@ -82,8 +96,9 @@ def main() -> None:
                 "componentes_kanjivg": [
                     {"c": c["c"], "tipo": "kanji" if c["c"] in joyo else "componente",
                      "forma_original": c.get("original"), "posicion": c.get("pos"),
+                     "nombre_en_el_mazo": names.get(c["c"]),
                      "en": src[c["c"]]["en_kanjidic"][:2] if c["c"] in joyo else None}
-                    for c in s["componentes_kvg"] if c["c"] != k],
+                    for c in s["componentes_kvg"] if c["c"] != k and len(c["c"]) == 1],
                 "fonetico_kanjivg": s["fonetico_kvg"],
                 "ejemplos_candidatos": cands,
             })

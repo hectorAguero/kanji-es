@@ -1,19 +1,216 @@
 # Radicales clásicos (Kangxi) con nombre en español. El número es el de KANJIDIC2 (rad_type="classical").
-# Solo se incluyen los que usa el prototipo; el mazo completo necesita los 214.
+# Están los 214 radicales clásicos, en orden numérico.
 1: {forma: 一, nombre: uno}
+2: {forma: 丨, nombre: palo}
+3: {forma: 丶, nombre: punto}
+4: {forma: 丿, nombre: barra}
+5: {forma: 乙, nombre: segundo, variantes: [乚]}
+6: {forma: 亅, nombre: gancho}
 7: {forma: 二, nombre: dos}
+8: {forma: 亠, nombre: tapa}
 9: {forma: 人, nombre: persona, variantes: [亻]}
+10: {forma: 儿, nombre: piernas}
+11: {forma: 入, nombre: entrar}
+12: {forma: 八, nombre: ocho}
+13: {forma: 冂, nombre: marco}
+14: {forma: 冖, nombre: cubierta}
+15: {forma: 冫, nombre: hielo}
+16: {forma: 几, nombre: mesa}
+17: {forma: 凵, nombre: receptáculo}
+18: {forma: 刀, nombre: espada, variantes: [刂]}
+19: {forma: 力, nombre: fuerza}
+20: {forma: 勹, nombre: envolver}
+21: {forma: 匕, nombre: cuchara}
+22: {forma: 匚, nombre: caja}
+23: {forma: 匸, nombre: ocultar}
+24: {forma: 十, nombre: diez}
+25: {forma: 卜, nombre: adivinación}
+26: {forma: 卩, nombre: sello, variantes: [㔾]}
+27: {forma: 厂, nombre: acantilado}
+28: {forma: 厶, nombre: privado}
+29: {forma: 又, nombre: otra vez}
 30: {forma: 口, nombre: boca}
+31: {forma: 囗, nombre: cerco}
 32: {forma: 土, nombre: tierra}
 33: {forma: 士, nombre: samurái}
+34: {forma: 夂, nombre: avanzar}
+35: {forma: 夊, nombre: paso lento}
+36: {forma: 夕, nombre: tarde}
 37: {forma: 大, nombre: grande}
+38: {forma: 女, nombre: mujer}
+39: {forma: 子, nombre: niño}
+40: {forma: 宀, nombre: techo}
+41: {forma: 寸, nombre: pulgada}
+42: {forma: 小, nombre: pequeño, variantes: [⺌]}
+43: {forma: 尢, nombre: cojo, variantes: [尣]}
+44: {forma: 尸, nombre: cadáver}
+45: {forma: 屮, nombre: brote}
 46: {forma: 山, nombre: montaña}
 47: {forma: 川, nombre: río, variantes: [巛]}
+48: {forma: 工, nombre: trabajo}
+49: {forma: 己, nombre: uno mismo}
+50: {forma: 巾, nombre: tela}
+51: {forma: 干, nombre: seco}
+52: {forma: 幺, nombre: hilo fino}
+53: {forma: 广, nombre: cobertizo}
+54: {forma: 廴, nombre: zancada}
+55: {forma: 廾, nombre: manos juntas}
+56: {forma: 弋, nombre: disparar}
+57: {forma: 弓, nombre: arco}
+58: {forma: 彐, nombre: hocico, variantes: [彑]}
+59: {forma: 彡, nombre: cerdas}
+60: {forma: 彳, nombre: paso}
+61: {forma: 心, nombre: corazón, variantes: [忄, ⺗]}
+62: {forma: 戈, nombre: alabarda}
+63: {forma: 戶, nombre: puerta, variantes: [戸]}
+64: {forma: 手, nombre: mano, variantes: [扌]}
+65: {forma: 支, nombre: rama}
+66: {forma: 攴, nombre: golpear, variantes: [攵]}
+67: {forma: 文, nombre: escritura}
+68: {forma: 斗, nombre: cucharón}
+69: {forma: 斤, nombre: hacha}
+70: {forma: 方, nombre: dirección}
+71: {forma: 无, nombre: no tener, variantes: [旡]}
 72: {forma: 日, nombre: sol}
+73: {forma: 曰, nombre: hablar}
 74: {forma: 月, nombre: luna}
 75: {forma: 木, nombre: árbol}
+76: {forma: 欠, nombre: bostezo}
+77: {forma: 止, nombre: detenerse}
+78: {forma: 歹, nombre: muerte, variantes: [歺]}
+79: {forma: 殳, nombre: garrote}
+80: {forma: 毋, nombre: no hacer, variantes: [⺟]}
+81: {forma: 比, nombre: comparar}
+82: {forma: 毛, nombre: pelo}
+83: {forma: 氏, nombre: clan}
+84: {forma: 气, nombre: vapor}
 85: {forma: 水, nombre: agua, variantes: [氵]}
 86: {forma: 火, nombre: fuego}
+87: {forma: 爪, nombre: garra, variantes: [爫]}
+88: {forma: 父, nombre: padre}
+89: {forma: 爻, nombre: cruces}
+90: {forma: 爿, nombre: tabla partida, variantes: [丬]}
+91: {forma: 片, nombre: lámina}
+92: {forma: 牙, nombre: colmillo}
+93: {forma: 牛, nombre: vaca, variantes: [牜]}
 94: {forma: 犬, nombre: perro}
+95: {forma: 玄, nombre: oscuro}
+96: {forma: 玉, nombre: joya, variantes: [⺩]}
+97: {forma: 瓜, nombre: melón}
+98: {forma: 瓦, nombre: teja}
+99: {forma: 甘, nombre: dulce}
+100: {forma: 生, nombre: vida}
+101: {forma: 用, nombre: usar}
+102: {forma: 田, nombre: arrozal}
+103: {forma: 疋, nombre: rollo, variantes: [⺪]}
+104: {forma: 疒, nombre: enfermedad}
+105: {forma: 癶, nombre: huellas}
+106: {forma: 白, nombre: blanco}
+107: {forma: 皮, nombre: piel}
+108: {forma: 皿, nombre: plato}
+109: {forma: 目, nombre: ojo}
+110: {forma: 矛, nombre: lanza}
+111: {forma: 矢, nombre: flecha}
+112: {forma: 石, nombre: piedra}
+113: {forma: 示, nombre: altar, variantes: [礻]}
+114: {forma: 禸, nombre: rastro}
+115: {forma: 禾, nombre: cereal}
+116: {forma: 穴, nombre: cueva}
+117: {forma: 立, nombre: de pie}
+118: {forma: 竹, nombre: bambú, variantes: [⺮]}
+119: {forma: 米, nombre: arroz}
+120: {forma: 糸, nombre: hilo}
+121: {forma: 缶, nombre: jarra}
+122: {forma: 网, nombre: red, variantes: [罒]}
+123: {forma: 羊, nombre: oveja, variantes: [⺶]}
+124: {forma: 羽, nombre: pluma}
+125: {forma: 老, nombre: viejo, variantes: [耂]}
+126: {forma: 而, nombre: además}
+127: {forma: 耒, nombre: arado}
+128: {forma: 耳, nombre: oreja}
+129: {forma: 聿, nombre: pincel}
+130: {forma: 肉, nombre: carne, variantes: [⺼]}
+131: {forma: 臣, nombre: vasallo}
+132: {forma: 自, nombre: sí mismo}
+133: {forma: 至, nombre: llegar}
+134: {forma: 臼, nombre: mortero}
+135: {forma: 舌, nombre: lengua}
+136: {forma: 舛, nombre: discordia}
+137: {forma: 舟, nombre: barco}
+138: {forma: 艮, nombre: quietud}
+139: {forma: 色, nombre: color}
+140: {forma: 艸, nombre: hierba, variantes: [艹]}
+141: {forma: 虍, nombre: tigre}
+142: {forma: 虫, nombre: insecto}
+143: {forma: 血, nombre: sangre}
+144: {forma: 行, nombre: ir}
+145: {forma: 衣, nombre: ropa, variantes: [衤]}
+146: {forma: 襾, nombre: cubrir, variantes: [西, 覀]}
+147: {forma: 見, nombre: ver}
+148: {forma: 角, nombre: cuerno}
 149: {forma: 言, nombre: decir}
+150: {forma: 谷, nombre: valle}
+151: {forma: 豆, nombre: legumbre}
+152: {forma: 豕, nombre: cerdo}
+153: {forma: 豸, nombre: fiera}
+154: {forma: 貝, nombre: concha}
+155: {forma: 赤, nombre: rojo}
+156: {forma: 走, nombre: correr}
+157: {forma: 足, nombre: pie, variantes: [⻊]}
+158: {forma: 身, nombre: cuerpo}
+159: {forma: 車, nombre: vehículo}
+160: {forma: 辛, nombre: amargo}
+161: {forma: 辰, nombre: amanecer}
+162: {forma: 辵, nombre: camino, variantes: [⻌, 辶]}
+163: {forma: 邑, nombre: ciudad, variantes: [阝]}
+164: {forma: 酉, nombre: sake}
+165: {forma: 釆, nombre: distinguir}
+166: {forma: 里, nombre: aldea}
+167: {forma: 金, nombre: metal}
+168: {forma: 長, nombre: largo}
+169: {forma: 門, nombre: portón}
+170: {forma: 阜, nombre: colina, variantes: [阝]}
+171: {forma: 隶, nombre: alcanzar}
+172: {forma: 隹, nombre: ave}
+173: {forma: 雨, nombre: lluvia}
 174: {forma: 青, nombre: azul}
+175: {forma: 非, nombre: negación}
+176: {forma: 面, nombre: cara}
+177: {forma: 革, nombre: cuero}
+178: {forma: 韋, nombre: cuero curtido}
+179: {forma: 韭, nombre: puerro}
+180: {forma: 音, nombre: sonido}
+181: {forma: 頁, nombre: cabeza}
+182: {forma: 風, nombre: viento}
+183: {forma: 飛, nombre: volar}
+184: {forma: 食, nombre: comer, variantes: [飠]}
+185: {forma: 首, nombre: cuello}
+186: {forma: 香, nombre: fragancia}
+187: {forma: 馬, nombre: caballo}
+188: {forma: 骨, nombre: hueso}
+189: {forma: 高, nombre: alto}
+190: {forma: 髟, nombre: melena}
+191: {forma: 鬥, nombre: pelea}
+192: {forma: 鬯, nombre: licor ritual}
+193: {forma: 鬲, nombre: caldero}
+194: {forma: 鬼, nombre: demonio}
+195: {forma: 魚, nombre: pez}
+196: {forma: 鳥, nombre: pájaro}
+197: {forma: 鹵, nombre: sal}
+198: {forma: 鹿, nombre: ciervo}
+199: {forma: 麥, nombre: trigo, variantes: [麦]}
+200: {forma: 麻, nombre: cáñamo}
+201: {forma: 黃, nombre: amarillo, variantes: [黄]}
+202: {forma: 黍, nombre: mijo}
+203: {forma: 黑, nombre: negro, variantes: [黒]}
+204: {forma: 黹, nombre: bordado}
+205: {forma: 黽, nombre: rana}
+206: {forma: 鼎, nombre: trípode}
+207: {forma: 鼓, nombre: tambor}
+208: {forma: 鼠, nombre: rata}
+209: {forma: 鼻, nombre: nariz}
+210: {forma: 齊, nombre: igual}
+211: {forma: 齒, nombre: diente}
+212: {forma: 龍, nombre: dragón}
+213: {forma: 龜, nombre: tortuga}
+214: {forma: 龠, nombre: flauta}
