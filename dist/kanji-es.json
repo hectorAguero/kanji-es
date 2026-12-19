@@ -1,5 +1,5 @@
 {
- "version": "0.3.0",
+ "version": "1.1.0",
  "kanjidic2": "2026-337",
  "orden": [
   "人",
@@ -2588,7 +2588,7 @@
    "On'yomi": "ダイ、タイ",
    "Kun'yomi": "おお-、おお(きい)、-おお(いに)",
    "Mnemotecnia de significado": "Una persona (人) con los brazos abiertos de par en par, mostrando lo grande que es algo.",
-   "Mnemotecnia de lectura": "«¡Dale, que es grande!» → だい.",
+   "Mnemotecnia de lectura": "Un daiquiri tan grande que necesitas las dos manos para levantarlo. → だい.",
    "Mnemotecnia de lectura 2": "",
    "Radicales": "<span class=\"kz-ja\" lang=\"ja\">大</span> grande <span class=\"kz-small\">(radical nº 37)</span>",
    "Componentes": "<span class=\"kz-c kz-c-kanji\"><span class=\"kz-ja\" lang=\"ja\">人</span> persona</span>",
@@ -3242,7 +3242,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\",\"kun\"],\"variants\":[\"しゅっ\"],\"sim\":[{\"k\":\"山\",\"acc\":[\"montaña\",\"monte\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-e0d925794141.mp3]",
+   "Audio lectura": "[sound:au-a950858d5050.mp3]",
    "Audio lectura 2": "[sound:au-8fc35eef5bbf.mp3]",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 22
@@ -6964,7 +6964,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\",\"kun\"],\"variants\":[\"けっ\"],\"sim\":[{\"k\":\"快\",\"acc\":[\"agradable\",\"rápido\",\"placentero\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-ecb9a0a0455f.mp3]",
+   "Audio lectura": "[sound:au-bc06b913ea54.mp3]",
    "Audio lectura 2": "[sound:au-8676e979d14d.mp3]",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 140
@@ -12232,7 +12232,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"かっ\"],\"sim\":[{\"k\":\"名\",\"acc\":[\"nombre\",\"fama\",\"célebre\",\"nombres\"]},{\"k\":\"客\",\"acc\":[\"cliente\",\"huésped\",\"invitado\",\"visitante\",\"clienta\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-bb607a5f0db1.mp3]",
+   "Audio lectura": "[sound:au-e3a2990bb2f7.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 292
@@ -14452,7 +14452,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"けっ\"],\"sim\":[{\"k\":\"次\",\"acc\":[\"siguiente\",\"orden\",\"sucesivo\",\"próximo\",\"próxima\"]},{\"k\":\"吹\",\"acc\":[\"soplar\",\"exhalar\"]},{\"k\":\"歌\",\"acc\":[\"cantar\",\"canción\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-27b18c35706c.mp3]",
+   "Audio lectura": "[sound:au-b3225df3a78a.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 354
@@ -14569,7 +14569,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"きっ\"],\"sim\":[{\"k\":\"古\",\"acc\":[\"antiguo\",\"usado\",\"antigua\",\"viejo\"]},{\"k\":\"告\",\"acc\":[\"anunciar\",\"informar\",\"declarar\",\"avisar\",\"comunicar\",\"notificar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-ca85aab2f0e7.mp3]",
+   "Audio lectura": "[sound:au-eea0e20c2d68.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 357
@@ -14893,7 +14893,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"しっ\"],\"sim\":[{\"k\":\"夫\",\"acc\":[\"esposo\",\"marido\"]},{\"k\":\"矢\",\"acc\":[\"flecha\"]},{\"k\":\"天\",\"acc\":[\"cielo\",\"paraíso\",\"cielos\",\"firmamento\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-43bd9695b039.mp3]",
+   "Audio lectura": "[sound:au-697a52c8276e.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0)",
    "_orden": 367
@@ -17191,7 +17191,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[\"ざと\"],\"sim\":[{\"k\":\"重\",\"acc\":[\"pesado\",\"importante\",\"grave\",\"pesada\",\"de mucho peso\"]},{\"k\":\"野\",\"acc\":[\"campo\",\"llanura\",\"silvestre\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-84ef165ac225.mp3]",
+   "Audio lectura": "[sound:au-89b74e66e26b.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 431
@@ -19031,7 +19031,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[\"ひっ\",\"ぴき\"],\"sim\":[{\"k\":\"区\",\"acc\":[\"distrito\",\"barrio\",\"sección\",\"zona\",\"distritos\"]},{\"k\":\"医\",\"acc\":[\"médico\",\"medicina\",\"médica\",\"doctor\",\"doctora\"]},{\"k\":\"四\",\"acc\":[\"cuatro\",\"4\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-5d1ed7216483.mp3]",
+   "Audio lectura": "[sound:au-a2d6c5d7edf8.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 481
@@ -19689,7 +19689,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[],\"sim\":[{\"k\":\"以\",\"acc\":[\"a partir de\",\"por medio de\",\"desde\"]},{\"k\":\"位\",\"acc\":[\"posición\",\"rango\",\"aproximadamente\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-f04a7949a0e1.mp3]",
+   "Audio lectura": "[sound:au-e78809692aa5.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 499
@@ -21173,7 +21173,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[],\"sim\":[{\"k\":\"句\",\"acc\":[\"frase\",\"verso\"]},{\"k\":\"旬\",\"acc\":[\"diez días\",\"temporada de un alimento\"]},{\"k\":\"包\",\"acc\":[\"envolver\",\"paquete\",\"cubrir\",\"empaquetar\",\"arropar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-8982b964d514.mp3]",
+   "Audio lectura": "[sound:au-0aaa71026524.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "WaniKani / Tofugu (CC BY-SA 4.0)",
    "_orden": 541
@@ -21424,7 +21424,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[\"が\"],\"sim\":[{\"k\":\"刊\",\"acc\":[\"publicar\",\"grabar\"]},{\"k\":\"刑\",\"acc\":[\"pena\",\"castigo\",\"condena\",\"sanción\"]},{\"k\":\"利\",\"acc\":[\"beneficio\",\"ventaja\",\"ganancia\",\"provecho\",\"beneficios\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-e4f519e1eb53.mp3]",
+   "Audio lectura": "[sound:au-54cc568d5a2c.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 548
@@ -22462,7 +22462,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\",\"kun\"],\"variants\":[\"けっ\"],\"sim\":[],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-c83d5546e7df.mp3]",
+   "Audio lectura": "[sound:au-6ed2aab9ee25.mp3]",
    "Audio lectura 2": "[sound:au-17b075aaea51.mp3]",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 578
@@ -24833,7 +24833,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぺい\"],\"sim\":[{\"k\":\"並\",\"acc\":[\"alinear\",\"corriente\",\"poner en fila\"]},{\"k\":\"餅\",\"acc\":[\"pastel de arroz\",\"mochi\",\"torta de arroz\"]},{\"k\":\"瓶\",\"acc\":[\"botella\",\"frasco\",\"tarro\",\"botellas\",\"envase de vidrio\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-36d3562acde2.mp3]",
+   "Audio lectura": "[sound:au-8f750204d668.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 645
@@ -27397,7 +27397,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ばい\",\"ぱい\"],\"sim\":[{\"k\":\"休\",\"acc\":[\"descansar\",\"descanso\",\"reposo\",\"reposar\"]},{\"k\":\"林\",\"acc\":[\"arboleda\",\"bosquecillo\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-358d2cb2e740.mp3]",
+   "Audio lectura": "[sound:au-009fce48361c.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0)",
    "_orden": 713
@@ -28389,7 +28389,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"れっ\"],\"sim\":[{\"k\":\"努\",\"acc\":[\"esforzarse\",\"poner empeño\"]},{\"k\":\"男\",\"acc\":[\"hombre\",\"masculino\",\"varón\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-623e54dd4beb.mp3]",
+   "Audio lectura": "[sound:au-1ad74346452a.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 739
@@ -28908,7 +28908,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ばっ\"],\"sim\":[{\"k\":\"代\",\"acc\":[\"época\",\"generación\",\"sustituir\",\"costo\",\"era\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-8415f53ffeba.mp3]",
+   "Audio lectura": "[sound:au-70ac18b72959.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 754
@@ -29025,7 +29025,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぱく\"],\"sim\":[{\"k\":\"泊\",\"acc\":[\"pernoctar\",\"alojarse\",\"hospedarse\",\"pasar la noche\",\"quedarse a dormir\"]},{\"k\":\"追\",\"acc\":[\"perseguir\",\"añadir\",\"seguir\",\"persecución\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-69a5f4c260ff.mp3]",
+   "Audio lectura": "[sound:au-63b49ffb0316.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 757
@@ -29466,7 +29466,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"せっ\"],\"sim\":[{\"k\":\"投\",\"acc\":[\"lanzar\",\"invertir\",\"emitir un voto\",\"arrojar\",\"tirar\"]},{\"k\":\"探\",\"acc\":[\"buscar\",\"explorar\",\"tantear\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-3a4d3390a7b6.mp3]",
+   "Audio lectura": "[sound:au-45691cb3a5a2.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0)",
    "_orden": 770
@@ -30470,7 +30470,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"とっ\"],\"sim\":[{\"k\":\"凹\",\"acc\":[\"cóncavo\",\"hueco\",\"hundido\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-ffb7325a033c.mp3]",
+   "Audio lectura": "[sound:au-79f41fe33e3a.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 798
@@ -35527,7 +35527,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\",\"kun\"],\"variants\":[\"こっ\",\"ぼね\"],\"sim\":[],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-2adee50adfb0.mp3]",
+   "Audio lectura": "[sound:au-3b3333750ee6.mp3]",
    "Audio lectura 2": "[sound:au-2d2838f16dde.mp3]",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 935
@@ -36180,7 +36180,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぱい\"],\"sim\":[{\"k\":\"財\",\"acc\":[\"bienes\",\"riqueza\",\"fortuna\",\"patrimonio\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-43bd9695b039.mp3]",
+   "Audio lectura": "[sound:au-555c58b240b7.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0)",
    "_orden": 954
@@ -39035,7 +39035,7 @@
    "On'yomi": "シン",
    "Kun'yomi": "もり",
    "Mnemotecnia de significado": "Tres árboles, un bosque entero.",
-   "Mnemotecnia de lectura": "Si te pierdes de noche en el bosque, ¡te mueres de miedo! → もり.",
+   "Mnemotecnia de lectura": "En el bosque, un fantasma graba «Aquí morí» en un árbol. → もり.",
    "Mnemotecnia de lectura 2": "",
    "Radicales": "<span class=\"kz-ja\" lang=\"ja\">木</span> árbol <span class=\"kz-small\">(radical nº 75)</span>",
    "Componentes": "<span class=\"kz-c kz-c-kanji\"><span class=\"kz-ja\" lang=\"ja\">木</span> árbol</span> + <span class=\"kz-c kz-c-kanji\"><span class=\"kz-ja\" lang=\"ja\">林</span> arboleda</span>",
@@ -40263,7 +40263,7 @@
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\",\"kun\"],\"variants\":[],\"sim\":[{\"k\":\"専\",\"acc\":[\"especializarse\",\"especialidad\",\"uso exclusivo\"]},{\"k\":\"思\",\"acc\":[\"pensar\",\"pensamiento\",\"considerar\",\"creer\",\"opinar\"]}],\"ambig\":[]}",
    "Audio lectura": "[sound:au-4c81cf090878.mp3]",
-   "Audio lectura 2": "[sound:au-7a3c92d5f79b.mp3]",
+   "Audio lectura 2": "[sound:au-d701cf2454f4.mp3]",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1066
   },
@@ -40993,7 +40993,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぽう\"],\"sim\":[{\"k\":\"泡\",\"acc\":[\"burbuja\",\"espuma\",\"burbujas\"]},{\"k\":\"抱\",\"acc\":[\"abrazar\",\"sostener en brazos\",\"albergar\",\"abrazo\"]},{\"k\":\"胞\",\"acc\":[\"célula\",\"membrana\",\"saco\"]}],\"ambig\":[\"canon\"]}",
-   "Audio lectura": "[sound:au-307ba79625b4.mp3]",
+   "Audio lectura": "[sound:au-5ce0841ea445.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 1087
@@ -41032,7 +41032,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぜっ\",\"だ\"],\"sim\":[{\"k\":\"色\",\"acc\":[\"color\",\"colores\"]},{\"k\":\"紀\",\"acc\":[\"crónica\",\"era\",\"siglo\",\"anales\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-ca553097f493.mp3]",
+   "Audio lectura": "[sound:au-0c0c25c8303d.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1088
@@ -41557,7 +41557,7 @@
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\",\"on\"],\"variants\":[\"が\",\"しゃっ\"],\"sim\":[{\"k\":\"昔\",\"acc\":[\"antiguamente\",\"pasado\",\"tiempos antiguos\",\"antaño\",\"en otros tiempos\"]},{\"k\":\"惜\",\"acc\":[\"lamentar\",\"escatimar\",\"lástima\",\"deplorar\",\"sentir pena\"]},{\"k\":\"措\",\"acc\":[\"adoptar medidas\",\"disponer\",\"dejar a un lado\",\"tomar medidas\"]}],\"ambig\":[]}",
    "Audio lectura": "[sound:au-485443ae8c5b.mp3]",
-   "Audio lectura 2": "[sound:au-ebd70562c8db.mp3]",
+   "Audio lectura 2": "[sound:au-0d3621b6012a.mp3]",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1102
   },
@@ -45411,7 +45411,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぼう\",\"ぽう\"],\"sim\":[{\"k\":\"包\",\"acc\":[\"envolver\",\"paquete\",\"cubrir\",\"empaquetar\",\"arropar\"]},{\"k\":\"抱\",\"acc\":[\"abrazar\",\"sostener en brazos\",\"albergar\",\"abrazo\"]},{\"k\":\"泡\",\"acc\":[\"burbuja\",\"espuma\",\"burbujas\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-063ff8333afb.mp3]",
+   "Audio lectura": "[sound:au-8bfcf8cbf0d2.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1211
@@ -46537,7 +46537,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"まっ\"],\"sim\":[{\"k\":\"末\",\"acc\":[\"final\",\"fin\",\"extremo\",\"punta\"]},{\"k\":\"未\",\"acc\":[\"todavía no\",\"aún no\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-0ca54e8808b4.mp3]",
+   "Audio lectura": "[sound:au-b11718c48b69.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 1241
@@ -48338,7 +48338,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ひっ\",\"ぴつ\"],\"sim\":[{\"k\":\"律\",\"acc\":[\"norma\",\"ley\",\"ritmo\",\"regla\"]},{\"k\":\"建\",\"acc\":[\"construir\",\"edificar\",\"edificio\",\"construcción\"]},{\"k\":\"津\",\"acc\":[\"embarcadero\",\"puerto\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-4bd5b091efda.mp3]",
+   "Audio lectura": "[sound:au-a9d3b54209a7.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1290
@@ -49927,7 +49927,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"じゅ\"],\"sim\":[{\"k\":\"株\",\"acc\":[\"acción bursátil\",\"tocón\",\"cepa\",\"acciones\",\"acción de bolsa\",\"acciones bursátiles\"]},{\"k\":\"殊\",\"acc\":[\"excepcional\",\"especial\",\"particular\",\"especialmente\"]},{\"k\":\"朱\",\"acc\":[\"rojo anaranjado\",\"bermellón\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-9ac2dc80601c.mp3]",
+   "Audio lectura": "[sound:au-6e0d8592dd73.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 1333
@@ -52898,7 +52898,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぱん\"],\"sim\":[{\"k\":\"凡\",\"acc\":[\"ordinario\",\"común\",\"corriente\",\"ordinaria\",\"común y corriente\"]},{\"k\":\"帳\",\"acc\":[\"cuaderno\",\"registro\",\"libro de cuentas\",\"libreta\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-66e551aae981.mp3]",
+   "Audio lectura": "[sound:au-e5dff55e3c9c.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 1412
@@ -54538,7 +54538,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\",\"on\"],\"variants\":[],\"sim\":[{\"k\":\"粋\",\"acc\":[\"esencia\",\"elegancia\",\"pureza\",\"quintaesencia\"]},{\"k\":\"砕\",\"acc\":[\"triturar\",\"pulverizar\",\"destrozar\",\"desmenuzar\",\"machacar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-4d440fb619f0.mp3]",
+   "Audio lectura": "[sound:au-5030336c62f5.mp3]",
    "Audio lectura 2": "[sound:au-ee8af9a3f2b8.mp3]",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 1458
@@ -55062,7 +55062,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[\"づ\"],\"sim\":[{\"k\":\"約\",\"acc\":[\"promesa\",\"aproximadamente\",\"pacto\",\"compromiso\"]},{\"k\":\"的\",\"acc\":[\"relativo a\",\"blanco de tiro\",\"objetivo\",\"relacionado con\",\"referente a\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-b6345a2257b2.mp3]",
+   "Audio lectura": "[sound:au-95623b02c54c.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 1472
@@ -56707,7 +56707,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[],\"sim\":[{\"k\":\"家\",\"acc\":[\"casa\",\"familia\",\"especialista\",\"hogar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-840c6a1393c4.mp3]",
+   "Audio lectura": "[sound:au-87f9262b8636.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 1517
@@ -57109,7 +57109,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"せっ\"],\"sim\":[{\"k\":\"切\",\"acc\":[\"cortar\"]},{\"k\":\"究\",\"acc\":[\"investigar\",\"estudiar a fondo\",\"profundizar\",\"investigación\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-0e98b3990ae1.mp3]",
+   "Audio lectura": "[sound:au-41124e8a6af2.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1529
@@ -59305,7 +59305,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\",\"kun\"],\"variants\":[\"だっ\"],\"sim\":[{\"k\":\"説\",\"acc\":[\"teoría\",\"explicación\",\"opinión\",\"doctrina\",\"tesis\"]},{\"k\":\"税\",\"acc\":[\"impuesto\",\"tributo\",\"arancel\",\"impuestos\",\"tasa fiscal\"]},{\"k\":\"鋭\",\"acc\":[\"afilado\",\"agudo\",\"perspicaz\",\"cortante\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-be00def06a49.mp3]",
+   "Audio lectura": "[sound:au-6534eb538ae6.mp3]",
    "Audio lectura 2": "[sound:au-29b79baec978.mp3]",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1587
@@ -63845,7 +63845,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぽう\"],\"sim\":[{\"k\":\"棒\",\"acc\":[\"vara\",\"barra\",\"palo\",\"bastón\",\"varilla\"]},{\"k\":\"奉\",\"acc\":[\"consagrar\",\"ofrecer\",\"servir\",\"dedicar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-b57009bbf2d7.mp3]",
+   "Audio lectura": "[sound:au-337ca12834d9.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 1713
@@ -65178,7 +65178,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[],\"sim\":[{\"k\":\"崩\",\"acc\":[\"desmoronarse\",\"derrumbarse\",\"colapsar\",\"derrumbe\",\"desmoronamiento\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-42fbdaa3a9e4.mp3]",
+   "Audio lectura": "[sound:au-820e9a070bbe.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 1750
@@ -66049,7 +66049,7 @@
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\",\"on\"],\"variants\":[\"がみ\",\"ぱつ\"],\"sim\":[],\"ambig\":[]}",
    "Audio lectura": "[sound:au-3eb7f46be4a3.mp3]",
-   "Audio lectura 2": "[sound:au-5f85ae7e22c3.mp3]",
+   "Audio lectura 2": "[sound:au-0db85d09a6c7.mp3]",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1774
   },
@@ -67537,7 +67537,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぱく\"],\"sim\":[{\"k\":\"船\",\"acc\":[\"barco\",\"buque\",\"embarcación\",\"navío\",\"nave\"]},{\"k\":\"泊\",\"acc\":[\"pernoctar\",\"alojarse\",\"hospedarse\",\"pasar la noche\",\"quedarse a dormir\"]},{\"k\":\"拍\",\"acc\":[\"palmada\",\"aplauso\",\"compás\",\"pulso\",\"palmadas\",\"dar palmas\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-54d5490ed2e8.mp3]",
+   "Audio lectura": "[sound:au-8a83f9adb89c.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1815
@@ -68083,7 +68083,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\",\"kun\"],\"variants\":[\"かっ\",\"こっ\"],\"sim\":[{\"k\":\"骨\",\"acc\":[\"hueso\",\"esqueleto\",\"armazón\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-71e8887b5408.mp3]",
+   "Audio lectura": "[sound:au-ebc7c58db3b8.mp3]",
    "Audio lectura 2": "[sound:au-04711658ee7b.mp3]",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 1829
@@ -69411,7 +69411,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\",\"on\"],\"variants\":[],\"sim\":[{\"k\":\"誘\",\"acc\":[\"inducir\",\"invitar\",\"tentar\",\"incitar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-5b566a10ac7f.mp3]",
+   "Audio lectura": "[sound:au-72daa73f9c83.mp3]",
    "Audio lectura 2": "[sound:au-0291d642dd46.mp3]",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 1867
@@ -70030,7 +70030,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぎ\"],\"sim\":[{\"k\":\"基\",\"acc\":[\"cimiento\",\"fundamento\",\"base\",\"cimientos\"]},{\"k\":\"期\",\"acc\":[\"período\",\"plazo\",\"fecha prevista\",\"lapso\"]},{\"k\":\"旗\",\"acc\":[\"bandera\",\"estandarte\",\"banderín\",\"enseña\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-c0efc2525f9c.mp3]",
+   "Audio lectura": "[sound:au-3db644d012bf.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 1884
@@ -73210,7 +73210,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[],\"sim\":[{\"k\":\"帝\",\"acc\":[\"soberano\",\"emperador\",\"soberana\",\"monarca\"]},{\"k\":\"諦\",\"acc\":[\"resignarse\",\"renunciar\",\"darse por vencido\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-10f16387983a.mp3]",
+   "Audio lectura": "[sound:au-c30264b3f7ab.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 1974
@@ -73885,7 +73885,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"けっ\"],\"sim\":[{\"k\":\"傷\",\"acc\":[\"herida\",\"lesión\",\"rasguño\",\"daño\",\"herir\",\"lastimar\"]},{\"k\":\"保\",\"acc\":[\"conservar\",\"garantizar\",\"preservar\",\"mantener\",\"asegurar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-f53f8775a757.mp3]",
+   "Audio lectura": "[sound:au-b7436b60469f.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 1993
@@ -74409,7 +74409,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"せっ\"],\"sim\":[{\"k\":\"損\",\"acc\":[\"pérdida\",\"daño\",\"desventaja\"]},{\"k\":\"撮\",\"acc\":[\"fotografiar\",\"filmar\",\"tomar fotos\",\"sacar fotos\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-b983511999d6.mp3]",
+   "Audio lectura": "[sound:au-e4e8afaec4ce.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 2007
@@ -75759,7 +75759,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[],\"sim\":[{\"k\":\"罪\",\"acc\":[\"crimen\",\"delito\",\"pecado\",\"culpabilidad\",\"crímenes\"]},{\"k\":\"署\",\"acc\":[\"comisaría\",\"oficina pública\",\"firma\",\"estación de policía\"]},{\"k\":\"置\",\"acc\":[\"colocar\",\"poner\",\"situar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-13fd581c3325.mp3]",
+   "Audio lectura": "[sound:au-e8ed881dfef9.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0)",
    "_orden": 2045
@@ -76495,7 +76495,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぱい\"],\"sim\":[{\"k\":\"非\",\"acc\":[\"negativo\",\"incorrecto\",\"no\",\"negativa\"]},{\"k\":\"悲\",\"acc\":[\"triste\",\"tristeza\",\"pena\",\"tristes\",\"apenado\"]},{\"k\":\"排\",\"acc\":[\"excluir\",\"expulsar\",\"eliminar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-85f644fa90c6.mp3]",
+   "Audio lectura": "[sound:au-d6e494e9a097.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 2065
@@ -76897,7 +76897,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぱん\"],\"sim\":[{\"k\":\"般\",\"acc\":[\"en general\",\"general\",\"tipo\",\"generalmente\",\"por lo general\"]},{\"k\":\"盤\",\"acc\":[\"tablero\",\"bandeja\",\"disco\",\"base\"]},{\"k\":\"殻\",\"acc\":[\"cáscara\",\"caparazón\",\"concha\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-1fe2ba0fd69a.mp3]",
+   "Audio lectura": "[sound:au-11404c72cc66.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 2077
@@ -79592,7 +79592,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"しっ\"],\"sim\":[{\"k\":\"報\",\"acc\":[\"informar\",\"noticia\",\"recompensa\",\"reportar\",\"informe\",\"avisar\"]},{\"k\":\"熟\",\"acc\":[\"madurar\",\"maduro\",\"madurez\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-b21d828d653e.mp3]",
+   "Audio lectura": "[sound:au-1f43af75c590.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 2154
@@ -80233,7 +80233,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[],\"sim\":[{\"k\":\"穀\",\"acc\":[\"grano de cereal\",\"cereal\",\"cereales\",\"granos\",\"grano\"]},{\"k\":\"設\",\"acc\":[\"establecer\",\"instalar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-fd73a9f1797b.mp3]",
+   "Audio lectura": "[sound:au-19d74d847479.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 2171
@@ -82080,7 +82080,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"ぽ\"],\"sim\":[{\"k\":\"捕\",\"acc\":[\"atrapar\",\"arrestar\",\"capturar\"]},{\"k\":\"補\",\"acc\":[\"complementar\",\"suplir\",\"auxiliar\",\"compensar\",\"completar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-e139e5981f4d.mp3]",
+   "Audio lectura": "[sound:au-ff753847a113.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 2224
@@ -84232,7 +84232,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[],\"sim\":[{\"k\":\"弊\",\"acc\":[\"efecto perjudicial\",\"mal\",\"vicio\",\"nuestro (humilde)\",\"perjuicio\",\"efectos nocivos\"]},{\"k\":\"幣\",\"acc\":[\"dinero en efectivo\",\"moneda\",\"billete\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-ab081f10801a.mp3]",
+   "Audio lectura": "[sound:au-b02014e46ebb.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 2282
@@ -85141,7 +85141,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[\"ぐも\"],\"sim\":[{\"k\":\"雲\",\"acc\":[\"nube\",\"nubes\"]},{\"k\":\"曽\",\"acc\":[\"en otro tiempo\",\"antiguamente\",\"antes\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-f21f17038265.mp3]",
+   "Audio lectura": "[sound:au-cf6a7d25ab40.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 2307
@@ -86340,7 +86340,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[],\"sim\":[{\"k\":\"渇\",\"acc\":[\"sed\",\"tener sed\",\"secarse\",\"sediento\"]},{\"k\":\"掲\",\"acc\":[\"colocar en alto\",\"publicar\",\"exhibir\",\"izar\",\"alzar\",\"enarbolar\"]},{\"k\":\"喝\",\"acc\":[\"reprender\",\"regañar\",\"increpar\",\"reñir\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-2bb1c3cad1b7.mp3]",
+   "Audio lectura": "[sound:au-b5499de109e9.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 2340
@@ -86820,7 +86820,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[\"づな\"],\"sim\":[{\"k\":\"網\",\"acc\":[\"red\",\"malla\",\"redes\"]},{\"k\":\"鋼\",\"acc\":[\"acero\"]},{\"k\":\"剛\",\"acc\":[\"rígido\",\"fuerte\",\"robusto\",\"rígida\",\"inflexible\",\"firme\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-10ef24b53e80.mp3]",
+   "Audio lectura": "[sound:au-e3085c696471.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり · Kanji alive (CC BY 4.0)",
    "_orden": 2354
@@ -87227,7 +87227,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"on\"],\"variants\":[\"だい\"],\"sim\":[{\"k\":\"載\",\"acc\":[\"consignar\",\"publicar\",\"cargar\",\"registrar\",\"anotar\"]},{\"k\":\"栽\",\"acc\":[\"cultivo\",\"cultivar\",\"plantar\",\"plantación\",\"cultivos\"]},{\"k\":\"裁\",\"acc\":[\"juzgar\",\"cortar tela\",\"sancionar\",\"enjuiciar\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-1775464192a6.mp3]",
+   "Audio lectura": "[sound:au-7c6494b5a471.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "Kanji alive (CC BY 4.0) · VOICEVOX:冥鳴ひまり",
    "_orden": 2365
@@ -87422,7 +87422,7 @@
    "Licencia": "CC BY-SA 4.0 · Kanji ES",
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\"],\"variants\":[],\"sim\":[{\"k\":\"寿\",\"acc\":[\"longevidad\",\"felicitación\"]},{\"k\":\"鉄\",\"acc\":[\"hierro\",\"acero\",\"fierro\"]}],\"ambig\":[]}",
-   "Audio lectura": "[sound:au-41c11d4258d0.mp3]",
+   "Audio lectura": "[sound:au-b2bcfa8ca95a.mp3]",
    "Audio lectura 2": "",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 2370
@@ -87813,7 +87813,7 @@
    "Estado de revisión": "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo",
    "Datos de validación": "{\"types\":[\"kun\",\"on\"],\"variants\":[\"ぐせ\",\"ぺき\"],\"sim\":[{\"k\":\"壁\",\"acc\":[\"pared\",\"muro\",\"muralla\"]},{\"k\":\"避\",\"acc\":[\"evitar\",\"esquivar\",\"refugiarse\",\"eludir\",\"evadir\"]},{\"k\":\"璧\",\"acc\":[\"perfección\",\"joya redonda\"]}],\"ambig\":[]}",
    "Audio lectura": "[sound:au-651b2029d7fa.mp3]",
-   "Audio lectura 2": "[sound:au-2a56bf48f0e1.mp3]",
+   "Audio lectura 2": "[sound:au-8ccaa837fe36.mp3]",
    "Créditos de audio": "VOICEVOX:冥鳴ひまり",
    "_orden": 2380
   },

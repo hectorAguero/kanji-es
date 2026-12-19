@@ -164,20 +164,12 @@
   function isKanaOnly(s) { return /^[ぁ-ゖー]+$/.test(s); }
 
   var OKU = /^([^(.（]+)[.(（]([^)）]*)[)）]?$/;
-  // «やす(む)», «やす.む», «-ひと», «キュウ» → formas aceptables. kunList solo para lecturas kun.
-  function readingForms(raw, kunList) {
+  // Solo los objetivos con okurigana explícito necesitan completarse.
+  // あお es una respuesta completa aunque el diccionario también incluya あお(い).
+  function readingForms(raw) {
     var t = kataToHira(nfkc(raw)).replace(/\s+/g, '').replace(/[-‐]/g, '');
     var m = t.match(OKU);
-    var forms = {};
-    if (m) { forms[m[1]] = 1; forms[m[1] + m[2]] = 1; }
-    else {
-      forms[t] = 1;
-      (kunList || []).forEach(function (k) {
-        var km = kataToHira(k).replace(/[-‐]/g, '').match(OKU);
-        if (km && km[1] === t) forms[km[1] + km[2]] = 1;
-      });
-    }
-    return Object.keys(forms);
+    return m ? [m[1], m[1] + m[2]] : [t];
   }
 
   function allReadingForms(list) {
@@ -245,12 +237,10 @@
           anyIn(cands, [kataToHira(romajiToKana(stripAccents(mc), true)), kataToHira(romajiToKana(mc, true))]))
         meaningSeen = true;
     }
-    var full = target.forms.filter(function (f) {
-      return !target.forms.some(function (g) { return g !== f && g.indexOf(f) === 0; });
-    });
-    if (anyIn(cands, full)) return { status: 'correct' };
+    var full = target.forms[target.forms.length - 1];
+    if (cands.indexOf(full) >= 0) return { status: 'correct' };
     if (anyIn(cands, target.forms))
-      return { status: 'warn', msg: 'Falta el okurigana: escribe la palabra completa (' + full.join(' / ') + ').',
+      return { status: 'warn', msg: 'Falta el okurigana. Escribe la palabra completa.',
         msgBack: 'Solo la raíz; se pedía la palabra completa.' };
     if (meaningSeen)
       return { status: 'warn', msg: 'Eso es el significado. Aquí se pide la lectura.',
@@ -260,14 +250,15 @@
     if (other && anyIn(cands, other.forms))
       return { status: 'warn', msg: 'Es correcta, pero en esta tarjeta se pide la ' + label + '.',
         msgBack: 'Es la otra lectura objetivo; aquí se pedía la ' + label + '.' };
-    var stems = target.forms.filter(function (f) { return full.indexOf(f) < 0; });
-    if (stems.length && cands.some(function (c) { return stems.some(function (s) { return c.indexOf(s) === 0; }) && d.validReadings[c]; }))
-      return { status: 'warn', msg: 'Es otra forma de la misma palabra. Aquí se pide «' + full.join(' / ') + '».',
-        msgBack: 'Otra forma de la misma palabra; se pedía «' + full.join(' / ') + '».' };
+    var stem = target.forms[0];
+    if (stem !== full && cands.some(function (c) { return c.indexOf(stem) === 0 && d.validReadings[c]; }))
+      return { status: 'warn', msg: 'Es otra forma de la misma palabra. Prueba con la forma que se pide.',
+        msgBack: 'Otra forma de la misma palabra; se pedía «' + full + '».' };
     if (!anyKey(cands, d.baseReadings || d.validReadings) && anyIn(cands, d.variants || []))
       return { status: 'warn', msg: 'Esa forma solo aparece en compuestos o derivados. Aquí se pide la lectura base' + ask + '.',
         msgBack: 'Es una forma de compuesto o derivado de una lectura de este kanji, no la que se pedía.' };
-    if (anyKey(cands, d.validReadings))
+    // Algunas entradas del diccionario conservan la vocal larga literal (ダース).
+    if (anyKey(cands, d.validReadings) || d.validReadings[kataToHira(nfkc(raw))])
       return { status: 'warn', msg: ask ? 'Es una lectura válida de este kanji, pero aquí se pide otra' + ask + '.'
         : 'Es una lectura válida de este kanji, pero no la que pide esta tarjeta.',
         msgBack: 'Es una lectura válida, pero no la que se pedía.' };
@@ -297,8 +288,8 @@
     d.validReadings = valid;
     var types = v.types || [];
     var t1 = txt('kz-r1').trim(), t2 = txt('kz-r2').trim();
-    if (t1) d.r1 = { forms: readingForms(t1, types[0] === 'kun' ? kun : []), type: types[0] || 'on' };
-    if (t2) d.r2 = { forms: readingForms(t2, types[1] === 'kun' ? kun : []), type: types[1] || 'kun' };
+    if (t1) d.r1 = { forms: readingForms(t1), type: types[0] || 'on' };
+    if (t2) d.r2 = { forms: readingForms(t2), type: types[1] || 'kun' };
     return d;
   };
 

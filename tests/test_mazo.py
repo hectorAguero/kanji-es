@@ -116,6 +116,7 @@ def main() -> int:
         check(not card.question_av_tags(), f"el anverso de {card.note().fields[0]} ({card.ord + 1}) reproduce audio")
         if card.ord in (1, 2) and card.answer_av_tags():
             auto += 1
+    check(auto == (45 if PROTO else 2635), f"cantidad inesperada de tarjetas con audio: {auto}")
     print(f"Tarjetas de lectura con audio automático en el reverso: {auto}")
     col.close()
 
