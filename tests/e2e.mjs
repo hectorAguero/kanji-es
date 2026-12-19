@@ -273,8 +273,13 @@ if (process.argv.includes('--beta')) {
   ok(frontGeometry === await geometry(), 'mismo dibujo de 語 en ambas caras');
   ok((await text('[data-sec="m-comp"]')).includes('吾 → ゴ') &&
     !(await text('.kz-more')).includes('吾 → ゴ'), 'pista fonética visible sin duplicar');
-  ok(await page.$eval('.kb-icon img', img => img.complete && img.naturalWidth &&
-    getComputedStyle(img).filter.includes('drop-shadow') && img.offsetWidth === 30), 'imagen de 吾 en color');
+  ok(await page.$eval('.kz-c.kb-c2 .kz-cimg', img => img.complete && img.naturalWidth &&
+    getComputedStyle(img).filter.includes('#kb-f2') && !!document.getElementById('kb-f2') && img.offsetWidth === 30),
+    'imagen de 吾 en color mediante filtro SVG');
+  ok(await page.$$eval('[data-sec="m-comp"] .kz-c', cs => cs.length === 2 &&
+    Math.abs(cs[0].getBoundingClientRect().top - cs[1].getBoundingClientRect().top) <= 2 &&
+    Math.abs(cs[0].getBoundingClientRect().height - cs[1].getBoundingClientRect().height) <= 4),
+    'componentes alineados verticalmente');
   ok(await page.$eval('.kz-override', b => getComputedStyle(b).textDecorationLine === 'none'),
     'corrección sin subrayado');
   for (const width of [320, 390, 540]) {

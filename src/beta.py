@@ -25,7 +25,9 @@ def strokes(source, components):
             colors.clear()
     assert paths and all(p.get("d") for p in paths), source
     palette = ''.join(str(keys.index(c) + 1) for c in components) if colors else ''
-    return palette + '|' + '|'.join(str(colors.get(p, 0)) + p.get('d') for p in paths)
+    result = palette + '|' + '|'.join(str(colors.get(p, 0)) + p.get('d') for p in paths)
+    assert '"' not in result and '<' not in result, source
+    return result
 
 
 def insert(html, anchor, replacement):
@@ -49,7 +51,7 @@ def layout(templates, script, kanji):
                         if side == 'afmt' else '')
                 html = insert(html, '</div></div><div class="kb-response">',
                     '</div>' + play +
-                    '<span hidden class="kb-data">{{Trazos beta}}</span></div><div class="kb-response">')
-                html += '<script>\n' + script + '\n</script>'
+                    '<span hidden class="kb-data" data-s="{{Trazos beta}}"></span></div><div class="kb-response">')
+                html = insert(html, '</script>', '</script><script>\n' + script + '\n</script>')
             card[side] = html
     return templates

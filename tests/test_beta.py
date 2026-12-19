@@ -48,9 +48,14 @@ def main():
                     if package == beta:
                         sample_id = col.find_notes('deck:"Kanji ES Beta" Kanji:語')[0]
                         meaning = next(c for c in col.get_note(sample_id).cards() if c.ord == 0)
-                        assert 'class="kb-data"' in meaning.question()
+                        assert 'class="kb-data" data-s="' in meaning.question()
+                        col.set_browser_card_columns(["question", "answer"])
+                        cells = [text for text, _, _ in col.browser_row_for_id(meaning.id)[0]]
+                        assert all("12|1M" not in cell for cell in cells), cells
                         assert 'Fonético:' in meaning.answer().split('<details')[0]
-                        assert '.kb-icon' in meaning.note_type()['css']
+                        nt = meaning.note_type()
+                        assert '.kz-c.kb-c1 .kz-cimg' in nt['css']
+                        assert nt['tmpls'][2]['qfmt'].endswith('{{/Lectura objetivo 2}}')
                     for name in ("Kanji ES", "Kanji ES Beta"):
                         notes = col.find_notes(f'deck:"{name}"')
                         assert len(notes) == 2495
