@@ -28,21 +28,26 @@ def strokes(source, components):
     return palette + '|' + '|'.join(str(colors.get(p, 0)) + p.get('d') for p in paths)
 
 
+def insert(html, anchor, replacement):
+    if html.count(anchor) != 1:
+        raise ValueError(f"Plantilla beta incompatible con {anchor!r}")
+    return html.replace(anchor, replacement, 1)
+
+
 def layout(templates, script, kanji):
     for card in templates:
         for side in ('qfmt', 'afmt'):
-            html = card[side]
+            html = card[side].replace('kanjiES.sections.v2', 'kanjiES.beta.sections.v2')
             # Mantener la caja y el evaluador nativos de la plantilla estable.
-            html = html.replace('<div class="kz-hero">', '<div class="kb-top"><div class="kz-hero">', 1)
-            html = html.replace('<div class="kz-prompt">', '<div class="kb-response"><div class="kz-prompt">', 1)
+            html = insert(html, '<div class="kz-hero">', '<div class="kb-top"><div class="kz-hero">')
+            html = insert(html, '<div class="kz-prompt">', '<div class="kb-response"><div class="kz-prompt">')
             before = '<div class="kz-sections">' if side == 'afmt' else '<div class="kz-data"'
-            html = html.replace(before, '</div></div>' + before, 1)
-            html = html.replace('data-key="', 'data-key="beta-', 1)
+            html = insert(html, before, '</div></div>' + before)
+            html = insert(html, 'data-key="', 'data-key="beta-')
             if kanji and side == 'afmt':
-                html = html.replace('<div class="kz-kind">Kanji</div>', '')
-                html = html.replace('</div></div><div class="kb-response">',
+                html = insert(html, '</div></div><div class="kb-response">',
                     '</div><button type="button" hidden class="kb-play">▶ {{Número de trazos}} trazos</button>'
-                    '<span hidden class="kb-data">{{Trazos beta}}</span></div><div class="kb-response">', 1)
+                    '<span hidden class="kb-data">{{Trazos beta}}</span></div><div class="kb-response">')
                 html += '<script>\n' + script + '\n</script>'
             card[side] = html
     return templates

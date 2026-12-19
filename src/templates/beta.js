@@ -17,7 +17,7 @@
   });
   if (!data[0] || !svg.createSVGRect) return;
   glyph.parentNode.insertBefore(svg, glyph);
-  glyph.hidden = true;
+  glyph.classList.add('kb-original');
   var chips = root.querySelectorAll('.kz-c');
   if (palette.length === chips.length) {
     for (var i = 0; i < chips.length; i++) chips[i].classList.add('kb-c' + palette[i]);
@@ -47,21 +47,26 @@
   if (!count || Number(count[0]) !== paths.length) button.textContent = '▶ Ver trazos';
   else if (paths.length === 1) button.textContent = '▶ 1 trazo';
   button.hidden = false;
-  var label = button.textContent, timer;
-  button.onclick = function () {
+  var label = button.textContent, timer = null, index = 0;
+  function reset() {
     clearInterval(timer);
-    var index = 0;
-    paths.forEach(function (p) { p.style.opacity = '0.15'; });
-    function next() {
-      if (!document.body.contains(svg) || index === paths.length) {
-        clearInterval(timer);
-        button.textContent = label;
-        return;
-      }
-      paths[index++].style.opacity = '1';
-      button.textContent = index + ' / ' + paths.length;
-    }
+    timer = null;
+    index = 0;
+    button.textContent = label;
+    paths.forEach(function (p) { p.style.opacity = '1'; });
+  }
+  function next() {
+    if (!document.body.contains(svg) || index === paths.length) return reset();
+    paths[index++].style.opacity = '1';
+    button.textContent = index + ' / ' + paths.length;
+  }
+  button.onclick = function () {
+    if (timer !== null) return reset();
+    if (!index) paths.forEach(function (p) { p.style.opacity = '0.15'; });
     next();
-    timer = setInterval(next, 350);
+    // Sin movimiento automático, cada pulsación revela un solo trazo.
+    if (index && getComputedStyle(root).getPropertyValue('--kz-motion').trim() !== '0') {
+      timer = setInterval(next, 350);
+    }
   };
 })();

@@ -80,4 +80,11 @@ await open('話 · 2 · Lectura', true);
 await answer('wa');
 await shot('6-modo-oscuro.png');
 
+if (process.argv.includes('--beta')) {
+  await page.setViewport({ width: 720, height: 850, isMobile: false, deviceScaleFactor: 1 });
+  await open('語 · 1 · Significado');
+  await page.select('#sim-plat', 'desktop');
+  await answer('idioma');
+  await (await page.$('#kz')).screenshot({ path: path.join(out, 'escritorio.png') });
+}
 await browser.close();
