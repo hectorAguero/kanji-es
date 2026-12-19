@@ -45,9 +45,9 @@
   similares: [絵, 統]
 
 悟:
-  significado: darse cuenta
-  secundarios: [comprender, iluminación]
-  aceptadas_extra: [percatarse, percibir]
+  significado: comprender
+  secundarios: [iluminación]
+  aceptadas_extra: [darse cuenta, percatarse, percibir]
   lectura: ご
   lectura2: さと.る
   motivo_lectura: 'ご aparece en 覚悟, la palabra más frecuente, y la comparte el componente fonético 吾 (como en 語); さと(る) es el verbo que significa «darse cuenta».'

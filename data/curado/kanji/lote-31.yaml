@@ -43,9 +43,9 @@
   similares: [最]
 
 徹:
-  significado: hasta el final
+  significado: a fondo
   secundarios: [atravesar, penetrar]
-  aceptadas_extra: [a fondo]
+  aceptadas_extra: [hasta el final]
   lectura: てつ
   componentes: [彳, 育, 攵]
   mnemo_significado: 'Paso (彳) a paso, sin rendirte ante ningún golpe (攵) de mala suerte, te dedicas a criar (育) a tu hijo hasta el final.'
@@ -158,14 +158,14 @@
   similares: [渇, 喝, 掲]
 
 暫:
-  significado: temporalmente
+  significado: de momento
   secundarios: [por un rato]
-  aceptadas_extra: [provisionalmente, de momento]
+  aceptadas_extra: [temporalmente, provisionalmente]
   lectura: ざん
   motivo_lectura: 'ざん es la lectura de los compuestos (暫定). 斬 comparte la lectura ざん.'
   componentes: [斬, 日]
   fonetico: 斬 (ザン)
-  mnemo_significado: 'Si te pones a tajar (斬) el día (日) en pedazos, cada trocito de tiempo solo te sirve temporalmente.'
+  mnemo_significado: 'Al tajar (斬) el día (日) en trozos, te quedas con una hora. De momento te basta.'
   ejemplos: [[暫定, ざんてい, provisional], [暫定的, ざんていてき, provisional; temporal]]
   notas: 'También se escribe con él 暫く (しばらく, un rato; por un tiempo), aunque suele ir en kana.'
   similares: [漸, 斬]
@@ -224,9 +224,9 @@
   similares: [簿, 博]
 
 碑:
-  significado: monumento de piedra
+  significado: monumento
   secundarios: [lápida]
-  aceptadas_extra: [monolito, estela]
+  aceptadas_extra: [monumento de piedra, monolito, estela]
   lectura: ひ
   motivo_lectura: 'ひ es la lectura de casi todas las palabras (記念碑). 卑 da ひ en ambos kanji.'
   componentes: [石, 卑]
@@ -321,14 +321,14 @@
   similares: [憶, 意]
 
 漂:
-  significado: flotar sin rumbo
+  significado: a la deriva
   secundarios: [ir a la deriva]
-  aceptadas_extra: [flotar a la deriva, vagar]
+  aceptadas_extra: [flotar sin rumbo, flotar a la deriva, vagar]
   lectura: ひょう
   motivo_lectura: 'ひょう es la lectura más frecuente (漂流, 漂白). 票 da ひょう también en 標. ただよ(う) solo tiene una palabra y va en notas.'
   componentes: [氵, 票]
   fonetico: 票 (ヒョウ)
-  mnemo_significado: 'Sobre el agua (氵) cae una papeleta de voto (票) que la corriente arrastra de aquí para allá y hace flotar sin rumbo.'
+  mnemo_significado: 'Sobre el agua (氵) cae una papeleta de voto (票) que la corriente arrastra de aquí para allá y deja a la deriva.'
   ejemplos: [[漂流, ひょうりゅう, deriva; ir a la deriva], [漂白, ひょうはく, blanqueo], [漂着, ひょうちゃく, llegada a la costa a la deriva]]
   notas: 'La palabra kun es 漂う (ただよう, flotar a la deriva; flotar en el aire un olor o un ambiente).'
   similares: [標, 票]
@@ -410,8 +410,8 @@
   similares: [漆]
 
 餅:
-  significado: pastel de arroz
-  aceptadas_extra: [mochi, torta de arroz]
+  significado: mochi
+  aceptadas_extra: [pastel de arroz, torta de arroz]
   lectura: もち
   motivo_lectura: 'もち es la palabra suelta y la lectura más frecuente; la on へい/べい solo aparece en 煎餅 y va en notas.'
   componentes: [⻞, 并]
@@ -569,9 +569,9 @@
   similares: [税, 説, 脱]
 
 遮:
-  significado: interceptar
-  secundarios: [bloquear, tapar]
-  aceptadas_extra: [obstruir, interrumpir]
+  significado: bloquear
+  secundarios: [tapar]
+  aceptadas_extra: [interceptar, obstruir, interrumpir]
   lectura: しゃ
   componentes: [庶, ⻌]
   mnemo_significado: 'La gente común (庶) se planta en medio de la carretera (⻌) para interceptar el paso.'
@@ -660,9 +660,8 @@
   similares: [尉]
 
 穀:
-  significado: grano de cereal
-  secundarios: [cereal]
-  aceptadas_extra: [cereales, granos, grano]
+  significado: cereal
+  aceptadas_extra: [grano de cereal, cereales, granos, grano]
   lectura: こく
   componentes: [士, 冖, 禾, 殳]
   mnemo_significado: 'El samurái (士) levanta la cubierta (冖), sacude las espigas (禾) con una vara (殳) y separa cada grano de cereal.'

@@ -306,9 +306,9 @@
   similares: [記, 紅, 紙]
 
 囚:
-  significado: prisionero
-  secundarios: [cautivo, preso]
-  aceptadas_extra: [prisionera, recluso]
+  significado: preso
+  secundarios: [cautivo]
+  aceptadas_extra: [prisionero, prisionera, recluso]
   lectura: しゅう
   motivo_lectura: 'しゅう es la lectura principal en compuestos (囚人, 死刑囚).'
   componentes: [囗, 人]
@@ -737,9 +737,9 @@
   similares: [国, 個, 故]
 
 弔:
-  significado: condolencias
-  secundarios: [pésame, duelo]
-  aceptadas_extra: [condolencia]
+  significado: pésame
+  secundarios: [duelo]
+  aceptadas_extra: [condolencias, condolencia]
   lectura: ちょう
   motivo_lectura: 'ちょう es la lectura principal en uso actual (弔問, 弔辞, 弔意).'
   componentes: [弓, 丨]

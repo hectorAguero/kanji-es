@@ -115,8 +115,8 @@
   similares: [需]
 
 轄:
-  significado: jurisdicción
-  secundarios: [control]
+  significado: control
+  aceptadas_extra: [jurisdicción]
   lectura: かつ
   motivo_lectura: 'かつ es la única lectura en uso; 害 da かつ también en 割.'
   componentes: [車, 害]
@@ -183,9 +183,8 @@
   similares: [固, 個]
 
 襟:
-  significado: cuello de prenda
-  secundarios: [solapa]
-  aceptadas_extra: [cuello de camisa, cuello]
+  significado: solapa
+  aceptadas_extra: [cuello de prenda, cuello de camisa, cuello]
   lectura: えり
   motivo_lectura: 'えり es la lectura más frecuente y es la palabra «cuello (de prenda)»; きん casi solo aparece en 胸襟.'
   componentes: [衤, 禁]
@@ -323,13 +322,14 @@
   lectura: めん
   motivo_lectura: 'めん es la única lectura en uso.'
   componentes: [麦, 面]
-  mnemo_significado: 'El cereal (麦) amasado se estira sobre la superficie (面) de la mesa hasta formar un largo fideo.'
+  mnemo_significado: 'El trigo (麦) amasado se estira sobre la superficie (面) de la mesa hasta formar un largo fideo.'
   ejemplos: [[麺, めん, fideos], [麺類, めんるい, fideos (en general)]]
   similares: [麦, 面]
 
 糧:
-  significado: provisiones
+  significado: alimentos
   secundarios: [víveres, sustento]
+  aceptadas_extra: [provisiones]
   lectura: りょう
   motivo_lectura: 'りょう es la lectura más frecuente; la da 量 (りょう).'
   componentes: [米, 量]
@@ -353,8 +353,9 @@
   similares: [徴, 微]
 
 矯:
-  significado: rectificar
-  secundarios: [enderezar, corregir]
+  significado: enderezar
+  secundarios: [corregir]
+  aceptadas_extra: [rectificar]
   lectura: きょう
   motivo_lectura: 'きょう es la única lectura en uso; 喬 da きょう también en 橋.'
   componentes: [矢, 喬]
@@ -387,9 +388,9 @@
   similares: [懇, 銀]
 
 艦:
-  significado: buque de guerra
+  significado: buque militar
   secundarios: [navío de guerra]
-  aceptadas_extra: [buque, buque militar, barco de guerra]
+  aceptadas_extra: [buque de guerra, buque, barco de guerra]
   lectura: かん
   motivo_lectura: 'かん es la única lectura; la da 監 (かん).'
   componentes: [舟, 監]
@@ -461,9 +462,9 @@
   similares: [覆, 革]
 
 躍:
-  significado: dar un salto
+  significado: salto
   secundarios: [saltar, brincar]
-  aceptadas_extra: [salto]
+  aceptadas_extra: [dar un salto]
   lectura: やく
   motivo_lectura: 'やく es la lectura más frecuente (活躍, 飛躍).'
   componentes: [足, 翟]
@@ -531,8 +532,9 @@
   similares: [監, 藍, 艦]
 
 艶:
-  significado: lustre
-  secundarios: [brillo, encanto]
+  significado: brillo
+  secundarios: [encanto]
+  aceptadas_extra: [lustre]
   lectura: つや
   motivo_lectura: 'つや es la lectura más frecuente y es la palabra «brillo, lustre».'
   componentes: [豊, 色]
@@ -544,7 +546,7 @@
 麓:
   significado: pie del monte
   secundarios: [falda de la montaña]
-  aceptadas_extra: [pie de la montaña, falda del monte, pie de monte]
+  aceptadas_extra: [pie de la montaña, falda del monte, pie de monte, falda]
   lectura: ふもと
   motivo_lectura: 'ふもと es la palabra «pie del monte» y la lectura más frecuente; ろく solo aparece en 山麓, así que va en notas.'
   componentes: [林, 鹿]
@@ -565,9 +567,9 @@
   similares: [壁, 癖]
 
 簿:
-  significado: libro de cuentas
-  secundarios: [registro, libreta]
-  aceptadas_extra: [libro contable]
+  significado: libreta
+  secundarios: [registro]
+  aceptadas_extra: [libro de cuentas, libro contable]
   lectura: ぼ
   motivo_lectura: 'ぼ es la única lectura.'
   componentes: [竹, 溥]
@@ -659,8 +661,9 @@
   similares: [警, 敬]
 
 顧:
-  significado: volver la vista
-  secundarios: [mirar atrás, considerar]
+  significado: mirar atrás
+  secundarios: [considerar]
+  aceptadas_extra: [volver la vista]
   lectura: こ
   motivo_lectura: 'こ es la lectura más frecuente; la da 雇 (こ).'
   componentes: [雇, 頁]

@@ -276,9 +276,9 @@
   similares: [招, 照, 沼]
 
 仰:
-  significado: mirar hacia arriba
-  secundarios: [admirar, reverenciar]
-  aceptadas_extra: [mirar arriba, alzar la vista]
+  significado: mirar arriba
+  secundarios: [mirar hacia arriba, admirar, reverenciar]
+  aceptadas_extra: [alzar la vista]
   lectura: あお.ぐ
   motivo_lectura: 'あお(ぐ) es el verbo que expresa el significado principal; こう solo es frecuente en 信仰.'
   componentes: [亻, 卬]
@@ -323,9 +323,9 @@
   similares: [帥, 帰]
 
 帰:
-  significado: regresar a casa
-  secundarios: [volver a casa]
-  aceptadas_extra: [regreso, volver, regresar, regreso a casa, vuelta a casa]
+  significado: regresar
+  secundarios: [regresar a casa, volver a casa]
+  aceptadas_extra: [regreso, volver, regreso a casa, vuelta a casa]
   lectura: き
   lectura2: かえ.る
   motivo_lectura: 'き es muy productiva en compuestos (帰宅, 帰国, 復帰); かえ(る) es un verbo básico de uso diario.'

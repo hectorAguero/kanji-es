@@ -13,8 +13,9 @@
   similares: [疾]
 
 撲:
-  significado: asestar un golpe
+  significado: golpe
   secundarios: [golpear]
+  aceptadas_extra: [asestar un golpe]
   lectura: ぼく
   motivo_lectura: 'ぼく es la única lectura y viene del componente fonético 菐, como en 僕.'
   componentes: [扌, 菐]
@@ -37,9 +38,9 @@
   similares: [積, 績, 債]
 
 鮮:
-  significado: fresco y vivo
+  significado: color vivo
   secundarios: [fresco, vívido]
-  aceptadas_extra: [fresca, vívida]
+  aceptadas_extra: [fresco y vivo, fresca, vívida, vivo]
   lectura: せん
   motivo_lectura: 'せん es la lectura de casi todas las palabras (新鮮, 鮮明); あざ(やか) solo aparece en 鮮やか y va en las notas.'
   componentes: [魚, 羊]
@@ -144,8 +145,8 @@
   similares: [豆, 短]
 
 輸:
-  significado: envío de mercancías
-  secundarios: [transporte]
+  significado: transporte
+  aceptadas_extra: [envío de mercancías]
   lectura: ゆ
   motivo_lectura: 'ゆ es la lectura de todas las palabras habituales (輸出, 輸入).'
   componentes: [車, 俞]
@@ -167,8 +168,9 @@
   similares: [復, 層]
 
 噴:
-  significado: brotar con fuerza
+  significado: salir a presión
   secundarios: [hacer erupción, rociar]
+  aceptadas_extra: [brotar con fuerza]
   lectura: ふん
   motivo_lectura: 'ふん es la lectura más frecuente y viene del componente fonético 賁, como en 憤 y 墳.'
   componentes: [口, 賁]
@@ -189,8 +191,9 @@
   similares: [領, 頑]
 
 憂:
-  significado: pesadumbre
-  secundarios: [inquietud, abatimiento]
+  significado: inquietud
+  secundarios: [abatimiento]
+  aceptadas_extra: [pesadumbre]
   lectura: ゆう
   motivo_lectura: 'ゆう es la lectura más productiva (憂鬱, 憂慮); los kun うれ(える) y う(い) son poco frecuentes y van en las notas.'
   componentes: [百, 冖, 心, 夂]
@@ -288,8 +291,8 @@
   similares: [注, 駄]
 
 稼:
-  significado: ganarse la vida
-  secundarios: [ganar dinero]
+  significado: ganar dinero
+  aceptadas_extra: [ganarse la vida]
   lectura: かせ.ぐ
   lectura2: か
   motivo_lectura: 'かせ(ぐ) es el verbo «ganar dinero, ganarse la vida»; か aparece en compuestos como 稼働 y viene del componente fonético 家, como en 嫁.'
@@ -380,8 +383,8 @@
   similares: [契]
 
 酪:
-  significado: producto lácteo
-  secundarios: [lácteo]
+  significado: lácteo
+  aceptadas_extra: [producto lácteo]
   lectura: らく
   motivo_lectura: 'らく es la única lectura y viene del componente fonético 各, como en 絡.'
   componentes: [酉, 各]
@@ -439,8 +442,9 @@
   similares: [堅, 緊]
 
 閥:
-  significado: camarilla
-  secundarios: [facción, clan]
+  significado: clan
+  secundarios: [facción]
+  aceptadas_extra: [camarilla]
   lectura: ばつ
   motivo_lectura: 'ばつ es la única lectura y viene del componente fonético 伐.'
   componentes: [門, 伐]
@@ -487,8 +491,9 @@
   similares: [捕, 補]
 
 幣:
-  significado: dinero en efectivo
+  significado: efectivo
   secundarios: [moneda, billete]
+  aceptadas_extra: [dinero en efectivo]
   lectura: へい
   motivo_lectura: 'へい es la única lectura en uso y viene del componente fonético 敝, como en 弊.'
   componentes: [敝, 巾]
@@ -616,8 +621,9 @@
   similares: [遺, 貴]
 
 遷:
-  significado: cambiar de sede
+  significado: traslado
   secundarios: [trasladar, transición]
+  aceptadas_extra: [cambiar de sede]
   lectura: せん
   motivo_lectura: 'せん es la única lectura en uso (変遷, 左遷).'
   componentes: [覀, 大, 己, ⻌]

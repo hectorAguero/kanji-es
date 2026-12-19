@@ -164,9 +164,9 @@
   similares: [朽, 功]
 
 困:
-  significado: estar en apuros
+  significado: en apuros
   secundarios: [verse en dificultades]
-  aceptadas_extra: [en apuros, apuros, hallarse en apuros]
+  aceptadas_extra: [estar en apuros, apuros, hallarse en apuros]
   lectura: こん
   lectura2: こま.る
   motivo_lectura: こん aparece en compuestos como 困難 y 貧困. El verbo cotidiano こまる significa «estar en apuros».
@@ -281,7 +281,8 @@
   similares: [版, 坂, 枚]
 
 迎:
-  significado: dar la bienvenida
+  significado: acoger
+  secundarios: [dar la bienvenida]
   aceptadas_extra: [recibir]
   lectura: むか.える
   lectura2: げい

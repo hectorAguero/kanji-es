@@ -3,12 +3,12 @@
 # proceden de KANJIDIC2, KanjiVG y JMdict.
 
 頓:
-  significado: poner en orden
-  secundarios: [de repente]
+  significado: de repente
+  secundarios: [poner en orden]
   lectura: とん
   motivo_lectura: 'とん es la única lectura viva del kanji (整頓, 無頓着).'
   componentes: [屯, 頁]
-  mnemo_significado: 'Al acampar (屯), cada soldado agacha la cabeza (頁) y se pone a recoger: hay que poner en orden el campamento.'
+  mnemo_significado: 'De repente, al acampar (屯), empieza a granizar y cada soldado se cubre la cabeza (頁).'
   ejemplos: [[整頓, せいとん, orden; organización], [無頓着, むとんちゃく, despreocupado; indiferente]]
   notas: 'Casi siempre aparece en 整頓 (せいとん) y en la expresión 整理整頓 (せいりせいとん, orden y limpieza).'
   similares: [頑, 頒]
@@ -27,9 +27,9 @@
   similares: [損, 撮]
 
 縄:
-  significado: cuerda de paja
-  secundarios: [cuerda, soga]
-  aceptadas_extra: [cordel]
+  significado: soga
+  secundarios: [cuerda]
+  aceptadas_extra: [cuerda de paja, cordel]
   lectura: なわ
   motivo_lectura: 'なわ domina con claridad; じょう aparece casi solo en 縄文 (じょうもん, período Jōmon).'
   componentes: [糸, 电]
@@ -96,7 +96,7 @@
   componentes: [忄, 曽]
   fonetico: 曽 (ゾウ)
   semantico: 忄 (corazón)
-  mnemo_significado: 'El corazón (忄) no olvida lo que le hicieron en otro tiempo (曽) y empieza a odiar.'
+  mnemo_significado: 'El corazón (忄) no olvida lo que le hicieron tiempo atrás (曽) y empieza a odiar.'
   ejemplos: [[憎む, にくむ, odiar; detestar], [憎しみ, にくしみ, odio]]
   ejemplos2: [[憎悪, ぞうお, odio; aversión], [愛憎, あいぞう, amor y odio]]
   notas: 'Otras palabras con にく: 憎い (にくい, odioso), 憎らしい (にくらしい, detestable).'
@@ -154,8 +154,8 @@
   similares: [据, 居]
 
 碁:
-  significado: juego de go
-  aceptadas_extra: [go]
+  significado: go
+  aceptadas_extra: [juego de go]
   lectura: ご
   motivo_lectura: 'ご es la única lectura del kanji.'
   componentes: [其, 石]
@@ -190,8 +190,9 @@
   similares: [将, 状]
 
 詣:
-  significado: visitar un santuario
-  secundarios: [visitar un templo]
+  significado: peregrinar
+  secundarios: [visitar un santuario, visitar un templo]
+  aceptadas_extra: [visita religiosa]
   lectura: けい
   motivo_lectura: 'けい es la lectura de los compuestos (参詣, 造詣); もう(でる) se ve sobre todo en 初詣 y va en notas.'
   componentes: [言, 旨]
@@ -321,8 +322,8 @@
   similares: [魂, 醜, 壊]
 
 践:
-  significado: poner en práctica
-  secundarios: [practicar]
+  significado: practicar
+  aceptadas_extra: [poner en práctica]
   lectura: せん
   motivo_lectura: 'せん es la única lectura de uso común; la comparte con 浅 y 銭.'
   componentes: [足, 戋]
@@ -408,9 +409,8 @@
   similares: [頃, 傾]
 
 慮:
-  significado: tener en cuenta
-  secundarios: [consideración]
-  aceptadas_extra: [considerar, tomar en cuenta]
+  significado: consideración
+  aceptadas_extra: [tener en cuenta, considerar, tomar en cuenta]
   lectura: りょ
   motivo_lectura: 'りょ es la única lectura de uso común; la comparte con 虜.'
   componentes: [虍, 思]
@@ -547,9 +547,9 @@
   similares: [非, 悲, 排]
 
 駒:
-  significado: pieza de juego
+  significado: ficha
   secundarios: [potro]
-  aceptadas_extra: [ficha]
+  aceptadas_extra: [pieza de juego]
   lectura: こま
   motivo_lectura: 'こま es la única lectura de uso común.'
   componentes: [馬, 句]
@@ -675,13 +675,12 @@
   similares: [名, 鉛, 鋼]
 
 款:
-  significado: artículo de contrato
-  secundarios: [cláusula]
-  aceptadas_extra: [artículo, apartado]
+  significado: cláusula
+  aceptadas_extra: [artículo de contrato, artículo, apartado]
   lectura: かん
   motivo_lectura: 'かん es la única lectura del kanji.'
   componentes: [士, 示, 欠]
-  mnemo_significado: 'El samurái (士) quiere mostrar (示) que en el acuerdo no puede faltar (欠) ni un solo artículo de contrato.'
+  mnemo_significado: 'El samurái (士) quiere mostrar (示) que en el acuerdo no puede faltar (欠) ni una sola cláusula.'
   ejemplos: [[定款, ていかん, estatutos (de una sociedad)], [約款, やっかん, cláusula; condiciones], [借款, しゃっかん, préstamo internacional]]
   similares: [欺, 歓]
 

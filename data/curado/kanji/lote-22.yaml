@@ -3,13 +3,13 @@
 # proceden de KANJIDIC2, KanjiVG y JMdict.
 
 掲:
-  significado: colocar en alto
+  significado: izar
   secundarios: [publicar, exhibir]
-  aceptadas_extra: [izar, alzar, enarbolar]
+  aceptadas_extra: [colocar en alto, alzar, enarbolar]
   lectura: けい
   motivo_lectura: 'けい domina en compuestos (掲示, 掲載); かか(げる) solo aparece en el verbo suelto.'
   componentes: [扌, 曷]
-  mnemo_significado: 'El viajero sediento (曷) levanta con la mano (扌) su cantimplora vacía para que la vean: la quiere colocar en alto.'
+  mnemo_significado: 'El viajero sediento (曷) usa la mano (扌) para izar una bandera y pedir agua.'
   ejemplos: [[掲示, けいじ, aviso; anuncio público], [掲載, けいさい, publicación (en un medio)], [掲示板, けいじばん, tablón de anuncios; foro]]
   notas: 'El verbo kun es 掲げる (かかげる, izar; colocar en alto; proclamar).'
   similares: [渇, 喝]
@@ -41,9 +41,9 @@
   similares: [串, 忠]
 
 徐:
-  significado: poco a poco
+  significado: despacio
   secundarios: [lentamente]
-  aceptadas_extra: [gradualmente, despacio]
+  aceptadas_extra: [poco a poco, gradualmente]
   lectura: じょ
   motivo_lectura: 'じょ es la única lectura en uso (徐々に, 徐行).'
   componentes: [彳, 余]
@@ -575,9 +575,9 @@
   similares: [舌, 乱]
 
 柵:
-  significado: cerca de postes
-  secundarios: [valla, empalizada]
-  aceptadas_extra: [cerca]
+  significado: valla
+  secundarios: [empalizada]
+  aceptadas_extra: [cerca de postes, cerca]
   lectura: さく
   motivo_lectura: 'さく es la lectura de uso común; las kun son literarias.'
   componentes: [木, 冊]

@@ -278,7 +278,7 @@
   lectura: すう
   motivo_lectura: 'すう es prácticamente la única lectura en uso.'
   componentes: [木, 区]
-  mnemo_significado: 'Todo el distrito (区) gira alrededor del gran árbol (木) de su plaza: es su eje.'
+  mnemo_significado: 'Todo el distrito (区) gira alrededor del gran árbol (木) de su plaza: es el pivote de la plaza.'
   ejemplos: [[中枢, ちゅうすう, centro neurálgico; núcleo], [枢軸, すうじく, eje; pivote], [中枢神経, ちゅうすうしんけい, sistema nervioso central]]
   notas: 'Se usa sobre todo en compuestos formales o científicos como 中枢 (ちゅうすう) y 枢機卿 (すうききょう, cardenal).'
   similares: [欧, 殴, 駆]
@@ -338,9 +338,9 @@
   similares: [浴, 容, 谷]
 
 拭:
-  significado: pasar un paño
-  secundarios: [limpiar, enjugar]
-  aceptadas_extra: [secar, frotar, limpiar con un trapo]
+  significado: limpiar
+  secundarios: [enjugar]
+  aceptadas_extra: [pasar un paño, secar, frotar, limpiar con un trapo]
   lectura: ふ.く
   motivo_lectura: 'Se prefiere ふ(く) sobre la propuesta しょく porque 拭く es el verbo cotidiano que significa justo «pasar un paño» (テーブルを拭く), mientras que しょく solo aparece en 払拭.'
   componentes: [扌, 式]
@@ -403,14 +403,14 @@
   similares: [頂, 領, 須]
 
 陰:
-  significado: zona de sombra
-  secundarios: [sombra, negativo]
+  significado: zona sombreada
+  secundarios: [zona de sombra, sombra, negativo]
   aceptadas_extra: [penumbra, oculto, yin]
   lectura: かげ
   lectura2: いん
   motivo_lectura: 'かげ es muy frecuente en palabras cotidianas (日陰, 木陰); いん es casi igual de productiva en compuestos (陰謀, 陰性, 陰陽).'
   componentes: [⻖, 今, 云]
-  mnemo_significado: 'Detrás de la colina (⻖), justo ahora (今), pasa una nube (云) y crea una fresca zona de sombra.'
+  mnemo_significado: 'Detrás de la colina (⻖), justo ahora (今), pasa una nube (云) y crea un rincón en sombra.'
   ejemplos: [[陰, かげ, sombra; lado oculto], [日陰, ひかげ, sombra; lugar sin sol], [木陰, こかげ, sombra de un árbol]]
   ejemplos2: [[陰性, いんせい, negativo (resultado)], [陰陽, いんよう, yin y yang], [陰謀, いんぼう, conspiración]]
   notas: '陰口 (かげぐち) significa «hablar a espaldas de alguien». También existe el verbo 陰る (かげる, nublarse; oscurecerse).'
@@ -537,8 +537,8 @@
   similares: [位, 泣, 粒]
 
 挟:
-  significado: aprisionar entre dos
-  secundarios: [sujetar, intercalar]
+  significado: sujetar
+  secundarios: [aprisionar entre dos, intercalar]
   aceptadas_extra: [pinzar, prensar, meter entre]
   lectura: はさ.む
   motivo_lectura: 'はさ(む) cubre la gran mayoría del uso cotidiano del kanji; la lectura on きょう es muy rara.'
@@ -672,9 +672,9 @@
   similares: [斉, 剤, 済]
 
 惑:
-  significado: desconcertar
+  significado: confundir
   secundarios: [confusión, seducir]
-  aceptadas_extra: [perplejidad, desconcierto, confundir]
+  aceptadas_extra: [desconcertar, perplejidad, desconcierto]
   lectura: わく
   motivo_lectura: 'わく domina ampliamente en compuestos frecuentes (迷惑, 困惑, 誘惑, 疑惑); la lectura kun まど(う) se usa sobre todo en 戸惑う y va en notas.'
   componentes: [或, 心]

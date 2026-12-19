@@ -109,9 +109,9 @@
   similares: [期, 棋, 基]
 
 悼:
-  significado: llorar una pérdida
+  significado: sentir pena
   secundarios: [lamentar, condolencia]
-  aceptadas_extra: [llorar a un difunto, guardar duelo]
+  aceptadas_extra: [llorar una pérdida, llorar a un difunto, guardar duelo]
   lectura: とう
   motivo_lectura: 'とう es la lectura de los compuestos frecuentes (追悼, 哀悼); el verbo いた(む) es formal y poco usado.'
   componentes: [忄, 卓]
@@ -622,8 +622,8 @@
   similares: [革]
 
 霊:
-  significado: espíritu de difunto
-  secundarios: [espíritu, fantasma]
+  significado: fantasma
+  secundarios: [espíritu de difunto, espíritu]
   aceptadas_extra: [espectro]
   lectura: れい
   motivo_lectura: 'れい es la lectura más frecuente (幽霊, 慰霊); りょう aparece en pocas palabras.'
@@ -705,9 +705,9 @@
   similares: [網, 鋼, 剛]
 
 蒸:
-  significado: cocer al vapor
+  significado: al vapor
   secundarios: [vapor, evaporar, bochorno]
-  aceptadas_extra: [cocinar al vapor]
+  aceptadas_extra: [cocer al vapor, cocinar al vapor]
   lectura: じょう
   lectura2: む.す
   motivo_lectura: 'じょう es la lectura de los compuestos (蒸気, 蒸発); む(す) es el verbo «cocer al vapor».'

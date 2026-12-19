@@ -42,9 +42,8 @@
   similares: [秘, 必]
 
 紹:
-  significado: dar a conocer
-  secundarios: [presentar]
-  aceptadas_extra: [presentación]
+  significado: presentación
+  secundarios: [dar a conocer, presentar]
   lectura: しょう
   motivo_lectura: 'しょう es la única lectura del kanji y la predice el componente fonético 召 (como en 昭 y 招).'
   componentes: [糸, 召]
@@ -372,8 +371,8 @@
   similares: [宛, 胸, 腹]
 
 勤:
-  significado: acudir al trabajo
-  secundarios: [servicio, diligencia]
+  significado: servicio
+  secundarios: [acudir al trabajo, diligencia]
   aceptadas_extra: [ir al trabajo, trabajar]
   lectura: きん
   motivo_lectura: 'きん domina en compuestos cotidianos (勤務, 出勤, 通勤).'
@@ -517,9 +516,9 @@
   similares: [凝, 擬, 痴]
 
 勃:
-  significado: surgir de golpe
+  significado: surgir
   secundarios: [estallar, repentino]
-  aceptadas_extra: [brotar de golpe, surgir repentinamente]
+  aceptadas_extra: [surgir de golpe, brotar de golpe, surgir repentinamente]
   lectura: ぼつ
   motivo_lectura: 'ぼつ/ぼっ es la lectura habitual en compuestos (勃発, 勃興).'
   componentes: [孛, 力]

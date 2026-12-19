@@ -76,9 +76,9 @@
   notas: '土壇場 (どたんば) significa «el último momento».'
 
 額:
-  significado: suma de dinero
-  secundarios: [frente, marco, importe]
-  aceptadas_extra: [cantidad de dinero, monto, cifra]
+  significado: importe
+  secundarios: [frente, marco]
+  aceptadas_extra: [suma de dinero, cantidad de dinero, monto, cifra]
   lectura: がく
   motivo_lectura: 'がく domina con mucha diferencia (金額, 月額); ひたい «frente» es una palabra suelta y no coincide con el significado principal.'
   componentes: [客, 頁]
@@ -128,9 +128,9 @@
   similares: [積, 責, 債]
 
 奮:
-  significado: entusiasmarse
-  secundarios: [excitarse, animarse]
-  aceptadas_extra: [exaltarse, enardecerse]
+  significado: animarse
+  secundarios: [excitarse]
+  aceptadas_extra: [entusiasmarse, exaltarse, enardecerse]
   lectura: ふん
   motivo_lectura: 'ふん es la lectura más frecuente (興奮, 奮闘); ふる(う) es un verbo literario.'
   componentes: [奞, 田]
@@ -250,8 +250,8 @@
   similares: [若, 諸]
 
 餓:
-  significado: morir de hambre
-  secundarios: [hambruna, inanición]
+  significado: hambruna
+  secundarios: [morir de hambre, inanición]
   aceptadas_extra: [pasar hambre, hambre]
   lectura: が
   motivo_lectura: 'が es la única lectura usada (飢餓, 餓死).'
@@ -365,9 +365,9 @@
   similares: [迷]
 
 箋:
-  significado: hoja de notas
-  secundarios: [nota, papel de cartas]
-  aceptadas_extra: [papelito, hoja para notas]
+  significado: nota
+  secundarios: [papel de cartas]
+  aceptadas_extra: [hoja de notas, papelito, hoja para notas]
   lectura: せん
   motivo_lectura: 'せん es la única lectura usada (便箋, 処方箋).'
   componentes: [竹, 戔]
@@ -428,9 +428,9 @@
   notas: '侯爵 (marqués) también se lee こうしゃく, igual que 公爵 (duque).'
 
 膳:
-  significado: bandeja de comida
-  secundarios: [comida servida, mesita]
-  aceptadas_extra: [bandeja]
+  significado: comida servida
+  secundarios: [mesita]
+  aceptadas_extra: [bandeja de comida, bandeja]
   lectura: ぜん
   motivo_lectura: 'ぜん es la única lectura usada (お膳, 配膳).'
   componentes: [月, 善]
@@ -542,15 +542,15 @@
   similares: [曹, 遭]
 
 錦:
-  significado: tejido con relieve
-  secundarios: [brocado]
+  significado: brocado
+  secundarios: [tejido con relieve]
   aceptadas_extra: [tela bordada]
   lectura: にしき
   motivo_lectura: 'にしき es la palabra suelta «brocado» y la lectura más usada; きん aparece en pocos compuestos.'
   componentes: [金, 帛]
   componentes_nombres: {金: oro}
   semantico: 帛 (tela blanca)
-  mnemo_significado: 'Hilos de oro (金) bordados sobre tela blanca (帛): un lujoso tejido con relieve.'
+  mnemo_significado: 'Con hilos de oro (金) entretejidos en la tela blanca (帛) formas un brocado.'
   ejemplos: [[錦, にしき, brocado], [錦絵, にしきえ, grabado en madera a color]]
   notas: 'Expresión: 故郷に錦を飾る (こきょうににしきをかざる, volver triunfante a la tierra natal).'
   similares: [綿]
@@ -594,9 +594,9 @@
   similares: [峰, 蜂, 縦]
 
 願:
-  significado: pedir con fervor
-  secundarios: [desear, rogar, deseo]
-  aceptadas_extra: [suplicar]
+  significado: rogar
+  secundarios: [desear, deseo]
+  aceptadas_extra: [pedir con fervor, suplicar]
   lectura: がん
   lectura2: ねが.う
   motivo_lectura: 'がん es la más productiva (願望, 出願); ねが(う) es el verbo básico (お願いします).'

@@ -75,8 +75,8 @@
   similares: [緑, 縁]
 
 埼:
-  significado: punta de tierra
-  secundarios: [cabo]
+  significado: saliente
+  secundarios: [punta de tierra, cabo]
   aceptadas_extra: [promontorio]
   lectura: さい
   motivo_lectura: 'さい es la lectura de 埼玉 (Saitama), prácticamente el único uso del kanji.'
@@ -297,9 +297,9 @@
   notas: 'El verbo 畳む (たたむ) significa «doblar, plegar»: 折り畳み (おりたたみ, plegable).'
 
 曽:
-  significado: en otro tiempo
+  significado: tiempo atrás
   secundarios: [antiguamente]
-  aceptadas_extra: [antes]
+  aceptadas_extra: [en otro tiempo, antes]
   lectura: そう
   motivo_lectura: 'そう es la lectura de las palabras de parentesco (曽祖父); el kanji se usa poco solo y sirve sobre todo como componente (増, 僧, 層).'
   componentes: [八, 田, 日]
@@ -316,7 +316,7 @@
   motivo_lectura: 'ぞう es con mucho la lectura más frecuente (増加, 増税). 曽 da ぞう también en 憎 y 贈.'
   componentes: [土, 曽]
   fonetico: 曽 (ゾウ)
-  mnemo_significado: 'La tierra (土) que en otro tiempo (曽) era un montoncito no para de aumentar.'
+  mnemo_significado: 'La tierra (土) que tiempo atrás (曽) era un montoncito no para de aumentar.'
   ejemplos: [[増加, ぞうか, aumento], [増税, ぞうぜい, subida de impuestos], [急増, きゅうぞう, aumento repentino]]
   notas: 'Kun muy comunes: 増える (ふえる, aumentar, intransitivo), 増やす (ふやす, aumentar, transitivo) y 増す (ます, aumentar).'
   similares: [憎, 贈, 僧]
@@ -328,7 +328,7 @@
   motivo_lectura: 'そう es la única lectura en uso. 曽 da そう también en 層.'
   componentes: [亻, 曽]
   fonetico: 曽 (ソウ)
-  mnemo_significado: 'Una persona (亻) que vive como en otro tiempo (曽), rezando en el templo: un monje budista.'
+  mnemo_significado: 'Una persona (亻) que vive como tiempo atrás (曽), rezando en el templo: un monje budista.'
   ejemplos: [[僧侶, そうりょ, monje; bonzo], [尼僧, にそう, monja], [高僧, こうそう, monje de alto rango]]
   similares: [増, 層, 憎]
 
@@ -404,7 +404,7 @@
   motivo_lectura: 'そう es la única lectura. 曽 da そう también en 僧.'
   componentes: [尸, 曽]
   fonetico: 曽 (ソウ)
-  mnemo_significado: 'Bajo el toldo (尸) se apilan restos de lo que hubo en otro tiempo (曽), capa sobre capa.'
+  mnemo_significado: 'Bajo el toldo (尸) se apilan restos de lo que hubo tiempo atrás (曽), capa sobre capa.'
   ejemplos: [[一層, いっそう, aún más], [高層, こうそう, de muchos pisos (edificio)], [地層, ちそう, estrato geológico]]
   similares: [僧, 増, 届]
 

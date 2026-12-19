@@ -150,7 +150,7 @@
   componentes: [足, 巨]
   fonetico: 巨 (キョ)
   semantico: 足 (pie)
-  mnemo_significado: 'Con un pie (足) gigantesco (巨) se cubre de un solo paso una enorme distancia.'
+  mnemo_significado: 'Con un pie (足) enorme (巨) se cubre de un solo paso una enorme distancia.'
   ejemplos: [[距離, きょり, distancia], [長距離, ちょうきょり, larga distancia], [近距離, きんきょり, corta distancia]]
   similares: [拒, 巨, 跡]
 
@@ -420,9 +420,9 @@
   similares: [階, 陸]
 
 遇:
-  significado: tratar a alguien
+  significado: tratar
   secundarios: [encuentro, trato]
-  aceptadas_extra: [tratar, recibir]
+  aceptadas_extra: [tratar a alguien, recibir]
   lectura: ぐう
   motivo_lectura: 'ぐう es la única lectura en uso; 禺 da ぐう también en 偶 y 隅.'
   componentes: [禺, ⻌]
@@ -434,9 +434,9 @@
   similares: [偶, 隅, 愚]
 
 娯:
-  significado: entretenimiento
-  secundarios: [diversión, ocio]
-  aceptadas_extra: [recreo, esparcimiento]
+  significado: diversión
+  secundarios: [ocio]
+  aceptadas_extra: [entretenimiento, recreo, esparcimiento]
   lectura: ご
   motivo_lectura: 'ご es la única lectura; 呉 da ご también en 誤.'
   componentes: [女, 呉]

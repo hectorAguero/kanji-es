@@ -151,8 +151,8 @@
   similares: [徒, 縦]
 
 帆:
-  significado: vela de barco
-  secundarios: [vela]
+  significado: vela
+  aceptadas_extra: [vela de barco]
   lectura: はん
   motivo_lectura: 'Se usa はん, la lectura de los compuestos (帆船, 帆走), sin segunda tarjeta: la palabra suelta 帆 (ほ) no tiene más ejemplos. Su sonido lo anticipa 凡.'
   componentes: [巾, 凡]
@@ -436,7 +436,7 @@
   motivo_lectura: 'ほう/ぽう es la única lectura en uso; su sonido lo anticipa 丰, como en 峰 y 蜂.'
   componentes: [丰, ⻏]
   fonetico: 丰 (ホウ)
-  mnemo_significado: 'Un haz de espigas (丰) junto a la aldea (⻏) donde naciste te recuerda tu país natal.'
+  mnemo_significado: 'Unas espigas (丰) junto a la aldea (⻏) donde naciste te recuerdan tu país natal.'
   ejemplos: [[邦人, ほうじん, ciudadano japonés], [連邦, れんぽう, federación], [邦画, ほうが, cine japonés]]
   notas: 'En los compuestos suele referirse a Japón: 邦楽 (ほうがく, música japonesa).'
   similares: [那, 郎]

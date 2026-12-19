@@ -27,9 +27,9 @@
   similares: [幼]
 
 庁:
-  significado: oficina gubernamental
+  significado: agencia
   secundarios: [agencia estatal, organismo público]
-  aceptadas_extra: [agencia, oficina del gobierno, dependencia gubernamental]
+  aceptadas_extra: [oficina gubernamental, oficina del gobierno, dependencia gubernamental]
   lectura: ちょう
   motivo_lectura: ちょう es prácticamente la única lectura en uso y la comparte con otros kanji con componente fonético 丁 (町, 頂).
   componentes: [广, 丁]
@@ -491,9 +491,9 @@
   similares: [尽, 訳, 沢]
 
 沢:
-  significado: arroyo de montaña
+  significado: arroyo
   secundarios: [pantano, brillo, abundancia]
-  aceptadas_extra: [arroyo, riachuelo de montaña]
+  aceptadas_extra: [arroyo de montaña, riachuelo de montaña]
   lectura: たく
   lectura2: さわ
   motivo_lectura: たく es más frecuente en compuestos (光沢, 贅沢, 沢山) y coincide con 択 por el fonético 尺; さわ es la palabra suelta «arroyo de montaña».
@@ -669,9 +669,9 @@
   similares: [刑, 形, 破]
 
 述:
-  significado: exponer
-  secundarios: [declarar, relatar, mencionar]
-  aceptadas_extra: [enunciar]
+  significado: relatar
+  secundarios: [declarar, mencionar]
+  aceptadas_extra: [exponer, enunciar]
   lectura: じゅつ
   motivo_lectura: じゅつ es claramente la más frecuente (記述, 供述, 陳述) y la comparte con 術 mediante el fonético 朮.
   componentes: [朮, ⻌]
@@ -745,8 +745,8 @@
   similares: [板, 版, 仮]
 
 匹:
-  significado: contador de animales
-  secundarios: [rivalizar]
+  significado: contar animales
+  secundarios: [contador de animales, rivalizar]
   aceptadas_extra: [contador de animales pequeños]
   lectura: ひき
   motivo_lectura: ひき/ぴき es el contador básico de animales; la on'yomi ひつ solo destaca en 匹敵, por lo que va en notas.

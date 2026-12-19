@@ -8,14 +8,14 @@
   ejemplos: [[積雪, せきせつ, nieve acumulada], [降雪, こうせつ, nevada]]
   ejemplos2: [[雪, ゆき, nieve], [大雪, おおゆき, nevada intensa], [雪解け, ゆきどけ, deshielo]]
 階:
-  significado: piso de edificio
-  secundarios: [planta, peldaño]
+  significado: planta
+  secundarios: [piso de edificio, peldaño]
   aceptadas_extra: [piso]
   lectura: かい
   motivo_lectura: かい se usa para numerar los pisos y es la lectura que comparte con 皆.
   componentes: [⻖, 皆]
   fonetico: 皆 (カイ)
-  mnemo_significado: Junto a la colina (⻖) se alza una torre. Todos (皆) suben juntos la escalera y cuentan cada piso de edificio.
+  mnemo_significado: Junto a la colina (⻖) se alza una torre. Todos (皆) suben juntos la escalera y cuentan cada planta del edificio.
   ejemplos: [[二階, にかい, segundo piso], [階段, かいだん, escalera], [段階, だんかい, etapa]]
   notas: Se usa como contador de pisos; en Japón el nivel de la calle es 一階 (いっかい, primer piso o planta baja).
 但:
@@ -512,8 +512,8 @@
   notas: 勢い (いきおい) es la palabra para ímpetu o fuerza. En 大勢 (おおぜい, mucha gente), 勢 se lee ぜい.
   similares: [熱]
 畑:
-  significado: campo de cultivo
-  secundarios: [área de especialidad]
+  significado: campo cultivado
+  secundarios: [campo de cultivo, área de especialidad]
   aceptadas_extra: [terreno de cultivo]
   lectura: はたけ
   motivo_lectura: はたけ es la palabra suelta para campo de cultivo y se oye como ばたけ al final de 麦畑 y 花畑.
@@ -523,8 +523,8 @@
   notas: 畑 se usa para campos de cultivo en seco. En 田畑 (たはた, arrozales y otros campos), 畑 se lee はた.
   similares: [田]
 吏:
-  significado: oficial del gobierno
-  aceptadas_extra: [funcionario público, funcionario]
+  significado: funcionario público
+  aceptadas_extra: [oficial del gobierno, funcionario]
   lectura: り
   componentes: [丈, 口]
   mnemo_significado: Un hombre de gran estatura (丈) asoma por la boca (口) de la ventanilla. Es el oficial del gobierno.
@@ -538,7 +538,7 @@
   lectura2: つか.う
   motivo_lectura: し es productiva en compuestos como 使用. 使う es el verbo cotidiano para usar.
   componentes: [亻, 吏]
-  mnemo_significado: Una persona (亻) se acerca a la ventanilla del oficial del gobierno (吏) y le muestra la máquina que necesita usar.
+  mnemo_significado: Una persona (亻) se acerca a la ventanilla del funcionario público (吏) y le muestra la máquina que necesita usar.
   ejemplos: [[使用, しよう, uso], [行使, こうし, ejercicio de un derecho o poder], [大使, たいし, embajador]]
   ejemplos2: [[使う, つかう, usar], [使い方, つかいかた, modo de uso], [使い捨て, つかいすて, desechable]]
   similares: [吏, 便]

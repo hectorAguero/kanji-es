@@ -104,9 +104,9 @@
   similares: [石, 招]
 
 演:
-  significado: actuar en escena
-  secundarios: [representar, interpretar]
-  aceptadas_extra: [actuar, actuación]
+  significado: representar
+  secundarios: [interpretar]
+  aceptadas_extra: [actuar en escena, actuar, actuación]
   lectura: えん
   motivo_lectura: 'えん es la única lectura y es muy productiva (演技, 公演).'
   componentes: [氵, 寅]
@@ -505,21 +505,21 @@
   similares: [民, 眼]
 
 絶:
-  significado: cortar del todo
-  secundarios: [absoluto, extinguirse]
+  significado: absoluto
+  secundarios: [cortar del todo, extinguirse]
   aceptadas_extra: [cortar por completo, interrumpir]
   lectura: ぜつ
   motivo_lectura: 'ぜつ/ぜっ cubre casi todo el uso (絶対, 絶望).'
   componentes: [糸, 色]
-  mnemo_significado: 'Tomas el hilo (糸) de cada color (色) y, sin dejar ni un cabo, decides cortar del todo.'
+  mnemo_significado: 'Al cortar el último hilo (糸) de color (色), el silencio en el taller es absoluto.'
   ejemplos: [[絶対, ぜったい, absolutamente; absoluto], [絶望, ぜつぼう, desesperación], [拒絶, きょぜつ, rechazo]]
   notas: 'Kun: 絶える (たえる, extinguirse), 絶えず (たえず, sin cesar), 途絶える (とだえる, interrumpirse).'
   similares: [色, 紀]
 
 荘:
-  significado: casa de campo
-  secundarios: [villa, solemne]
-  aceptadas_extra: [quinta, finca]
+  significado: villa
+  secundarios: [solemne]
+  aceptadas_extra: [casa de campo, quinta, finca]
   lectura: そう
   motivo_lectura: 'そう es la más frecuente (別荘, 山荘) y la comparte con 壮 y 装.'
   componentes: [艹, 壮]

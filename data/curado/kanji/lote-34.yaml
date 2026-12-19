@@ -3,9 +3,9 @@
 # proceden de KANJIDIC2, KanjiVG y JMdict.
 
 寡:
-  significado: reducido en número
-  secundarios: [escaso, pocos]
-  aceptadas_extra: [reducido, poco numeroso]
+  significado: pocos
+  secundarios: [escaso]
+  aceptadas_extra: [reducido en número, reducido, poco numeroso]
   lectura: か
   motivo_lectura: 'か es la única lectura del kanji.'
   componentes: [宀, 自, 分]
@@ -33,9 +33,9 @@
   similares: [借, 惜, 措]
 
 賓:
-  significado: invitado de honor
+  significado: invitado
   secundarios: [huésped]
-  aceptadas_extra: [invitado distinguido, huésped de honor]
+  aceptadas_extra: [invitado de honor, invitado distinguido, huésped de honor]
   lectura: ひん
   motivo_lectura: 'ひん es la única lectura en uso.'
   componentes: [宀, 少, 貝]
@@ -136,9 +136,9 @@
   similares: [属]
 
 諭:
-  significado: amonestar
+  significado: aconsejar
   secundarios: [hacer entrar en razón]
-  aceptadas_extra: [reprender con calma]
+  aceptadas_extra: [amonestar, reprender con calma]
   lectura: ゆ
   motivo_lectura: 'ゆ es la lectura de 教諭, la palabra más frecuente; さと(す) no es vocabulario básico y se deja en las notas.'
   componentes: [言, 俞]
@@ -392,7 +392,7 @@
 
 戴:
   significado: recibir con respeto
-  aceptadas_extra: [recibir respetuosamente]
+  aceptadas_extra: [recibir respetuosamente, recibir]
   lectura: たい
   motivo_lectura: 'たい es la lectura on del kanji; en 頂戴 suena だい.'
   componentes: [𢦏, 異]
@@ -465,8 +465,8 @@
   similares: [寿, 鉄]
 
 憩:
-  significado: tomar un descanso
-  secundarios: [descanso]
+  significado: descanso
+  aceptadas_extra: [tomar un descanso]
   lectura: けい
   motivo_lectura: 'けい es la lectura de 休憩, de lejos la palabra más usada; いこ(い) no es vocabulario básico y se deja en las notas.'
   componentes: [舌, 息]
@@ -515,8 +515,9 @@
   similares: [鎮, 鋳]
 
 翻:
-  significado: dar la vuelta
+  significado: voltear
   secundarios: [traducir, ondear]
+  aceptadas_extra: [dar la vuelta]
   lectura: ほん
   motivo_lectura: 'ほん domina gracias a 翻訳; los verbos ひるがえ(る/す) no son vocabulario básico y se dejan en las notas.'
   componentes: [番, 羽]
@@ -526,8 +527,9 @@
   similares: [番, 審]
 
 賦:
-  significado: imponer un pago
-  secundarios: [tributo, cuota]
+  significado: cuota
+  secundarios: [tributo]
+  aceptadas_extra: [imponer un pago, impuesto]
   lectura: ふ
   motivo_lectura: 'ふ es la lectura del kanji; tras cambio de sonido suena ぷ (月賦).'
   componentes: [貝, 武]
@@ -611,13 +613,13 @@
   similares: [幹, 緯, 違]
 
 窯:
-  significado: horno de cerámica
-  secundarios: [horno, alfar]
+  significado: horno cerámico
+  secundarios: [horno de cerámica, horno, alfar]
   lectura: かま
   motivo_lectura: 'かま es la palabra «horno de cerámica» y el uso más frecuente; よう solo aparece en 窯業 y se deja en las notas.'
   componentes: [穴, 羔]
   semantico: 穴 (agujero)
-  mnemo_significado: 'Un agujero (穴) excavado en la ladera da tanto calor que podría asar un cordero (羔): es un horno de cerámica.'
+  mnemo_significado: 'Un agujero (穴) excavado en la ladera da tanto calor que podría asar un cordero (羔): es un horno alfarero.'
   ejemplos: [[窯, かま, horno (de cerámica)], [窯元, かまもと, taller de cerámica; alfarero]]
   notas: 'La on よう aparece en 窯業 (ようぎょう, industria cerámica). No confundir con 鎌 (かま, hoz) ni con 釜 (かま, olla).'
   similares: [窓, 羊]

@@ -27,7 +27,7 @@ BUILD = ROOT / "build"
 DIST = ROOT / "dist"
 TPL = ROOT / "src" / "templates"
 KVG = ROOT / "sources" / "kvg" / "kanji"
-VERSION = "1.2.0"
+VERSION = "1.2.1"
 
 # Identificadores estables: no cambiarlos nunca o se perdería la correspondencia con el progreso.
 MODEL_KANJI_ID = 1764219001

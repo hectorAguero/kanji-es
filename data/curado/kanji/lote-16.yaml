@@ -24,7 +24,7 @@
   componentes: [扌, 巨]
   semantico: 扌 (mano)
   fonetico: 巨 (キョ)
-  mnemo_significado: 'Una mano (扌) levantada ante algo gigantesco (巨) hace el gesto firme de rechazar.'
+  mnemo_significado: 'Una mano (扌) levantada ante algo enorme (巨) hace el gesto firme de rechazar.'
   ejemplos: [[拒否, きょひ, negativa; rechazo], [拒絶, きょぜつ, rechazo rotundo], [拒否権, きょひけん, derecho de veto]]
   notas: 'El verbo kun es 拒む (こばむ, rechazar; rehusar).'
   similares: [距, 巨]
@@ -244,9 +244,9 @@
   similares: [童, 障]
 
 垣:
-  significado: cerca de jardín
-  secundarios: [seto, valla, muro]
-  aceptadas_extra: [cerca, cerco, tapia]
+  significado: seto
+  secundarios: [valla, muro]
+  aceptadas_extra: [cerca de jardín, cerca, cerco, tapia]
   lectura: かき
   motivo_lectura: 'かき/がき es prácticamente la única lectura en uso.'
   componentes: [土, 亘]

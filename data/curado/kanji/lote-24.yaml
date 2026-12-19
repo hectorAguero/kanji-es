@@ -16,9 +16,8 @@
   similares: [果, 課, 巣]
 
 厘:
-  significado: décima de sen
-  secundarios: [milésima]
-  aceptadas_extra: [rin]
+  significado: milésima
+  aceptadas_extra: [décima de sen, rin]
   lectura: りん
   motivo_lectura: 'りん es la única lectura del kanji.'
   componentes: [厂, 里]
@@ -67,9 +66,9 @@
   similares: [珍, 理]
 
 遂:
-  significado: llevar a término
-  secundarios: [consumar, cumplir]
-  aceptadas_extra: [llevar a cabo, realizar, lograr]
+  significado: cumplir
+  secundarios: [consumar]
+  aceptadas_extra: [llevar a término, llevar a cabo, realizar, lograr]
   lectura: すい
   lectura2: と.げる
   motivo_lectura: 'すい es la más productiva en compuestos (遂行, 未遂); と(げる) es el verbo que expresa directamente «llevar a término».'
@@ -158,9 +157,9 @@
   similares: [叫, 収, 紀]
 
 陳:
-  significado: exponer en público
+  significado: exponer
   secundarios: [exhibir, declarar]
-  aceptadas_extra: [exponer, mostrar, manifestar]
+  aceptadas_extra: [exponer en público, mostrar, manifestar]
   lectura: ちん
   motivo_lectura: 'ちん es la única lectura productiva en el uso moderno.'
   componentes: [⻖, 東]
@@ -223,9 +222,9 @@
   similares: [難, 離, 集]
 
 訃:
-  significado: aviso de fallecimiento
+  significado: esquela
   secundarios: [obituario]
-  aceptadas_extra: [noticia de muerte, esquela]
+  aceptadas_extra: [aviso de fallecimiento, noticia de muerte]
   lectura: ふ
   motivo_lectura: 'ふ es la única lectura en uso moderno (訃報).'
   componentes: [言, 卜]
@@ -784,9 +783,9 @@
   similares: [陽, 隊, 缶]
 
 酌:
-  significado: servir una bebida
-  secundarios: [considerar, escanciar]
-  aceptadas_extra: [servir sake, servir bebida, verter]
+  significado: servir sake
+  secundarios: [servir una bebida, considerar, escanciar]
+  aceptadas_extra: [servir bebida, verter]
   lectura: しゃく
   motivo_lectura: 'しゃく cubre prácticamente todo el uso moderno.'
   componentes: [酉, 勺]

@@ -120,10 +120,10 @@
   mnemotecnia: Dos personas (人人) que caminan una detrás de la otra.
   svg_de: 卒
 丰:
-  nombre: haz de espigas
-  aceptadas: [haz de espigas, gavilla]
+  nombre: espigas
+  aceptadas: [espigas, haz de espigas, gavilla, espiga]
   descripcion: Rayas horizontales atravesadas por una vertical. Va a la izquierda en 邦 y a la derecha en 拝.
-  mnemotecnia: Un haz de espigas de trigo con los granos saliendo a ambos lados del tallo.
+  mnemotecnia: Imagina espigas de trigo con los granos a ambos lados del tallo.
   svg_de: 邦
 咸:
   nombre: todos
@@ -180,10 +180,10 @@
   mnemotecnia: Un escaparate (冂) con la mercancía expuesta (八) y la boca del vendedor (口) anunciándola.
   svg_de: 商
 妾:
-  nombre: mujer de pie
-  aceptadas: [mujer de pie]
-  descripcion: Levantarse (立) sobre mujer (女). Forma la parte derecha de 接.
-  mnemotecnia: Una mujer (女) se levanta (立) para recibir a quien llega.
+  nombre: dama
+  aceptadas: [dama, mujer de pie, mujer]
+  descripcion: De pie (立) sobre mujer (女). Forma la parte derecha de 接.
+  mnemotecnia: Una dama se pone de pie (立). Abajo se ve la forma de mujer (女).
   svg_de: 接
 卯:
   nombre: conejo

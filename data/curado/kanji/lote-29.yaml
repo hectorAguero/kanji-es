@@ -426,9 +426,9 @@
   similares: [構, 講, 購]
 
 倹:
-  significado: ahorrativo
+  significado: ahorrador
   secundarios: [frugal, austero]
-  aceptadas_extra: [ahorrador, económico]
+  aceptadas_extra: [ahorrativo, económico]
   lectura: けん
   motivo_lectura: 'けん es la única lectura en uso.'
   componentes: [亻, 㑒]
@@ -516,8 +516,9 @@
   similares: [峰, 縫]
 
 審:
-  significado: escrutinio
+  significado: revisión
   secundarios: [juicio, examinar, arbitrar]
+  aceptadas_extra: [escrutinio]
   lectura: しん
   motivo_lectura: 'しん es la única lectura.'
   componentes: [宀, 番]
@@ -552,13 +553,14 @@
   similares: [織, 識]
 
 逓:
-  significado: transmitir por relevos
+  significado: por turnos
   secundarios: [sucesivamente, relevo]
+  aceptadas_extra: [transmitir por relevos]
   lectura: てい
   motivo_lectura: 'てい es la única lectura.'
   componentes: [乕, ⻌]
   semantico: ⻌ (carretera)
-  mnemo_significado: 'Por la carretera (⻌), un mensajero pasa el banderín (乕) al siguiente, y este al siguiente: eso es transmitir por relevos.'
+  mnemo_significado: 'Los mensajeros recorren la carretera (⻌) por turnos y se pasan el banderín (乕).'
   ejemplos: [[逓信, ていしん, comunicaciones (correo y telégrafo)], [逓減, ていげん, disminución progresiva]]
 
 愉:
@@ -603,9 +605,9 @@
   similares: [垂, 郵, 唾]
 
 慢:
-  significado: jactarse
+  significado: presumir
   secundarios: [arrogancia, negligencia]
-  aceptadas_extra: [presumir, vanagloriarse]
+  aceptadas_extra: [jactarse, vanagloriarse]
   lectura: まん
   motivo_lectura: 'まん es la única lectura; 曼 da まん también en 漫.'
   componentes: [忄, 曼]
@@ -666,9 +668,9 @@
   similares: [数, 桜]
 
 範:
-  significado: ejemplo a seguir
+  significado: pauta
   secundarios: [modelo, ámbito]
-  aceptadas_extra: [pauta, ejemplo]
+  aceptadas_extra: [ejemplo a seguir, ejemplo]
   lectura: はん
   motivo_lectura: 'はん es la única lectura.'
   componentes: [竹, 車, 卩]
