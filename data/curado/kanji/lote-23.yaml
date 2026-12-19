@@ -320,7 +320,7 @@
   lectura: せき
   motivo_lectura: 'せき es la única lectura del kanji.'
   componentes: [隹, 又]
-  mnemo_significado: 'Un pájaro (隹) se posa en cada proa que llega y además (又) lleva la cuenta: un barco, dos barcos… es el contador de barcos.'
+  mnemo_significado: 'Un pájaro (隹) se posa en cada proa que llega y además (又) lleva la cuenta: un barco, dos barcos… así aprende a contar barcos.'
   ejemplos: [[一隻, いっせき, un barco], [数隻, すうせき, varios barcos]]
   notas: 'Cuenta sobre todo barcos grandes. El sentido «uno de un par» aparece en 隻眼 (せきがん, tuerto).'
   similares: [双]
@@ -487,7 +487,7 @@
   motivo_lectura: 'はん es la única lectura del kanji y la comparte con 反, 坂, 板 y 飯.'
   componentes: [貝, 反]
   fonetico: 反 (ハン)
-  mnemo_significado: 'Das una concha (貝) y recibes lo opuesto (反), la mercancía: así se empieza a comercializar.'
+  mnemo_significado: 'Das una concha (貝) y recibes lo opuesto (反), la mercancía: así empieza la venta.'
   ejemplos: [[販売, はんばい, venta], [市販, しはん, venta al público], [自動販売機, じどうはんばいき, máquina expendedora]]
   similares: [飯, 坂, 版]
 

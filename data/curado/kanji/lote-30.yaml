@@ -3,12 +3,12 @@
 # proceden de KANJIDIC2, KanjiVG y JMdict.
 
 頓:
-  significado: de repente
-  secundarios: [poner en orden]
+  significado: arreglar
+  secundarios: [poner en orden, de repente]
   lectura: とん
   motivo_lectura: 'とん es la única lectura viva del kanji (整頓, 無頓着).'
   componentes: [屯, 頁]
-  mnemo_significado: 'De repente, al acampar (屯), empieza a granizar y cada soldado se cubre la cabeza (頁).'
+  mnemo_significado: 'Al acampar (屯), el jefe se lleva las manos a la cabeza (頁) al ver el desorden y manda arreglar el campamento.'
   ejemplos: [[整頓, せいとん, orden; organización], [無頓着, むとんちゃく, despreocupado; indiferente]]
   notas: 'Casi siempre aparece en 整頓 (せいとん) y en la expresión 整理整頓 (せいりせいとん, orden y limpieza).'
   similares: [頑, 頒]
@@ -34,7 +34,7 @@
   motivo_lectura: 'なわ domina con claridad; じょう aparece casi solo en 縄文 (じょうもん, período Jōmon).'
   componentes: [糸, 电]
   semantico: 糸 (hilo)
-  mnemo_significado: 'Hilos (糸) de paja retorcidos en zigzag como un relámpago (电) forman una cuerda de paja.'
+  mnemo_significado: 'Hilos (糸) de paja retorcidos en zigzag como un relámpago (电) forman una soga.'
   ejemplos: [[縄, なわ, cuerda; soga], [縄跳び, なわとび, saltar la cuerda], [沖縄, おきなわ, Okinawa]]
   notas: 'La lectura on じょう aparece en 縄文 (じょうもん, período Jōmon). 縄張り (なわばり) es «territorio».'
   similares: [網, 綱]
@@ -197,7 +197,7 @@
   motivo_lectura: 'けい es la lectura de los compuestos (参詣, 造詣); もう(でる) se ve sobre todo en 初詣 y va en notas.'
   componentes: [言, 旨]
   semantico: 言 (decir)
-  mnemo_significado: 'Decir (言) ante el altar la idea principal (旨) de tus deseos: eso es visitar un santuario.'
+  mnemo_significado: 'Decir (言) ante el altar la idea principal (旨) de tus deseos: para eso vas a peregrinar al santuario.'
   ejemplos: [[参詣, さんけい, visita a un templo o santuario], [造詣, ぞうけい, conocimiento profundo]]
   notas: 'La palabra más conocida es 初詣 (はつもうで, primera visita del año a un santuario), con la kun もう(でる).'
   similares: [指, 脂, 旨]
@@ -322,14 +322,14 @@
   similares: [魂, 醜, 壊]
 
 践:
-  significado: practicar
-  aceptadas_extra: [poner en práctica]
+  significado: aplicar
+  aceptadas_extra: [poner en práctica, practicar]
   lectura: せん
   motivo_lectura: 'せん es la única lectura de uso común; la comparte con 浅 y 銭.'
   componentes: [足, 戋]
   fonetico: 戋 (セン)
   semantico: 足 (pie)
-  mnemo_significado: 'Dar el paso con el pie (足) aunque el camino sea de doble filo (戋): eso es poner en práctica.'
+  mnemo_significado: 'Dar el paso con el pie (足) aunque el camino sea de doble filo (戋): así consigues aplicar lo aprendido.'
   ejemplos: [[実践, じっせん, práctica; puesta en práctica], [実践的, じっせんてき, práctico]]
   similares: [浅, 銭, 残]
 
@@ -416,7 +416,7 @@
   componentes: [虍, 思]
   fonetico: 虍 (リョ)
   semantico: 思 (pensar)
-  mnemo_significado: 'Antes de entrar en la jaula del tigre (虍) hay que pensar (思) mucho y tener en cuenta cada detalle.'
+  mnemo_significado: 'Antes de entrar en la jaula del tigre (虍) hay que pensar (思) mucho y tomar en consideración cada detalle.'
   ejemplos: [[考慮, こうりょ, consideración], [配慮, はいりょ, atención; consideración], [遠慮, えんりょ, reserva; abstenerse por cortesía]]
   similares: [虜, 膚, 虚]
 
@@ -554,7 +554,7 @@
   motivo_lectura: 'こま es la única lectura de uso común.'
   componentes: [馬, 句]
   semantico: 馬 (caballo)
-  mnemo_significado: 'Un caballo (馬) tallado en madera con una frase (句) grabada en la base: es una pieza de juego.'
+  mnemo_significado: 'Un caballo (馬) tallado en madera con una frase (句) grabada en la base: es una ficha.'
   ejemplos: [[駒, こま, pieza (de shōgi); potro], [持ち駒, もちごま, pieza en reserva; recurso disponible]]
   similares: [駆, 句, 駐]
 

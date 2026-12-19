@@ -109,14 +109,14 @@
   similares: [期, 棋, 基]
 
 悼:
-  significado: sentir pena
+  significado: guardar duelo
   secundarios: [lamentar, condolencia]
-  aceptadas_extra: [llorar una pérdida, llorar a un difunto, guardar duelo]
+  aceptadas_extra: [llorar una pérdida, llorar a un difunto]
   lectura: とう
   motivo_lectura: 'とう es la lectura de los compuestos frecuentes (追悼, 哀悼); el verbo いた(む) es formal y poco usado.'
   componentes: [忄, 卓]
   semantico: 忄 (corazón)
-  mnemo_significado: 'Con el corazón (忄) apretado, la familia se reúne alrededor de la mesa (卓) donde está el retrato del abuelo para llorar una pérdida.'
+  mnemo_significado: 'Con el corazón (忄) apretado, la familia se reúne alrededor de la mesa (卓) donde está el retrato del abuelo para guardar duelo.'
   ejemplos: [[追悼, ついとう, homenaje póstumo; duelo], [哀悼, あいとう, condolencia]]
   notas: 'El verbo 悼む (いたむ, llorar la muerte de alguien) se escribe distinto de 痛む (いたむ, doler).'
   similares: [卓]
@@ -628,7 +628,7 @@
   lectura: れい
   motivo_lectura: 'れい es la lectura más frecuente (幽霊, 慰霊); りょう aparece en pocas palabras.'
   componentes: [雨, 一, 亚]
-  mnemo_significado: 'Bajo la lluvia (雨), solo uno (一) de los cirios arde en el candelero (亚) del altar para el espíritu de difunto.'
+  mnemo_significado: 'Bajo la lluvia (雨), solo uno (一) de los cirios arde en el candelero (亚) del altar para el fantasma.'
   ejemplos: [[幽霊, ゆうれい, fantasma], [霊, れい, espíritu; alma], [慰霊, いれい, homenaje a los difuntos]]
   notas: 'Con りょう: 悪霊 (あくりょう, espíritu maligno), 怨霊 (おんりょう, espíritu vengativo).'
   similares: [雲, 需]

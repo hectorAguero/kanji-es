@@ -179,9 +179,9 @@
   similares: [挙, 誉]
 
 練:
-  significado: entrenar
+  significado: practicar
   secundarios: [pulir]
-  aceptadas_extra: [practicar, práctica, entrenamiento, ejercitar, entrenarse]
+  aceptadas_extra: [entrenar, práctica, entrenamiento, ejercitar, entrenarse]
   lectura: れん
   motivo_lectura: 'れん es la lectura más productiva (練習, 訓練). ね(る) «amasar» no coincide con el significado principal y va en notas.'
   componentes: [糸, 東]
@@ -347,7 +347,7 @@
   componentes: [口, 曷]
   fonetico: 曷 (カツ)
   semantico: 口 (boca)
-  mnemo_significado: 'Con la boca (口) seca de sediento (曷), el maestro aún saca voz para reprender.'
+  mnemo_significado: 'Con la boca (口) seca de sediento (曷), el maestro aún saca voz para reñir.'
   ejemplos: [[恐喝, きょうかつ, extorsión; chantaje], [一喝, いっかつ, grito de reprimenda], [喝采, かっさい, aplauso; ovación]]
   similares: [渇, 褐, 掲]
 
@@ -495,7 +495,7 @@
   motivo_lectura: 'じく es la única lectura del kanji.'
   componentes: [車, 由]
   semantico: 車 (vehículo)
-  mnemo_significado: 'Las ruedas de un vehículo (車) giran por una razón (由): las atraviesa un eje de giro.'
+  mnemo_significado: 'Las ruedas de un vehículo (車) giran por una razón (由): las atraviesa un eje central.'
   ejemplos: [[軸, じく, eje], [車軸, しゃじく, eje (de las ruedas)], [掛け軸, かけじく, rollo colgante]]
   similares: [油, 抽, 袖]
 

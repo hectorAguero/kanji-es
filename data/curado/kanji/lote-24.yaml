@@ -21,7 +21,7 @@
   lectura: りん
   motivo_lectura: 'りん es la única lectura del kanji.'
   componentes: [厂, 里]
-  mnemo_significado: 'Bajo un acantilado (厂), en el mercado del poblado (里), una moneda tan pequeña solo vale una décima de sen.'
+  mnemo_significado: 'Bajo un acantilado (厂), en el mercado del poblado (里), una moneda tan pequeña solo vale una milésima de yen.'
   mnemo_lectura: Perder una moneda diminuta en un laberinto la vuelve imposible de hallar → りん.
   ejemplos: [[厘, りん, décima de sen; milésima], [九分九厘, くぶくりん, casi con certeza; casi seguro]]
   notas: 'Antigua unidad equivalente a una milésima parte (de un yen, de una unidad o de un porcentaje: 0,1 %). Hoy se ve en proporciones y en la expresión 九分九厘 (くぶくりん, casi con certeza).'
@@ -74,7 +74,7 @@
   motivo_lectura: 'すい es la más productiva en compuestos (遂行, 未遂); と(げる) es el verbo que expresa directamente «llevar a término».'
   componentes: [豕, ⻌]
   semantico: ⻌ (carretera)
-  mnemo_significado: 'Un jabalí (豕) decidido recorre toda la carretera (⻌) sin desviarse hasta llevar a término su viaje.'
+  mnemo_significado: 'Un jabalí (豕) decidido recorre toda la carretera (⻌) sin desviarse hasta cumplir su misión.'
   ejemplos: [[遂行, すいこう, ejecución; cumplimiento], [未遂, みすい, tentativa; intento fallido], [完遂, かんすい, realización completa]]
   ejemplos2: [[遂げる, とげる, lograr; llevar a término], [成し遂げる, なしとげる, conseguir; culminar]]
   notas: 'También se lee つい en el adverbio 遂に (ついに, finalmente; por fin).'
@@ -222,14 +222,14 @@
   similares: [難, 離, 集]
 
 訃:
-  significado: esquela
-  secundarios: [obituario]
+  significado: obituario
+  secundarios: [esquela]
   aceptadas_extra: [aviso de fallecimiento, noticia de muerte]
   lectura: ふ
   motivo_lectura: 'ふ es la única lectura en uso moderno (訃報).'
   componentes: [言, 卜]
   semantico: 言 (decir)
-  mnemo_significado: 'Al decir (言) unas palabras solemnes junto a una varita (卜) de incienso, se comunica un aviso de fallecimiento.'
+  mnemo_significado: 'Al decir (言) unas palabras solemnes junto a una varita (卜) de incienso, se lee un obituario.'
   ejemplos: [[訃報, ふほう, noticia de fallecimiento; obituario]]
   notas: 'Se emplea casi exclusivamente en 訃報 (ふほう).'
   similares: [計, 討, 赴]
@@ -790,7 +790,7 @@
   motivo_lectura: 'しゃく cubre prácticamente todo el uso moderno.'
   componentes: [酉, 勺]
   semantico: 酉 (vasija)
-  mnemo_significado: 'Sacas licor de la vasija (酉) con un cucharón (勺) para servir una bebida a los invitados.'
+  mnemo_significado: 'Sacas licor de la vasija (酉) con un cucharón (勺) para servir sake a los invitados.'
   ejemplos: [[晩酌, ばんしゃく, copa nocturna durante la cena], [媒酌, ばいしゃく, mediación matrimonial], [情状酌量, じょうじょうしゃくりょう, consideración de atenuantes]]
   notas: 'El verbo kun 酌む (くむ) significa «servir sake» y, en sentido figurado, «tener en cuenta» (気持ちを酌む).'
   similares: [約, 釣, 酔]

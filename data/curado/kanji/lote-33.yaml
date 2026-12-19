@@ -83,7 +83,7 @@
   motivo_lectura: 'がく domina con mucha diferencia (金額, 月額); ひたい «frente» es una palabra suelta y no coincide con el significado principal.'
   componentes: [客, 頁]
   semantico: 頁 (cabeza)
-  mnemo_significado: 'El cliente (客) se rasca la cabeza (頁) al ver en la cuenta una suma de dinero enorme.'
+  mnemo_significado: 'El cliente (客) se rasca la cabeza (頁) al ver en la cuenta un importe enorme.'
   ejemplos: [[金額, きんがく, importe; cantidad de dinero], [月額, げつがく, importe mensual], [巨額, きょがく, suma enorme]]
   notas: 'La palabra suelta 額 se lee がく (marco de un cuadro; importe) o ひたい (frente, parte de la cara).'
   similares: [客, 頭, 顔]
@@ -134,7 +134,7 @@
   lectura: ふん
   motivo_lectura: 'ふん es la lectura más frecuente (興奮, 奮闘); ふる(う) es un verbo literario.'
   componentes: [奞, 田]
-  mnemo_significado: 'Un ave grande (奞) aletea sobre el arrozal (田) y no para de entusiasmarse al ver tanto grano.'
+  mnemo_significado: 'Un ave grande (奞) aletea sobre el arrozal (田) y no para de animarse al ver tanto grano.'
   ejemplos: [[興奮, こうふん, excitación; entusiasmo], [奮闘, ふんとう, lucha esforzada], [奮起, ふんき, ánimo; levantarse con energía]]
   notas: 'Kun: 奮う (ふるう, animarse; mostrar con brío), 奮い立つ (ふるいたつ, armarse de valor). En 発奮 se lee はっぷん.'
   similares: [奪, 奨]
@@ -258,7 +258,7 @@
   componentes: [飠, 我]
   fonetico: 我 (ガ)
   semantico: 飠 (comida)
-  mnemo_significado: 'Sin comida (飠) para uno propio (我) ni para los suyos, alguien teme morir de hambre.'
+  mnemo_significado: 'Sin comida (飠) para mí (我) ni para los míos, toda la familia teme la hambruna.'
   ejemplos: [[飢餓, きが, hambruna; hambre], [餓死, がし, muerte por inanición]]
   notas: 'El kun 餓える (うえる) se escribe más a menudo 飢える.'
   similares: [飢, 我, 餌]
@@ -435,7 +435,7 @@
   motivo_lectura: 'ぜん es la única lectura usada (お膳, 配膳).'
   componentes: [月, 善]
   componentes_nombres: {月: carne}
-  mnemo_significado: 'Carne (月) bien cocinada por pura bondad (善) de la abuela, servida en una bandeja de comida.'
+  mnemo_significado: 'Por bondad (善), la abuela te deja la comida servida con la mejor carne (月).'
   ejemplos: [[膳, ぜん, mesita con comida; ración], [お膳, おぜん, bandeja de comida], [配膳, はいぜん, servir la mesa]]
   notas: 'También cuenta pares de palillos y tazones de arroz: 一膳 (いちぜん).'
   similares: [善, 繕]
@@ -602,7 +602,7 @@
   motivo_lectura: 'がん es la más productiva (願望, 出願); ねが(う) es el verbo básico (お願いします).'
   componentes: [原, 頁]
   semantico: 頁 (cabeza)
-  mnemo_significado: 'Desde lo más original (原) de tu ser inclinas la cabeza (頁) para pedir con fervor.'
+  mnemo_significado: 'Desde lo más original (原) de tu ser inclinas la cabeza (頁) para rogar.'
   mnemo_lectura: 'Pides con fervor que te salga una ganga → がん.'
   ejemplos: [[願望, がんぼう, deseo; aspiración], [念願, ねんがん, deseo largamente acariciado], [出願, しゅつがん, solicitud (formal)]]
   ejemplos2: [[願う, ねがう, desear; pedir], [願い, ねがい, deseo; petición], [お願い, おねがい, favor; petición]]

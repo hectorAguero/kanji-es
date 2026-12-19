@@ -4,9 +4,9 @@ Las secciones «Mazo completo» y «Council final» describen la versión 1.0 (2
 
 ## Respuestas breves (1.2.1)
 
-Cambiaron las palabras principales de 116 kanji y 2 componentes. Ninguna se alargó en caracteres. De las 104 que tenían tres palabras o más, 86 pasaron a una o dos. Las 18 restantes incluyen expresiones como «paso de montaña» (峠) y «a la deriva» (漂).
+Cambiaron las palabras principales de 114 kanji y 2 componentes. Ninguna se alargó en caracteres. De las 104 que tenían tres palabras o más, 87 pasaron a una o dos. Las 17 restantes incluyen expresiones como «paso de montaña» (峠) y «a la deriva» (漂).
 
-Se compararon las notas por ID con 1.2. El validador aceptó las 8.575 respuestas anteriores y 42 nuevas, también al quitar los signos diacríticos. Al importar 1.2 y luego 1.2.1 en la misma colección temporal de Anki, se conservaron los identificadores de las 2.495 notas y las 5.131 tarjetas, además del contador de repasos de la tarjeta de control de 方.
+Se compararon las notas por ID con 1.2. El validador aceptó las 8.575 respuestas anteriores y 40 nuevas, también al quitar los signos diacríticos. Al importar 1.2 y luego 1.2.1 en la misma colección temporal de Anki, se conservaron los identificadores de las 2.495 notas y las 5.131 tarjetas, además del contador de repasos de la tarjeta de control de 方.
 
 ## Español y progresión (1.2)
 

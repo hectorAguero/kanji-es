@@ -197,13 +197,13 @@
   similares: [逆]
 
 片:
-  significado: solo uno
-  secundarios: [fragmento]
-  aceptadas_extra: [un solo lado, un lado, uno de dos]
+  significado: fragmento
+  secundarios: [un solo lado]
+  aceptadas_extra: [un lado, uno de dos]
   lectura: かた
   motivo_lectura: かた domina en palabras cotidianas (片手, 片道); へん aparece en compuestos como 破片.
   componentes: []
-  mnemo_significado: Imagina un tronco partido a lo largo y quédate con una mitad. Tiene un borde recto a la izquierda y dos salientes a la derecha. De los dos lados queda solo uno.
+  mnemo_significado: Imagina un tronco partido a lo largo y quédate con una mitad. Tiene un borde recto a la izquierda y dos salientes a la derecha. Es un fragmento del tronco.
   ejemplos: [[片手, かたて, una sola mano], [片道, かたみち, solo ida], [片方, かたほう, uno de los dos]]
   notas: La on'yomi へん aparece en 破片 (はへん, fragmento) y suena ぺん en 断片 (だんぺん).
   similares: [版, 爪]

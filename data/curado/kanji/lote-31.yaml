@@ -48,7 +48,7 @@
   aceptadas_extra: [hasta el final]
   lectura: てつ
   componentes: [彳, 育, 攵]
-  mnemo_significado: 'Paso (彳) a paso, sin rendirte ante ningún golpe (攵) de mala suerte, te dedicas a criar (育) a tu hijo hasta el final.'
+  mnemo_significado: 'Paso (彳) a paso, sin rendirte ante ningún golpe (攵) de mala suerte, estudias a fondo cómo criar (育) a tu hijo.'
   ejemplos: [[徹夜, てつや, noche en vela; trasnochar], [徹底, てってい, minuciosidad; llevar a fondo], [冷徹, れいてつ, frío y calculador]]
   notas: 'Ante t suena てっ: 徹底 (てってい, a fondo), 徹底的 (てっていてき, minucioso).'
   similares: [撤, 徴]
@@ -415,7 +415,7 @@
   lectura: もち
   motivo_lectura: 'もち es la palabra suelta y la lectura más frecuente; la on へい/べい solo aparece en 煎餅 y va en notas.'
   componentes: [⻞, 并]
-  mnemo_significado: 'Granos de arroz machacados y amasados todos juntos (并) forman un alimento (⻞) elástico: el pastel de arroz.'
+  mnemo_significado: 'Granos de arroz machacados y amasados todos juntos (并) forman un alimento (⻞) elástico: el mochi, un pastel de arroz.'
   mnemo_lectura: Llevas un pastel de arroz en la mochila → もち.
   ejemplos: [[餅, もち, mochi; pastel de arroz], [尻餅, しりもち, caída de nalgas], [焼き餅, やきもち, celos; mochi asado]]
   notas: 'La on べい aparece en 煎餅 (せんべい, galleta de arroz).'
@@ -426,7 +426,7 @@
   lectura: る
   componentes: [王, 留]
   componentes_nombres: {王: joya}
-  mnemo_significado: 'Una joya (王) azul cuyo brillo puede permanecer (留) intacto durante siglos: el lapislázuli.'
+  mnemo_significado: 'Una joya (王) azul cuyo brillo puede quedarse (留) intacto durante siglos: el lapislázuli.'
   ejemplos: [[瑠璃, るり, lapislázuli], [浄瑠璃, じょうるり, jōruri (narración del teatro de títeres)]]
   similares: [留]
 
@@ -574,7 +574,7 @@
   aceptadas_extra: [interceptar, obstruir, interrumpir]
   lectura: しゃ
   componentes: [庶, ⻌]
-  mnemo_significado: 'La gente común (庶) se planta en medio de la carretera (⻌) para interceptar el paso.'
+  mnemo_significado: 'La gente común (庶) se planta en medio de la carretera (⻌) para bloquear el paso.'
   ejemplos: [[遮断, しゃだん, corte; bloqueo], [遮断機, しゃだんき, barrera (de paso a nivel)]]
   notas: 'La palabra kun es 遮る (さえぎる, tapar; interrumpir).'
   similares: [庶, 度, 席]

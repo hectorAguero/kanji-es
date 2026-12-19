@@ -49,7 +49,7 @@
   componentes: [彳, 余]
   semantico: 彳 (paso)
   fonetico: 余 (ジョ)
-  mnemo_significado: 'Con pasos (彳) cortos, dejando sobrar (余) el tiempo sin prisa, se avanza poco a poco.'
+  mnemo_significado: 'Con pasos (彳) cortos, dejando sobrar (余) el tiempo sin prisa, se avanza despacio.'
   ejemplos: [[徐々に, じょじょに, poco a poco; gradualmente], [徐行, じょこう, marcha lenta (de un vehículo)]]
   notas: 'La lectura kun おもむろに (徐に, pausadamente) suele escribirse en kana.'
   similares: [除, 叙, 途]
@@ -581,7 +581,7 @@
   lectura: さく
   motivo_lectura: 'さく es la lectura de uso común; las kun son literarias.'
   componentes: [木, 冊]
-  mnemo_significado: 'Postes de árbol (木) en fila, como los lomos de un tomo (冊) en la estantería: una cerca de postes.'
+  mnemo_significado: 'Postes de árbol (木) en fila, como los lomos de un tomo (冊) en la estantería: una valla.'
   mnemo_lectura: 'Sacude la valla para ver si los postes aguantan → さく.'
   ejemplos: [[柵, さく, cerca; valla]]
   similares: [冊]

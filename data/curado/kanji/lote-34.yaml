@@ -9,7 +9,7 @@
   lectura: か
   motivo_lectura: 'か es la única lectura del kanji.'
   componentes: [宀, 自, 分]
-  mnemo_significado: 'Bajo el tejado (宀) ya solo queda uno mismo (自) con su parte (分) de la casa: la familia es ahora un grupo reducido en número.'
+  mnemo_significado: 'Bajo el tejado (宀) ya solo queda uno mismo (自) con su parte (分) de la casa: la familia es ahora un grupo de pocos miembros.'
   ejemplos: [[寡黙, かもく, callado; taciturno], [寡占, かせん, oligopolio], [多寡, たか, cantidad (mucho o poco)]]
   notas: 'También en 寡婦 (かふ, viuda).'
 
@@ -144,7 +144,7 @@
   componentes: [言, 俞]
   fonetico: 俞 (ユ)
   semantico: 言 (decir)
-  mnemo_significado: 'Desde la canoa (俞), el maestro vuelve a decir (言) con calma lo que el alumno hizo mal: sabe amonestar sin gritar.'
+  mnemo_significado: 'Desde la canoa (俞), el maestro vuelve a decir (言) con calma lo que el alumno hizo mal: sabe aconsejar sin gritar.'
   ejemplos: [[教諭, きょうゆ, profesor (titulado)], [養護教諭, ようごきょうゆ, enfermero escolar]]
   notas: 'Kun: 諭す (さとす, hacer entrar en razón; amonestar con calma).'
   similares: [輸, 愉, 癒]
@@ -335,7 +335,7 @@
   lectura: し
   motivo_lectura: 'し es la única lectura; prácticamente solo aparece en 真摯.'
   componentes: [執, 手]
-  mnemo_significado: 'Llevar a cabo (執) cada tarea con la propia mano (手) y sin atajos es lo propio de alguien sincero.'
+  mnemo_significado: 'Realizar (執) cada tarea con la propia mano (手) y sin atajos es lo propio de alguien sincero.'
   ejemplos: [[真摯, しんし, sincero; serio]]
   similares: [執, 撃, 摩]
 
@@ -521,7 +521,7 @@
   lectura: ほん
   motivo_lectura: 'ほん domina gracias a 翻訳; los verbos ひるがえ(る/す) no son vocabulario básico y se dejan en las notas.'
   componentes: [番, 羽]
-  mnemo_significado: 'Por turno (番), cada pluma (羽) del ala se agita al viento hasta dar la vuelta.'
+  mnemo_significado: 'Por turno (番), cada pluma (羽) del ala se agita al viento hasta voltear el ala.'
   ejemplos: [[翻訳, ほんやく, traducción], [翻案, ほんあん, adaptación (de una obra)], [翻弄, ほんろう, zarandear; juguetear con]]
   notas: 'Kun: 翻る (ひるがえる, ondear; darse la vuelta) y 翻す (ひるがえす, dar la vuelta; cambiar de opinión).'
   similares: [番, 審]
@@ -533,7 +533,7 @@
   lectura: ふ
   motivo_lectura: 'ふ es la lectura del kanji; tras cambio de sonido suena ぷ (月賦).'
   componentes: [貝, 武]
-  mnemo_significado: 'El jefe militar (武) exige conchas (貝) a cada aldea: es su manera de imponer un pago.'
+  mnemo_significado: 'El jefe militar (武) exige conchas (貝) a cada aldea: cada una paga su cuota.'
   ejemplos: [[賦課, ふか, imposición (de un tributo)], [月賦, げっぷ, pago a plazos mensual], [天賦, てんぷ, don natural]]
   similares: [武, 賊]
 
@@ -619,7 +619,7 @@
   motivo_lectura: 'かま es la palabra «horno de cerámica» y el uso más frecuente; よう solo aparece en 窯業 y se deja en las notas.'
   componentes: [穴, 羔]
   semantico: 穴 (agujero)
-  mnemo_significado: 'Un agujero (穴) excavado en la ladera da tanto calor que podría asar un cordero (羔): es un horno alfarero.'
+  mnemo_significado: 'Un agujero (穴) excavado en la ladera da tanto calor que podría asar un cordero (羔): es un horno cerámico.'
   ejemplos: [[窯, かま, horno (de cerámica)], [窯元, かまもと, taller de cerámica; alfarero]]
   notas: 'La on よう aparece en 窯業 (ようぎょう, industria cerámica). No confundir con 鎌 (かま, hoz) ni con 釜 (かま, olla).'
   similares: [窓, 羊]
@@ -704,7 +704,7 @@
   componentes: [貝, 曽]
   fonetico: 曽 (ゾウ)
   semantico: 貝 (concha)
-  mnemo_significado: 'En otro tiempo (曽), la gente mostraba su aprecio al regalar conchas (貝) brillantes.'
+  mnemo_significado: 'Tiempo atrás (曽), la gente mostraba su aprecio al regalar conchas (貝) brillantes.'
   ejemplos: [[寄贈, きぞう, donación], [贈呈, ぞうてい, entrega (de un premio u obsequio)], [贈与, ぞうよ, donación (legal)]]
   ejemplos2: [[贈る, おくる, regalar; obsequiar], [贈り物, おくりもの, regalo]]
   notas: 'おくる también se escribe 送る (enviar); 贈る es enviar como regalo.'
