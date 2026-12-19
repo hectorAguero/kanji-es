@@ -1,4 +1,5 @@
 """Importa la estable y la beta en la misma colección y compara las notas y el progreso."""
+import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -12,7 +13,9 @@ def main():
         db = str(Path(tmp) / "beta.anki2")
         stable = ROOT / "dist/kanji-es.apkg"
         beta = ROOT / "build/kanji-es-beta.apkg"
-        for package in (stable, beta):
+        previous = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else None
+        packages = [stable, previous, beta] if previous else [stable, beta]
+        for package in packages:
             col = Collection(db)
             try:
                 col.import_anki_package(ImportAnkiPackageRequest(
@@ -32,6 +35,22 @@ def main():
                     new = set(col.find_cards('deck:"Kanji ES Beta"'))
                     assert len(new) == 5131 and not ids.intersection(new)
                     assert len(col.find_notes("")) == 4990
+                    if package == previous:
+                        beta_ids = new
+                        beta_notes = set(col.find_notes('deck:"Kanji ES Beta"'))
+                        control = col.get_card(min(new))
+                        control.reps = 12
+                        col.update_card(control)
+                        control_id = control.id
+                    elif previous:
+                        assert new == beta_ids and col.get_card(control_id).reps == 12
+                        assert beta_notes == set(col.find_notes('deck:"Kanji ES Beta"'))
+                    if package == beta:
+                        sample_id = col.find_notes('deck:"Kanji ES Beta" Kanji:語')[0]
+                        meaning = next(c for c in col.get_note(sample_id).cards() if c.ord == 0)
+                        assert 'class="kb-data"' in meaning.question()
+                        assert 'Fonético:' in meaning.answer().split('<details')[0]
+                        assert '.kb-icon' in meaning.note_type()['css']
                     for name in ("Kanji ES", "Kanji ES Beta"):
                         notes = col.find_notes(f'deck:"{name}"')
                         assert len(notes) == 2495

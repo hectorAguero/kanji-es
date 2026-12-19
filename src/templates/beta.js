@@ -11,16 +11,26 @@
   var paths = data.map(function (part) {
     var path = document.createElementNS(ns, 'path');
     path.setAttribute('d', part.slice(1));
-    path.setAttribute('class', 'kb-c' + part[0]);
+    if (button) path.setAttribute('class', 'kb-c' + part[0]);
     svg.appendChild(path);
     return path;
   });
   if (!data[0] || !svg.createSVGRect) return;
   glyph.parentNode.insertBefore(svg, glyph);
   glyph.classList.add('kb-original');
+  if (!button) return; // El anverso conserva el mismo dibujo en blanco.
   var chips = root.querySelectorAll('.kz-c');
   if (palette.length === chips.length) {
-    for (var i = 0; i < chips.length; i++) chips[i].classList.add('kb-c' + palette[i]);
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].classList.add('kb-c' + palette[i]);
+      var img = chips[i].querySelector('.kz-cimg');
+      if (img && window.CSS && CSS.supports('filter', 'drop-shadow(32px 0 currentColor)')) {
+        var frame = document.createElement('span');
+        frame.className = 'kb-icon';
+        img.parentNode.insertBefore(frame, img);
+        frame.appendChild(img);
+      }
+    }
   }
   // También marcar las referencias literales de la historia sin reinterpretar su HTML.
   var story = root.querySelector('[data-sec="m-mnemo"] .kz-mnemo');
