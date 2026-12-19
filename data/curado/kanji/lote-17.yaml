@@ -89,7 +89,7 @@
   mnemo_significado: 'El mango de la lanza (矛) está hecho de un árbol (木) joven que se dobla sin romperse: es flexible.'
   ejemplos: [[柔道, じゅうどう, judo], [柔軟, じゅうなん, flexible; elástico], [優柔不断, ゆうじゅうふだん, indeciso]]
   ejemplos2: [[柔らかい, やわらかい, blando; suave; flexible], [柔らか, やわらか, blando; tierno]]
-  notas: 'Diferénciese de 軟 (やわらかい, blando), que se usa sobre todo para materiales. En 柔和 (にゅうわ, apacible) se lee にゅう.'
+  notas: 'No lo confundas con 軟 (やわらかい, blando), que se usa sobre todo para materiales. En 柔和 (にゅうわ, apacible) se lee にゅう.'
   similares: [矛, 務]
 
 拓:
@@ -149,7 +149,7 @@
   lectura: すい
   motivo_lectura: 'すい cubre casi todo el uso (推進, 推薦).'
   componentes: [扌, 隹]
-  mnemo_significado: 'Con la mano (扌) empujas con suavidad al pajarito (隹) fuera del nido para impulsar su primer vuelo.'
+  mnemo_significado: 'Con la mano (扌) empujas con suavidad al pájaro (隹) fuera del nido para impulsar su primer vuelo.'
   ejemplos: [[推進, すいしん, impulso; promoción], [推薦, すいせん, recomendación], [推測, すいそく, conjetura; suposición]]
   notas: 'El verbo kun 推す (おす) significa «recomendar, apoyar» (a un candidato).'
   similares: [準, 唯, 維]
@@ -199,7 +199,7 @@
   lectura: おれ
   motivo_lectura: 'おれ es la única lectura en uso.'
   componentes: [亻, 奄]
-  mnemo_significado: 'Una persona (亻) que va de grandullón (奄) se señala el pecho al hablar: es el yo coloquial de los tipos duros.'
+  mnemo_significado: 'Una persona (亻) se cree un gigante (奄) y se señala el pecho al gritar «¡yo!».'
   mnemo_lectura: 'El cocinero presume: «Yo le pongo orégano a todo» → おれ.'
   ejemplos: [[俺, おれ, yo (coloquial y masculino)], [俺たち, おれたち, nosotros (coloquial)]]
   notas: 'Pronombre masculino e informal; con desconocidos o en público suena brusco.'
@@ -380,7 +380,7 @@
   lectura: きょう
   motivo_lectura: 'きょう es la más frecuente (郷里, 郷土).'
   componentes: [乡, 艮, ⻏]
-  mnemo_significado: 'Una culebrilla (乡) de camino lleva hasta la aldea (⻏) donde espera tu abuelo terco (艮): tu tierra natal.'
+  mnemo_significado: 'Un camino en forma de serpiente (乡) lleva hasta la aldea (⻏) donde espera tu abuelo terco (艮): tu tierra natal.'
   ejemplos: [[郷里, きょうり, pueblo natal], [郷土, きょうど, tierra natal; región de origen], [郷愁, きょうしゅう, nostalgia]]
   notas: '故郷 se lee ふるさと (también こきょう), «tierra natal». En 水郷 (すいごう, paraje junto al agua) se lee ごう.'
   similares: [響]
@@ -429,7 +429,7 @@
   motivo_lectura: 'だつ/だっ es la más productiva (脱出, 脱税); ぬ(ぐ) es el verbo básico «quitarse (ropa)».'
   componentes: [月, 兌]
   componentes_nombres: {月: carne}
-  mnemo_significado: 'Un diablillo (兌) muda la carne (月) vieja como una serpiente su piel, para desprenderse de ella.'
+  mnemo_significado: 'Un diablo (兌) muda la carne (月) vieja como una serpiente su piel, para desprenderse de ella.'
   ejemplos: [[脱出, だっしゅつ, huida; escape], [脱税, だつぜい, evasión de impuestos], [離脱, りだつ, separación; retirada]]
   ejemplos2: [[脱ぐ, ぬぐ, quitarse (ropa o zapatos)], [脱ぎ捨てる, ぬぎすてる, quitarse y dejar tirado]]
   notas: 'Se lee だっ en 脱出 (だっしゅつ, huida) y 脱退 (だったい, retirada). En 脱炭素 (だつたんそ, descarbonización) conserva だつ. 脱げる (ぬげる) significa «salirse» o «caerse», dicho de una prenda o un zapato.'
@@ -679,7 +679,7 @@
 描:
   significado: dibujar
   secundarios: [describir, retratar]
-  aceptadas_extra: [pintar, trazar]
+  aceptadas_extra: [dibujo, pintar, trazar]
   lectura: びょう
   lectura2: えが.く
   motivo_lectura: 'びょう aparece en compuestos (描写) y la comparte con 苗 y 猫; えが(く) es el verbo «dibujar, describir».'
@@ -749,6 +749,7 @@
 閉:
   significado: cerrar
   secundarios: [clausurar]
+  aceptadas_extra: [cierre]
   lectura: へい
   lectura2: し.める
   motivo_lectura: 'へい es la más productiva (閉店, 閉会); し(める) es el verbo básico «cerrar».'

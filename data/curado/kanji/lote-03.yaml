@@ -105,7 +105,7 @@
   componentes: [毋]
   origen: Pictograma de una mujer con dos puntos en el pecho.
   mnemo_significado: 'Parecido a 毋 (madre), pero en vez del trazo que lo atraviesa lleva dos puntos: el pecho que alimenta al bebé. Es una madre.'
-  mnemo_lectura: Un bonito abrazo para tu madre → ぼ.
+  mnemo_lectura: Mi madre guarda un botón en el bolsillo → ぼ.
   ejemplos: [[祖母, そぼ, abuela], [父母, ふぼ, padre y madre], [母校, ぼこう, antigua escuela; alma máter]]
   ejemplos2: [[母, はは, madre], [母親, ははおや, madre], [母の日, ははのひ, Día de la Madre]]
   notas: 'En trato respetuoso o familiar se dice お母さん (おかあさん, mamá).'
@@ -126,6 +126,7 @@
 交:
   significado: intercambiar
   secundarios: [mezclar, cruzar]
+  aceptadas_extra: [intercambio]
   lectura: こう
   motivo_lectura: こう es con mucho la lectura más productiva en compuestos.
   componentes: [亠, 父]
@@ -226,7 +227,7 @@
 支:
   significado: apoyar
   secundarios: [sostener, sucursal]
-  aceptadas_extra: [respaldar]
+  aceptadas_extra: [apoyo, respaldar]
   lectura: し
   motivo_lectura: し es con mucho la lectura más frecuente en compuestos.
   componentes: [十, 又]
@@ -264,6 +265,7 @@
 受:
   significado: recibir
   secundarios: [aceptar]
+  aceptadas_extra: [recepción]
   lectura: じゅ
   lectura2: う.ける
   motivo_lectura: じゅ domina en compuestos (受験, 受信); う(ける) es un verbo muy frecuente de nivel básico.
@@ -290,7 +292,7 @@
 吉:
   significado: buena suerte
   secundarios: [buen augurio]
-  aceptadas_extra: [buena fortuna]
+  aceptadas_extra: [suerte, buena fortuna]
   lectura: きち
   motivo_lectura: きち/きっ es la lectura más productiva en palabras de buen augurio; きつ aparece en 不吉.
   componentes: [士, 口]
@@ -423,7 +425,7 @@
   lectura: しょ
   motivo_lectura: しょ cubre prácticamente todo el vocabulario frecuente.
   componentes: [夂, 几]
-  mnemo_significado: Aunque lleguen con los pies cansados (夂), alguien se sienta a la mesita (几) para resolver asuntos y encargarse.
+  mnemo_significado: Aunque lleguen con los pies cansados (夂), alguien se sienta a la mesa (几) para resolver asuntos y encargarse.
   ejemplos: [[処理, しょり, procesamiento; gestión], [処分, しょぶん, eliminación; sanción], [処置, しょち, medida; tratamiento]]
   similares: [外, 格]
 
@@ -479,6 +481,7 @@
 書:
   significado: escribir
   secundarios: [escrito, documento]
+  aceptadas_extra: [escritura]
   lectura: しょ
   lectura2: か.く
   motivo_lectura: しょ es la lectura on más productiva (辞書, 書店); か(く) «escribir» es un verbo básico N5.
@@ -592,7 +595,7 @@
 始:
   significado: empezar
   secundarios: [inicio]
-  aceptadas_extra: [comenzar, iniciar]
+  aceptadas_extra: [comienzo, comenzar, iniciar]
   lectura: し
   lectura2: はじ.める
   motivo_lectura: し es la lectura on más productiva (開始, 年始); はじ(める) «empezar» es un verbo básico N5/N4.
@@ -605,6 +608,7 @@
 存:
   significado: existir
   secundarios: [conservar, saber]
+  aceptadas_extra: [existencia]
   lectura: そん
   motivo_lectura: そん y su variante sonora ぞん cubren todo el vocabulario frecuente del kanji.
   componentes: [亻, 子]
@@ -746,6 +750,7 @@
 住:
   significado: residir
   secundarios: [vivir, habitar]
+  aceptadas_extra: [residencia]
   lectura: じゅう
   lectura2: す.む
   motivo_lectura: じゅう es la lectura on más productiva (住所, 住民); す(む) «vivir; residir» es un verbo básico N5.

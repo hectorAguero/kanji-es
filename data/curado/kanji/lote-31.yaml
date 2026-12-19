@@ -85,7 +85,7 @@
   aceptadas_extra: [ojeada]
   lectura: らん
   componentes: [臣, 𠂉, 見]
-  mnemo_significado: 'El súbdito (臣), con su sombrerito (𠂉), se asoma a ver (見) el paisaje y le echa un vistazo.'
+  mnemo_significado: 'El súbdito (臣), con su sombrero (𠂉), se asoma a ver (見) el paisaje y le echa un vistazo.'
   ejemplos: [[展覧会, てんらんかい, exposición], [一覧, いちらん, lista; vistazo general], [ご覧, ごらん, (honorífico) mirar; vea usted]]
   notas: 'ご覧ください (ごらんください) es la forma cortés de «mire; vea». 博覧会 (はくらんかい) es «feria; exposición universal».'
   similares: [監, 賢]
@@ -128,7 +128,7 @@
 慄:
   significado: estremecerse
   secundarios: [temblar de miedo]
-  aceptadas_extra: [estremecimiento]
+  aceptadas_extra: [temblar, estremecimiento]
   lectura: りつ
   componentes: [忄, 栗]
   mnemo_significado: 'El corazón (忄) da un vuelco al pisar descalzo una castaña (栗) con púas, y todo el cuerpo empieza a estremecerse.'
@@ -173,7 +173,7 @@
 壊:
   significado: destruir
   secundarios: [romper]
-  aceptadas_extra: [demoler]
+  aceptadas_extra: [destrucción, demoler]
   lectura: かい
   lectura2: こわ.す
   motivo_lectura: 'かい es la más productiva en compuestos (破壊, 崩壊); こわ(す) «romper, destruir» es vocabulario básico.'
@@ -197,7 +197,7 @@
 燃:
   significado: arder
   secundarios: [quemarse]
-  aceptadas_extra: [prender, encenderse]
+  aceptadas_extra: [combustión, prender, encenderse]
   lectura: ねん
   lectura2: も.える
   motivo_lectura: 'ねん es la más productiva en compuestos (燃料, 燃焼); も(える) «arder» es vocabulario básico. 然 da ねん en ambos kanji.'
@@ -262,7 +262,7 @@
 操:
   significado: manipular
   secundarios: [manejar, operar]
-  aceptadas_extra: [maniobrar]
+  aceptadas_extra: [manipulación, maniobrar]
   lectura: そう
   motivo_lectura: 'そう es la lectura más frecuente (操作, 体操). 喿 da そう también en 繰 y 燥.'
   componentes: [扌, 喿]
@@ -275,7 +275,7 @@
 獲:
   significado: capturar
   secundarios: [obtener, cazar]
-  aceptadas_extra: [atrapar, apresar]
+  aceptadas_extra: [captura, atrapar, apresar]
   lectura: かく
   motivo_lectura: 'かく es la lectura de casi todas las palabras (獲得). 蒦 da かく también en 穫.'
   componentes: [⺨, 蒦]
@@ -304,7 +304,7 @@
   lectura: ぎ
   motivo_lectura: 'ぎ es la lectura más frecuente (戯曲, 遊戯); たわむ(れる) es una palabra culta y va en notas.'
   componentes: [虚, 戈]
-  mnemo_significado: 'El actor blande una alabarda (戈) de cartón en un duelo vano (虚): no pelea, solo quiere bromear.'
+  mnemo_significado: 'El actor blande una lanza (戈) de cartón en un duelo vano (虚): no pelea, solo quiere bromear.'
   ejemplos: [[戯曲, ぎきょく, obra de teatro; drama], [遊戯, ゆうぎ, juego; diversión], [戯画, ぎが, caricatura]]
   notas: 'La palabra kun es 戯れる (たわむれる, juguetear; bromear): 戯れ (たわむれ, broma; juego).'
   similares: [虚, 劇]
@@ -443,7 +443,7 @@
 聴:
   significado: escuchar atentamente
   secundarios: [oír con atención]
-  aceptadas_extra: [escuchar con atención]
+  aceptadas_extra: [escuchar, escuchar con atención]
   lectura: ちょう
   componentes: [耳, 十, 罒, 心]
   mnemo_significado: 'La oreja (耳) atenta, diez (十) redes (罒) para atrapar cada sonido y todo el corazón (心) puesto: así es escuchar atentamente.'
@@ -563,7 +563,7 @@
   motivo_lectura: 'えい es la lectura de los compuestos (鋭利, 精鋭); するど(い) solo tiene una palabra frecuente y va en notas.'
   componentes: [金, 兌]
   componentes_nombres: {金: metal}
-  mnemo_significado: 'El metal (金) que el diablillo (兌) lima sin descanso queda brillante y afilado.'
+  mnemo_significado: 'El metal (金) que el diablo (兌) lima sin descanso queda brillante y afilado.'
   ejemplos: [[鋭利, えいり, afilado; cortante], [精鋭, せいえい, élite; los mejores], [新鋭, しんえい, joven promesa; de última generación]]
   notas: 'La palabra kun es 鋭い (するどい, afilado; agudo), muy frecuente.'
   similares: [税, 説, 脱]
@@ -614,10 +614,10 @@
 蔑:
   significado: menospreciar
   secundarios: [despreciar]
-  aceptadas_extra: [desdeñar]
+  aceptadas_extra: [desprecio, desdeñar]
   lectura: べつ
   componentes: [艹, 罒, 戍]
-  mnemo_significado: 'El centinela (戍) mira por la red (罒) a quien duerme sobre la hierba (艹) y empieza a menospreciar su pereza.'
+  mnemo_significado: 'El guardia (戍) mira por la red (罒) a quien duerme sobre la hierba (艹) y empieza a menospreciar su pereza.'
   ejemplos: [[軽蔑, けいべつ, desprecio], [侮蔑, ぶべつ, desprecio; menosprecio], [蔑視, べっし, menosprecio; discriminación]]
   notas: 'La palabra kun es 蔑む (さげすむ, despreciar).'
 

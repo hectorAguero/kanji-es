@@ -73,7 +73,7 @@
   lectura: かん
   motivo_lectura: 'かん es la única lectura del kanji.'
   componentes: [臣, 𠂉, 皿]
-  mnemo_significado: 'Un súbdito (臣) con sombrerito (𠂉) se inclina sobre un plato (皿) de agua; la raya bajo el sombrerito es su mirada fija en el reflejo del patio: está de vigilancia.'
+  mnemo_significado: 'Un súbdito (臣) con sombrero (𠂉) se inclina sobre un plato (皿) de agua; la raya bajo el sombrero es su mirada fija en el reflejo del patio: está de vigilancia.'
   mnemo_lectura: 'Para no dormirse durante la guardia, el vigilante canta una canción → かん.'
   ejemplos: [[監督, かんとく, director (de cine); entrenador], [監視, かんし, vigilancia; supervisión], [監禁, かんきん, encierro forzoso; reclusión]]
   similares: [覧, 艦, 鑑]
@@ -175,7 +175,7 @@
   motivo_lectura: 'がけ es la palabra «acantilado»; がい aparece en compuestos como 断崖.'
   componentes: [山, 厓]
   semantico: 山 (montaña)
-  mnemo_significado: 'En la montaña (山) se abre un despeñadero (厓): una pared de roca vertical, un acantilado.'
+  mnemo_significado: 'En la montaña (山) se abre un barranco (厓): una pared de roca vertical, un acantilado.'
   ejemplos: [[崖, がけ, acantilado; precipicio], [崖崩れ, がけくずれ, desprendimiento de tierras]]
   ejemplos2: [[断崖, だんがい, acantilado; precipicio], [断崖絶壁, だんがいぜっぺき, precipicio escarpado]]
   similares: [涯]
@@ -277,7 +277,7 @@
 貸:
   significado: prestar
   secundarios: [alquilar]
-  aceptadas_extra: [dejar prestado, arrendar]
+  aceptadas_extra: [préstamo, dejar prestado, arrendar]
   lectura: か.す
   lectura2: たい
   motivo_lectura: 'か(す) «prestar» es vocabulario básico; たい aparece en compuestos como 賃貸 y 貸借. 代 da たい también en 袋.'
@@ -475,7 +475,7 @@
 挫:
   significado: frustrar
   secundarios: [torcer, desanimarse]
-  aceptadas_extra: [frustrarse, malograr]
+  aceptadas_extra: [frustración, frustrarse, malograr]
   lectura: ざ
   motivo_lectura: 'ざ es la única lectura en uso.'
   componentes: [扌, 坐]
@@ -646,7 +646,7 @@
   lectura2: しょく
   motivo_lectura: 'かざ(る) «decorar» es la palabra más frecuente; しょく es la on de compuestos como 装飾.'
   componentes: [飠, 𠂉, 巾]
-  mnemo_significado: 'Junto a la comida (飠) se tiende un paño (巾) bordado y se pone un sombrerito (𠂉) de papel para decorar la mesa de fiesta.'
+  mnemo_significado: 'Junto a la comida (飠) se tiende un paño (巾) bordado y se pone un sombrero (𠂉) de papel para decorar la mesa de fiesta.'
   ejemplos: [[飾る, かざる, decorar; adornar], [飾り, かざり, adorno; decoración], [首飾り, くびかざり, collar]]
   ejemplos2: [[装飾, そうしょく, decoración; ornamento], [服飾, ふくしょく, indumentaria; moda]]
   similares: [飯, 飼, 飲]
@@ -722,7 +722,7 @@
   lectura: じゅん
   motivo_lectura: 'じゅん es la única lectura en uso.'
   componentes: [冫, 隹]
-  mnemo_significado: 'Un pajarito (隹) espera sobre el hielo (冫) al lado del jefe: aún es solo su adjunto.'
+  mnemo_significado: 'Un pájaro (隹) espera sobre el hielo (冫) al lado del jefe: aún es solo su adjunto.'
   ejemplos: [[批准, ひじゅん, ratificación (de un tratado)], [准将, じゅんしょう, comodoro; general de brigada], [准教授, じゅんきょうじゅ, profesor asociado]]
   notas: 'Funciona como prefijo «semi-, adjunto»: 准看護師 (じゅんかんごし, enfermero auxiliar).'
   similares: [準, 推, 唯]

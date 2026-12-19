@@ -69,6 +69,7 @@
 入:
   significado: entrar
   secundarios: [meter, introducir]
+  aceptadas_extra: [entrada]
   lectura: にゅう
   lectura2: はい.る
   motivo_lectura: 'にゅう es la más productiva (入学, 収入). はい(る) es el verbo básico «entrar».'
@@ -82,6 +83,7 @@
 出:
   significado: salir
   secundarios: [sacar]
+  aceptadas_extra: [salida]
   lectura: しゅつ
   lectura2: で.る
   motivo_lectura: 'しゅつ/しゅっ es la lectura on más productiva (出発, 出身). で(る) es el verbo básico «salir».'
@@ -108,22 +110,25 @@
 方:
   significado: dirección
   secundarios: [lado, manera]
+  aceptadas_extra: [forma, modo]
   lectura: ほう
-  motivo_lectura: 'ほう/ぽう es la más productiva (方法, 一方).'
+  lectura2: かた
+  motivo_lectura: ほう aparece en 方法 y cambia a ぽう en 一方. La terminación 〜方 (かた) permite preguntar cómo hacer algo.
   componentes: [亠]
   mnemo_significado: 'Bajo un gorro (亠), una figura estira el brazo hacia un lado para indicar la dirección.'
   ejemplos: [[方法, ほうほう, método], [地方, ちほう, región], [一方, いっぽう, por otra parte]]
-  notas: '〜方 (かた) significa «manera de»: 読み方 (よみかた, manera de leer). Suena がた en 夕方 (ゆうがた, atardecer). あの方 (あのかた) es una forma respetuosa de decir «esa persona».'
+  ejemplos2: [[読み方, よみかた, forma de leer], [使い方, つかいかた, modo de uso], [書き方, かきかた, forma de escribir]]
+  notas: 'Tras la forma del verbo sin ます, 〜方 (かた) indica la manera de hacer algo. En 夕方 (ゆうがた, atardecer) suena がた. あの方 (あのかた) es una forma respetuosa de decir «esa persona».'
   similares: [万]
 
 会:
   significado: reunión
   secundarios: [encontrarse, asociación]
-  aceptadas_extra: [encuentro]
+  aceptadas_extra: [reunirse, encuentro]
   lectura: かい
   motivo_lectura: 'かい es con mucho la más frecuente (会社, 会議); el verbo あ(う) «verse con alguien» va en las notas.'
   componentes: [人, 云]
-  mnemo_significado: 'Una persona (人) abre los brazos como un tejado y debajo se forma una nubecilla (云) de voces: es una reunión.'
+  mnemo_significado: 'Una persona (人) abre los brazos como un tejado y debajo se forma una nube (云) de voces: es una reunión.'
   ejemplos: [[会社, かいしゃ, empresa], [会議, かいぎ, reunión; conferencia], [社会, しゃかい, sociedad]]
   notas: 'El verbo 会う (あう) significa «verse con alguien»: 出会い (であい, encuentro). En compuestos かい puede sonar がい: 株式会社 (かぶしきがいしゃ, sociedad anónima).'
   similares: [今, 合]
@@ -174,7 +179,7 @@
   componentes: [冂, 人]
   mnemo_significado: 'Una persona (人) se mete bajo la portería (冂): ya está dentro.'
   ejemplos: [[案内, あんない, guía; orientación], [内容, ないよう, contenido], [国内, こくない, nacional; dentro del país]]
-  notas: 'La kun うち (dentro) aparece en 内側 (うちがわ, lado interior). Diferénciese de 肉 (carne), que lleva dos 人 dentro.'
+  notas: 'La kun うち (dentro) aparece en 内側 (うちがわ, lado interior). No lo confundas con 肉 (carne), que lleva dos 人 dentro.'
   similares: [肉, 円]
 
 立:
@@ -202,7 +207,7 @@
   mnemo_lectura: '¿Me miras a los ojos? → め.'
   ejemplos: [[目, め, ojo], [目玉, めだま, globo ocular], [役目, やくめ, función; papel]]
   ejemplos2: [[目的, もくてき, objetivo], [注目, ちゅうもく, atención], [科目, かもく, asignatura]]
-  notas: 'Como sufijo, 〜目 (め) indica orden: 二つ目 (ふたつめ, el segundo). Diferénciese de 日 (día), que solo tiene una raya dentro.'
+  notas: 'Como sufijo, 〜目 (め) indica orden: 二つ目 (ふたつめ, el segundo). Cuenta las rayas interiores. 目 tiene dos y 日 (día) solo una.'
   similares: [日, 自, 月]
 
 田:
@@ -262,7 +267,7 @@
   lectura2: あと
   motivo_lectura: 'ご es la más frecuente en compuestos (午後, 最後); あと «después» es la palabra suelta. こう, también frecuente, va en las notas.'
   componentes: [彳, 幺, 夂]
-  mnemo_significado: Un hilillo (幺) enredado en los pies cansados (夂) te obliga a ir paso (彳) a paso. Todos llegan primero y tú llegas después.
+  mnemo_significado: Un hilo (幺) enredado en los pies cansados (夂) te obliga a ir paso (彳) a paso. Todos llegan primero y tú llegas después.
   ejemplos: [[午後, ごご, tarde (p. m.)], [最後, さいご, final; último], [今後, こんご, de ahora en adelante]]
   ejemplos2: [[後, あと, después; luego], [後回し, あとまわし, dejar para después]]
   notas: 'También こう: 後半 (こうはん, segunda mitad), 後輩 (こうはい, compañero más joven). うし(ろ) significa «detrás»: 後ろ (うしろ).'
@@ -271,6 +276,7 @@
 学:
   significado: estudio
   secundarios: [aprendizaje, ciencia]
+  aceptadas_extra: [aprender, estudiar]
   lectura: がく
   motivo_lectura: 'がく/がっ es prácticamente la única lectura en uso; まな(ぶ) va en las notas.'
   componentes: [⺍, 冖, 子]
@@ -295,13 +301,13 @@
 用:
   significado: uso
   secundarios: [utilidad, recado]
-  aceptadas_extra: [utilización]
+  aceptadas_extra: [usar, utilizar, emplear, utilización]
   lectura: よう
   motivo_lectura: 'よう es prácticamente la única lectura en uso; もち(いる) aparece solo en 用いる.'
   componentes: []
   mnemo_significado: 'Un cajón de madera con un asa y dos divisiones para guardar herramientas. Los bordes están gastados por el uso.'
   ejemplos: [[利用, りよう, uso; utilización], [用意, ようい, preparación], [用事, ようじ, recado; asunto]]
-  notas: '用いる (もちいる) significa «utilizar». Diferénciese de 月 (luna): en 用 el trazo vertical del centro baja hasta abajo.'
+  notas: '用いる (もちいる) significa «utilizar». La línea vertical del centro distingue 用 de 月 (luna).'
   similares: [月, 角]
 
 長:
@@ -329,15 +335,14 @@
   similares: [下, 木]
 
 以:
-  significado: a partir de
-  secundarios: [por medio de]
-  aceptadas_extra: [desde]
+  significado: desde
+  secundarios: [a partir de, por medio de]
   lectura: い
   motivo_lectura: 'い es prácticamente la única lectura en uso.'
   componentes: [丶, 人]
-  mnemo_significado: 'Una persona (人) deja caer un punto (丶) de pintura en el suelo para marcar dónde empieza el camino. La señal dice «a partir de».'
+  mnemo_significado: 'Una persona (人) deja caer un punto (丶) de pintura en el suelo para marcar dónde empieza el camino. La señal dice «Desde aquí».'
   ejemplos: [[以上, いじょう, … o más; como mínimo], [以下, いか, … o menos; como máximo], [以外, いがい, excepto]]
-  notas: 'Marca un punto de referencia que se incluye: 十以上 es «10 o más». 以前 (いぜん) significa «antes» y 以後 (いご), «después».'
+  notas: 'Piensa en «desde» como punto de referencia. 以来 (いらい) significa «desde entonces». 十以上 incluye el diez y significa «diez o más». 以前 (いぜん) significa «antes» y 以後 (いご), «después».'
   similares: [似]
 
 当:
@@ -452,6 +457,7 @@
 作:
   significado: hacer
   secundarios: [crear, obra]
+  aceptadas_extra: [creación]
   lectura: さく
   lectura2: つく.る
   motivo_lectura: 'さく/さっ es la más frecuente en compuestos (作品, 作家) y la aporta el componente 乍; つく(る) es el verbo básico «hacer».'
@@ -470,7 +476,7 @@
   lectura: せい
   motivo_lectura: 'せい es con mucho la más frecuente; な(る) «convertirse» va en las notas.'
   componentes: [𠂊, 戈]
-  mnemo_significado: 'Un guerrero apoya el codo (𠂊) en su alabarda (戈) y tacha de una lista lo que acaba de lograr.'
+  mnemo_significado: 'Un guerrero apoya el codo (𠂊) en su lanza (戈) y tacha de una lista lo que acaba de lograr.'
   ejemplos: [[成功, せいこう, éxito], [完成, かんせい, finalización], [成長, せいちょう, crecimiento]]
   notas: 'La kun な(る) significa «convertirse, llegar a ser»: 成り立つ (なりたつ, estar formado por). 成人 (せいじん) es «adulto».'
   similares: [城, 威]
@@ -536,7 +542,7 @@
   componentes: [小, 丿]
   mnemo_significado: 'A algo pequeño (小) un tobogán (丿) le quita un trozo: queda poco.'
   ejemplos: [[少々, しょうしょう, un poco], [減少, げんしょう, disminución], [少数, しょうすう, minoría]]
-  notas: 'Dos palabras básicas: 少し (すこし, un poco) y 少ない (すくない, escaso). También 少年 (しょうねん, chico) y 少女 (しょうじょ, chica). Diferénciese de 小 (pequeño), que no lleva el trazo inclinado de abajo.'
+  notas: 'Dos palabras básicas: 少し (すこし, un poco) y 少ない (すくない, escaso). También 少年 (しょうねん, chico) y 少女 (しょうじょ, chica). No lo confundas con 小 (pequeño), que no lleva el trazo inclinado de abajo.'
   similares: [小]
 
 十:
@@ -560,7 +566,7 @@
   mnemo_significado: 'Una persona grande (大) estira los brazos para tocar la raya del uno (一) que está sobre su cabeza. Esa raya marca el cielo.'
   mnemo_lectura: 'Tendido en la hierba, contemplas el cielo → てん.'
   ejemplos: [[天気, てんき, tiempo (clima)], [天才, てんさい, genio], [天国, てんごく, paraíso]]
-  notas: 'Diferénciese de 夫 (marido), en el que el trazo central sobresale por encima de la raya de arriba. 天井 (てんじょう) es el techo de una habitación.'
+  notas: 'No lo confundas con 夫 (marido), en el que el trazo central sobresale por encima de la raya de arriba. 天井 (てんじょう) es el techo de una habitación.'
   similares: [夫, 大, 太]
 
 万:
@@ -690,7 +696,7 @@
   componentes: []
   mnemo_significado: 'Una viga con forma de I: dos travesaños unidos por un pilar, la pieza básica de toda construcción.'
   ejemplos: [[工場, こうじょう, fábrica], [工事, こうじ, obras], [工業, こうぎょう, industria]]
-  notas: 'También く: 大工 (だいく, carpintero), 工夫 (くふう, ingenio; idea). Diferénciese de 土 (tierra) y del katakana エ.'
+  notas: 'También く: 大工 (だいく, carpintero), 工夫 (くふう, ingenio; idea). En 工 la línea vertical termina en la raya de arriba. En 土 (tierra) sobresale. El katakana エ tiene una forma casi idéntica a 工.'
   similares: [土, 士]
 
 太:
@@ -704,7 +710,7 @@
   mnemo_significado: 'Un punto (丶) marca dónde cortar un tronco grande (大). La sierra se atasca a medio camino porque el tronco es demasiado grueso.'
   ejemplos: [[太陽, たいよう, sol], [太平洋, たいへいよう, océano Pacífico], [太鼓, たいこ, tambor japonés]]
   ejemplos2: [[太い, ふとい, grueso; gordo], [太字, ふとじ, negrita]]
-  notas: '太る (ふとる) es engordar. Diferénciese de 大 (grande) y de 犬 (perro): en 太 el punto va abajo; en 犬, arriba a la derecha.'
+  notas: '太る (ふとる) es engordar. Busca el punto. En 太 va abajo, en 犬 (perro) arriba a la derecha y en 大 (grande) no hay punto.'
   similares: [大, 犬]
 
 車:

@@ -9,7 +9,7 @@
   lectura: てん
   motivo_lectura: 'てん domina en compuestos de uso cotidiano (運転, 回転, 移転); ころ(がる)/ころ(ぶ) es mucho menos productiva.'
   componentes: [車, 云]
-  mnemo_significado: 'Un vehículo (車) levanta una nubecilla (云) de polvo cuando sus ruedas empiezan a girar.'
+  mnemo_significado: 'Un vehículo (車) levanta una nube (云) de polvo cuando sus ruedas empiezan a girar.'
   mnemo_lectura: 'Si te mareas al girar, ten calma y respira hondo → てん.'
   ejemplos: [[運転, うんてん, conducción; manejo], [回転, かいてん, rotación; giro], [移転, いてん, traslado; mudanza]]
   notas: 'En lectura kun aparece en 転がる (ころがる, rodar) y 転ぶ (ころぶ, caerse; tropezar).'
@@ -228,13 +228,13 @@
 延:
   significado: prolongar
   secundarios: [alargar, aplazar]
-  aceptadas_extra: [extender]
+  aceptadas_extra: [prolongación, extender]
   lectura: えん
   lectura2: の.ばす
   motivo_lectura: 'えん es muy frecuente en compuestos (延期, 延長); の(ばす) es el verbo transitivo habitual que expresa «prolongar».'
   componentes: [正, 廴]
   mnemo_significado: 'Con paso largo (廴) sigues el camino correcto (正) sin detenerte para prolongar el recorrido.'
-  mnemo_lectura: 'En vez de terminar hoy, deciden prolongar el plazo → えん.'
+  mnemo_lectura: 'Para prolongar la cuerda, enlázala con otra → えん.'
   ejemplos: [[延期, えんき, aplazamiento], [延長, えんちょう, prolongación; prórroga], [延滞, えんたい, retraso; demora en el pago]]
   ejemplos2: [[延ばす, のばす, prolongar; posponer], [引き延ばす, ひきのばす, alargar; dilatar], [引き延ばし, ひきのばし, ampliación; demora]]
   notas: 'El intransitivo es 延びる (のびる, alargarse; aplazarse) y 延べ (のべ) significa «total acumulado». A diferencia de 伸 (estirarse físicamente), 延 se usa más para plazos o distancias.'
@@ -694,7 +694,7 @@
   motivo_lectura: 'らん domina ampliamente en compuestos frecuentes (混乱, 反乱, 乱用).'
   componentes: [舌, 乙]
   mnemo_significado: 'Si la lengua (舌) se enreda al llegar en segundo lugar (乙), las frases salen en completo desorden.'
-  mnemo_lectura: 'Una naranja rueda sobre la mesa y arma un desorden → らん.'
+  mnemo_lectura: 'En el rancho, las gallinas sueltas lo dejan todo en desorden → らん.'
   ejemplos: [[混乱, こんらん, confusión; caos], [乱用, らんよう, abuso; mal uso], [反乱, はんらん, rebelión; revuelta]]
   notas: 'En lectura kun, 乱れる (みだれる) significa desordenarse o alterarse, y 乱す (みだす) significa desordenar.'
   similares: [辞, 舌, 乳]

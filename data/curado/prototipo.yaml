@@ -59,7 +59,7 @@ kanji:
     componentes: []
     mnemo_significado: Una sola raya horizontal = uno.
     ejemplos: [[一番, いちばん, el primero; el mejor], [一月, いちがつ, enero]]
-    notas: 'Antes de k, s, t o p suele sonar いっ: 一回 (いっかい, una vez), 一緒 (いっしょ, juntos).'
+    notas: 'Para contar una cosa se dice 一つ (ひとつ). Antes de k, s, t o p suele sonar いっ: 一回 (いっかい, una vez), 一緒 (いっしょ, juntos).'
   二:
     significado: dos
     aceptadas_extra: ["2"]
@@ -139,7 +139,6 @@ kanji:
     componentes: []
     origen: Pictograma de una persona de perfil.
     mnemo_significado: Dos piernas que caminan, una persona.
-    mnemo_lectura: Cada persona con su gin-tonic → じん.
     ejemplos: [[日本人, にほんじん, japonés (persona)], [外国人, がいこくじん, extranjero], [人口, じんこう, población]]
     ejemplos2: [[人, ひと, persona], [人々, ひとびと, la gente]]
     notas: 'La otra on''yomi, にん, aparece al contar personas y en palabras como 人気 (にんき, popularidad) o 人間 (にんげん, ser humano).'
@@ -165,7 +164,7 @@ kanji:
     componentes: []
     origen: Pictograma de tres picos.
     mnemo_significado: Tres picos, el del centro más alto, forman una montaña.
-    mnemo_lectura: En la cima de la montaña vive un santo, San… → さん.
+    mnemo_lectura: Una sandía gigante rueda montaña abajo → さん.
     ejemplos: [[富士山, ふじさん, monte Fuji], [山脈, さんみゃく, cordillera]]
     ejemplos2: [[山, やま, montaña], [山道, やまみち, camino de montaña]]
     notas: En compuestos さん suele sonar ざん (火山 かざん, 登山 とざん).
@@ -209,7 +208,7 @@ kanji:
     componentes: []
     mnemo_significado: Una cruz clavada en el suelo; la raya larga de abajo es la tierra.
     ejemplos: [[土曜日, どようび, sábado], [粘土, ねんど, arcilla], [土木, どぼく, ingeniería civil]]
-    notas: 'La palabra suelta 土 se lee つち. En 土地 (とち, terreno) se lee と.'
+    notas: 'La raya larga va abajo en 土 y arriba en 士. Como palabra, 土 se lee つち. En 土地 (とち, terreno) se lee と.'
     similares: [士]
   士:
     significado: samurái
@@ -221,7 +220,7 @@ kanji:
     mnemo_significado: Un guerrero de hombros anchos; por eso la raya de arriba es más larga que la de abajo.
     mnemo_lectura: El samurái pide silencio con un «¡shhh!» → し (suena «shi»).
     ejemplos: [[弁護士, べんごし, abogado], [武士, ぶし, guerrero samurái], [紳士, しんし, caballero]]
-    notas: Hoy se usa sobre todo como sufijo de profesiones cualificadas (弁護士, 消防士).
+    notas: La raya larga va arriba en 士 y abajo en 土. Hoy se usa sobre todo como sufijo de profesiones cualificadas (弁護士, 消防士).
     similares: [土]
   本:
     significado: libro
@@ -246,7 +245,7 @@ kanji:
     origen: Un árbol (木) con una marca en la copa que señala el extremo.
     mnemo_significado: La raya de arriba es larga y llega hasta la punta del árbol, el final.
     ejemplos: [[週末, しゅうまつ, fin de semana], [年末, ねんまつ, fin de año]]
-    notas: 'Diferénciese de 未: en 末 la raya de arriba es más larga que la de abajo.'
+    notas: 'Mira la raya de arriba. Es larga en 末 (final) y corta en 未 (todavía no).'
     similares: [未, 本]
   未:
     significado: todavía no
@@ -257,7 +256,7 @@ kanji:
     mnemo_significado: La raya de arriba es corta porque el árbol todavía no ha crecido.
     mnemo_lectura: «Todavía no es mío» → み.
     ejemplos: [[未来, みらい, futuro], [未満, みまん, menos de], [未成年, みせいねん, menor de edad]]
-    notas: 'Diferénciese de 末: en 未 la raya de arriba es más corta que la de abajo.'
+    notas: 'Mira la raya de arriba. Es corta en 未 (todavía no) y larga en 末 (final).'
     similares: [末, 本]
   休:
     significado: descansar
@@ -293,7 +292,7 @@ kanji:
     mnemo_significado: Dos árboles (木木) juntos ya forman una arboleda.
     mnemo_lectura: Una arboleda es un rincón con árboles → りん.
     ejemplos: [[森林, しんりん, bosque; selva], [林業, りんぎょう, silvicultura]]
-    notas: 'No es «bosque» (森): 林 tiene dos árboles y 森 tres.'
+    notas: '林 (はやし) tiene dos árboles y 森 (もり), tres. Para distinguirlos en el mazo, usa «arboleda» para 林 y «bosque» para 森.'
     similares: [森, 木]
   森:
     significado: bosque
@@ -304,7 +303,7 @@ kanji:
     mnemo_significado: Tres árboles, un bosque entero.
     mnemo_lectura: En el bosque, un fantasma graba «Aquí morí» en un árbol. → もり.
     ejemplos: [[森, もり, bosque]]
-    notas: 'También しん, sobre todo en 森林 (しんりん, bosque; selva).'
+    notas: 'Cuenta los árboles. 林 tiene dos y 森 tiene tres. También se lee しん en 森林 (しんりん, bosque; selva).'
     similares: [林]
   明:
     significado: brillante
@@ -329,10 +328,9 @@ kanji:
     componentes_nombres: {月: 'forma de 月 (aquí no es «luna»)'}
     origen: 'La forma antigua combinaba 生 (brotar) y 丹 (pigmento); el 月 actual no viene de «luna».'
     mnemo_significado: Un brote (龶) bajo la luz de la luna (月) se ve azulado.
-    mnemo_lectura2: Pinta seis cielos azules → せい.
     ejemplos: [[青い, あおい, azul], [青空, あおぞら, cielo azul]]
     ejemplos2: [[青年, せいねん, joven], [青春, せいしゅん, juventud]]
-    notas: 'En japonés 青 también cubre algunos verdes: el semáforo «verde» es 青信号.'
+    notas: '青 (あお) es el nombre del color. 青い (あおい) es el adjetivo. En japonés 青 también cubre algunos verdes: el semáforo «verde» es 青信号.'
     similares: [晴, 清]
   晴:
     significado: despejado
@@ -369,7 +367,7 @@ kanji:
     motivo_lectura: げん es la más productiva en compuestos (言語, 方言); い(う) «decir» es un verbo básico.
     componentes: [口]
     mnemo_significado: Una boca (口) con líneas de palabras que salen por encima.
-    mnemo_lectura: En la guerra, lo que dice el general va a misa → げん (suena «guen», como en «guerra»).
+    mnemo_lectura: «¡Que cuelguen el cartel!», dice el jefe. El final de «cuelguen» → げん.
     ejemplos: [[言語, げんご, lenguaje], [方言, ほうげん, dialecto], [発言, はつげん, declaración]]
     ejemplos2: [[言う, いう, decir]]
     notas: 'También ごん (伝言 でんごん, recado) y こと (言葉 ことば, palabra).'
@@ -412,5 +410,5 @@ kanji:
     mnemo_lectura2: Ken saca a pasear al perro cada mañana → けん.
     ejemplos: [[犬, いぬ, perro], [子犬, こいぬ, cachorro]]
     ejemplos2: [[愛犬, あいけん, perro querido], [番犬, ばんけん, perro guardián]]
-    notas: 'Diferénciese de 大 (grande): 犬 lleva un punto arriba a la derecha.'
+    notas: 'El punto arriba a la derecha convierte 大 (grande) en 犬 (perro).'
     similares: [大]

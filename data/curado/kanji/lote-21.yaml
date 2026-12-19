@@ -454,7 +454,7 @@
 照:
   significado: iluminar
   secundarios: [brillar, contrastar]
-  aceptadas_extra: [alumbrar]
+  aceptadas_extra: [iluminación, alumbrar]
   lectura: しょう
   lectura2: て.らす
   motivo_lectura: 'しょう domina en compuestos (照明, 参照, 対照) y la predice el componente fonético 昭. Se elige て(らす) frente a la propuesta て(る) porque es el verbo transitivo que corresponde a «iluminar».'
@@ -609,12 +609,13 @@
 挨:
   significado: saludar
   secundarios: [acercarse, empujar]
+  aceptadas_extra: [saludo]
   lectura: あい
   motivo_lectura: 'あい es prácticamente la única lectura en uso, casi siempre dentro de 挨拶 (あいさつ).'
   componentes: [扌, 矣]
   semantico: 扌 (mano)
   mnemo_significado: 'Deja a un lado la flecha atada (矣) y alza la mano (扌) abierta: es el gesto, la acción de saludar.'
-  mnemo_lectura: Sales al aire libre y te acercas a saludar a los vecinos → あい.
+  mnemo_lectura: «¡Ay, qué sorpresa!», dices al saludar a un amigo → あい.
   ejemplos: [[挨拶, あいさつ, saludo], [挨拶状, あいさつじょう, tarjeta de saludo]]
   notas: 'Se usa casi exclusivamente en la palabra 挨拶 (あいさつ, saludo) y sus derivados. En este mazo, 挨 es el verbo «saludar» y su pareja 拶, el sustantivo «saludo».'
   similares: [拶, 抜]

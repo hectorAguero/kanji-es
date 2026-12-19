@@ -67,10 +67,11 @@
 配:
   significado: distribuir
   secundarios: [repartir, racionar]
+  aceptadas_extra: [reparto, distribución]
   lectura: はい
   motivo_lectura: 'はい (y ぱい en 心配, 分配) domina con enorme diferencia sobre la kun くば(る).'
   componentes: [酉, 己]
-  mnemo_significado: 'Al lado de su propio yo (己), abre una tinaja (酉) y prepara las raciones que va a distribuir.'
+  mnemo_significado: 'Al lado de su propio yo (己), abre una vasija (酉) y prepara las raciones que va a distribuir.'
   ejemplos: [[配達, はいたつ, entrega a domicilio; reparto], [支配, しはい, dominio; control], [気配, けはい, indicio; sensación]]
   notas: 'En compuestos suena también ぱい en 心配 (しんぱい, preocupación) y 分配 (ぶんぱい, reparto). El verbo suelto es 配る (くばる, repartir; distribuir).'
   similares: [記, 起]
@@ -103,7 +104,7 @@
 造:
   significado: fabricar
   secundarios: [construir, crear]
-  aceptadas_extra: [elaborar, producir]
+  aceptadas_extra: [fabricación, elaborar, producir]
   lectura: ぞう
   motivo_lectura: 'ぞう domina claramente en compuestos (製造, 構造, 創造).'
   componentes: [告, ⻌]
@@ -115,7 +116,7 @@
 吸:
   significado: aspirar
   secundarios: [inhalar, absorber]
-  aceptadas_extra: [chupar, succionar]
+  aceptadas_extra: [inhalación, chupar, succionar]
   lectura: きゅう
   lectura2: す.う
   motivo_lectura: 'きゅう es muy productiva (呼吸, 吸収) y la predice el componente fonético 及; す(う) es un verbo básico.'
@@ -159,7 +160,7 @@
   lectura: に.る
   motivo_lectura: 'に(る) es el verbo básico y domina en el uso cotidiano; じ aparece en compuestos más formales (類似).'
   componentes: [亻, 以]
-  mnemo_significado: 'Una persona (亻) que toma ejemplo a partir de (以) otra acaba por parecerse.'
+  mnemo_significado: 'Desde (以) lejos, una persona (亻) puede parecerse a otra.'
   ejemplos: [[似る, にる, parecerse], [似合う, にあう, sentar bien; combinar], [似顔, にがお, retrato]]
   notas: 'La lectura on es じ: 類似 (るいじ, similitud), 酷似 (こくじ, gran parecido).'
   similares: [以, 位]
@@ -231,6 +232,7 @@
 吹:
   significado: soplar
   secundarios: [exhalar]
+  aceptadas_extra: [soplo]
   lectura: ふ.く
   motivo_lectura: 'ふ(く) cubre casi todo el uso habitual; すい aparece en pocos términos técnicos.'
   componentes: [口, 欠]
@@ -246,7 +248,7 @@
   lectura: こ.う
   motivo_lectura: こ(う) es la lectura kun del verbo 乞う «suplicar».
   componentes: [𠂉, 乙]
-  mnemo_significado: 'Alguien con un sombrerito (𠂉) doblado, relegado al segundo lugar (乙), extiende la mano para suplicar.'
+  mnemo_significado: 'Alguien con un sombrero (𠂉) doblado, relegado al segundo lugar (乙), extiende la mano para suplicar.'
   ejemplos: [[乞う, こう, rogar; suplicar], [雨乞い, あまごい, rogativa por la lluvia]]
   notas: En 乞食 (こじき, mendigo) el こ es una lectura on (forma abreviada de こつ), no la del verbo 乞う. En 雨乞い (あまごい) el verbo suena ご.
   similares: [気, 乙]
@@ -323,7 +325,7 @@
 帰:
   significado: regresar a casa
   secundarios: [volver a casa]
-  aceptadas_extra: [regreso a casa, vuelta a casa]
+  aceptadas_extra: [regreso, volver, regresar, regreso a casa, vuelta a casa]
   lectura: き
   lectura2: かえ.る
   motivo_lectura: 'き es muy productiva en compuestos (帰宅, 帰国, 復帰); かえ(る) es un verbo básico de uso diario.'
@@ -331,7 +333,7 @@
   mnemo_significado: 'Dejas la espada (刂) a la entrada y tomas la escoba (帚) para barrer al regresar a casa.'
   ejemplos: [[帰宅, きたく, regreso a casa], [帰国, きこく, regreso al país propio], [復帰, ふっき, reincorporación; regreso]]
   ejemplos2: [[帰る, かえる, regresar a casa], [帰り, かえり, regreso; vuelta], [帰り道, かえりみち, camino de regreso]]
-  notas: 'En compuestos かえ suele sonar がえ: 日帰り (ひがえり, viaje de ida y vuelta en el día).'
+  notas: '帰る suele indicar la vuelta a casa o al lugar de origen. 戻る es volver al lugar o estado anterior. En compuestos かえ puede sonar がえ: 日帰り (ひがえり, viaje de ida y vuelta en el día).'
   similares: [掃, 婦, 師]
 
 耳:
@@ -468,7 +470,7 @@
   lectura2: かぜ
   motivo_lectura: 'ふう domina en compuestos (風景, 強風); se añade かぜ porque es la palabra básica N5 «viento».'
   componentes: [几, 虫]
-  mnemo_significado: 'Un insecto (虫) se refugia bajo una mesita (几) para no salir volando con el viento.'
+  mnemo_significado: 'Un insecto (虫) se refugia bajo una mesa (几) para no salir volando con el viento.'
   ejemplos: [[強風, きょうふう, viento fuerte], [風景, ふうけい, paisaje], [風船, ふうせん, globo]]
   ejemplos2: [[風, かぜ, viento], [北風, きたかぜ, viento del norte], [追い風, おいかぜ, viento a favor]]
   notas: 'En compuestos suena también ぷう en 扇風機 (せんぷうき, ventilador), ふ en 風呂 (ふろ, baño japonés) y かざ en 風上 (かざかみ, barlovento).'
@@ -588,7 +590,7 @@
 降:
   significado: descender
   secundarios: [bajar, caer, rendirse]
-  aceptadas_extra: [bajarse]
+  aceptadas_extra: [descenso, bajarse]
   lectura: こう
   lectura2: お.りる
   motivo_lectura: 'こう es la más productiva en compuestos (以降, 下降, 降伏); como kun se elige お(りる) sobre ふ(る) porque coincide con el sentido principal «descender».'

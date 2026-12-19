@@ -70,7 +70,7 @@
 挿:
   significado: insertar
   secundarios: [intercalar]
-  aceptadas_extra: [meter]
+  aceptadas_extra: [inserción, meter]
   lectura: そう
   motivo_lectura: 'そう es la lectura de los compuestos (挿入, 挿話).'
   componentes: [扌, 千, 十, 日]
@@ -271,7 +271,7 @@
   lectura: もう
   motivo_lectura: 'もう es la única lectura de uso común.'
   componentes: [⺨, 孟]
-  mnemo_significado: 'El perro (⺨) que cuida al primogénito (孟) de la casa se pone feroz si un extraño se acerca a la cuna.'
+  mnemo_significado: 'El perro (⺨) que cuida al hijo mayor (孟) de la casa se pone feroz si un extraño se acerca a la cuna.'
   ejemplos: [[猛烈, もうれつ, violento; intenso], [猛暑, もうしょ, calor sofocante], [猛獣, もうじゅう, fiera]]
 
 遅:
@@ -320,7 +320,7 @@
   lectura: せき
   motivo_lectura: 'せき es la única lectura del kanji.'
   componentes: [隹, 又]
-  mnemo_significado: 'Un pajarito (隹) se posa en cada proa que llega y además (又) lleva la cuenta: un barco, dos barcos… es el contador de barcos.'
+  mnemo_significado: 'Un pájaro (隹) se posa en cada proa que llega y además (又) lleva la cuenta: un barco, dos barcos… es el contador de barcos.'
   ejemplos: [[一隻, いっせき, un barco], [数隻, すうせき, varios barcos]]
   notas: 'Cuenta sobre todo barcos grandes. El sentido «uno de un par» aparece en 隻眼 (せきがん, tuerto).'
   similares: [双]
@@ -432,6 +432,7 @@
 排:
   significado: excluir
   secundarios: [expulsar, eliminar]
+  aceptadas_extra: [exclusión]
   lectura: はい
   motivo_lectura: 'はい es la única lectura del kanji y la comparte con 俳 y 輩.'
   componentes: [扌, 非]
@@ -481,6 +482,7 @@
 販:
   significado: comercializar
   secundarios: [vender, comerciar]
+  aceptadas_extra: [venta]
   lectura: はん
   motivo_lectura: 'はん es la única lectura del kanji y la comparte con 反, 坂, 板 y 飯.'
   componentes: [貝, 反]
@@ -677,7 +679,7 @@
 彫:
   significado: esculpir
   secundarios: [tallar, grabar]
-  aceptadas_extra: [cincelar]
+  aceptadas_extra: [escultura, cincelar]
   lectura: ちょう
   lectura2: ほ.る
   motivo_lectura: 'ちょう es la lectura de los compuestos (彫刻) y la comparte con 調; ほ(る) es el verbo básico «tallar».'

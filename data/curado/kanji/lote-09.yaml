@@ -4,12 +4,12 @@
 集:
   significado: reunir
   secundarios: [coleccionar]
-  aceptadas_extra: [juntar]
+  aceptadas_extra: [colección, juntar]
   lectura: しゅう
   lectura2: あつ.める
   motivo_lectura: しゅう domina en compuestos como 集会. あつめる es el verbo básico «reunir».
   componentes: [隹, 木]
-  mnemo_significado: Un pajarito (隹) se posa en la copa del árbol (木) y llama a su bandada para volverla a reunir.
+  mnemo_significado: Un pájaro (隹) se posa en la copa del árbol (木) y llama a su bandada para volverla a reunir.
   ejemplos: [[集会, しゅうかい, reunión], [集合, しゅうごう, reunión en un punto acordado], [集中, しゅうちゅう, concentración]]
   ejemplos2: [[集める, あつめる, reunir], [寄せ集め, よせあつめ, conjunto de cosas dispares]]
   notas: 集まる (あつまる) es «reunirse». 集める (あつめる) es «reunir a alguien o juntar algo».
@@ -166,13 +166,13 @@
 困:
   significado: estar en apuros
   secundarios: [verse en dificultades]
-  aceptadas_extra: [hallarse en apuros]
+  aceptadas_extra: [en apuros, apuros, hallarse en apuros]
   lectura: こん
   lectura2: こま.る
   motivo_lectura: こん aparece en compuestos como 困難 y 貧困. El verbo cotidiano こまる significa «estar en apuros».
   componentes: [囗, 木]
   mnemo_significado: Un árbol (木) crece dentro de un recinto (囗) tan estrecho que no puede extender sus ramas. Así cualquiera acaba por estar en apuros.
-  mnemo_lectura: El camión de limpieza va a estar en apuros con todo ese confeti → こん.
+  mnemo_lectura: Con tanto confeti en el suelo, el barrendero está en apuros → こん.
   ejemplos: [[困難, こんなん, dificultad], [貧困, ひんこん, pobreza], [困惑, こんわく, desconcierto]]
   ejemplos2: [[困る, こまる, estar en apuros], [困り果てる, こまりはてる, quedarse sin saber qué hacer]]
   similares: [囚, 因]
@@ -182,7 +182,7 @@
   aceptadas_extra: [innecesario, sobrante]
   lectura: じょう
   componentes: [冖, 几]
-  mnemo_significado: Hay una cubierta (冖) gigante sobre una mesita (几) que ya está bajo techo. Ese segundo techo es superfluo.
+  mnemo_significado: Hay una cubierta (冖) gigante sobre una mesa (几) que ya está bajo techo. Ese segundo techo es superfluo.
   ejemplos: [[冗談, じょうだん, broma], [冗舌, じょうぜつ, locuacidad]]
   similares: [凡, 机]
 
@@ -203,7 +203,7 @@
 協:
   significado: cooperar
   secundarios: [acordar]
-  aceptadas_extra: [colaborar]
+  aceptadas_extra: [cooperación, colaborar]
   lectura: きょう
   motivo_lectura: きょう es la única lectura del paquete y la comparte con 脅, que también lleva 劦.
   componentes: [十, 劦]
@@ -282,6 +282,7 @@
 
 迎:
   significado: dar la bienvenida
+  aceptadas_extra: [recibir]
   lectura: むか.える
   lectura2: げい
   motivo_lectura: むかえる es el verbo cotidiano para recibir a quien llega. げい aparece en expresiones como 歓迎 y 送迎.
@@ -328,7 +329,7 @@
 約:
   significado: promesa
   secundarios: [aproximadamente, pacto]
-  aceptadas_extra: [compromiso]
+  aceptadas_extra: [prometer, compromiso]
   lectura: やく
   componentes: [糸, 勺]
   mnemo_significado: Al cucharón (勺) le atas un hilo (糸) para acordarte de preparar la sopa que ofreciste. Ese nudo te recuerda la promesa.
@@ -339,7 +340,7 @@
 結:
   significado: atar
   secundarios: [unir, concluir]
-  aceptadas_extra: [amarrar, anudar]
+  aceptadas_extra: [unión, amarrar, anudar]
   lectura: けつ
   lectura2: むす.ぶ
   motivo_lectura: けつ domina en compuestos (結果, 結論). むす(ぶ) es el verbo básico «atar».
@@ -351,7 +352,7 @@
 
 終:
   significado: acabar
-  aceptadas_extra: [terminar, finalizar]
+  aceptadas_extra: [fin, final, terminar, finalizar]
   lectura: しゅう
   lectura2: お.わる
   motivo_lectura: しゅう domina en compuestos como 最終 y 終了. おわる es el verbo básico «acabar».
@@ -435,7 +436,7 @@
 解:
   significado: resolver
   secundarios: [desatar, explicar, disolver]
-  aceptadas_extra: [solucionar]
+  aceptadas_extra: [solución, solucionar]
   lectura: かい
   componentes: [角, 刀, 牛]
   mnemo_significado: La vaca (牛) del rompecabezas mira cómo giras la espada (刀) de madera para que entre en el hueco en ángulo (角). Es la última parte que te queda por resolver.
@@ -444,7 +445,7 @@
 
 待:
   significado: esperar
-  aceptadas_extra: [aguardar]
+  aceptadas_extra: [espera, aguardar]
   lectura: ま.つ
   lectura2: たい
   motivo_lectura: まつ es el verbo básico «esperar». たい aparece en compuestos frecuentes como 待機 y 期待.
@@ -497,7 +498,7 @@
 叫:
   significado: gritar
   secundarios: [exclamar]
-  aceptadas_extra: [chillar]
+  aceptadas_extra: [grito, chillar]
   lectura: さけ.ぶ
   componentes: [口, 丩]
   mnemo_significado: Junto a una boca (口) dibujas un gancho doble (丩) como los signos que acompañan lo que dices al gritar.
@@ -577,9 +578,10 @@
 戦:
   significado: guerra
   secundarios: [batalla, luchar]
+  aceptadas_extra: [combate, combatir]
   lectura: せん
   componentes: [単, 戈]
-  mnemo_significado: En una vitrina de museo hay una sola alabarda (戈). Es una pieza de aspecto simple (単) que quedó como recuerdo de la guerra.
+  mnemo_significado: En una vitrina de museo hay una sola lanza (戈). Es una pieza de aspecto simple (単) que quedó como recuerdo de la guerra.
   mnemo_lectura: Volvieron a abrir la senda que cerraron durante la guerra → せん.
   ejemplos: [[戦争, せんそう, guerra], [作戦, さくせん, estrategia], [終戦, しゅうせん, fin de la guerra]]
   notas: 戦う (たたかう) significa «luchar». 戦 (いくさ) es otra palabra para «guerra» o «batalla».
@@ -588,6 +590,7 @@
 抗:
   significado: resistir
   secundarios: [oponerse, protestar]
+  aceptadas_extra: [resistencia]
   lectura: こう
   motivo_lectura: こう domina en compuestos y la comparte con 航 y 坑, que también llevan 亢.
   componentes: [扌, 亢]
@@ -635,6 +638,7 @@
 押:
   significado: empujar
   secundarios: [presionar, contener]
+  aceptadas_extra: [empuje]
   lectura: お.す
   componentes: [扌, 甲]
   mnemo_significado: La mano (扌) se apoya en el caparazón (甲) de un juguete con ruedas y lo empieza a empujar.

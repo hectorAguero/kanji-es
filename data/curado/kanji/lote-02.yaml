@@ -263,7 +263,7 @@
 決:
   significado: decidir
   secundarios: [resolver]
-  aceptadas_extra: [tomar una decisión]
+  aceptadas_extra: [decisión, tomar una decisión]
   lectura: けつ
   lectura2: き.める
   motivo_lectura: けつ y su variante けっ aparecen en 解決 y 決定. 決める es el verbo básico para «decidir».
@@ -417,7 +417,7 @@
 考:
   significado: considerar
   secundarios: [pensar, reflexionar]
-  aceptadas_extra: [tener en cuenta]
+  aceptadas_extra: [reflexión, pensamiento, tener en cuenta]
   lectura: こう
   lectura2: かんが.える
   motivo_lectura: こう aparece en 考慮 y 参考 y se comparte con 巧 en la serie de 丂. 考える es el verbo básico para reflexionar o considerar algo.
@@ -464,6 +464,7 @@
 信:
   significado: confianza
   secundarios: [fe, credibilidad]
+  aceptadas_extra: [confiar, creer]
   lectura: しん
   componentes: [亻, 言]
   mnemo_significado: Una persona (亻) promete devolver la llave. Cumple lo que acaba de decir (言) y se gana tu confianza.
@@ -609,9 +610,10 @@
 伝:
   significado: transmitir
   secundarios: [comunicar, difundir]
+  aceptadas_extra: [transmisión]
   lectura: でん
   componentes: [亻, 云]
-  mnemo_significado: Una persona (亻) le pasa a otra una nubecilla (云) como las de los cómics. Dentro lleva el mensaje que quiere transmitir.
+  mnemo_significado: Una persona (亻) le pasa a otra una nube (云) como las de los cómics. Dentro lleva el mensaje que quiere transmitir.
   ejemplos: [[伝言, でんごん, recado; mensaje verbal], [伝統, でんとう, tradición], [伝説, でんせつ, leyenda]]
   notas: "伝える (つたえる) es comunicar algo. 伝わる (つたわる) indica que el mensaje llega o se difunde."
   similares: [会, 転]

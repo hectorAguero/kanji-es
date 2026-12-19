@@ -38,7 +38,7 @@
   motivo_lectura: 'しょう es la lectura más frecuente (焦点). Los verbos こ(げる) y あせ(る) van en notas: ninguno es una palabra básica con el sentido de «chamuscar» transitivo.'
   componentes: [隹, 灬]
   semantico: 灬 (fuego)
-  mnemo_significado: 'Un pajarito (隹) se posa demasiado cerca del fuego (灬): las plumas de la cola se le empiezan a chamuscar.'
+  mnemo_significado: 'Un pájaro (隹) se posa demasiado cerca del fuego (灬): las plumas de la cola se le empiezan a chamuscar.'
   ejemplos: [[焦点, しょうてん, foco; punto central], [焦燥, しょうそう, impaciencia; ansiedad], [焦土, しょうど, tierra quemada]]
   notas: 'Verbos frecuentes: 焦げる (こげる, quemarse; chamuscarse), 焦がす (こがす, quemar; chamuscar), 焦る (あせる, impacientarse; ponerse nervioso) y 焦り (あせり, impaciencia).'
   similares: [集, 進, 準]
@@ -46,6 +46,7 @@
 捗:
   significado: progresar
   secundarios: [avanzar]
+  aceptadas_extra: [progreso]
   lectura: ちょく
   motivo_lectura: 'ちょく aparece en 進捗 (progreso), la palabra más usada con este kanji, sobre todo en el trabajo; はかど(る) va en notas.'
   componentes: [扌, 歩]
@@ -57,7 +58,7 @@
 殖:
   significado: reproducirse
   secundarios: [multiplicarse, aumentar]
-  aceptadas_extra: [proliferar]
+  aceptadas_extra: [reproducción, proliferar]
   lectura: しょく
   motivo_lectura: 'しょく es casi la única lectura en uso (繁殖, 養殖); ふ(える) suele escribirse 増える.'
   componentes: [歹, 直]
@@ -180,7 +181,7 @@
 練:
   significado: practicar
   secundarios: [entrenar, pulir]
-  aceptadas_extra: [ejercitar, entrenarse]
+  aceptadas_extra: [práctica, entrenamiento, ejercitar, entrenarse]
   lectura: れん
   motivo_lectura: 'れん es la lectura más productiva (練習, 訓練). ね(る) «amasar» no coincide con el significado principal y va en notas.'
   componentes: [糸, 東]
@@ -569,7 +570,7 @@
   lectura: だれ
   motivo_lectura: 'だれ es la lectura de todas las palabras de uso común.'
   componentes: [言, 隹]
-  mnemo_significado: 'Un pajarito (隹) aprende a decir (言) una sola pregunta y la repite sin parar: «¿Quién?».'
+  mnemo_significado: 'Un pájaro (隹) aprende a decir (言) una sola pregunta y la repite sin parar: «¿Quién?».'
   mnemo_lectura: Tengo un regalo, pero ¿a quién se lo daré? → だれ.
   ejemplos: [[誰, だれ, quién], [誰か, だれか, alguien], [誰も, だれも, nadie (con negación); todos]]
   similares: [推, 唯, 維]
@@ -594,7 +595,7 @@
   lectura: が
   motivo_lectura: 'が es la única lectura en uso (優雅, 雅楽).'
   componentes: [牙, 隹]
-  mnemo_significado: 'Un pajarito (隹) que lleva al cuello un colmillo (牙) de marfil como colgante, ¡qué elegante!'
+  mnemo_significado: 'Un pájaro (隹) que lleva al cuello un colmillo (牙) de marfil como colgante, ¡qué elegante!'
   ejemplos: [[優雅, ゆうが, elegante; refinado], [雅楽, ががく, música cortesana japonesa]]
   notas: 'Kun literario: 雅 (みやび, elegancia cortesana).'
   similares: [稚, 推]

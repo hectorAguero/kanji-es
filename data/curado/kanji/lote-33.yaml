@@ -266,7 +266,7 @@
 護:
   significado: amparar
   secundarios: [proteger, defender]
-  aceptadas_extra: [resguardar, salvaguardar]
+  aceptadas_extra: [protección, resguardar, salvaguardar]
   lectura: ご
   motivo_lectura: 'ご es la única lectura usada y muy productiva (保護, 看護).'
   componentes: [言, 蒦]
@@ -348,7 +348,7 @@
   motivo_lectura: 'へい es la única lectura usada; en 隠蔽 suena ぺい.'
   componentes: [艹, 敝]
   semantico: 艹 (hierba)
-  mnemo_significado: 'Con hierba (艹) seca y un harapo (敝) viejo intentas tapar el agujero del techo.'
+  mnemo_significado: 'Con hierba (艹) seca y un trapo (敝) viejo intentas tapar el agujero del techo.'
   ejemplos: [[隠蔽, いんぺい, encubrimiento; ocultación], [遮蔽, しゃへい, protección; blindaje]]
   similares: [弊, 幣]
 
@@ -447,7 +447,7 @@
   lectura: き
   motivo_lectura: 'き es la única lectura; se usa sobre todo en 近畿.'
   componentes: [幺, 幺, 戈, 田]
-  mnemo_significado: 'Dos hilillos (幺) marcan el límite, una alabarda (戈) lo vigila y dentro hay arrozal (田): el entorno capitalino.'
+  mnemo_significado: 'Dos hilos (幺) marcan el límite, una lanza (戈) lo vigila y dentro hay arrozal (田): el entorno capitalino.'
   ejemplos: [[近畿, きんき, 'región de Kinki (Osaka, Kioto y Nara)'], [畿内, きない, provincias en torno a Kioto]]
   similares: [幾, 機]
 
@@ -485,9 +485,8 @@
   lectura: せい
   motivo_lectura: 'せい es la única lectura usada (覚醒).'
   componentes: [酉, 星]
-  semantico: 酉 (tinaja)
-  mnemo_significado: 'Tras dormir junto a la tinaja (酉) de vino, la luz de una estrella (星) en la cara te hace despertar.'
-  mnemo_lectura: 'El despertador suena a las seis en punto → せい.'
+  semantico: 酉 (vasija)
+  mnemo_significado: 'Tras dormir junto a la vasija (酉) de vino, la luz de una estrella (星) en la cara te hace despertar.'
   ejemplos: [[覚醒, かくせい, despertar; toma de conciencia], [覚醒剤, かくせいざい, estimulante (droga)]]
   notas: 'Los verbos 醒める (さめる) y 醒ます (さます) suelen escribirse 覚める y 覚ます.'
   similares: [酔, 星]
@@ -512,7 +511,7 @@
   motivo_lectura: 'へい es la única lectura (弊害, 弊社).'
   componentes: [敝, 廾]
   fonetico: 敝 (ヘイ)
-  mnemo_significado: 'Con las manos juntas (廾) sostienes un harapo (敝): el desgaste es un efecto perjudicial del uso.'
+  mnemo_significado: 'Con las manos juntas (廾) sostienes un trapo (敝): el desgaste es un efecto perjudicial del uso.'
   ejemplos: [[弊害, へいがい, efecto nocivo; perjuicio], [疲弊, ひへい, agotamiento], [弊社, へいしゃ, nuestra empresa (humilde)]]
   similares: [幣, 蔽]
 
@@ -704,8 +703,8 @@
   motivo_lectura: 'こう es la única lectura (酵素, 発酵).'
   componentes: [酉, 孝]
   fonetico: 孝 (コウ)
-  semantico: 酉 (tinaja)
-  mnemo_significado: 'Por respeto filial (孝) el hijo cuida cada día la tinaja (酉) de su padre durante la fermentación.'
+  semantico: 酉 (vasija)
+  mnemo_significado: 'Por respeto filial (孝) el hijo cuida cada día la vasija (酉) de su padre durante la fermentación.'
   ejemplos: [[発酵, はっこう, fermentación], [酵素, こうそ, enzima], [酵母, こうぼ, levadura]]
   similares: [孝, 酔]
 

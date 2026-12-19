@@ -24,10 +24,10 @@
   mnemotecnia: Un gorro con borla que cubre la cabeza del kanji.
   svg_de: 方
 云:
-  nombre: nubecilla
-  aceptadas: [nubecilla, nube, decir]
+  nombre: nube
+  aceptadas: [nube, nubecilla, decir]
   descripcion: Kanji poco usado que significa «decir». Aparece en 会, 伝 y 転, y debajo de 雨 en 雲 (nube).
-  mnemotecnia: Dos rayas como el cielo y, debajo, una nubecilla enroscada que flota.
+  mnemotecnia: Dos rayas marcan el cielo. Debajo flota una nube. Añade lluvia (雨) encima y tendrás 雲.
   svg_de: 会
 耂:
   nombre: anciano
@@ -54,10 +54,10 @@
   mnemotecnia: Unas piernas cansadas que avanzan arrastrando los pies.
   svg_de: 後
 幺:
-  nombre: hilillo
-  aceptadas: [hilillo, ovillo]
+  nombre: hilo
+  aceptadas: [hilo, hilillo, ovillo, hilo fino]
   descripcion: Parte superior de 糸 (hilo). Aparece en 幼, 幻, 幾 y 後.
-  mnemotecnia: 'Un ovillo pequeño: dos vueltas de hilo retorcido.'
+  mnemotecnia: 'Dobla un hilo dos veces. Si añades tres cabos abajo, formas 糸.'
   svg_de: 後
 ⺍:
   nombre: tres chispas
@@ -138,10 +138,10 @@
   mnemotecnia: Un serrucho con los dientes hacia la derecha, listo para hacer cosas.
   svg_de: 作
 戈:
-  nombre: alabarda
-  aceptadas: [alabarda]
+  nombre: lanza
+  aceptadas: [lanza, alabarda]
   descripcion: Kanji poco usado (alabarda, arma antigua de asta). Forma la parte derecha de 成, 我, 戦 y 戒.
-  mnemotecnia: 'Una alabarda: el asta curva, la cuchilla cruzada y una borla (el punto) en lo alto.'
+  mnemotecnia: 'Imagina una lanza de mango curvo, con una cuchilla cruzada y un punto en el extremo.'
   svg_de: 成
 𠂊:
   nombre: codo
@@ -325,7 +325,7 @@
   svg_de: 利
 兀:
   nombre: taburete
-  aceptadas: [taburete]
+  aceptadas: [taburete, banco]
   descripcion: Raya horizontal sobre dos piernas (儿). Forma la parte inferior de 光 y aparece en 微.
   mnemotecnia: 'Un taburete: el asiento plano y dos patas abiertas.'
   svg_de: 光
@@ -378,10 +378,10 @@
   mnemotecnia: Una camisa tendida, con una manga extra a la derecha.
   svg_de: 初
 几:
-  nombre: mesita
-  aceptadas: [mesita, mesa baja]
+  nombre: mesa
+  aceptadas: [mesa, mesita, mesa baja]
   descripcion: Dos trazos que forman un arco abierto por abajo (凡, 風, 机, 肌).
-  mnemotecnia: Una mesita baja vista de frente, con dos patas curvas.
+  mnemotecnia: Una mesa baja vista de frente, con dos patas curvas.
   svg_de: 処
 聿:
   nombre: brocha
@@ -414,10 +414,10 @@
   mnemotecnia: Una culebra enroscada con la cola hacia la derecha.
   svg_de: 色
 𠂉:
-  nombre: sombrerito
-  aceptadas: [sombrerito]
+  nombre: sombrero
+  aceptadas: [sombrero, sombrerito]
   descripcion: Trazo inclinado con una raya corta, en la parte superior del kanji (毎, 族, 旅, 乞).
-  mnemotecnia: Un sombrerito ladeado sobre la cabeza del kanji.
+  mnemotecnia: Un sombrero ladeado sobre la cabeza del kanji.
   svg_de: 毎
 灬:
   nombre: fuego
@@ -427,7 +427,7 @@
   svg_de: 馬
 丆:
   nombre: alero
-  aceptadas: [alero]
+  aceptadas: [alero, techo]
   descripcion: Raya horizontal con un trazo que cae a la izquierda, en la parte superior de 右 (derecha).
   mnemotecnia: 'Un alero: un tejadillo plano con una pared inclinada.'
   svg_de: 右
@@ -552,10 +552,10 @@
   mnemotecnia: 'Un girasol: la flor redonda (日) en un tallo con hojas arriba y abajo (十).'
   svg_de: 朝
 习:
-  nombre: alita
-  aceptadas: [alita]
+  nombre: ala
+  aceptadas: [ala, alita]
   descripcion: Cada una de las dos mitades de 羽 (pluma).
-  mnemotecnia: Una alita con dos plumas cortas dentro.
+  mnemotecnia: Un ala con dos plumas cortas dentro.
   svg_de: 羽
 乇:
   nombre: anzuelo
@@ -565,7 +565,7 @@
   svg_de: 宅
 尹:
   nombre: cetro
-  aceptadas: [cetro]
+  aceptadas: [cetro, bastón]
   descripcion: Kanji poco usado (funcionario). Forma la parte superior de 君.
   mnemotecnia: Una mano que sujeta un cetro inclinado.
   svg_de: 君
@@ -600,10 +600,10 @@
   mnemotecnia: Un cajón tumbado de lado, abierto hacia la derecha.
   svg_de: 巨
 隹:
-  nombre: pajarito
-  aceptadas: [pajarito, pájaro, ave]
+  nombre: pájaro
+  aceptadas: [pájaro, pajarito, ave]
   descripcion: Kanji poco usado (pájaro). Aparece a la derecha o arriba en muchos kanji (進, 集, 推, 雑).
-  mnemotecnia: Un pajarito de perfil, con las plumas del lomo en cuatro rayas.
+  mnemotecnia: Un pájaro de perfil, con las plumas del lomo en cuatro rayas.
   svg_de: 進
 娄:
   nombre: arrocera
@@ -648,10 +648,10 @@
   mnemotecnia: 'Granos de arroz (米) con una marca encima: las huellas de un pájaro que pasó por ahí.'
   svg_de: 番
 酉:
-  nombre: tinaja
-  aceptadas: [tinaja]
+  nombre: vasija
+  aceptadas: [vasija, tinaja, jarra]
   descripcion: Kanji poco usado (el gallo del zodiaco). Va a la izquierda en kanji de bebidas y fermentación (酒, 酔, 酢, 酸).
-  mnemotecnia: Una tinaja con tapa y una raya que marca el nivel del sake.
+  mnemotecnia: Una vasija con tapa y una raya que marca el nivel del sake.
   svg_de: 配
 𠂢:
   nombre: afluentes
@@ -685,15 +685,15 @@
   svg_de: 巡
 夅:
   nombre: peldaños
-  aceptadas: [peldaños]
+  aceptadas: [peldaños, escalones]
   descripcion: 'Forma la parte derecha de 降 (bajar): 夂 sobre una forma de escalones.'
   mnemotecnia: Unos pies cansados (夂) que bajan una escalera peldaño a peldaño.
   svg_de: 降
 戋:
   nombre: doble filo
   aceptadas: [doble filo]
-  descripcion: 'Forma simplificada de 戔: dos rayas cruzadas por un trazo de alabarda. Aparece en 残, 浅, 桟, 銭 y 践.'
-  mnemotecnia: 'Una alabarda (戈) con una raya extra: corta con doble filo.'
+  descripcion: 'Forma simplificada de 戔: dos rayas cruzadas por un trazo de la lanza 戈. Aparece en 残, 浅, 桟, 銭 y 践.'
+  mnemotecnia: 'Una lanza (戈) con una raya extra: corta con doble filo.'
   svg_de: 残
 允:
   nombre: cabezón

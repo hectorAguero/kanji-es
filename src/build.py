@@ -27,7 +27,7 @@ BUILD = ROOT / "build"
 DIST = ROOT / "dist"
 TPL = ROOT / "src" / "templates"
 KVG = ROOT / "sources" / "kvg" / "kanji"
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 
 # Identificadores estables: no cambiarlos nunca o se perdería la correspondencia con el progreso.
 MODEL_KANJI_ID = 1764219001
@@ -400,8 +400,7 @@ def order_items(items):
         def cost(k):
             c = base_cost(kanji[k])
             recent = placed[-6:]
-            sims = set(kanji[k]["cur"].get("similares") or [])
-            if sims & set(recent):
+            if sim_of[k].intersection(recent):
                 c += 0.5  # separar kanji visualmente parecidos
             return c
 

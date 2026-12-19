@@ -1,6 +1,14 @@
-# Informe de control de calidad y limitaciones · 1.1
+# Informe de control de calidad y limitaciones · 1.2
 
 Las secciones «Mazo completo» y «Council final» describen la versión 1.0 (2.136 kanji). El resto del documento recoge las comprobaciones y decisiones del prototipo (30 kanji), que siguen vigentes.
+
+## Español y progresión (1.2)
+
+- Se simplificaron 19 nombres de componentes y se actualizaron 103 mnemotecnias de significado. Cambiaron las respuestas disponibles de 41 componentes y 144 kanji. Al comparar por ID con 1.1, no se perdió ninguna respuesta ni se alargó ningún nombre. En 以 la respuesta principal pasó de «a partir de» a «desde». Se probaron las 8.370 respuestas anteriores y 205 nuevas, también sin tildes ni ñ. Se aceptan parejas revisadas como «usar» y «uso» mediante listas explícitas.
+- Los nombres son ayudas visuales. Por ejemplo, «lanza» ayuda a recordar 戈, cuyo nombre como radical sigue siendo «alabarda». Entre los componentes renombrados, estos pares comparten nombre con un kanji del mazo (componente primero) — 云/雲, 幺/糸, 戈/矛, 𠂉/帽, 习/翼, 隹/鳥, 几/卓, 昏/夕, 乡/蛇 y 壴/鼓. Las tarjetas distinguen componentes y kanji.
+- Se revisaron las asociaciones de lectura y se cambiaron o retiraron 18. La nueva tarjeta de 方 enseña かた en 読み方, 使い方 y 書き方. Se reutilizan los audios de esas palabras. El mazo tiene 5.131 tarjetas, de las que 2.636 son de lectura.
+- Al ordenar las notas, se comprueban los parecidos en ambos sentidos. De 3.362 pares distintos indicados por al menos una nota, los que están a seis posiciones o menos bajaron de 115 a 20. Los adyacentes bajaron de 82 a 10. Se cuentan las posiciones de las notas, incluidos los componentes. La programación de Anki determina cuándo aparecen las tarjetas.
+- En una colección temporal, la actualización desde 1.1 mantuvo los 2.495 identificadores de nota y las 5.130 tarjetas existentes, incluida la cifra de repasos de la tarjeta comprobada. Solo se añadió 方 (かた). La actualización de campos puede sobrescribir notas y sinónimos personales.
 
 ## Lecturas y audio (1.1)
 

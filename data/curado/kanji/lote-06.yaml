@@ -1,5 +1,6 @@
 仁:
   significado: benevolencia
+  aceptadas_extra: [bondad]
   lectura: じん
   componentes: [亻, 二]
   mnemo_significado: Una persona (亻) tiene comida para dos (二) y le ofrece la mitad a quien tiene hambre. Eso es benevolencia.
@@ -54,7 +55,7 @@
 求:
   significado: solicitar
   secundarios: [buscar, desear]
-  aceptadas_extra: [pedir]
+  aceptadas_extra: [solicitud, pedir]
   lectura: きゅう
   componentes: [氺, 丶]
   mnemo_significado: Del manantial (氺) queda apenas un punto (丶) de agua. En el formulario anotas los litros que vas a solicitar.
@@ -109,13 +110,14 @@
   secundarios: [ala]
   lectura: は
   componentes: [习, 习]
-  mnemo_significado: Una alita (习) bate a cada lado y deja caer algo que se mece despacio en el aire. Es una pluma.
+  mnemo_significado: Un ala (习) a cada lado. Al batir las dos alas, se desprende una pluma.
   ejemplos: [[羽根, はね, pluma; ala], [羽織, はおり, chaqueta sobre el kimono], [羽ばたく, はばたく, aletear]]
   notas: 羽 también se lee はね como palabra suelta. La on'yomi う aparece en 羽毛 (うもう, plumón). Como contador de aves y conejos se lee habitualmente わ.
 
 払:
   significado: pagar
   secundarios: [quitar, ahuyentar]
+  aceptadas_extra: [pago]
   lectura: はら.う
   componentes: [扌, 厶]
   mnemo_significado: Tu mano (扌) deja sobre el mostrador una moneda con forma de triángulo (厶). Es tu turno de pagar.
@@ -176,6 +178,7 @@
 刊:
   significado: publicar
   secundarios: [grabar]
+  aceptadas_extra: [publicación]
   lectura: かん
   motivo_lectura: かん es la lectura habitual y coincide con la de 干, como también ocurre en 汗 y 肝.
   componentes: [干, 刂]
@@ -311,7 +314,7 @@
 
 宇:
   significado: espacio exterior
-  aceptadas_extra: [espacio ultraterrestre]
+  aceptadas_extra: [espacio, universo, espacio ultraterrestre]
   lectura: う
   componentes: [宀, 于]
   mnemo_significado: Cuelgas un traje de astronauta en el perchero (于) bajo el tejado (宀). Lo necesitarás cuando salgas al espacio exterior.
@@ -328,7 +331,7 @@
 勝:
   significado: ganar
   secundarios: [victoria, superar]
-  aceptadas_extra: [vencer, triunfar]
+  aceptadas_extra: [triunfo, vencer, triunfar]
   lectura: か.つ
   lectura2: しょう
   motivo_lectura: か(つ) es el verbo cotidiano que expresa «ganar». しょう es la lectura más productiva en compuestos como 優勝.
@@ -541,7 +544,7 @@
 問:
   significado: pregunta
   secundarios: [problema, consulta]
-  aceptadas_extra: [interrogante]
+  aceptadas_extra: [preguntar, interrogante]
   lectura: もん
   motivo_lectura: もん predomina en compuestos como 質問 y coincide con la lectura de 門 y 聞.
   componentes: [門, 口]
@@ -567,7 +570,7 @@
 歩:
   significado: caminar
   secundarios: [paso]
-  aceptadas_extra: [andar, ir a pie]
+  aceptadas_extra: [caminata, andar, ir a pie]
   lectura: ほ
   lectura2: ある.く
   motivo_lectura: ほ y su variante ぽ son productivas en compuestos como 徒歩 y 散歩. ある(く) es el verbo cotidiano «caminar».

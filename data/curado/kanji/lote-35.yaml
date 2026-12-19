@@ -54,14 +54,14 @@
   lectura: せん
   motivo_lectura: 'せん es la única lectura.'
   componentes: [糸, 土, 业, 戈]
-  mnemo_significado: 'Hilos (糸) tendidos sobre la tierra (土) junto a una valla (业) y cortados con una alabarda (戈) hasta dejar una sola fibra.'
+  mnemo_significado: 'Hilos (糸) tendidos sobre la tierra (土) junto a una valla (业) y cortados con una lanza (戈) hasta dejar una sola fibra.'
   ejemplos: [[繊維, せんい, fibra], [繊細, せんさい, delicado; sensible], [化学繊維, かがくせんい, fibra sintética]]
   similares: [織, 識]
 
 擬:
   significado: simular
   secundarios: [imitar]
-  aceptadas_extra: [fingir]
+  aceptadas_extra: [simulación, fingir]
   lectura: ぎ
   motivo_lectura: 'ぎ es la única lectura en uso; la da 疑 (ぎ).'
   componentes: [扌, 疑]
@@ -258,7 +258,7 @@
 癒:
   significado: sanar
   secundarios: [curar, aliviar]
-  aceptadas_extra: [curarse, sanarse]
+  aceptadas_extra: [curación, curarse, sanarse]
   lectura: ゆ
   motivo_lectura: 'ゆ es la lectura de los compuestos frecuentes (治癒, 癒着); los verbos kun van en notas.'
   componentes: [疒, 愈]
@@ -281,6 +281,7 @@
 嚇:
   significado: intimidar
   secundarios: [amenazar]
+  aceptadas_extra: [intimidación]
   lectura: かく
   motivo_lectura: 'かく es la única lectura en uso (威嚇).'
   componentes: [口, 赫]
@@ -388,7 +389,7 @@
 艦:
   significado: buque de guerra
   secundarios: [navío de guerra]
-  aceptadas_extra: [buque militar, barco de guerra]
+  aceptadas_extra: [buque, buque militar, barco de guerra]
   lectura: かん
   motivo_lectura: 'かん es la única lectura; la da 監 (かん).'
   componentes: [舟, 監]
@@ -683,6 +684,7 @@
 謄:
   significado: transcribir
   secundarios: [copiar]
+  aceptadas_extra: [transcripción]
   lectura: とう
   motivo_lectura: 'とう es la única lectura.'
   componentes: [朕, 言]

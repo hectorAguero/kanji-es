@@ -18,7 +18,7 @@
 拒:
   significado: rechazar
   secundarios: [rehusar, negar]
-  aceptadas_extra: [repeler, declinar]
+  aceptadas_extra: [rechazo, repeler, declinar]
   lectura: きょ
   motivo_lectura: 'きょ domina en compuestos (拒否, 拒絶) y la predice el componente fonético 巨 (como en 距).'
   componentes: [扌, 巨]
@@ -141,7 +141,7 @@
 習:
   significado: aprender
   secundarios: [practicar, costumbre]
-  aceptadas_extra: [aprendizaje]
+  aceptadas_extra: [práctica, aprendizaje]
   lectura: しゅう
   lectura2: なら.う
   motivo_lectura: 'しゅう es muy productiva en compuestos (学習, 練習, 実習); なら(う) es el verbo básico «aprender (de alguien)».'
@@ -208,7 +208,7 @@
 試:
   significado: probar
   secundarios: [intentar, prueba, ensayo]
-  aceptadas_extra: [examinar, experimentar]
+  aceptadas_extra: [intento, examinar, experimentar]
   lectura: し
   lectura2: ため.す
   motivo_lectura: 'し es muy productiva en compuestos (試験, 試合, 入試); ため(す) es el verbo básico «probar, poner a prueba».'
