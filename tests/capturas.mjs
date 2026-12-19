@@ -8,7 +8,7 @@ import fs from 'node:fs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const sim = 'file://' + path.join(root, 'build/sim/index.html');
-const out = path.join(root, 'docs/capturas');
+const out = path.join(root, 'docs/capturas', process.argv.includes('--beta') ? 'beta' : '');
 fs.mkdirSync(out, { recursive: true });
 const chrome = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 
@@ -80,4 +80,11 @@ await open('話 · 2 · Lectura', true);
 await answer('wa');
 await shot('6-modo-oscuro.png');
 
+if (process.argv.includes('--beta')) {
+  await page.setViewport({ width: 720, height: 850, isMobile: false, deviceScaleFactor: 1 });
+  await open('語 · 1 · Significado');
+  await page.select('#sim-plat', 'desktop');
+  await answer('idioma');
+  await (await page.$('#kz')).screenshot({ path: path.join(out, 'escritorio.png') });
+}
 await browser.close();

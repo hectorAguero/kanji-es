@@ -170,6 +170,9 @@ await new Promise((r) => setTimeout(r, 120));
 ok(await state() === 'question' && (await text('#kz-msg')).includes('significado'), 'escribir el significado en la de lectura avisa: ' + (await text('#kz-msg')));
 
 await open('休 · 3 · Segunda lectura');
+if (process.argv.includes('--beta')) {
+  ok(await page.$eval('.kz-prompt', e => getComputedStyle(e).backgroundColor === 'rgb(64, 49, 102)'), 'barra de lectura kun');
+}
 ok(!(await tagShown()), 'la segunda tarjeta de 休 (kun) dice solo «Lectura»');
 await typeAndEnter('やすむ');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '«やすむ» es correcta para やす(む)');
@@ -206,6 +209,9 @@ await open('亻 · Componente · Nombre');
 await page.screenshot({ path: path.join(shots, '07-anverso-componente.png') });
 await typeAndEnter('persona');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), 'componente 亻: «persona» correcta');
+if (process.argv.includes('--beta')) {
+  ok(await page.$('.kz-comp .kb-top .kb-response .kz-answer') && !await page.$('.kb-play'), 'componente sin botón de trazos');
+}
 
 console.log('AnkiDroid y AnkiMobile');
 await open('山 · 1 · Significado', 'android');
@@ -256,6 +262,33 @@ ok(await tagShown() && (await text('.kz-prompt .kz-rtype')).includes("on'yomi"),
 await page.screenshot({ path: path.join(shots, '10-movil-anverso.png') });
 await typeAndEnter('go');
 await page.screenshot({ path: path.join(shots, '11-movil-reverso.png'), fullPage: true });
+if (process.argv.includes('--beta')) {
+  await open('語 · 1 · Significado');
+  ok(!await page.$('.kb-data, .kb-play, .kz-hero svg'), 'anverso sin trazos ni pistas de color');
+  await typeAndEnter('idioma');
+  ok(await page.$$eval('.kz-hero svg path', ps => ps.length === 14 &&
+    ps.every((p, i) => p.classList.contains(i < 7 ? 'kb-c1' : 'kb-c2'))), '語 divide los trazos de 言 y 吾');
+  ok(await page.$('.kz-c.kb-c1') && await page.$('.kz-c.kb-c2'), 'leyenda de componentes');
+  ok(await page.$$eval('.kz-mnemo strong', x => x.length === 2), 'referencias de la historia en color');
+  const hero = await page.$('.kz-hero');
+  const ax = await page.accessibility.snapshot({root: hero, interestingOnly: false});
+  ok(JSON.stringify(ax).includes('語'), 'el lector de pantalla conserva el kanji');
+  ok(await page.$$eval('.kb-play, .kz-grade button', els => els.every(e => e.offsetHeight >= 44)), 'botones táctiles de 44 px');
+  await page.emulateMediaFeatures([{name: 'prefers-reduced-motion', value: 'no-preference'}]);
+  await page.click('.kb-play');
+  await page.waitForFunction(() => document.querySelector('.kb-play').textContent.includes('2 / 14'));
+  ok(await state() === 'answer', 'reproducir trazos no califica la tarjeta');
+  await page.screenshot({ path: path.join(shots, '12-beta-trazos.png') });
+  await page.click('.kb-play');
+  ok((await text('.kb-play')).includes('14 trazos'), 'se puede detener la secuencia');
+  await page.emulateMediaFeatures([{name: 'prefers-reduced-motion', value: 'reduce'}]);
+  await page.click('.kb-play');
+  await new Promise(r => setTimeout(r, 500));
+  ok(await text('.kb-play') === '1 / 14', 'sin avance automático con movimiento reducido');
+  await page.click('.kb-play');
+  ok(await text('.kb-play') === '2 / 14', 'avance manual de un trazo');
+  await page.emulateMediaFeatures([]);
+}
 const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
 ok(!overflow, 'sin desplazamiento horizontal en móvil');
 ok(await page.$$eval('#kz details', (d) => d.length) === 1, 'reverso: un único desplegable «Más»; el resto, fijo');

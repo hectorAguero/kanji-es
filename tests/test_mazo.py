@@ -17,7 +17,9 @@ from anki.collection import Collection, ImportAnkiPackageOptions, ImportAnkiPack
 
 ROOT = Path(__file__).resolve().parents[1]
 APKG = ROOT / "dist" / (sys.argv[1] if len(sys.argv) > 1 else "kanji-es-prototipo.apkg")
-PROTO = APKG.name == "kanji-es-prototipo.apkg"
+BETA = APKG.name.endswith("-beta.apkg")
+PROTO = "prototipo" in APKG.name
+PREFIX = "Kanji ES Beta" if BETA else "Kanji ES"
 TYPE_PAT = re.compile(r"\[\[type:(.+?)\]\]")
 INPUT_HTML = ('<center><input type=text id=typeans onkeypress="_typeAnsPress();" '
               'style="font-family: \'Arial\'; font-size: 20px;"></center>')
@@ -50,8 +52,8 @@ def main() -> int:
         check(len(nids) == 36, f"se esperaban 36 notas, hay {len(nids)}")
         check(len(cids) == 81, f"se esperaban 81 tarjetas, hay {len(cids)}")
     names = sorted(m["name"] for m in col.models.all())
-    check("Kanji ES · Kanji" in names and "Kanji ES · Componente" in names, f"tipos de nota: {names}")
-    check(any(d.name == "Kanji ES::Jōyō" for d in col.decks.all_names_and_ids()), "falta el mazo Kanji ES::Jōyō")
+    check(PREFIX + " · Kanji" in names and PREFIX + " · Componente" in names, f"tipos de nota: {names}")
+    check(any(d.name == PREFIX + "::Jōyō" for d in col.decks.all_names_and_ids()), f"falta el mazo {PREFIX}::Jōyō")
 
     media_dir = Path(col.media.dir())
     referenced = set()
@@ -102,7 +104,7 @@ def main() -> int:
     sim_dir.mkdir(parents=True, exist_ok=True)
     for f in media_dir.iterdir():
         (sim_dir / f.name).write_bytes(f.read_bytes())
-    css = col.models.by_name("Kanji ES · Kanji")["css"]
+    css = col.models.by_name(PREFIX + " · Kanji")["css"]
     page = (ROOT / "tests" / "simulador.html").read_text(encoding="utf-8")
     page = page.replace("/*CSS*/", css).replace("/*CARDS*/", json.dumps(sim_cards, ensure_ascii=False).replace("</", "<\\/"))
     (sim_dir / "index.html").write_text(page, encoding="utf-8")
