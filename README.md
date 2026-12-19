@@ -2,7 +2,7 @@
 
 Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el inglés. Escribes la respuesta y la tarjeta la corrige al estilo de WaniKani. No necesita complementos.
 
-> **Estado: 1.0 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.130 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los 36 lotes. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
+> **Estado: 1.1 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.130 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los 36 lotes. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
 
 ## Capturas
 
@@ -36,7 +36,7 @@ Hay tres tipos de tarjeta por kanji y una por componente:
 1. Escribe la respuesta y pulsa **Enter**.
 2. Para las lecturas puedes escribir en kana o en rōmaji. `kyuu` se convierte en `きゅう` mientras escribes.
 3. El reverso muestra en verde o en rojo si has acertado, la respuesta correcta, la mnemotecnia y secciones desplegables con componentes, lecturas, ejemplos, trazos y datos.
-4. **Audio:** al mostrar el reverso de una tarjeta de lectura suena una palabra con esa lectura (la del primer ejemplo con grabación). Cada palabra de ejemplo tiene un botón ▶. Si prefieres silencio, activa en las opciones del mazo «No reproducir audio automáticamente». Las grabaciones son de hablantes nativos (Kanji alive y WaniKani, acento estándar); las palabras sin grabación usan voz sintética (VOICEVOX). La sección «Datos» de cada nota indica el origen.
+4. **Audio:** al mostrar el reverso de una tarjeta de lectura suena un ejemplo. Se da prioridad a la lectura objetivo completa y, en caso de empate, a la voz humana. Si solo hay formas derivadas o con cambios de sonido, se reproduce una de ellas. Cada palabra de ejemplo tiene un botón ▶. Si prefieres silencio, activa en las opciones del mazo «No reproducir audio automáticamente». Las grabaciones son de hablantes nativos (Kanji alive y WaniKani, acento estándar); las palabras sin grabación usan voz sintética (VOICEVOX). La sección «Datos» de cada nota indica el origen.
 
 Reglas de corrección:
 - **Significados:** acepta todos los sinónimos de la lista. Ignora mayúsculas, artículos («el río»), signos y espacios de más. **Las tildes nunca se exigen**: «rio» vale por «río», «arbol» por «árbol» y «montana» por «montaña» (tampoco hace falta la ñ). Si parece una errata (una letra de diferencia en palabras de 7 o más letras), avisa y deja corregir; si la envías igualmente, decides tú. No acepta coincidencias parciales: «todavía» no vale por «todavía no».

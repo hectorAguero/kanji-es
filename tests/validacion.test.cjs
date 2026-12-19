@@ -14,8 +14,8 @@ function readingData({ on, kun, r1, r2, types, variants = [], accepted = [] }) {
   variants.forEach((v) => { valid[v] = 1; });
   return {
     accepted, personal: [], similar: [], ambig: [], validReadings: valid,
-    r1: { forms: readingForms(r1, kun), type: types[0] },
-    r2: r2 ? { forms: readingForms(r2, kun), type: types[1] } : undefined,
+    r1: { forms: readingForms(r1), type: types[0] },
+    r2: r2 ? { forms: readingForms(r2), type: types[1] } : undefined,
   };
 }
 
@@ -59,7 +59,7 @@ test('normalización de lecturas', () => {
 
 test('formas de una lectura objetivo', () => {
   assert.deepEqual(readingForms('やす(む)').sort(), ['やす', 'やすむ']);
-  assert.deepEqual(readingForms('あお', ['あお', 'あお-', 'あお(い)']).sort(), ['あお', 'あおい']);
+  assert.deepEqual(readingForms('あお'), ['あお']);
   assert.deepEqual(readingForms('キュウ'), ['きゅう']);
 });
 
@@ -74,6 +74,7 @@ test('lecturas: 休 (きゅう / やす(む))', () => {
   assert.equal(KZ.evalReading('きゅ', d, 1).status, 'wrong');
   assert.equal(KZ.evalReading('kyu', d, 1).status, 'wrong'); // vocal larga obligatoria
   assert.equal(KZ.evalReading('やす', d, 2).status, 'warn'); // solo la raíz: falta el okurigana
+  for (const input of ["やす", "やすめる"]) assert.doesNotMatch(KZ.evalReading(input, d, 2).msg, /やすむ/);
   assert.equal(KZ.evalReading('yasumu', d, 2).status, 'correct');
   assert.equal(KZ.evalReading('kyuu', d, 2).status, 'warn');
   assert.equal(KZ.evalReading('descansar', d, 1).status, 'warn'); // escribió el significado
@@ -83,7 +84,6 @@ test('lecturas: 休 (きゅう / やす(む))', () => {
 
 test('lecturas: una on\'yomi no acepta el verbo kun con la misma raíz', () => {
   const d = readingData({ on: ['シ'], kun: ['し(ぬ)', 'し(に-)'], r1: 'し', types: ['on'] });
-  d.r1 = { forms: readingForms('し', []), type: 'on' };
   assert.equal(KZ.evalReading('shi', d, 1).status, 'correct');
   assert.equal(KZ.evalReading('しぬ', d, 1).status, 'warn');
 });
@@ -223,4 +223,47 @@ test('respuesta tecleada desde la comparación nativa de Anki', () => {
   assert.equal(KZ.parseTypeans(el([span('typeGood', 'boca')])), 'boca');
   assert.equal(KZ.parseTypeans(el([{ nodeType: 3, textContent: 'boca' }])), ''); // respuesta vacía
   assert.equal(KZ.parseTypeans(null), null);
+});
+
+test('mazo completo: cada objetivo se acepta y las demás lecturas permiten reintentar', () => {
+  const deck = require('../dist/kanji-es.json');
+  const variants = {
+    '打': ['ダース', 'だあす', 'da-su', 'daasu'],
+    '粉': ['デシメートル', 'でしめえとる', 'deshime-toru', 'deshimeetoru'],
+  };
+  const failures = [];
+  let count = 0;
+  for (const note of deck.elementos.filter(n => n.Kanji)) {
+    const fields = {
+      val: note['Datos de validación'], acc: note['Respuestas aceptadas'],
+      on: note["On'yomi"], kun: note["Kun'yomi"],
+      r1: note['Lectura objetivo'], r2: note['Lectura objetivo 2'],
+    };
+    document.getElementById = id => ({ textContent: fields[id.slice(3)] || '' });
+    const d = KZ.readData({ getAttribute() { return null; } });
+    for (const slot of [1, 2]) {
+      const raw = fields['r' + slot];
+      if (!raw) continue;
+      count++;
+      const target = raw.replace(/[()]/g, '');
+      for (const input of new Set([target, ...Object.keys(d.validReadings), ...(variants[note.Kanji] || [])])) {
+        const r = KZ.evalReading(input, d, slot);
+        if (r.status !== (input === target ? 'correct' : 'warn'))
+          failures.push([note.Kanji, target, input, r.status]);
+      }
+    }
+  }
+  delete document.getElementById;
+  assert.deepEqual(failures, []);
+  assert.equal(count, 2635);
+});
+
+test('audio: la lectura exacta tiene prioridad incluso en la segunda tarjeta', () => {
+  const { elementos } = require('../dist/kanji-es.json');
+  for (const [kanji, suffix, word] of [['出', '', '外出'], ['決', '', '解決'], ['恵', ' 2', '恵む'], ['好', ' 2', '好き']]) {
+    const note = elementos.find(n => n.Kanji === kanji);
+    const example = note['Ejemplos de vocabulario' + suffix].split('</li>').find(li => li.includes('>' + word + '<'));
+    const file = example.match(/<audio [^>]*src="([^"]+)"/)[1];
+    assert.equal(note['Audio lectura' + suffix], '[sound:' + file + ']', kanji);
+  }
 });

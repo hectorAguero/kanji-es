@@ -1,6 +1,13 @@
-# Informe de control de calidad y limitaciones · 1.0
+# Informe de control de calidad y limitaciones · 1.1
 
 Las secciones «Mazo completo» y «Council final» describen la versión 1.0 (2.136 kanji). El resto del documento recoge las comprobaciones y decisiones del prototipo (30 kanji), que siguen vigentes.
+
+## Lecturas y audio (1.1)
+
+- La prueba de las 2.635 lecturas comprueba cada objetivo y las alternativas del diccionario. Se corrigieron 20 objetivos que daban un aviso y 29 formas distintas que se aceptaban. Por ejemplo, 青 acepta あお y permite reintentar con あおい.
+- El aviso de okurigana ya no muestra la solución. Se mantienen las respuestas sin tildes y sin ñ, así como todos los significados y sinónimos de la versión 1.0.
+- Cambió el audio automático de 58 tarjetas. Se compara la lectura del segmento correspondiente al kanji y su terminación con el objetivo. La comprobación se basa en las transcripciones, sin una nueva revisión auditiva de cada clip.
+- Se revisaron las asociaciones de 大 y 森. Se mantienen el orden de estudio y los identificadores.
 
 ## Mazo completo (1.0)
 

@@ -27,7 +27,7 @@ BUILD = ROOT / "build"
 DIST = ROOT / "dist"
 TPL = ROOT / "src" / "templates"
 KVG = ROOT / "sources" / "kvg" / "kanji"
-VERSION = "0.3.0"
+VERSION = "1.1.0"
 
 # Identificadores estables: no cambiarlos nunca o se perdería la correspondencia con el progreso.
 MODEL_KANJI_ID = 1764219001
@@ -238,7 +238,7 @@ def check_example(k: str, ex: list, target: str, vocab: dict, label: str) -> dic
     entry = vocab.get(f"{word}|{reading}")
     if not entry:
         errors.append(f"{k}: el ejemplo {word} ({reading}) no está en JMdict")
-        return {"palabra": word, "lectura": reading, "es": meaning, "jmdict": None, "frecuente": False}
+        return {"palabra": word, "lectura": reading, "es": meaning, "jmdict": None, "frecuente": False, "exacta": False}
     score, segs, _spa, jid = entry[:4]
     if len(entry) > 4 and not entry[4]:
         best = [key.split("|")[1] for key, v in vocab.items() if key.startswith(word + "|") and len(v) > 4 and v[4]]
@@ -253,7 +253,14 @@ def check_example(k: str, ex: list, target: str, vocab: dict, label: str) -> dic
         errors.append(f"{k}: el ejemplo {word} no contiene el kanji")
     elif not any(u in allowed for u in used):
         errors.append(f"{k}: en {word} ({reading}) el kanji se lee {used}, no {label} {target}")
-    return {"palabra": word, "lectura": reading, "es": meaning, "jmdict": jid, "frecuente": score > 0}
+    # Comprueba el segmento del kanji, no una coincidencia en otro lugar de la palabra.
+    full = hira(target).replace(".", "").replace("-", "")
+    exact = any(hira(rt) == full or (
+        full.startswith(hira(rt)) and i + 1 < len(segs) and not segs[i + 1][1]
+        and hira(rt + segs[i + 1][0]).startswith(full)
+    ) for i, (ruby, rt) in enumerate(segs) if ruby == k)
+    return {"palabra": word, "lectura": reading, "es": meaning, "jmdict": jid,
+            "frecuente": score > 0, "exacta": exact}
 
 
 def build_items(src, vocab, cur, rad):
@@ -463,11 +470,11 @@ def ex_html(exs):
 
 
 def main_audio(exs):
-    """[sound:] de la primera palabra con grabación humana; si no hay, de la primera con audio."""
-    cands = [a for a in (audio_of(e) for e in exs or []) if a]
-    best = next((a for a in cands if a["fuente"].startswith(HUMAN)), cands[0] if cands else None)
-    if not best:
+    """Prioriza la lectura exacta, después la voz humana y finalmente el orden curado."""
+    candidates = [(e["exacta"], a) for e in exs or [] if (a := audio_of(e))]
+    if not candidates:
         return ""
+    _, best = max(candidates, key=lambda pair: (pair[0], pair[1]["fuente"].startswith(HUMAN)))
     AUDIO_USED.add(best["archivo"])
     return f'[sound:{best["archivo"]}]'
 

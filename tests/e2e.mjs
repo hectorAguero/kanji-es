@@ -142,9 +142,18 @@ await open('川 · 2 · Lectura');
 const tagShown = () => page.$eval('.kz-prompt .kz-rtype', (e) => getComputedStyle(e).display !== 'none').catch(() => false);
 ok(!(await tagShown()), '川 (kun, una sola tarjeta): el anverso dice solo «Lectura»');
 
+await open('青 · 2 · Lectura');
+await typeAndEnter('aoi');
+ok(await state() === 'question' && (await text('#kz-msg')).includes('otra forma'), '青: あおい permite reintentar');
+await typeAndEnter('ao');
+ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '青: あお es correcta');
+await page.screenshot({ path: path.join(shots, 'azul.png') });
+
 await open('晴 · 2 · Lectura');
 await typeAndEnter('ha');
 ok(await state() === 'question' && (await text('#kz-msg')).includes('okurigana'), '晴: solo la raíz «は» avisa y pide la forma completa');
+ok(!(await text('#kz-msg')).includes('はれる'), '晴: el aviso no revela la respuesta');
+await page.screenshot({ path: path.join(shots, 'aviso-okurigana.png') });
 await typeAndEnter('hareru');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '晴: «hareru» es correcta');
 
