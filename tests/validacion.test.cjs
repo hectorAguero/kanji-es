@@ -298,6 +298,8 @@ test('respuestas breves: pares revisados, alternativas anteriores y límites', (
     ['使', ['uso', 'usar', 'utilizacion'], 'usado'],
     ['以', ['desde', 'a partir de', 'por medio de'], 'a partir'],
     ['方', ['manera', 'forma', 'modo'], 'formar'],
+    ['挨', ['saludar', 'saludo'], 'salud'],
+    ['拶', ['saludar', 'saludo'], 'salud'],
     ['払', ['pagar', 'pago'], 'pagado'],
     ['尗', ['chico', 'nino', 'pequenin'], 'chica'],
   ]) {

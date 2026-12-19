@@ -86,6 +86,7 @@
 
 拶:
   significado: saludo
+  aceptadas_extra: [saludar]
   lectura: さつ
   motivo_lectura: 'さつ es la única lectura en uso, casi exclusivamente en 挨拶.'
   componentes: [扌, 巛, 夕]
