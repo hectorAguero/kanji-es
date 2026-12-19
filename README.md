@@ -4,6 +4,8 @@ Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el ingl�
 
 > **Estado: 1.2.1 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.131 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los 36 lotes. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
 
+[Comparar la versión estable y la beta visual](docs/BETA.md) · La beta se instala como mazo independiente y empieza sin historial de repasos.
+
 ## Respuestas más breves en 1.2.1
 
 Puedes escribir «de pie» para 立, «regresar» para 帰 y «vela» para 帆. Si ya aprendiste «ponerse de pie», «regresar a casa» o «vela de barco», las tres siguen siendo válidas. Conservamos algunas frases cuando acortarlas cambia el sentido, como «gusano de seda» para 蚕.

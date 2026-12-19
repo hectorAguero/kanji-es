@@ -256,6 +256,19 @@ ok(await tagShown() && (await text('.kz-prompt .kz-rtype')).includes("on'yomi"),
 await page.screenshot({ path: path.join(shots, '10-movil-anverso.png') });
 await typeAndEnter('go');
 await page.screenshot({ path: path.join(shots, '11-movil-reverso.png'), fullPage: true });
+if (process.argv.includes('--beta')) {
+  await open('語 · 1 · Significado');
+  ok(!await page.$('.kb-data, .kb-play, .kz-hero svg'), 'anverso sin trazos ni pistas de color');
+  await typeAndEnter('idioma');
+  ok(await page.$$eval('.kz-hero svg path', ps => ps.length === 14 &&
+    ps.every((p, i) => p.classList.contains(i < 7 ? 'kb-c1' : 'kb-c2'))), '語 divide los trazos de 言 y 吾');
+  ok(await page.$('.kz-c.kb-c1') && await page.$('.kz-c.kb-c2'), 'leyenda de componentes');
+  ok(await page.$$eval('.kz-mnemo strong', x => x.length === 2), 'referencias de la historia en color');
+  await page.click('.kb-play');
+  await page.waitForFunction(() => document.querySelector('.kb-play').textContent.includes('2 / 14'));
+  ok(await state() === 'answer', 'reproducir trazos no califica la tarjeta');
+  await page.screenshot({ path: path.join(shots, '12-beta-trazos.png') });
+}
 const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
 ok(!overflow, 'sin desplazamiento horizontal en móvil');
 ok(await page.$$eval('#kz details', (d) => d.length) === 1, 'reverso: un único desplegable «Más»; el resto, fijo');

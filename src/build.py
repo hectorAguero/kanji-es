@@ -3,6 +3,7 @@
 Uso:  python src/build.py               mazo completo (todos los lotes curados) → dist/kanji-es.*
       python src/build.py --prototipo   solo los 30 kanji revisados → dist/kanji-es-prototipo.* (pruebas)
       python src/build.py --parcial     mientras faltan lotes → dist/kanji-es-parcial.*
+      python src/build.py --beta        versión visual independiente → build/kanji-es-beta.apkg
 Salida en dist/: .apkg, base de datos JSON/CSV, plantillas exportadas e informe de control de calidad.
 """
 from __future__ import annotations
@@ -48,6 +49,16 @@ ONLY_PROTO = "--prototipo" in sys.argv
 SOLO_LOTE = None  # validar.py: cargar solo este lote (otros pueden estar a medio escribir)
 OUT_STEM = "kanji-es-prototipo" if ONLY_PROTO else ("kanji-es-parcial" if PARTIAL else "kanji-es")
 CURADO = ROOT / "data" / "curado"
+BETA = "--beta" in sys.argv
+if BETA:
+    import beta
+    if PARTIAL:
+        raise SystemExit("La beta no admite --parcial")
+    MODEL_KANJI_ID, MODEL_COMP_ID, DECK_ID = 1764219201, 1764219202, 1764219300
+    GUID_NS = "kanji-es-beta"
+    DECK_NAME = "Kanji ES Beta::Jōyō"
+    OUT_STEM += "-beta"
+
 ESTADO_PROTOTIPO = "Revisado (prototipo)"
 ESTADO_LOTE = "Generado con IA a partir de fuentes abiertas y validado automáticamente; revisión humana por muestreo"
 errors: list[str] = []
@@ -741,10 +752,12 @@ def kanji_templates():
     m_answer = ('<div class="kz-main">{{Significado principal}}</div>'
                 '{{#Significados secundarios}}<div class="kz-sub">También: {{Significados secundarios}}</div>{{/Significados secundarios}}'
                 '{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}')
-    m_sections = (section("m-comp", "Componentes", COMP_BODY)
+    structure = COMP_BODY.removeprefix("{{Componentes}}")
+    extra = sub("Radical y función", structure) if BETA else ""
+    m_sections = (section("m-comp", "Componentes", "{{Componentes}}" if BETA else COMP_BODY)
                   + section("m-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia de significado}}</div>', cond="Mnemotecnia de significado")
                   + more("m-more", "lecturas, ejemplos, trazos",
-                         similar + sub("Lecturas", READINGS_BODY) + examples_all + strokes + notes + info))
+                         extra + similar + sub("Lecturas", READINGS_BODY) + examples_all + strokes + notes + info))
 
     def r_answer(field, audio):
         return (f'<div class="kz-main" lang="ja">{{{{{field}}}}}</div>'
@@ -848,10 +861,17 @@ def main() -> int:
                 errors.append(f"No se pudo extraer el componente {ch} del SVG de {it['cur']['svg_de']}")
 
     css = tpl("style.css")
-    m_kanji = genanki.Model(MODEL_KANJI_ID, "Kanji ES · Kanji", fields=[{"name": f} for f in KANJI_FIELDS],
-                            templates=kanji_templates(), css=css, sort_field_index=0)
-    m_comp = genanki.Model(MODEL_COMP_ID, "Kanji ES · Componente", fields=[{"name": f} for f in COMP_FIELDS],
-                           templates=comp_templates(), css=css, sort_field_index=0)
+    prefix = "Kanji ES Beta" if BETA else "Kanji ES"
+    kanji_fields = KANJI_FIELDS + (["Trazos beta"] if BETA else [])
+    kt, ct = kanji_templates(), comp_templates()
+    if BETA:
+        css += "\n" + tpl("beta.css")
+        beta.layout(kt, tpl("beta.js"), True)
+        beta.layout(ct, "", False)
+    m_kanji = genanki.Model(MODEL_KANJI_ID, prefix + " · Kanji", fields=[{"name": f} for f in kanji_fields],
+                            templates=kt, css=css, sort_field_index=0)
+    m_comp = genanki.Model(MODEL_COMP_ID, prefix + " · Componente", fields=[{"name": f} for f in COMP_FIELDS],
+                           templates=ct, css=css, sort_field_index=0)
     deck = genanki.Deck(DECK_ID, DECK_NAME, description=(
         f"Kanji en español, con respuestas escritas. {sum(1 for it in items.values() if it['tipo'] == 'kanji')} kanji y "
         f"{sum(1 for it in items.values() if it['tipo'] == 'componente')} componentes. "
@@ -867,7 +887,9 @@ def main() -> int:
         it = items[x]
         if it["tipo"] == "kanji":
             rec = kanji_record(items, x, level_of[x], ambig)
-            model, fields = m_kanji, KANJI_FIELDS
+            model, fields = m_kanji, kanji_fields
+            if BETA:
+                rec["Trazos beta"] = beta.strokes(kvg_svg(x), it["cur"].get("componentes") or [])
             tags = ["kanji-es", f"nivel::{level_of[x]:02d}", "kanji"]
             if it["src"]["jlpt_waller"]:
                 tags.append(f"jlpt::N{it['src']['jlpt_waller']}")
@@ -907,9 +929,14 @@ def main() -> int:
         return 1
 
     DIST.mkdir(exist_ok=True)
-    out = DIST / f"{OUT_STEM}.apkg"
+    out = (BUILD if BETA else DIST) / f"{OUT_STEM}.apkg"
     media += [AUDIO_DIR / f for f in sorted(AUDIO_USED)]
     genanki.Package(deck, media_files=[str(m) for m in media]).write_to_file(str(out))
+
+    if BETA:
+        count = sum(bool(r.get("Trazos beta", "").split("|")[0]) for r in records)
+        print("OK", out, *checks, f"Color por componente en {count} kanji", sep="\n  ")
+        return 0
 
     # Base de datos
     db = {"version": VERSION, "kanjidic2": src["meta"]["kanjidic2_version"], "orden": order, "elementos": records}

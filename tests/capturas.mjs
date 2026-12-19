@@ -8,7 +8,7 @@ import fs from 'node:fs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const sim = 'file://' + path.join(root, 'build/sim/index.html');
-const out = path.join(root, 'docs/capturas');
+const out = path.join(root, 'docs/capturas', process.argv.includes('--beta') ? 'beta' : '');
 fs.mkdirSync(out, { recursive: true });
 const chrome = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 

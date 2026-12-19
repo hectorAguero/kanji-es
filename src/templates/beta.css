@@ -1,0 +1,61 @@
+/* Kanji ES Beta · MIT. Las pistas de color solo aparecen al responder. */
+.kz {
+  --pink: #b72258; --purple: #6141b1; --mint: #006e62; --gold: #915000;
+  background: var(--kz-panel); border-radius: 18px; padding: 0; overflow-wrap: anywhere;
+}
+.nightMode .kz, .night_mode .kz, .nightMode.kz, .night_mode.kz {
+  --pink: #ff91b5; --purple: #c2abff; --mint: #6be4d2; --gold: #ffca79;
+}
+.kb-top { display: grid; grid-template-columns: 42% minmax(0,1fr); min-height: 270px; }
+.kz .kz-hero {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 12px; border-radius: 18px 0 0 18px; background: #292046;
+}
+.kz-back .kz-hero { border-bottom-left-radius: 0; }
+.kz-comp .kz-hero { background: #163d58; }
+.kz-kind { display: none; }
+.kz-hero > svg {
+  width: 100%; max-width: 205px; height: 205px; stroke: white; fill: none;
+  stroke-linecap: round; stroke-linejoin: round; stroke-width: 3.8;
+}
+.kb-c1 { stroke: #ff89b0; color: var(--pink); }
+.kb-c2 { stroke: #baa6ff; color: var(--purple); }
+.kb-c3 { stroke: #64dfcc; color: var(--mint); }
+.kb-c4 { stroke: #ffc275; color: var(--gold); }
+.kb-play {
+  cursor: pointer; border: 0; padding: 8px 16px; border-radius: 10px;
+  background: #ffffff18; color: white; font-weight: 600; font-family: inherit; font-size: 15px;
+}
+.kb-play:focus-visible { outline: 2px solid white; }
+.kb-response { align-self: center; min-width: 0; padding: 24px; }
+.kz .kz-prompt { font-size: 20px; background: none; color: var(--kz-fg); box-shadow: none; margin: 0; }
+.kz .kz-prompt .kz-rtype.kz-on { background: var(--kz-fg); color: var(--kz-panel); }
+.kz-back .kz-prompt { display: none; }
+.kz-input { margin: 8px 0 0; }
+.kz .kz-result { margin: 0; }
+.kz .kz-result.kz-correct, .kz-correct .kz-typed { background: none; padding: 0; color: var(--kz-ok); }
+.kz-correct .kz-typed { font-size: 16px; justify-content: flex-start; flex-wrap: wrap; gap: 6px; }
+.kz-typed-text { min-width: 0; }
+.kz-back .kz-answer { margin: 6px 0 0; text-align: left; border: 0; padding: 0; }
+.kz-main { font-size: 36px; line-height: 1.24; }
+.kz-grade { margin: 16px 0 0; justify-content: flex-start; }
+.kz-grade .kz-override { padding: 9px 6px; border: 0; text-decoration: underline; }
+.kz-sections { margin: 0; padding: 0 24px; }
+.kz-sec { padding: 14px 0; }
+.kz-sec .kz-h { text-transform: none; letter-spacing: normal; font-size: 14px; }
+.kz .kz-mnemo { padding: 0; border: 0; }
+.kz-c { background: transparent; box-shadow: none; font-weight: 600; padding: 0 4px; }
+.kz-c .kz-ja { font-size: 25px; }
+.kz details { border-bottom: none; }
+@media (max-width: 560px) {
+  .kb-top { display: block; }
+  .kz .kz-hero { border-radius: 16px 16px 0 0; padding: 7px; }
+  .kz-hero > svg { height: 139px; }
+  .kz-front .kz-hero { padding: 22px 0; }
+  .kz-front .kz-char { font-size: 130px; }
+  .kb-response { padding: 16px 18px; }
+  .kz-back .kz-main { font-size: 32px; }
+  .kz-sections { padding: 0 18px; }
+  .kz-sec { padding: 10px 0; }
+}
+.kz-c .kz-cimg { height: 1.55em; }
