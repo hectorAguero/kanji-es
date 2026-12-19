@@ -1,6 +1,14 @@
-# Informe de control de calidad y limitaciones · 1.1
+# Informe de control de calidad y limitaciones · 1.2
 
 Las secciones «Mazo completo» y «Council final» describen la versión 1.0 (2.136 kanji). El resto del documento recoge las comprobaciones y decisiones del prototipo (30 kanji), que siguen vigentes.
+
+## Español y progresión (1.2)
+
+- Se simplificaron 19 nombres de componentes y se actualizaron 101 mnemotecnias de significado. Cambiaron las respuestas disponibles de 41 componentes y 12 kanji. Al comparar por ID con 1.1, no se perdió ninguna respuesta ni se alargó ningún nombre. Se mantienen los significados principales de los kanji.
+- Los nombres son ayudas visuales. Por ejemplo, «lanza» ayuda a recordar 戈, cuyo nombre como radical sigue siendo «alabarda». 云 y 幺 comparten nombre con 雲 y 糸. Las tarjetas distinguen componentes y kanji.
+- Se revisaron las asociaciones de lectura y se cambiaron o retiraron 18. La nueva tarjeta de 方 enseña かた en 読み方, 使い方 y 書き方. Se reutilizan los audios de esas palabras. El mazo tiene 5.131 tarjetas, de las que 2.636 son de lectura.
+- Al ordenar las notas, se comprueban los parecidos en ambos sentidos. De 3.362 pares distintos indicados por al menos una nota, los que están a seis posiciones o menos bajaron de 115 a 20. Los adyacentes bajaron de 82 a 10. Se cuentan las posiciones de las notas, incluidos los componentes. La programación de Anki determina cuándo aparecen las tarjetas.
+- En una colección temporal, la actualización desde 1.1 mantuvo los 2.495 identificadores de nota y las 5.130 tarjetas existentes, incluida la cifra de repasos de la tarjeta comprobada. Solo se añadió 方 (かた). La actualización de campos puede sobrescribir notas y sinónimos personales.
 
 ## Lecturas y audio (1.1)
 

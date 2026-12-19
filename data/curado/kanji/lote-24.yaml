@@ -179,7 +179,7 @@
   componentes: [飠, 几]
   semantico: 飠 (comida)
   fonetico: 几 (キ)
-  mnemo_significado: 'Cuando sobre la mesita (几) no queda nada de comida (飠), pronto empieza a apretar el hambre.'
+  mnemo_significado: 'Cuando sobre la mesa (几) no queda nada de comida (飠), pronto empieza a apretar el hambre.'
   ejemplos: [[飢える, うえる, pasar hambre; estar hambriento], [飢え, うえ, hambre], [飢え死に, うえじに, muerte por inanición]]
   ejemplos2: [[飢餓, きが, hambre; inanición], [飢饉, ききん, hambruna; escasez]]
   similares: [机, 肌, 餓]
@@ -217,7 +217,7 @@
   lectura: ざつ
   motivo_lectura: 'ざつ (y su variante geminada ざっ) domina con claridad en el léxico cotidiano.'
   componentes: [九, 木, 隹]
-  mnemo_significado: 'Nueve (九) especies distintas de pajarito (隹) posadas en el mismo árbol (木) forman un coro muy diverso.'
+  mnemo_significado: 'Nueve (九) especies distintas de pájaro (隹) posadas en el mismo árbol (木) forman un coro muy diverso.'
   ejemplos: [[複雑, ふくざつ, complejo; complicado], [混雑, こんざつ, aglomeración; congestión], [雑誌, ざっし, revista]]
   notas: 'Suena ざっ en palabras como 雑誌 (ざっし, revista) y 雑草 (ざっそう, maleza). También se lee ぞう en palabras cotidianas como 雑巾 (ぞうきん, trapo de limpieza) o 雑木林 (ぞうきばやし, arboleda mixta).'
   similares: [難, 離, 集]
@@ -280,7 +280,7 @@
   motivo_lectura: 'ぜい es la única lectura del kanji.'
   componentes: [禾, 兌]
   semantico: 禾 (espiga)
-  mnemo_significado: 'Un diablillo (兌) cobra una parte de cada espiga (禾) cosechada a modo de impuesto.'
+  mnemo_significado: 'Un diablo (兌) cobra una parte de cada espiga (禾) cosechada a modo de impuesto.'
   ejemplos: [[税金, ぜいきん, impuesto], [課税, かぜい, imposición fiscal], [関税, かんぜい, arancel aduanero]]
   notas: 'También muy frecuente en 税関 (ぜいかん, aduana) y 消費税 (しょうひぜい, impuesto al consumo).'
   similares: [説, 脱, 鋭]
@@ -559,7 +559,7 @@
   lectura: せん
   motivo_lectura: 'せん es la única lectura en uso moderno.'
   componentes: [方, 𠂉, 疋]
-  mnemo_significado: 'Con su sombrerito (𠂉) puesto, cambia de dirección (方) apoyando una pata (疋) para ponerse a rotar.'
+  mnemo_significado: 'Con su sombrero (𠂉) puesto, cambia de dirección (方) apoyando una pata (疋) para ponerse a rotar.'
   mnemo_lectura: Al rotar el mapa sobre la mesa encuentras el sendero correcto → せん.
   ejemplos: [[旋回, せんかい, giro; rotación], [旋風, せんぷう, torbellino; sensación], [旋律, せんりつ, melodía]]
   notas: 'También aparece en 螺旋 (らせん, espiral; hélice) y 斡旋 (あっせん, mediación).'
@@ -696,7 +696,7 @@
   lectura: ぞう
   motivo_lectura: 'ぞう domina en compuestos frecuentes (冷蔵庫, 貯蔵); くら significa «almacén», no «guardar», así que va en notas en vez de tener tarjeta propia.'
   componentes: [艹, 厂, 戈, 臣]
-  mnemo_significado: 'Bajo la hierba (艹) de un acantilado (厂), un súbdito (臣) con su alabarda (戈) cuida el lugar donde suelen guardar el grano.'
+  mnemo_significado: 'Bajo la hierba (艹) de un acantilado (厂), un súbdito (臣) con su lanza (戈) cuida el lugar donde suelen guardar el grano.'
   ejemplos: [[冷蔵庫, れいぞうこ, refrigerador], [貯蔵, ちょぞう, almacenamiento], [内蔵, ないぞう, incorporado; interno]]
   notas: 'La palabra suelta 蔵 se lee くら (almacén tradicional; bodega), que en compuestos puede sonar ぐら (酒蔵 さかぐら, bodega de sake). También aparece en 埋蔵 (まいぞう, yacimiento subterráneo).'
   similares: [臓, 茂, 盛]
@@ -790,8 +790,8 @@
   lectura: しゃく
   motivo_lectura: 'しゃく cubre prácticamente todo el uso moderno.'
   componentes: [酉, 勺]
-  semantico: 酉 (tinaja)
-  mnemo_significado: 'Sacas licor de la tinaja (酉) con un cucharón (勺) para servir una bebida a los invitados.'
+  semantico: 酉 (vasija)
+  mnemo_significado: 'Sacas licor de la vasija (酉) con un cucharón (勺) para servir una bebida a los invitados.'
   ejemplos: [[晩酌, ばんしゃく, copa nocturna durante la cena], [媒酌, ばいしゃく, mediación matrimonial], [情状酌量, じょうじょうしゃくりょう, consideración de atenuantes]]
   notas: 'El verbo kun 酌む (くむ) significa «servir sake» y, en sentido figurado, «tener en cuenta» (気持ちを酌む).'
   similares: [約, 釣, 酔]

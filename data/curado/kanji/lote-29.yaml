@@ -212,7 +212,7 @@
   motivo_lectura: 'じゅ es la lectura de casi todas las palabras; き para «árbol» se escribe normalmente 木.'
   componentes: [木, 壴, 寸]
   semantico: 木 (árbol)
-  mnemo_significado: 'Junto a un árbol (木), alguien toca el tamboril (壴) y mide con una pulgada (寸) lo que ha crecido su tronco: es un árbol leñoso.'
+  mnemo_significado: 'Junto a un árbol (木), alguien toca el tambor (壴) y mide con una pulgada (寸) lo que ha crecido su tronco: es un árbol leñoso.'
   ejemplos: [[樹木, じゅもく, árboles; arbolado], [果樹, かじゅ, árbol frutal], [樹立, じゅりつ, establecimiento; implantación]]
   similares: [討, 鼓]
 
@@ -236,8 +236,8 @@
   lectura: さん
   motivo_lectura: 'さん domina ampliamente (酸素, 酸性); す(い) solo vive en 酸っぱい.'
   componentes: [酉, 夋]
-  semantico: 酉 (tinaja)
-  mnemo_significado: 'En la tinaja (酉) que alguien abrió con una zancada (夋) torpe, el vino lleva días al aire y se ha vuelto ácido.'
+  semantico: 酉 (vasija)
+  mnemo_significado: 'En la vasija (酉) que alguien abrió con una zancada (夋) torpe, el vino lleva días al aire y se ha vuelto ácido.'
   mnemo_lectura: Muerdes una sandía todavía verde y te sabe ácida → さん.
   ejemplos: [[酸素, さんそ, oxígeno], [酸性, さんせい, acidez; carácter ácido], [炭酸, たんさん, ácido carbónico; gas (de bebidas)]]
   notas: 'Kun: 酸っぱい (すっぱい, agrio; ácido).'
@@ -280,7 +280,7 @@
   lectura: ち
   motivo_lectura: 'ち es la única lectura en uso.'
   componentes: [禾, 隹]
-  mnemo_significado: 'Una espiga (禾) aún verde y un pajarito (隹) que todavía no vuela: los dos son inmaduros.'
+  mnemo_significado: 'Una espiga (禾) aún verde y un pájaro (隹) que todavía no vuela: los dos son inmaduros.'
   ejemplos: [[幼稚園, ようちえん, jardín de infancia; kínder], [幼稚, ようち, infantil; inmaduro], [稚魚, ちぎょ, alevín]]
   similares: [維, 推, 雅]
 
@@ -292,7 +292,7 @@
   motivo_lectura: 'い es la única lectura.'
   componentes: [糸, 隹]
   semantico: 糸 (hilo)
-  mnemo_significado: 'El hilo (糸) atado a la pata del pajarito (隹) sirve para mantener el vínculo con su dueño.'
+  mnemo_significado: 'El hilo (糸) atado a la pata del pájaro (隹) sirve para mantener el vínculo con su dueño.'
   ejemplos: [[維持, いじ, mantenimiento; conservación], [繊維, せんい, fibra], [維新, いしん, restauración (Meiji)]]
   similares: [稚, 推, 唯]
 
@@ -709,7 +709,7 @@
   motivo_lectura: 'たい es la única lectura en uso.'
   componentes: [土, 隹]
   semantico: 土 (tierra)
-  mnemo_significado: 'Un pajarito (隹) junta tierra (土) grano a grano hasta formar un montón.'
+  mnemo_significado: 'Un pájaro (隹) junta tierra (土) grano a grano hasta formar un montón.'
   ejemplos: [[堆積, たいせき, acumulación; sedimentación], [堆肥, たいひ, compost; abono orgánico]]
   similares: [推, 唯, 維]
 

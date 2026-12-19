@@ -271,7 +271,7 @@
   lectura: もう
   motivo_lectura: 'もう es la única lectura de uso común.'
   componentes: [⺨, 孟]
-  mnemo_significado: 'El perro (⺨) que cuida al primogénito (孟) de la casa se pone feroz si un extraño se acerca a la cuna.'
+  mnemo_significado: 'El perro (⺨) que cuida al hijo mayor (孟) de la casa se pone feroz si un extraño se acerca a la cuna.'
   ejemplos: [[猛烈, もうれつ, violento; intenso], [猛暑, もうしょ, calor sofocante], [猛獣, もうじゅう, fiera]]
 
 遅:
@@ -320,7 +320,7 @@
   lectura: せき
   motivo_lectura: 'せき es la única lectura del kanji.'
   componentes: [隹, 又]
-  mnemo_significado: 'Un pajarito (隹) se posa en cada proa que llega y además (又) lleva la cuenta: un barco, dos barcos… es el contador de barcos.'
+  mnemo_significado: 'Un pájaro (隹) se posa en cada proa que llega y además (又) lleva la cuenta: un barco, dos barcos… es el contador de barcos.'
   ejemplos: [[一隻, いっせき, un barco], [数隻, すうせき, varios barcos]]
   notas: 'Cuenta sobre todo barcos grandes. El sentido «uno de un par» aparece en 隻眼 (せきがん, tuerto).'
   similares: [双]

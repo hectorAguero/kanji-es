@@ -51,6 +51,7 @@
 奏:
   significado: interpretar música
   secundarios: [tocar un instrumento]
+  aceptadas_extra: [tocar música]
   lectura: そう
   componentes: [𡗗, 天]
   mnemo_significado: Al espantapájaros (𡗗) se le cae la flauta al ver el cielo (天) lleno de estrellas. La recoge y vuelve a interpretar música.
@@ -126,7 +127,7 @@
   secundarios: [prestigio, poder, intimidación]
   lectura: い
   componentes: [戍, 女]
-  mnemo_significado: El centinela (戍) se hace a un lado para dejar pasar a la mujer (女) que dirige el puesto. Ella tiene la autoridad.
+  mnemo_significado: El guardia (戍) se hace a un lado para dejar pasar a la mujer (女) que dirige el puesto. Ella tiene la autoridad.
   ejemplos: [[権威, けんい, autoridad], [威信, いしん, prestigio], [威嚇, いかく, intimidación]]
   similares: [戚]
 鹿:
@@ -295,7 +296,7 @@
   aceptadas_extra: [casamiento]
   lectura: こん
   componentes: [女, 昏]
-  mnemo_significado: Una mujer (女) y su pareja miran el último rayo del crepúsculo (昏) desde el lugar donde acaban de contraer matrimonio.
+  mnemo_significado: Una mujer (女) y su pareja miran el último rayo del atardecer (昏) desde el lugar donde acaban de contraer matrimonio.
   ejemplos: [[結婚, けっこん, matrimonio], [婚約, こんやく, compromiso matrimonial], [離婚, りこん, divorcio]]
 備:
   significado: preparar

@@ -105,7 +105,7 @@
   motivo_lectura: 'から/がら es la lectura más frecuente y es la palabra «cáscara»; かく aparece sobre todo en 地殻.'
   componentes: [壳, 殳]
   mnemo_significado: 'Das unos toques con una vara (殳) al caparazón (壳) y se abre la cáscara.'
-  mnemo_lectura: 'El caracol vive dentro de su cáscara → から.'
+  mnemo_lectura: 'Una cáscara de nuez protege la cara de una hormiga → から.'
   ejemplos: [[殻, から, cáscara; caparazón], [貝殻, かいがら, concha (de molusco)], [吸い殻, すいがら, colilla]]
   notas: 'Detrás de otra palabra suele sonar がら: 貝殻 (かいがら), 吸い殻 (すいがら). La lectura かく aparece en 地殻 (ちかく, corteza terrestre).'
   similares: [穀, 設]
@@ -120,7 +120,7 @@
   componentes: [月, 豕]
   componentes_nombres: {月: carne}
   mnemo_significado: 'La carne (月) de este jabalí (豕) domesticado es la del cerdo.'
-  mnemo_lectura: 'Un cerdo repantigado en la butaca → ぶた.'
+  mnemo_lectura: 'Un cerdo ocupa toda la butaca → ぶた.'
   ejemplos: [[豚, ぶた, cerdo], [豚肉, ぶたにく, carne de cerdo]]
   ejemplos2: [[豚カツ, とんカツ, chuleta de cerdo frita (tonkatsu)], [豚汁, とんじる, sopa de miso con cerdo], [養豚, ようとん, cría de cerdos]]
   similares: [家, 逐]
@@ -146,7 +146,7 @@
   motivo_lectura: 'こ es la lectura de los compuestos (雇用, 解雇); やと(う) es el verbo «contratar», casi igual de frecuente. 戸 se lee también こ.'
   componentes: [戸, 隹]
   fonetico: 戸 (コ)
-  mnemo_significado: 'Abres la puerta (戸) de la jaula, un pajarito (隹) entra a trabajar y lo acabas de contratar.'
+  mnemo_significado: 'Abres la puerta (戸) de la jaula, un pájaro (隹) entra a trabajar y lo acabas de contratar.'
   ejemplos: [[雇用, こよう, empleo; contratación], [解雇, かいこ, despido]]
   ejemplos2: [[雇う, やとう, contratar; emplear], [雇い主, やといぬし, empleador]]
   similares: [顧, 扉]
@@ -382,7 +382,7 @@
   lectura2: しお
   motivo_lectura: 'えん es la lectura de los compuestos (塩分, 食塩); しお es la palabra «sal», muy básica.'
   componentes: [土, 𠂉, 口, 皿]
-  mnemo_significado: 'Un sombrerito (𠂉) de tierra (土) blanca sobre el plato (皿): cada boca (口) que lo prueba nota la sal.'
+  mnemo_significado: 'Un sombrero (𠂉) de tierra (土) blanca sobre el plato (皿): cada boca (口) que lo prueba nota la sal.'
   ejemplos: [[塩分, えんぶん, contenido de sal], [食塩, しょくえん, sal de mesa], [塩素, えんそ, cloro]]
   ejemplos2: [[塩, しお, sal], [塩水, しおみず, agua salada], [塩味, しおあじ, sabor salado]]
 
@@ -458,7 +458,7 @@
   motivo_lectura: 'たな/だな es la única lectura en uso.'
   componentes: [木, 朋]
   mnemo_significado: 'Dos camaradas (朋) clavan tablas de árbol (木) en la pared y montan un estante.'
-  mnemo_lectura: 'Pon un estante bajo la ventana → たな.'
+  mnemo_lectura: 'Una ventana hace de estante. El final de «ventana» → たな.'
   ejemplos: [[棚, たな, estante], [本棚, ほんだな, estantería para libros], [戸棚, とだな, alacena; armario]]
   notas: 'Detrás de otra palabra suele sonar だな: 本棚 (ほんだな), 戸棚 (とだな).'
   similares: [崩]
@@ -514,7 +514,7 @@
   lectura: かん
   motivo_lectura: 'かん es prácticamente la única lectura en uso.'
   componentes: [𠂉, 隹, 見]
-  mnemo_significado: 'Un pajarito (隹) con sombrerito (𠂉) se posa a ver (見) el paisaje: le encanta mirar.'
+  mnemo_significado: 'Un pájaro (隹) con sombrero (𠂉) se posa a ver (見) el paisaje: le encanta mirar.'
   ejemplos: [[観光, かんこう, turismo], [観客, かんきゃく, público; espectadores], [観察, かんさつ, observación]]
   notas: 'Como sufijo, 〜観 significa «visión, concepción»: 人生観 (じんせいかん, visión de la vida).'
   similares: [権, 歓, 勧]
@@ -536,7 +536,7 @@
   lectura: せき
   motivo_lectura: 'せき es la lectura de 親戚, el uso casi único del kanji.'
   componentes: [戊, 尗]
-  mnemo_significado: 'Junto al hacha vacía (戊) colgada en casa del abuelo juega un pequeñín (尗): es un pariente.'
+  mnemo_significado: 'Junto al hacha vacía (戊) colgada en casa del abuelo juega un niño (尗): es un pariente.'
   ejemplos: [[親戚, しんせき, pariente; familiar], [姻戚, いんせき, pariente político]]
   similares: [威, 成]
 
@@ -602,7 +602,7 @@
   lectura: ちゅう
   motivo_lectura: 'ちゅう es la única lectura; aparece casi solo en 焼酎.'
   componentes: [酉, 寸]
-  mnemo_significado: 'De la tinaja (酉) se sirve apenas una pulgada (寸) en el vaso: es licor destilado, muy fuerte.'
+  mnemo_significado: 'De la vasija (酉) se sirve apenas una pulgada (寸) en el vaso: es licor destilado, muy fuerte.'
   ejemplos: [[焼酎, しょうちゅう, shochu (licor destilado japonés)], [芋焼酎, いもじょうちゅう, shochu de batata]]
   similares: [酌, 酬]
 

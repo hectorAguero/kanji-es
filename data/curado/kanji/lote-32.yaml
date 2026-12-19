@@ -117,7 +117,7 @@
   lectura: かん
   motivo_lectura: 'かん es la única lectura en uso (歓迎, 歓声).'
   componentes: [𠂉, 隹, 欠]
-  mnemo_significado: 'Un pajarito (隹) con sombrerito (𠂉) canta tanto que hasta le llega a faltar (欠) el aire: es puro regocijo.'
+  mnemo_significado: 'Un pájaro (隹) con sombrero (𠂉) canta tanto que hasta le llega a faltar (欠) el aire: es puro regocijo.'
   mnemo_lectura: Para mostrar su regocijo, entona una canción → かん.
   ejemplos: [[歓迎, かんげい, bienvenida; acogida], [歓声, かんせい, gritos de alegría], [歓喜, かんき, júbilo]]
   similares: [観, 勧, 権]
@@ -248,7 +248,7 @@
   lectura: めす
   motivo_lectura: 'めす es la palabra «hembra» (de animal); la lectura on し solo aparece en compuestos raros como 雌雄, así que no lleva tarjeta.'
   componentes: [此, 隹]
-  mnemo_significado: 'Esto (此) es un pajarito (隹) de plumas pardas, sin colores llamativos: es la hembra.'
+  mnemo_significado: 'Esto (此) es un pájaro (隹) de plumas pardas, sin colores llamativos: es la hembra.'
   ejemplos: [[雌, めす, hembra (animal)], [雌犬, めすいぬ, perra]]
   notas: 'Como prefijo se lee め: 雌花 (めばな, flor femenina). En 雌雄 (しゆう, macho y hembra) se lee し. Su opuesto es 雄 (おす, macho).'
   similares: [雄]
@@ -386,7 +386,7 @@
   motivo_lectura: 'らく es la única lectura y viene del componente fonético 各, como en 絡.'
   componentes: [酉, 各]
   fonetico: 各 (ラク)
-  mnemo_significado: 'En la tinaja (酉), cada uno (各) de los ganaderos deja fermentar su leche: así nace un producto lácteo.'
+  mnemo_significado: 'En la vasija (酉), cada uno (各) de los ganaderos deja fermentar su leche: así nace un producto lácteo.'
   ejemplos: [[酪農, らくのう, ganadería lechera], [酪農家, らくのうか, productor lechero]]
   similares: [略, 絡, 酢]
 
@@ -492,7 +492,7 @@
   motivo_lectura: 'へい es la única lectura en uso y viene del componente fonético 敝, como en 弊.'
   componentes: [敝, 巾]
   fonetico: 敝 (ヘイ)
-  mnemo_significado: 'Dentro de un harapo (敝) viejo, envuelto en un paño (巾), escondes los billetes: tu dinero en efectivo.'
+  mnemo_significado: 'Dentro de un trapo (敝) viejo, envuelto en un paño (巾), escondes los billetes: tu dinero en efectivo.'
   ejemplos: [[紙幣, しへい, billete], [貨幣, かへい, moneda; dinero], [造幣, ぞうへい, acuñación de moneda]]
   similares: [弊]
 
@@ -574,7 +574,7 @@
   motivo_lectura: 'えつ es la única lectura en uso y viene del componente fonético 兌, como en 悦.'
   componentes: [門, 兌]
   fonetico: 兌 (エツ)
-  mnemo_significado: 'En el portón (門), un diablillo (兌) abre cada paquete para revisar lo que lleva dentro.'
+  mnemo_significado: 'En el portón (門), un diablo (兌) abre cada paquete para revisar lo que lleva dentro.'
   ejemplos: [[閲覧, えつらん, consulta; lectura (de documentos)], [検閲, けんえつ, censura], [校閲, こうえつ, corrección de textos]]
   similares: [悦, 閥]
 

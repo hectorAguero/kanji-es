@@ -45,8 +45,8 @@
   lectura: す
   motivo_lectura: 'す es la palabra «vinagre» y la más frecuente; さく solo aparece en términos químicos (酢酸).'
   componentes: [酉, 乍]
-  semantico: 酉 (tinaja)
-  mnemo_significado: 'En la tinaja (酉) que nadie abrió en años, ni con un serrucho (乍), el vino se agrió hasta volverse vinagre.'
+  semantico: 酉 (vasija)
+  mnemo_significado: 'En la vasija (酉) que nadie abrió en años, ni con un serrucho (乍), el vino se agrió hasta volverse vinagre.'
   ejemplos: [[酢, す, vinagre], [酢の物, すのもの, ensalada aliñada con vinagre], [お酢, おす, vinagre]]
   notas: 'En compuestos puede sonar ず: 甘酢 (あまず, vinagre dulce). La on さく aparece en 酢酸 (さくさん, ácido acético).'
   similares: [酔, 酬, 昨]
@@ -296,7 +296,7 @@
 
 詔:
   significado: edicto imperial
-  aceptadas_extra: [decreto imperial]
+  aceptadas_extra: [edicto, decreto imperial]
   lectura: しょう
   motivo_lectura: 'しょう es la lectura de los compuestos y la comparte con 召, 招, 昭 y 紹; la palabra suelta みことのり tiene un solo ejemplo y va en notas.'
   componentes: [言, 召]
@@ -376,7 +376,7 @@
   motivo_lectura: 'こく es la lectura de casi todas las palabras (残酷, 過酷); el adjetivo ひど(い) suele escribirse en hiragana.'
   componentes: [酉, 告]
   fonetico: 告 (コク)
-  mnemo_significado: 'Anunciar (告) en plena fiesta que la tinaja (酉) de sake está vacía es algo cruel.'
+  mnemo_significado: 'Anunciar (告) en plena fiesta que la vasija (酉) de sake está vacía es algo cruel.'
   ejemplos: [[残酷, ざんこく, cruel; crueldad], [過酷, かこく, durísimo; riguroso], [冷酷, れいこく, despiadado]]
   notas: '酷い (ひどい, horrible; cruel) casi siempre se escribe en hiragana.'
   similares: [酵, 告, 酢]
@@ -389,7 +389,7 @@
   lectura2: はな.れる
   motivo_lectura: 'り es la lectura más frecuente en compuestos (距離, 離婚); はな(れる) es el verbo básico «alejarse».'
   componentes: [离, 隹]
-  mnemo_significado: 'El duende (离) se acerca de puntillas y el pajarito (隹) sale volando para alejarse.'
+  mnemo_significado: 'El duende (离) se acerca de puntillas y el pájaro (隹) sale volando para alejarse.'
   ejemplos: [[距離, きょり, distancia], [離婚, りこん, divorcio], [分離, ぶんり, separación]]
   ejemplos2: [[離れる, はなれる, alejarse; separarse], [離れ離れ, はなればなれ, separados; dispersos]]
   notas: 'Su pareja transitiva es 離す (はなす, separar; soltar).'
@@ -517,7 +517,7 @@
   motivo_lectura: 'しゅう es la única lectura de uso común; la comparte con 州.'
   componentes: [酉, 州]
   fonetico: 州 (シュウ)
-  mnemo_significado: 'El estado (州) entrega una tinaja (酉) de sake al mejor trabajador como recompensa.'
+  mnemo_significado: 'El estado (州) entrega una vasija (酉) de sake al mejor trabajador como recompensa.'
   ejemplos: [[報酬, ほうしゅう, remuneración; recompensa], [応酬, おうしゅう, réplica; intercambio], [無報酬, むほうしゅう, sin remuneración]]
   similares: [州, 酢, 酷]
 

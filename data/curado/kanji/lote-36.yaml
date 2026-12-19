@@ -34,8 +34,8 @@
   motivo_lectura: 'じょう es la lectura de casi todas las palabras; かも(す) solo aparece en 醸し出す.'
   componentes: [酉, 㐮]
   fonetico: 㐮 (ジョウ)
-  semantico: 酉 (tinaja)
-  mnemo_significado: 'En una tinaja (酉) vestida de gala (㐮), el maestro deja fermentar el arroz para elaborar bebidas.'
+  semantico: 酉 (vasija)
+  mnemo_significado: 'En una vasija (酉) vestida de gala (㐮), el maestro deja fermentar el arroz para elaborar bebidas.'
   ejemplos: [[醸造, じょうぞう, elaboración (de sake o cerveza)], [醸成, じょうせい, fermentación; creación (de un ambiente)], [吟醸酒, ぎんじょうしゅ, sake ginjō (de alta calidad)]]
   notas: 'La lectura kun かも(す) se ve en 醸し出す (かもしだす, crear un ambiente o una sensación).'
   similares: [譲, 嬢, 壌]
@@ -46,7 +46,7 @@
   lectura: じ
   motivo_lectura: 'じ es la única lectura del kanji.'
   componentes: [爾, 玉]
-  mnemo_significado: 'Bajo una celosía (爾) de madera labrada se guarda una bola (玉) de jade tallada: es el sello imperial.'
+  mnemo_significado: 'Bajo una reja (爾) de madera labrada se guarda una bola (玉) de jade tallada: es el sello imperial.'
   ejemplos: [[国璽, こくじ, sello del Estado], [御璽, ぎょじ, sello imperial]]
   notas: 'Es un kanji muy poco frecuente; casi solo aparece en 国璽 y 御璽, los sellos oficiales del Estado y del emperador de Japón.'
 

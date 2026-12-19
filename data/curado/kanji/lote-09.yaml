@@ -9,7 +9,7 @@
   lectura2: あつ.める
   motivo_lectura: しゅう domina en compuestos como 集会. あつめる es el verbo básico «reunir».
   componentes: [隹, 木]
-  mnemo_significado: Un pajarito (隹) se posa en la copa del árbol (木) y llama a su bandada para volverla a reunir.
+  mnemo_significado: Un pájaro (隹) se posa en la copa del árbol (木) y llama a su bandada para volverla a reunir.
   ejemplos: [[集会, しゅうかい, reunión], [集合, しゅうごう, reunión en un punto acordado], [集中, しゅうちゅう, concentración]]
   ejemplos2: [[集める, あつめる, reunir], [寄せ集め, よせあつめ, conjunto de cosas dispares]]
   notas: 集まる (あつまる) es «reunirse». 集める (あつめる) es «reunir a alguien o juntar algo».
@@ -166,13 +166,13 @@
 困:
   significado: estar en apuros
   secundarios: [verse en dificultades]
-  aceptadas_extra: [hallarse en apuros]
+  aceptadas_extra: [en apuros, apuros, hallarse en apuros]
   lectura: こん
   lectura2: こま.る
   motivo_lectura: こん aparece en compuestos como 困難 y 貧困. El verbo cotidiano こまる significa «estar en apuros».
   componentes: [囗, 木]
   mnemo_significado: Un árbol (木) crece dentro de un recinto (囗) tan estrecho que no puede extender sus ramas. Así cualquiera acaba por estar en apuros.
-  mnemo_lectura: El camión de limpieza va a estar en apuros con todo ese confeti → こん.
+  mnemo_lectura: Con tanto confeti en el suelo, el barrendero está en apuros → こん.
   ejemplos: [[困難, こんなん, dificultad], [貧困, ひんこん, pobreza], [困惑, こんわく, desconcierto]]
   ejemplos2: [[困る, こまる, estar en apuros], [困り果てる, こまりはてる, quedarse sin saber qué hacer]]
   similares: [囚, 因]
@@ -182,7 +182,7 @@
   aceptadas_extra: [innecesario, sobrante]
   lectura: じょう
   componentes: [冖, 几]
-  mnemo_significado: Hay una cubierta (冖) gigante sobre una mesita (几) que ya está bajo techo. Ese segundo techo es superfluo.
+  mnemo_significado: Hay una cubierta (冖) gigante sobre una mesa (几) que ya está bajo techo. Ese segundo techo es superfluo.
   ejemplos: [[冗談, じょうだん, broma], [冗舌, じょうぜつ, locuacidad]]
   similares: [凡, 机]
 
@@ -282,6 +282,7 @@
 
 迎:
   significado: dar la bienvenida
+  aceptadas_extra: [recibir]
   lectura: むか.える
   lectura2: げい
   motivo_lectura: むかえる es el verbo cotidiano para recibir a quien llega. げい aparece en expresiones como 歓迎 y 送迎.
@@ -579,7 +580,7 @@
   secundarios: [batalla, luchar]
   lectura: せん
   componentes: [単, 戈]
-  mnemo_significado: En una vitrina de museo hay una sola alabarda (戈). Es una pieza de aspecto simple (単) que quedó como recuerdo de la guerra.
+  mnemo_significado: En una vitrina de museo hay una sola lanza (戈). Es una pieza de aspecto simple (単) que quedó como recuerdo de la guerra.
   mnemo_lectura: Volvieron a abrir la senda que cerraron durante la guerra → せん.
   ejemplos: [[戦争, せんそう, guerra], [作戦, さくせん, estrategia], [終戦, しゅうせん, fin de la guerra]]
   notas: 戦う (たたかう) significa «luchar». 戦 (いくさ) es otra palabra para «guerra» o «batalla».

@@ -1,5 +1,6 @@
 仁:
   significado: benevolencia
+  aceptadas_extra: [bondad]
   lectura: じん
   componentes: [亻, 二]
   mnemo_significado: Una persona (亻) tiene comida para dos (二) y le ofrece la mitad a quien tiene hambre. Eso es benevolencia.
@@ -109,7 +110,7 @@
   secundarios: [ala]
   lectura: は
   componentes: [习, 习]
-  mnemo_significado: Una alita (习) bate a cada lado y deja caer algo que se mece despacio en el aire. Es una pluma.
+  mnemo_significado: Un ala (习) a cada lado. Al batir las dos alas, se desprende una pluma.
   ejemplos: [[羽根, はね, pluma; ala], [羽織, はおり, chaqueta sobre el kimono], [羽ばたく, はばたく, aletear]]
   notas: 羽 también se lee はね como palabra suelta. La on'yomi う aparece en 羽毛 (うもう, plumón). Como contador de aves y conejos se lee habitualmente わ.
 
@@ -311,7 +312,7 @@
 
 宇:
   significado: espacio exterior
-  aceptadas_extra: [espacio ultraterrestre]
+  aceptadas_extra: [espacio, universo, espacio ultraterrestre]
   lectura: う
   componentes: [宀, 于]
   mnemo_significado: Cuelgas un traje de astronauta en el perchero (于) bajo el tejado (宀). Lo necesitarás cuando salgas al espacio exterior.

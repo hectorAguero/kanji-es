@@ -7,10 +7,10 @@
   mnemotecnia: Un sonido (音) que camina sobre dos piernas (儿) hasta llegar, por fin, al final del camino.
   svg_de: 境
 孟:
-  nombre: primogénito
-  aceptadas: [primogénito, hijo mayor]
+  nombre: hijo mayor
+  aceptadas: [hijo mayor, primogénito]
   descripcion: Kanji poco usado (hijo mayor). Niño 子 sobre plato 皿. Parte derecha de 猛, al que aporta la lectura モウ.
-  mnemotecnia: Un niño (子) sentado dentro de un plato (皿) grande; es el primogénito y siempre come primero.
+  mnemotecnia: Un niño (子) sentado dentro de un plato (皿) grande; es el hijo mayor y siempre come primero.
   svg_de: 猛
 喬:
   nombre: altísimo
@@ -130,7 +130,7 @@
   nombre: caparazón
   aceptadas: [caparazón, concha]
   descripcion: Samurái 士 sobre 冖 y 几. Parte izquierda de 殻 (cáscara).
-  mnemotecnia: Un guerrero (士) se mete bajo una tapa (冖) apoyada en una mesita (几), como en un caparazón.
+  mnemotecnia: Un guerrero (士) se mete bajo una tapa (冖) apoyada en una mesa (几), como en un caparazón.
   svg_de: 殻
 啇:
   nombre: cofre
@@ -206,7 +206,7 @@
   svg_de: 粧
 鬲:
   nombre: caldero
-  aceptadas: [caldero, trípode]
+  aceptadas: [caldero, trípode, olla]
   descripcion: Radical nº 193 (caldero de tres patas). Está a la derecha en 隔 y a la izquierda en 融.
   mnemotecnia: Un caldero con tapa y patas, con algo cociéndose dentro.
   svg_de: 隔
@@ -214,7 +214,7 @@
   nombre: arsenal
   aceptadas: [arsenal, armas]
   descripcion: Kanji poco usado (armas). Alabarda 戈 con una forma de cruz dentro. Parte derecha de 賊 (ladrón).
-  mnemotecnia: 'Una alabarda (戈) cruzada con otra arma (十): un pequeño arsenal.'
+  mnemotecnia: 'Una lanza (戈) cruzada con otra arma (十): un pequeño arsenal.'
   svg_de: 賊
 夸:
   nombre: fanfarrón
@@ -224,7 +224,7 @@
   svg_de: 誇
 彖:
   nombre: puerco
-  aceptadas: [puerco]
+  aceptadas: [puerco, cerdo]
   descripcion: Hocico 彑 sobre cerdo 豕. Parte derecha de 縁 (vínculo).
   mnemotecnia: 'Un cerdo (豕) con el hocico puntiagudo (彑): un puerco atado con un hilo.'
   svg_de: 縁
@@ -248,13 +248,13 @@
   svg_de: 鼻
 屏:
   nombre: biombo
-  aceptadas: [biombo, mampara]
+  aceptadas: [biombo, mampara, separador]
   descripcion: Kanji poco usado (biombo). 尸 sobre 并. Parte derecha de 塀 (valla), al que aporta la lectura ヘイ.
   mnemotecnia: 'Un tejadillo (尸) sobre dos paneles en pie, uno junto al otro (并): un biombo.'
   svg_de: 塀
 亚:
   nombre: candelero
-  aceptadas: [candelero]
+  aceptadas: [candelero, portavelas]
   descripcion: Dos trazos verticales y dos puntos entre dos líneas horizontales. Parte inferior de 霊 (espíritu).
   mnemotecnia: Un candelero con dos velas entre dos tablas, encendido para honrar a los espíritus.
   svg_de: 霊
@@ -271,8 +271,8 @@
   mnemotecnia: 'Un pie (疋) sobre un cuerpo (月) bien vestido: el pretendiente camina hacia la boda.'
   svg_de: 婿
 壴:
-  nombre: tamboril
-  aceptadas: [tamboril]
+  nombre: tambor
+  aceptadas: [tambor, tamboril]
   descripcion: Samurái 士 sobre una forma de 豆. Está a la izquierda en 鼓 (tambor) y en el centro de 樹.
   mnemotecnia: 'Un tambor de pie: el parche y las varillas arriba (士) y el soporte (豆) abajo.'
   svg_de: 鼓
@@ -302,7 +302,7 @@
   svg_de: 踏
 曼:
   nombre: holgazán
-  aceptadas: [holgazán, perezoso]
+  aceptadas: [holgazán, perezoso, vago]
   descripcion: Sol 日, ojo tumbado 罒 y mano 又, de arriba abajo. Parte derecha de 漫 y 慢, a los que aporta la lectura マン.
   mnemotecnia: 'Bajo el sol (日), con los ojos entornados (罒) y la mano (又) en la cabeza: el holgazán no hace nada.'
   svg_de: 漫
@@ -314,13 +314,13 @@
   svg_de: 絹
 戠:
   nombre: clarín
-  aceptadas: [clarín]
+  aceptadas: [clarín, trompeta]
   descripcion: Sonido 音 junto a alabarda 戈. Parte derecha de 職, 織 y 識 (lecturas ショク y シキ).
-  mnemotecnia: 'Un sonido (音) junto a una alabarda (戈): el clarín llama a cada uno a su puesto.'
+  mnemotecnia: 'Un sonido (音) junto a una lanza (戈): el clarín llama a cada uno a su puesto.'
   svg_de: 職
 乕:
   nombre: banderín
-  aceptadas: [banderín]
+  aceptadas: [banderín, bandera]
   descripcion: Forma con un tejadillo arriba y 巾 (tela) debajo. Va dentro de 逓 (relevar), sobre el camino 辶.
   mnemotecnia: 'Un trapo (巾) colgado bajo un alero: el banderín que pasa de mano en mano en un relevo.'
   svg_de: 逓
@@ -535,10 +535,10 @@
   mnemotecnia: 'Un rey (王) se queda en la puerta (門) un día de más: el año bisiesto.'
   svg_de: 潤
 敝:
-  nombre: harapo
-  aceptadas: [harapo]
+  nombre: trapo
+  aceptadas: [trapo, harapo]
   descripcion: Tela 巾 con cuatro puntos, y 攵 (golpear) a la derecha. Aporta la lectura ヘイ en 幣, 蔽 y 弊.
-  mnemotecnia: 'Una tela (巾) llena de agujeros de tanto sacudirla a golpes (攵): un harapo.'
+  mnemotecnia: 'Una tela (巾) llena de agujeros de tanto sacudirla a golpes (攵): un trapo.'
   svg_de: 幣
 亶:
   nombre: granero
@@ -556,7 +556,7 @@
   nombre: tiras
   aceptadas: [tiras]
   descripcion: Kanji poco usado (poco, pequeño). Dos alabardas 戈 una sobre otra. Parte inferior de 箋 (papel de notas), al que aporta la lectura セン.
-  mnemotecnia: Dos alabardas (戈) apiladas que cortan el papel en tiras.
+  mnemotecnia: Dos lanzas (戈) apiladas que cortan el papel en tiras.
   svg_de: 箋
 眞:
   nombre: verdad
@@ -697,10 +697,10 @@
   mnemotecnia: 'Un caballo (馬) que levanta las patas delanteras por encima de la cabeza: está encabritado.'
   svg_de: 騰
 爾:
-  nombre: celosía
-  aceptadas: [celosía]
+  nombre: reja
+  aceptadas: [reja, celosía]
   descripcion: Kanji poco usado (tú; así). Parte superior de 璽 (sello imperial), al que aporta la lectura ジ.
-  mnemotecnia: 'Una tapa sobre un cuadro lleno de aspas, como una celosía de madera.'
+  mnemotecnia: 'Una tapa sobre un cuadro lleno de aspas, como una reja de madera.'
   svg_de: 璽
 鬯:
   nombre: licor

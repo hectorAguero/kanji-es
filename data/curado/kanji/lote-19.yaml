@@ -449,8 +449,8 @@
   lectura2: くも
   motivo_lectura: 'うん es la lectura de los compuestos (星雲, 雲海); くも/ぐも es la palabra suelta «nube».'
   componentes: [雨, 云]
-  mnemo_significado: 'La lluvia (雨) sale de una nubecilla (云) que va creciendo hasta ser una nube.'
-  mnemo_lectura: 'En el cielo azul solo queda un punto blanco: un… → うん.'
+  mnemo_significado: 'Arriba está la lluvia (雨). Abajo, la nube (云) que la dejó caer.'
+  mnemo_lectura: 'Una nube parece un avión. Recuerda «un» → うん.'
   ejemplos: [[星雲, せいうん, nebulosa], [雲海, うんかい, mar de nubes], [暗雲, あんうん, nubarrones; mal presagio]]
   ejemplos2: [[雲, くも, nube], [雨雲, あまぐも, nube de lluvia], [雲行き, くもゆき, cariz del tiempo; rumbo de las cosas]]
   similares: [曇, 雪, 電]
@@ -501,7 +501,7 @@
   lectura: けん
   motivo_lectura: 'けん es prácticamente la única lectura (権利, 権力); ごん solo aparece en palabras como 権化.'
   componentes: [木, 𠂉, 隹]
-  mnemo_significado: 'En lo alto del árbol (木), un pajarito (隹) con sombrerito (𠂉) defiende su rama porque tiene derecho a ella.'
+  mnemo_significado: 'En lo alto del árbol (木), un pájaro (隹) con sombrero (𠂉) defiende su rama porque tiene derecho a ella.'
   ejemplos: [[権利, けんり, derecho], [人権, じんけん, derechos humanos], [権力, けんりょく, poder (político)]]
   notas: 'También ごん: 権化 (ごんげ, encarnación).'
   similares: [確, 観, 勧]
@@ -593,7 +593,7 @@
   lectura: ゆう
   motivo_lectura: 'ゆう es la única lectura (幽霊, 幽閉).'
   componentes: [山, 幺, 幺]
-  mnemo_significado: 'En lo hondo de la montaña (山), solo dos hilillos (幺) de humo delatan la cabaña donde el ermitaño decidió recluirse.'
+  mnemo_significado: 'En lo hondo de la montaña (山), solo dos hilos (幺) de humo delatan la cabaña donde el ermitaño decidió recluirse.'
   ejemplos: [[幽霊, ゆうれい, fantasma], [幽閉, ゆうへい, reclusión; encierro]]
   notas: 'Tiene también el sentido de «oscuro, del más allá», como en 幽霊.'
   similares: [出, 幼]

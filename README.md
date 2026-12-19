@@ -2,7 +2,13 @@
 
 Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el inglés. Escribes la respuesta y la tarjeta la corrige al estilo de WaniKani. No necesita complementos.
 
-> **Estado: 1.1 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.130 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los 36 lotes. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
+> **Estado: 1.2 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.131 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los 36 lotes. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
+
+## Novedades de la versión 1.2
+
+- Puedes escribir **nube** para 云 e **hilo** para 幺. Si aprendiste «nubecilla» o «hilillo», esas respuestas siguen funcionando. Los componentes son pistas visuales. 雲 y 糸 tienen sus propias tarjetas de kanji.
+- 方 tiene una segunda tarjeta para かた, como en 読み方 (forma de leer). La primera sigue pidiendo ほう.
+- El orden inicial separa mejor los caracteres que se parecen. Al actualizar, Anki conserva el progreso y puede mantener las posiciones anteriores.
 
 ## Capturas
 

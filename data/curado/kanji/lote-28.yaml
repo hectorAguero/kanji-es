@@ -129,7 +129,7 @@
   motivo_lectura: 'えん domina con claridad (縁起, 無縁); ふち «borde» es mucho menos frecuente.'
   componentes: [糸, 彖]
   mnemo_significado: 'Un hilo (糸) rojo atado a la pata de un puerco (彖) lo une al granjero que lo crio: un vínculo para siempre.'
-  mnemo_lectura: Un hilo que une dos cosas es un enlace → えん.
+  mnemo_lectura: Enlaza dos hilos con un nudo → えん.
   ejemplos: [[縁起, えんぎ, augurio; suerte], [無縁, むえん, sin relación; ajeno], [血縁, けつえん, parentesco de sangre]]
   notas: 'Como palabra suelta, 縁 (ふち) es «borde, orilla»; 額縁 (がくぶち) es «marco de cuadro». En 因縁 (いんねん, destino; pretexto) se lee ねん.'
   similares: [緑, 録]
@@ -223,7 +223,7 @@
   motivo_lectura: 'き es la lectura de los compuestos (国旗, 旗手); はた es la palabra suelta «bandera».'
   componentes: [方, 𠂉, 其]
   fonetico: 其 (キ)
-  mnemo_significado: 'Para marcar la dirección (方) del campamento, alguien con sombrerito (𠂉) clava un palo en una cesta (其) y cuelga una bandera.'
+  mnemo_significado: 'Para marcar la dirección (方) del campamento, alguien con sombrero (𠂉) clava un palo en una cesta (其) y cuelga una bandera.'
   ejemplos: [[国旗, こっき, bandera nacional], [旗手, きしゅ, abanderado], [星条旗, せいじょうき, bandera de EE. UU.]]
   ejemplos2: [[旗, はた, bandera], [旗印, はたじるし, emblema; lema]]
   similares: [棋, 期, 族]
@@ -319,7 +319,7 @@
   motivo_lectura: 'かん es la lectura de los compuestos (勧誘, 勧告); すす(める) es el verbo básico «recomendar».'
   componentes: [𠂉, 隹, 力]
   semantico: 力 (fuerza)
-  mnemo_significado: 'Un pajarito (隹) con sombrerito (𠂉) pía con fuerza (力) para recomendar su árbol favorito.'
+  mnemo_significado: 'Un pájaro (隹) con sombrero (𠂉) pía con fuerza (力) para recomendar su árbol favorito.'
   mnemo_lectura: El pájaro te quiere recomendar una canción → かん.
   ejemplos: [[勧誘, かんゆう, invitación (a unirse); captación], [勧告, かんこく, recomendación oficial; advertencia]]
   ejemplos2: [[勧める, すすめる, recomendar; aconsejar], [勧め, すすめ, recomendación]]
@@ -454,7 +454,7 @@
   lectura: つい
   motivo_lectura: 'つい es la lectura de los compuestos de anatomía (脊椎, 腰椎).'
   componentes: [木, 隹]
-  mnemo_significado: 'Un pajarito (隹) posado en un árbol (木) mira el tronco, recto y segmentado como una vértebra tras otra.'
+  mnemo_significado: 'Un pájaro (隹) posado en un árbol (木) mira el tronco, recto y segmentado como una vértebra tras otra.'
   ejemplos: [[脊椎, せきつい, columna vertebral], [腰椎, ようつい, vértebra lumbar], [椎間板, ついかんばん, disco intervertebral]]
   notas: 'También es el nombre de un árbol perenne japonés (椎 しい, género Castanopsis), de donde viene el nombre de la seta 椎茸 (しいたけ, shiitake).'
   similares: [推, 唯, 稚]
@@ -495,7 +495,7 @@
   motivo_lectura: 'こん es la lectura de los compuestos (霊魂, 鎮魂); たましい es la palabra suelta «alma».'
   componentes: [云, 鬼]
   semantico: 鬼 (demonio)
-  mnemo_significado: 'Un demonio (鬼) se eleva hacia el cielo como una nubecilla (云) blanca: es su alma que se va.'
+  mnemo_significado: 'Un demonio (鬼) se eleva hacia el cielo como una nube (云) blanca: es su alma que se va.'
   mnemo_lectura: Un músico pone el alma en cada concierto → こん.
   ejemplos: [[霊魂, れいこん, alma; espíritu], [鎮魂, ちんこん, réquiem; descanso de las almas], [魂胆, こんたん, intención oculta]]
   ejemplos2: [[魂, たましい, alma], [大和魂, やまとだましい, espíritu japonés]]
@@ -752,7 +752,7 @@
   lectura: こ
   motivo_lectura: 'こ es la lectura más frecuente (太鼓, 鼓動); つづみ es un tambor tradicional concreto.'
   componentes: [壴, 支]
-  mnemo_significado: 'Un tamboril (壴) tan grande que hay que apoyar (支) sobre un soporte en el suelo: el tambor del festival.'
+  mnemo_significado: 'Un tambor (壴) tan grande que hay que apoyar (支) sobre un soporte en el suelo: el tambor del festival.'
   ejemplos: [[太鼓, たいこ, tambor (japonés)], [鼓動, こどう, latido], [鼓膜, こまく, tímpano]]
   notas: 'Como palabra suelta, 鼓 (つづみ) es un tamboril japonés con forma de reloj de arena.'
   similares: [喜, 樹]
@@ -805,7 +805,7 @@
   lectura2: むずか.しい
   motivo_lectura: 'なん es la lectura más productiva (困難, 避難); むずか(しい) es el adjetivo básico «difícil».'
   componentes: [艹, 口, 夫, 隹]
-  mnemo_significado: 'Un esposo (夫) con hierba (艹) en el pelo y la boca (口) abierta intenta atrapar un pajarito (隹): ¡qué difícil!'
+  mnemo_significado: 'Un esposo (夫) con hierba (艹) en el pelo y la boca (口) abierta intenta atrapar un pájaro (隹): ¡qué difícil!'
   ejemplos: [[困難, こんなん, dificultad], [避難, ひなん, evacuación; refugio], [難民, なんみん, refugiado]]
   ejemplos2: [[難しい, むずかしい, difícil], [気難しい, きむずかしい, quisquilloso; difícil de tratar]]
   notas: 'Como sufijo se lee がたい: 有り難い (ありがたい, de agradecer; valioso). De ahí viene ありがとう.'

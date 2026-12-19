@@ -54,7 +54,7 @@
   lectura: せん
   motivo_lectura: 'せん es la única lectura.'
   componentes: [糸, 土, 业, 戈]
-  mnemo_significado: 'Hilos (糸) tendidos sobre la tierra (土) junto a una valla (业) y cortados con una alabarda (戈) hasta dejar una sola fibra.'
+  mnemo_significado: 'Hilos (糸) tendidos sobre la tierra (土) junto a una valla (业) y cortados con una lanza (戈) hasta dejar una sola fibra.'
   ejemplos: [[繊維, せんい, fibra], [繊細, せんさい, delicado; sensible], [化学繊維, かがくせんい, fibra sintética]]
   similares: [織, 識]
 
@@ -388,7 +388,7 @@
 艦:
   significado: buque de guerra
   secundarios: [navío de guerra]
-  aceptadas_extra: [buque militar, barco de guerra]
+  aceptadas_extra: [buque, buque militar, barco de guerra]
   lectura: かん
   motivo_lectura: 'かん es la única lectura; la da 監 (かん).'
   componentes: [舟, 監]

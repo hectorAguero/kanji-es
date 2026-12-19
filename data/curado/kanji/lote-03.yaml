@@ -105,7 +105,7 @@
   componentes: [毋]
   origen: Pictograma de una mujer con dos puntos en el pecho.
   mnemo_significado: 'Parecido a 毋 (madre), pero en vez del trazo que lo atraviesa lleva dos puntos: el pecho que alimenta al bebé. Es una madre.'
-  mnemo_lectura: Un bonito abrazo para tu madre → ぼ.
+  mnemo_lectura: Mi madre me da un beso en la boca → ぼ.
   ejemplos: [[祖母, そぼ, abuela], [父母, ふぼ, padre y madre], [母校, ぼこう, antigua escuela; alma máter]]
   ejemplos2: [[母, はは, madre], [母親, ははおや, madre], [母の日, ははのひ, Día de la Madre]]
   notas: 'En trato respetuoso o familiar se dice お母さん (おかあさん, mamá).'
@@ -290,7 +290,7 @@
 吉:
   significado: buena suerte
   secundarios: [buen augurio]
-  aceptadas_extra: [buena fortuna]
+  aceptadas_extra: [suerte, buena fortuna]
   lectura: きち
   motivo_lectura: きち/きっ es la lectura más productiva en palabras de buen augurio; きつ aparece en 不吉.
   componentes: [士, 口]
@@ -423,7 +423,7 @@
   lectura: しょ
   motivo_lectura: しょ cubre prácticamente todo el vocabulario frecuente.
   componentes: [夂, 几]
-  mnemo_significado: Aunque lleguen con los pies cansados (夂), alguien se sienta a la mesita (几) para resolver asuntos y encargarse.
+  mnemo_significado: Aunque lleguen con los pies cansados (夂), alguien se sienta a la mesa (几) para resolver asuntos y encargarse.
   ejemplos: [[処理, しょり, procesamiento; gestión], [処分, しょぶん, eliminación; sanción], [処置, しょち, medida; tratamiento]]
   similares: [外, 格]
 

@@ -271,7 +271,7 @@
   lectura2: たび
   motivo_lectura: 'りょ es la más productiva (旅行, 旅館); たび es la palabra básica «viaje».'
   componentes: [方, 𠂉, 亻]
-  mnemo_significado: 'Con su sombrerito (𠂉) puesto, una persona (亻) elige una dirección (方) y emprende un viaje.'
+  mnemo_significado: 'Con su sombrero (𠂉) puesto, una persona (亻) elige una dirección (方) y emprende un viaje.'
   ejemplos: [[旅行, りょこう, viaje], [旅館, りょかん, posada japonesa], [旅券, りょけん, pasaporte]]
   ejemplos2: [[旅, たび, viaje], [旅人, たびびと, viajero], [旅立つ, たびだつ, partir de viaje]]
   similares: [族, 施]
@@ -460,7 +460,7 @@
   motivo_lectura: 'はだ es prácticamente la única lectura en uso.'
   componentes: [月, 几]
   componentes_nombres: {月: carne}
-  mnemo_significado: 'La carne (月) se recuesta sobre una mesita (几) de masajes para que le cuiden el cutis.'
+  mnemo_significado: 'La carne (月) se recuesta sobre una mesa (几) de masajes para que le cuiden el cutis.'
   ejemplos: [[肌, はだ, piel; cutis], [肌着, はだぎ, ropa interior], [肌寒い, はださむい, algo frío; fresco]]
   similares: [机, 飢]
 
@@ -545,7 +545,7 @@
   lectura: ぞく
   motivo_lectura: 'ぞく es la única lectura en uso.'
   componentes: [方, 𠂉, 矢]
-  mnemo_significado: 'Bajo un sombrerito (𠂉), todos apuntan la flecha (矢) en la misma dirección (方): así se mueve una familia unida.'
+  mnemo_significado: 'Bajo un sombrero (𠂉), todos apuntan la flecha (矢) en la misma dirección (方): así se mueve una familia unida.'
   ejemplos: [[家族, かぞく, familia], [民族, みんぞく, pueblo; etnia], [水族館, すいぞくかん, acuario]]
   similares: [旅, 旗]
 

@@ -21,7 +21,7 @@
   lectura: げん
   motivo_lectura: げん es la lectura más productiva (幻想, 幻覚).
   componentes: [幺]
-  mnemo_significado: Un hilillo (幺) que se curva a la derecha y se desvanece en el aire no es real, es una ilusión.
+  mnemo_significado: Un hilo (幺) que se curva a la derecha y se desvanece en el aire no es real, es una ilusión.
   ejemplos: [[幻想, げんそう, fantasía; ilusión], [幻覚, げんかく, alucinación], [幻滅, げんめつ, desilusión]]
   notas: 'Como palabra suelta se lee まぼろし: 幻 (まぼろし, ilusión; visión fugaz).'
   similares: [幼]
@@ -29,7 +29,7 @@
 庁:
   significado: oficina gubernamental
   secundarios: [agencia estatal, organismo público]
-  aceptadas_extra: [oficina del gobierno, dependencia gubernamental]
+  aceptadas_extra: [agencia, oficina del gobierno, dependencia gubernamental]
   lectura: ちょう
   motivo_lectura: ちょう es prácticamente la única lectura en uso y la comparte con otros kanji con componente fonético 丁 (町, 頂).
   componentes: [广, 丁]
@@ -48,8 +48,8 @@
   lectura2: おさな.い
   motivo_lectura: よう es muy productiva (幼稚園, 幼児); おさな(い) «muy joven, infantil» es el adjetivo básico del kanji.
   componentes: [幺, 力]
-  semantico: 幺 (hilillo) + 力 (fuerza)
-  mnemo_significado: Cuando apenas tienes un hilillo (幺) de fuerza (力), todavía estás en la infancia.
+  semantico: 幺 (hilo) + 力 (fuerza)
+  mnemo_significado: Cuando apenas tienes un hilo (幺) de fuerza (力), todavía estás en la infancia.
   ejemplos: [[幼稚園, ようちえん, jardín de infancia], [幼児, ようじ, niño pequeño], [幼稚, ようち, infantil; inmaduro]]
   ejemplos2: [[幼い, おさない, muy joven; infantil], [幼なじみ, おさななじみ, amigo de la infancia]]
   similares: [幻, 動]
@@ -225,7 +225,7 @@
   motivo_lectura: しん domina ampliamente en compuestos (進化, 進学, 進行); すす(む) es el verbo básico N4 que expresa el significado principal «avanzar».
   componentes: [隹, ⻌]
   semantico: ⻌ (carretera)
-  mnemo_significado: Un pajarito (隹) corre a saltitos por la carretera (⻌) sin dejar de avanzar.
+  mnemo_significado: Un pájaro (隹) corre a saltitos por la carretera (⻌) sin dejar de avanzar.
   ejemplos: [[進化, しんか, evolución], [進行, しんこう, progreso; avance], [進学, しんがく, pasar a estudios superiores]]
   ejemplos2: [[進む, すすむ, avanzar], [進み, すすみ, avance; progreso], [突き進む, つきすすむ, avanzar con decisión]]
   notas: 'El transitivo es 進める (すすめる, hacer avanzar; promover). En 精進 (しょうじん) suena じん.'
@@ -278,7 +278,7 @@
   lectura2: が
   motivo_lectura: わ aparece en las expresiones muy frecuentes con 我が (我が家, 我が国) y expresa «propio»; が es habitual en compuestos (我慢, 自我).
   componentes: [丿, 戈, 亅]
-  mnemo_significado: Al bajar por un tobogán (丿) con una alabarda (戈) y un gancho (亅), defiendes con uñas y dientes lo propio.
+  mnemo_significado: Al bajar por un tobogán (丿) con una lanza (戈) y un gancho (亅), defiendes con uñas y dientes lo propio.
   ejemplos: [[我が, わが, propio; mi; nuestro], [我が家, わがや, mi hogar; nuestra casa], [我が国, わがくに, nuestro país]]
   ejemplos2: [[我慢, がまん, paciencia; aguante], [自我, じが, ego; el yo], [無我, むが, desinterés; abstracción]]
   notas: 'También se lee われ en 我々 (われわれ, nosotros) y 我 (われ, yo). En 怪我 (けが, herida) es ateji (uso puramente fonético).'
@@ -402,7 +402,7 @@
   lectura: げん
   motivo_lectura: げん es la lectura útil en palabras frecuentes (玄関, 玄米); くろ apenas se usa fuera de 玄人 y confunde con 黒, así que va en notas.
   componentes: [亠, 幺]
-  mnemo_significado: Bajo un gorro (亠) se oculta un hilillo (幺) enredado cuyo secreto resulta muy misterioso.
+  mnemo_significado: Bajo un gorro (亠) se oculta un hilo (幺) enredado cuyo secreto resulta muy misterioso.
   ejemplos: [[玄関, げんかん, recibidor; entrada de la casa], [玄米, げんまい, arroz integral]]
   notas: 'En 玄人 (くろうと, experto; profesional) tiene lectura especial. 玄関 es la entrada tradicional japonesa donde se dejan los zapatos.'
   similares: [幻, 畜, 率]
@@ -417,7 +417,7 @@
   componentes: [軍, ⻌]
   semantico: ⻌ (carretera)
   mnemo_significado: Por la carretera (⻌) avanzan los camiones del ejército (軍), cargados de víveres que deben transportar.
-  mnemo_lectura: Con un camión basta para transportar todo → うん.
+  mnemo_lectura: «¡Un solo viaje!», grita quien transporta las cajas → うん.
   ejemplos: [[運送, うんそう, transporte (de mercancías)], [運転, うんてん, conducción; manejo], [運, うん, suerte; fortuna]]
   ejemplos2: [[運ぶ, はこぶ, transportar; llevar], [運び, はこび, progreso; marcha]]
   notas: 'También aparece en 運動 (うんどう, ejercicio físico) y 運賃 (うんちん, tarifa de transporte).'

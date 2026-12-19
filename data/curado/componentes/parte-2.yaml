@@ -49,7 +49,7 @@
   svg_de: 葉
 亢:
   nombre: banqueta
-  aceptadas: [banqueta]
+  aceptadas: [banqueta, banco]
   descripcion: Tapa (亠) sobre una forma como 几. Va a la derecha en 抗, 航 y 坑, a los que aporta la lectura コウ.
   mnemotecnia: Una banqueta con el asiento arriba (亠) y dos patas abiertas.
   svg_de: 抗
@@ -73,7 +73,7 @@
   svg_de: 落
 亥:
   nombre: jabalí zodiacal
-  aceptadas: [jabalí zodiacal]
+  aceptadas: [jabalí zodiacal, jabalí]
   descripcion: Duodécimo signo del zodiaco chino (jabalí, いのしし). Aparece en 刻, 核, 劾, 該 y 骸; aporta la lectura ガイ en 劾, 該 y 骸.
   mnemotecnia: Un jabalí con un sombrero (亠) que corre en zigzag sobre sus patas cortas.
   svg_de: 刻
@@ -133,7 +133,7 @@
   svg_de: 感
 丗:
   nombre: peineta
-  aceptadas: [peineta]
+  aceptadas: [peineta, peine]
   descripcion: Variante de 世 (mundo, generación). Va arriba en 帯 y en el centro de 棄.
   mnemotecnia: Una peineta con varias púas atravesadas por una barra horizontal.
   svg_de: 帯
@@ -159,11 +159,11 @@
   nombre: tú
   aceptadas: [tú]
   descripcion: Forma abreviada de 爾 («tú»). Va a la derecha en 称 y 弥.
-  mnemotecnia: 'Un sombrerito sobre algo pequeño (小): «¡eh, tú, pequeño!».'
+  mnemotecnia: 'Un sombrero sobre algo pequeño (小): «¡eh, tú, pequeño!».'
   svg_de: 称
 夭:
   nombre: cabeza ladeada
-  aceptadas: [cabeza ladeada]
+  aceptadas: [cabeza ladeada, cabeza de lado]
   descripcion: Como 大 (grande) con un trazo inclinado encima. Va abajo en 笑 y a la derecha en 妖 y 沃.
   mnemotecnia: Una persona con los brazos abiertos (大) que ladea la cabeza al reírse.
   svg_de: 笑
@@ -210,14 +210,14 @@
   mnemotecnia: Una mano (爫) que cubre a un niño (子), como la gallina que incuba sus huevos.
   svg_de: 乳
 兌:
-  nombre: diablillo
-  aceptadas: [diablillo]
+  nombre: diablo
+  aceptadas: [diablo, diablillo]
   descripcion: Hermano mayor (兄) con dos trazos encima. Va a la derecha en 説, 脱, 悦, 税 y 鋭, y dentro de 門 en 閲.
-  mnemotecnia: El hermano mayor (兄) con dos cuernecitos de diablillo, que no para de hablar.
+  mnemotecnia: El hermano mayor (兄) con dos cuernecitos de diablo, que no para de hablar.
   svg_de: 説
 坴:
   nombre: montículo
-  aceptadas: [montículo]
+  aceptadas: [montículo, montón]
   descripcion: Tierra (土), dos patas y otra tierra (土), uno sobre otro. Forma la parte derecha de 陸.
   mnemotecnia: Dos montones de tierra (土) apilados forman un montículo.
   svg_de: 陸
@@ -235,7 +235,7 @@
   svg_de: 羊
 戌:
   nombre: perro zodiacal
-  aceptadas: [perro zodiacal]
+  aceptadas: [perro zodiacal, perro]
   descripcion: Undécimo signo del zodiaco chino (perro, いぬ). Parecido a 戈, con un trazo largo a la izquierda. Aparece en 歳 y 滅.
   mnemotecnia: 'Un hacha con una raya dentro: la correa del perro que vigila el patio.'
   svg_de: 歳
@@ -252,14 +252,14 @@
   mnemotecnia: Un ala que se pliega sobre una cruz (十) y aletea muy rápido.
   svg_de: 迅
 尗:
-  nombre: pequeñín
-  aceptadas: [pequeñín]
+  nombre: niño
+  aceptadas: [niño, pequeñín]
   descripcion: Arriba (上) sobre pequeño (小). Va a la izquierda en 叔 y dentro de 戚.
-  mnemotecnia: 'Lo pequeño (小) que se sube arriba (上): el pequeñín de la casa trepando a una silla.'
+  mnemotecnia: 'Lo pequeño (小) que se sube arriba (上): el niño de la casa trepando a una silla.'
   svg_de: 叔
 畐:
   nombre: cántaro
-  aceptadas: [cántaro]
+  aceptadas: [cántaro, jarro]
   descripcion: Raya (一), boca (口) y arrozal (田), de arriba abajo. Aporta la lectura フク en 福, 副 y 幅, y フ en 富.
   mnemotecnia: Un cántaro con tapa (一), cuello estrecho (口) y la barriga llena de arroz (田).
   svg_de: 福
@@ -288,10 +288,10 @@
   mnemotecnia: Dos bocas (口) bajo dos tejadillos que cantan a coro.
   svg_de: 歌
 戍:
-  nombre: centinela
-  aceptadas: [centinela, guardia]
+  nombre: guardia
+  aceptadas: [guardia, centinela]
   descripcion: Kanji poco usado (guardia de frontera). Parecido a 戈, con un trazo largo a la izquierda. Aparece en 威, 幾 y 蔑.
-  mnemotecnia: Un hacha clavada en la frontera con un centinela al lado que vigila día y noche.
+  mnemotecnia: Un hacha clavada en la frontera con un guardia al lado que vigila día y noche.
   svg_de: 威
 卦:
   nombre: oráculo
@@ -312,10 +312,10 @@
   mnemotecnia: 'Una mano (寸) que extiende el semillero (甫) por todo el campo: la siembra.'
   svg_de: 博
 昏:
-  nombre: crepúsculo
-  aceptadas: [crepúsculo]
+  nombre: atardecer
+  aceptadas: [atardecer, crepúsculo]
   descripcion: 'Kanji poco usado («oscurecer»): clan (氏) sobre sol (日). Forma la parte derecha de 婚.'
-  mnemotecnia: 'El sol (日) se esconde bajo el clan (氏): llega el crepúsculo.'
+  mnemotecnia: 'El sol (日) se esconde bajo el clan (氏): llega el atardecer.'
   svg_de: 婚
 圭:
   nombre: doble tierra
@@ -349,7 +349,7 @@
   svg_de: 密
 匈:
   nombre: tórax
-  aceptadas: [tórax]
+  aceptadas: [tórax, pecho]
   descripcion: La forma 勹 alrededor de 凶 (mala suerte). Forma la parte derecha de 胸.
   mnemotecnia: 'Unas costillas (勹) que rodean y protegen lo que hay dentro (凶): el tórax.'
   svg_de: 胸
@@ -396,10 +396,10 @@
   mnemotecnia: 'Bajo un tejado (宀), una caja (由) con patas (八): la jaula del tigre del circo.'
   svg_de: 演
 奄:
-  nombre: grandullón
-  aceptadas: [grandullón]
+  nombre: gigante
+  aceptadas: [gigante, grandullón]
   descripcion: Grande (大) sobre 电. Forma la parte derecha de 俺.
-  mnemotecnia: Un grandullón (大) plantado sobre un relámpago (电), presumiendo de lo fuerte que es.
+  mnemotecnia: Un gigante (大) plantado sobre un relámpago (电), presumiendo de lo fuerte que es.
   svg_de: 俺
 甶:
   nombre: máscara
@@ -426,10 +426,10 @@
   mnemotecnia: 'Nueve (九) encima de diez (十): diecinueve.'
   svg_de: 枠
 乡:
-  nombre: culebrilla
-  aceptadas: [culebrilla]
+  nombre: serpiente
+  aceptadas: [serpiente, culebrilla]
   descripcion: Tres trazos quebrados, uno sobre otro. Forma la parte izquierda de 郷.
-  mnemotecnia: Una culebrilla, un camino que serpentea y baja por la ladera hasta el pueblo.
+  mnemotecnia: Una serpiente baja en zigzag por la ladera hasta el pueblo.
   svg_de: 郷
 夗:
   nombre: acurrucado
@@ -531,7 +531,7 @@
   nombre: cuchilla
   aceptadas: [cuchilla]
   descripcion: Una cruz (十) dentro de 戈. Rodea por arriba a 衣 en 裁, a 車 en 載 y a 木 en 栽, y aporta la lectura サイ.
-  mnemotecnia: 'Una alabarda (戈) con una cruz (十): una cuchilla para cortar.'
+  mnemotecnia: 'Una lanza (戈) con una cruz (十): una cuchilla para cortar.'
   svg_de: 裁
 夆:
   nombre: trepador
@@ -571,7 +571,7 @@
   svg_de: 確
 朋:
   nombre: camarada
-  aceptadas: [camarada, amigo]
+  aceptadas: [camarada, amigo, compañero]
   descripcion: 'Kanji poco usado (とも, «amigo»): dos 月 juntos. Va bajo 山 en 崩 y a la derecha en 棚.'
   mnemotecnia: Dos lunas (月) iguales una al lado de la otra, como dos camaradas.
   svg_de: 崩
@@ -579,7 +579,7 @@
   nombre: insolación
   aceptadas: [insolación]
   descripcion: 𠂉 sobre 昜 (la parte derecha de 場). Forma la parte derecha de 傷.
-  mnemotecnia: 'Sin más que un sombrerito (𠂉), el sol (日) quema y sus rayos (勿) bajan: insolación.'
+  mnemotecnia: 'Sin más que un sombrero (𠂉), el sol (日) quema y sus rayos (勿) bajan: insolación.'
   svg_de: 傷
 奐:
   nombre: disfraz
@@ -619,7 +619,7 @@
   svg_de: 挨
 莫:
   nombre: ocaso
-  aceptadas: [ocaso]
+  aceptadas: [ocaso, puesta de sol]
   descripcion: Hierba (艹), sol (日) y grande (大), de arriba abajo. Aparece en 幕, 模, 墓, 暮, 募, 漠, 慕 y 膜; aporta lecturas como ボ, バク y マク.
   mnemotecnia: 'El sol (日) se hunde entre la hierba (艹) alta y grande (大): el ocaso.'
   svg_de: 幕
@@ -636,10 +636,10 @@
   mnemotecnia: 'Bajo el sol (日), alguien encorvado (勹) pide agua: está sediento.'
   svg_de: 掲
 厓:
-  nombre: despeñadero
-  aceptadas: [despeñadero]
+  nombre: barranco
+  aceptadas: [barranco, despeñadero]
   descripcion: La forma 厂 sobre 圭 (dos 土). Va a la derecha en 涯 y bajo 山 en 崖.
-  mnemotecnia: 'Montones de tierra (土土) al pie de una pared de roca (厂): un despeñadero.'
+  mnemotecnia: 'Montones de tierra (土土) al pie de una pared de roca (厂): un barranco.'
   svg_de: 涯
 忝:
   nombre: agradecido
@@ -697,7 +697,7 @@
   svg_de: 恭
 冢:
   nombre: túmulo
-  aceptadas: [túmulo]
+  aceptadas: [túmulo, tumba]
   descripcion: Tapa (冖) sobre cerdo (豕). Forma la parte derecha de 塚.
   mnemotecnia: 'Un cerdo (豕) tapado (冖) bajo un montón de tierra: un túmulo.'
   svg_de: 塚

@@ -255,7 +255,7 @@ test('mazo completo: cada objetivo se acepta y las demás lecturas permiten rein
   }
   delete document.getElementById;
   assert.deepEqual(failures, []);
-  assert.equal(count, 2635);
+  assert.equal(count, 2636);
 });
 
 test('audio: la lectura exacta tiene prioridad incluso en la segunda tarjeta', () => {
@@ -266,4 +266,27 @@ test('audio: la lectura exacta tiene prioridad incluso en la segunda tarjeta', (
     const file = example.match(/<audio [^>]*src="([^"]+)"/)[1];
     assert.equal(note['Audio lectura' + suffix], '[sound:' + file + ']', kanji);
   }
+});
+
+test('componentes: palabras cotidianas y nombres anteriores', () => {
+  const { elementos } = require('../dist/kanji-es.json');
+  for (const [ch, name, old] of [['云', 'nube', 'nubecilla'], ['幺', 'hilo', 'hilillo'], ['隹', 'pájaro', 'pajarito']]) {
+    const note = elementos.find(n => n.Componente === ch);
+    assert.equal(note.Nombre, name);
+    const data = meaningData(KZ._.splitList(note['Respuestas aceptadas']));
+    for (const answer of [name, old, KZ._.stripAccents(name)]) assert.equal(KZ.evalMeaning(answer, data).status, 'correct');
+  }
+});
+
+test('orden inicial: como máximo 20 parejas parecidas a seis posiciones o menos', () => {
+  const { elementos, orden } = require('../dist/kanji-es.json');
+  const positions = new Map(orden.map((k, i) => [k, i]));
+  const pairs = new Set();
+  for (const note of elementos.filter(n => n.Kanji)) {
+    for (const { k } of JSON.parse(note['Datos de validación']).sim) {
+      if (Math.abs(positions.get(k) - positions.get(note.Kanji)) <= 6)
+        pairs.add([k, note.Kanji].sort().join(''));
+    }
+  }
+  assert.ok(pairs.size <= 20, [...pairs].join(' '));
 });
