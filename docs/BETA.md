@@ -14,6 +14,7 @@ En pantallas anchas el resultado aparece junto al carácter.
 ![Reverso de 語 en escritorio](capturas/beta/escritorio.png)
 
 - El anverso oculta los colores. Al responder, 1.849 kanji muestran la relación entre trazos y componentes. Los otros 287 mantienen un solo color porque son básicos o la descomposición no coincide por completo con los grupos del dibujo.
+- En el reverso de significado, abre **Más → Radical y función** para consultar el radical y los componentes semántico y fonético. En el de lectura están en **Más → Componentes**.
 - Pulsa el botón bajo el kanji para ver aparecer los trazos en orden. Otra pulsación detiene la reproducción. Si tienes activada la reducción de movimiento, cada pulsación muestra un trazo. En nueve caracteres el dibujo de KanjiVG y el recuento del diccionario difieren. El botón indica «Ver trazos» en esos casos. El diagrama estático sigue en «Más».
 - El contenido, la evaluación, los audios y el orden inicial son los mismos. El color y la secuencia adaptan los trazos de [KanjiVG](https://kanjivg.tagaini.net/), de Ulrich Apel y colaboradores, bajo [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Consulta las [fuentes y licencias](FUENTES_Y_LICENCIAS.md).
 - Capturas del simulador en Chrome. La beta se probó con la biblioteca de Anki y en el simulador, sin verificación en dispositivos móviles físicos.
