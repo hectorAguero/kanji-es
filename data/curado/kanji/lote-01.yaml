@@ -69,6 +69,7 @@
 入:
   significado: entrar
   secundarios: [meter, introducir]
+  aceptadas_extra: [entrada]
   lectura: にゅう
   lectura2: はい.る
   motivo_lectura: 'にゅう es la más productiva (入学, 収入). はい(る) es el verbo básico «entrar».'
@@ -82,6 +83,7 @@
 出:
   significado: salir
   secundarios: [sacar]
+  aceptadas_extra: [salida]
   lectura: しゅつ
   lectura2: で.る
   motivo_lectura: 'しゅつ/しゅっ es la lectura on más productiva (出発, 出身). で(る) es el verbo básico «salir».'
@@ -108,6 +110,7 @@
 方:
   significado: dirección
   secundarios: [lado, manera]
+  aceptadas_extra: [forma, modo]
   lectura: ほう
   lectura2: かた
   motivo_lectura: ほう aparece en 方法 y cambia a ぽう en 一方. La terminación 〜方 (かた) permite preguntar cómo hacer algo.
@@ -115,13 +118,13 @@
   mnemo_significado: 'Bajo un gorro (亠), una figura estira el brazo hacia un lado para indicar la dirección.'
   ejemplos: [[方法, ほうほう, método], [地方, ちほう, región], [一方, いっぽう, por otra parte]]
   ejemplos2: [[読み方, よみかた, forma de leer], [使い方, つかいかた, modo de uso], [書き方, かきかた, forma de escribir]]
-  notas: 'Tras la raíz de un verbo, 〜方 (かた) indica cómo hacer algo. En 夕方 (ゆうがた, atardecer) suena がた. あの方 (あのかた) es una forma respetuosa de decir «esa persona».'
+  notas: 'Tras la forma del verbo sin ます, 〜方 (かた) indica la manera de hacer algo. En 夕方 (ゆうがた, atardecer) suena がた. あの方 (あのかた) es una forma respetuosa de decir «esa persona».'
   similares: [万]
 
 会:
   significado: reunión
   secundarios: [encontrarse, asociación]
-  aceptadas_extra: [encuentro]
+  aceptadas_extra: [reunirse, encuentro]
   lectura: かい
   motivo_lectura: 'かい es con mucho la más frecuente (会社, 会議); el verbo あ(う) «verse con alguien» va en las notas.'
   componentes: [人, 云]
@@ -273,6 +276,7 @@
 学:
   significado: estudio
   secundarios: [aprendizaje, ciencia]
+  aceptadas_extra: [aprender, estudiar]
   lectura: がく
   motivo_lectura: 'がく/がっ es prácticamente la única lectura en uso; まな(ぶ) va en las notas.'
   componentes: [⺍, 冖, 子]
@@ -297,7 +301,7 @@
 用:
   significado: uso
   secundarios: [utilidad, recado]
-  aceptadas_extra: [utilización]
+  aceptadas_extra: [usar, utilizar, emplear, utilización]
   lectura: よう
   motivo_lectura: 'よう es prácticamente la única lectura en uso; もち(いる) aparece solo en 用いる.'
   componentes: []
@@ -331,15 +335,14 @@
   similares: [下, 木]
 
 以:
-  significado: a partir de
-  secundarios: [por medio de]
-  aceptadas_extra: [desde]
+  significado: desde
+  secundarios: [a partir de, por medio de]
   lectura: い
   motivo_lectura: 'い es prácticamente la única lectura en uso.'
   componentes: [丶, 人]
-  mnemo_significado: 'Una persona (人) deja caer un punto (丶) de pintura en el suelo para marcar dónde empieza el camino. La señal dice «a partir de».'
+  mnemo_significado: 'Una persona (人) deja caer un punto (丶) de pintura en el suelo para marcar dónde empieza el camino. La señal dice «Desde aquí».'
   ejemplos: [[以上, いじょう, … o más; como mínimo], [以下, いか, … o menos; como máximo], [以外, いがい, excepto]]
-  notas: 'Marca un punto de referencia que se incluye: 十以上 es «10 o más». 以前 (いぜん) significa «antes» y 以後 (いご), «después».'
+  notas: 'Piensa en «desde» como punto de referencia. 十以上 incluye el diez y significa «diez o más». 以前 (いぜん) significa «antes» y 以後 (いご), «después».'
   similares: [似]
 
 当:
@@ -454,6 +457,7 @@
 作:
   significado: hacer
   secundarios: [crear, obra]
+  aceptadas_extra: [creación]
   lectura: さく
   lectura2: つく.る
   motivo_lectura: 'さく/さっ es la más frecuente en compuestos (作品, 作家) y la aporta el componente 乍; つく(る) es el verbo básico «hacer».'

@@ -277,7 +277,7 @@
 貸:
   significado: prestar
   secundarios: [alquilar]
-  aceptadas_extra: [dejar prestado, arrendar]
+  aceptadas_extra: [préstamo, dejar prestado, arrendar]
   lectura: か.す
   lectura2: たい
   motivo_lectura: 'か(す) «prestar» es vocabulario básico; たい aparece en compuestos como 賃貸 y 貸借. 代 da たい también en 袋.'
@@ -475,7 +475,7 @@
 挫:
   significado: frustrar
   secundarios: [torcer, desanimarse]
-  aceptadas_extra: [frustrarse, malograr]
+  aceptadas_extra: [frustración, frustrarse, malograr]
   lectura: ざ
   motivo_lectura: 'ざ es la única lectura en uso.'
   componentes: [扌, 坐]

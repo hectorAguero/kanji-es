@@ -104,6 +104,7 @@
 飛:
   significado: volar
   secundarios: [saltar]
+  aceptadas_extra: [vuelo]
   lectura: と.ぶ
   lectura2: ひ
   motivo_lectura: と(ぶ) es el verbo básico «volar» y ひ aparece en compuestos frecuentes como 飛行機 y 飛行場.
@@ -126,7 +127,7 @@
 修:
   significado: reparar
   secundarios: [corregir, perfeccionarse]
-  aceptadas_extra: [arreglar]
+  aceptadas_extra: [reparación, arreglar]
   lectura: しゅう
   componentes: [攸, 彡]
   mnemo_significado: A un caminante (攸) se le sueltan tres pelos (彡) del pincel que lleva. El pincel entero se puede reparar.
@@ -333,7 +334,7 @@
 笑:
   significado: reír
   secundarios: [sonreír]
-  aceptadas_extra: [reírse]
+  aceptadas_extra: [risa, sonrisa, reírse]
   lectura: わら.う
   lectura2: しょう
   motivo_lectura: わら(う) es el verbo habitual «reír». しょう se usa en compuestos como 微笑 y 爆笑.
@@ -455,7 +456,7 @@
 
 昇:
   significado: ascender
-  aceptadas_extra: [subir, elevarse]
+  aceptadas_extra: [ascenso, subir, elevarse]
   lectura: しょう
   motivo_lectura: しょう se usa en 上昇 y 昇進 y es la lectura que aporta 升.
   componentes: [日, 升]
@@ -489,7 +490,7 @@
 愛:
   significado: amor
   secundarios: [apego]
-  aceptadas_extra: [afecto, cariño]
+  aceptadas_extra: [amar, afecto, cariño]
   lectura: あい
   componentes: [⺤, 冖, 心, 夂]
   mnemo_significado: Una garra (⺤) levanta la cubierta (冖) y encuentra una carta con un corazón (心). Al verla, se olvida hasta de sus pies cansados (夂). Es una carta de amor.
@@ -543,7 +544,7 @@
 拡:
   significado: ampliar
   secundarios: [difundir]
-  aceptadas_extra: [ensanchar, agrandar]
+  aceptadas_extra: [ampliación, ensanchar, agrandar]
   lectura: かく
   componentes: [扌, 広]
   mnemo_significado: Tomas el plano con una mano (扌) y dibujas un balcón más amplio (広). Es la parte de la casa que van a ampliar.

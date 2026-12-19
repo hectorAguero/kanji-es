@@ -228,13 +228,13 @@
 延:
   significado: prolongar
   secundarios: [alargar, aplazar]
-  aceptadas_extra: [extender]
+  aceptadas_extra: [prolongación, extender]
   lectura: えん
   lectura2: の.ばす
   motivo_lectura: 'えん es muy frecuente en compuestos (延期, 延長); の(ばす) es el verbo transitivo habitual que expresa «prolongar».'
   componentes: [正, 廴]
   mnemo_significado: 'Con paso largo (廴) sigues el camino correcto (正) sin detenerte para prolongar el recorrido.'
-  mnemo_lectura: 'Para prolongar la cuerda, enlaza los dos extremos → えん.'
+  mnemo_lectura: 'Para prolongar la cuerda, enlázala con otra → えん.'
   ejemplos: [[延期, えんき, aplazamiento], [延長, えんちょう, prolongación; prórroga], [延滞, えんたい, retraso; demora en el pago]]
   ejemplos2: [[延ばす, のばす, prolongar; posponer], [引き延ばす, ひきのばす, alargar; dilatar], [引き延ばし, ひきのばし, ampliación; demora]]
   notas: 'El intransitivo es 延びる (のびる, alargarse; aplazarse) y 延べ (のべ) significa «total acumulado». A diferencia de 伸 (estirarse físicamente), 延 se usa más para plazos o distancias.'

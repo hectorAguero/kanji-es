@@ -4,7 +4,7 @@
 集:
   significado: reunir
   secundarios: [coleccionar]
-  aceptadas_extra: [juntar]
+  aceptadas_extra: [colección, juntar]
   lectura: しゅう
   lectura2: あつ.める
   motivo_lectura: しゅう domina en compuestos como 集会. あつめる es el verbo básico «reunir».
@@ -203,7 +203,7 @@
 協:
   significado: cooperar
   secundarios: [acordar]
-  aceptadas_extra: [colaborar]
+  aceptadas_extra: [cooperación, colaborar]
   lectura: きょう
   motivo_lectura: きょう es la única lectura del paquete y la comparte con 脅, que también lleva 劦.
   componentes: [十, 劦]
@@ -329,7 +329,7 @@
 約:
   significado: promesa
   secundarios: [aproximadamente, pacto]
-  aceptadas_extra: [compromiso]
+  aceptadas_extra: [prometer, compromiso]
   lectura: やく
   componentes: [糸, 勺]
   mnemo_significado: Al cucharón (勺) le atas un hilo (糸) para acordarte de preparar la sopa que ofreciste. Ese nudo te recuerda la promesa.
@@ -340,7 +340,7 @@
 結:
   significado: atar
   secundarios: [unir, concluir]
-  aceptadas_extra: [amarrar, anudar]
+  aceptadas_extra: [unión, amarrar, anudar]
   lectura: けつ
   lectura2: むす.ぶ
   motivo_lectura: けつ domina en compuestos (結果, 結論). むす(ぶ) es el verbo básico «atar».
@@ -352,7 +352,7 @@
 
 終:
   significado: acabar
-  aceptadas_extra: [terminar, finalizar]
+  aceptadas_extra: [fin, final, terminar, finalizar]
   lectura: しゅう
   lectura2: お.わる
   motivo_lectura: しゅう domina en compuestos como 最終 y 終了. おわる es el verbo básico «acabar».
@@ -436,7 +436,7 @@
 解:
   significado: resolver
   secundarios: [desatar, explicar, disolver]
-  aceptadas_extra: [solucionar]
+  aceptadas_extra: [solución, solucionar]
   lectura: かい
   componentes: [角, 刀, 牛]
   mnemo_significado: La vaca (牛) del rompecabezas mira cómo giras la espada (刀) de madera para que entre en el hueco en ángulo (角). Es la última parte que te queda por resolver.
@@ -445,7 +445,7 @@
 
 待:
   significado: esperar
-  aceptadas_extra: [aguardar]
+  aceptadas_extra: [espera, aguardar]
   lectura: ま.つ
   lectura2: たい
   motivo_lectura: まつ es el verbo básico «esperar». たい aparece en compuestos frecuentes como 待機 y 期待.
@@ -498,7 +498,7 @@
 叫:
   significado: gritar
   secundarios: [exclamar]
-  aceptadas_extra: [chillar]
+  aceptadas_extra: [grito, chillar]
   lectura: さけ.ぶ
   componentes: [口, 丩]
   mnemo_significado: Junto a una boca (口) dibujas un gancho doble (丩) como los signos que acompañan lo que dices al gritar.
@@ -578,6 +578,7 @@
 戦:
   significado: guerra
   secundarios: [batalla, luchar]
+  aceptadas_extra: [combate, combatir]
   lectura: せん
   componentes: [単, 戈]
   mnemo_significado: En una vitrina de museo hay una sola lanza (戈). Es una pieza de aspecto simple (単) que quedó como recuerdo de la guerra.
@@ -589,6 +590,7 @@
 抗:
   significado: resistir
   secundarios: [oponerse, protestar]
+  aceptadas_extra: [resistencia]
   lectura: こう
   motivo_lectura: こう domina en compuestos y la comparte con 航 y 坑, que también llevan 亢.
   componentes: [扌, 亢]
@@ -636,6 +638,7 @@
 押:
   significado: empujar
   secundarios: [presionar, contener]
+  aceptadas_extra: [empuje]
   lectura: お.す
   componentes: [扌, 甲]
   mnemo_significado: La mano (扌) se apoya en el caparazón (甲) de un juguete con ruedas y lo empieza a empujar.

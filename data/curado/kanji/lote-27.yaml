@@ -46,6 +46,7 @@
 捗:
   significado: progresar
   secundarios: [avanzar]
+  aceptadas_extra: [progreso]
   lectura: ちょく
   motivo_lectura: 'ちょく aparece en 進捗 (progreso), la palabra más usada con este kanji, sobre todo en el trabajo; はかど(る) va en notas.'
   componentes: [扌, 歩]
@@ -57,7 +58,7 @@
 殖:
   significado: reproducirse
   secundarios: [multiplicarse, aumentar]
-  aceptadas_extra: [proliferar]
+  aceptadas_extra: [reproducción, proliferar]
   lectura: しょく
   motivo_lectura: 'しょく es casi la única lectura en uso (繁殖, 養殖); ふ(える) suele escribirse 増える.'
   componentes: [歹, 直]
@@ -180,7 +181,7 @@
 練:
   significado: practicar
   secundarios: [entrenar, pulir]
-  aceptadas_extra: [ejercitar, entrenarse]
+  aceptadas_extra: [práctica, entrenamiento, ejercitar, entrenarse]
   lectura: れん
   motivo_lectura: 'れん es la lectura más productiva (練習, 訓練). ね(る) «amasar» no coincide con el significado principal y va en notas.'
   componentes: [糸, 東]

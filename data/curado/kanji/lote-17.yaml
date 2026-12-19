@@ -679,7 +679,7 @@
 描:
   significado: dibujar
   secundarios: [describir, retratar]
-  aceptadas_extra: [pintar, trazar]
+  aceptadas_extra: [dibujo, pintar, trazar]
   lectura: びょう
   lectura2: えが.く
   motivo_lectura: 'びょう aparece en compuestos (描写) y la comparte con 苗 y 猫; えが(く) es el verbo «dibujar, describir».'
@@ -749,6 +749,7 @@
 閉:
   significado: cerrar
   secundarios: [clausurar]
+  aceptadas_extra: [cierre]
   lectura: へい
   lectura2: し.める
   motivo_lectura: 'へい es la más productiva (閉店, 閉会); し(める) es el verbo básico «cerrar».'

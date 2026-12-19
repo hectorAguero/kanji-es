@@ -252,10 +252,10 @@
   mnemotecnia: Un ala que se pliega sobre una cruz (十) y aletea muy rápido.
   svg_de: 迅
 尗:
-  nombre: niño
-  aceptadas: [niño, pequeñín]
+  nombre: chico
+  aceptadas: [chico, niño, pequeñín]
   descripcion: Arriba (上) sobre pequeño (小). Va a la izquierda en 叔 y dentro de 戚.
-  mnemotecnia: 'Lo pequeño (小) que se sube arriba (上): el niño de la casa trepando a una silla.'
+  mnemotecnia: 'Lo pequeño (小) que se sube arriba (上): el chico de la casa trepando a una silla.'
   svg_de: 叔
 畐:
   nombre: cántaro

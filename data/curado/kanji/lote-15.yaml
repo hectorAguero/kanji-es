@@ -114,6 +114,7 @@
 歌:
   significado: cantar
   secundarios: [canción]
+  aceptadas_extra: [canto]
   lectura: か
   lectura2: うた.う
   motivo_lectura: か es productiva en términos como 歌手. 歌う es el verbo básico que expresa la acción de cantar.
@@ -232,6 +233,7 @@
 敗:
   significado: fracaso
   secundarios: [derrota, descomposición]
+  aceptadas_extra: [fracasar]
   lectura: はい
   componentes: [貝, 攵]
   mnemo_significado: Soplas en la concha (貝) al primer golpe (攵) de tambor, pero solo sale un silbido. El concierto acaba en fracaso.
@@ -301,7 +303,7 @@
 備:
   significado: preparar
   secundarios: [equipar, proveer]
-  aceptadas_extra: [alistar]
+  aceptadas_extra: [preparación, alistar]
   lectura: び
   componentes: [亻, 艹, 厂, 用]
   mnemo_significado: Bajo el acantilado (厂), una persona (亻) recoge hierba (艹) de uso (用) medicinal para el remedio que va a preparar.
@@ -367,6 +369,7 @@
   similares: [剤]
 洗:
   significado: lavar
+  aceptadas_extra: [lavado]
   lectura: せん
   lectura2: あら.う
   motivo_lectura: せん se usa en compuestos cotidianos como 洗濯 y 洗剤. 洗う es el verbo básico para lavar.
@@ -413,6 +416,7 @@
 探:
   significado: buscar
   secundarios: [explorar, tantear]
+  aceptadas_extra: [búsqueda]
   lectura: たん
   lectura2: さが.す
   motivo_lectura: たん aparece en compuestos como 探検 y 探偵. 探す es el verbo cotidiano para buscar algo o a alguien.
@@ -472,6 +476,7 @@
 伺:
   significado: consultar
   secundarios: [preguntar, visitar]
+  aceptadas_extra: [consulta]
   lectura: うかが.う
   componentes: [亻, 司]
   mnemo_significado: Una persona (亻) lleva una hoja con dudas al encargado de dirigir (司), a quien puede consultar.
@@ -527,7 +532,7 @@
   similares: [史, 使]
 使:
   significado: usar
-  aceptadas_extra: [utilizar, emplear]
+  aceptadas_extra: [uso, utilización, utilizar, emplear]
   secundarios: [enviado, mandar]
   lectura: し
   lectura2: つか.う
@@ -572,6 +577,7 @@
 析:
   significado: analizar
   secundarios: [descomponer, separar]
+  aceptadas_extra: [análisis]
   lectura: せき
   componentes: [木, 斤]
   mnemo_significado: De un árbol (木) sacas con el hacha (斤) una pieza de madera. Tiene todos los anillos que quieres analizar.

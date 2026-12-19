@@ -141,6 +141,7 @@
 雇:
   significado: contratar
   secundarios: [emplear]
+  aceptadas_extra: [contratación]
   lectura: こ
   lectura2: やと.う
   motivo_lectura: 'こ es la lectura de los compuestos (雇用, 解雇); やと(う) es el verbo «contratar», casi igual de frecuente. 戸 se lee también こ.'
@@ -536,13 +537,14 @@
   lectura: せき
   motivo_lectura: 'せき es la lectura de 親戚, el uso casi único del kanji.'
   componentes: [戊, 尗]
-  mnemo_significado: 'Junto al hacha vacía (戊) colgada en casa del abuelo juega un niño (尗): es un pariente.'
+  mnemo_significado: 'Junto al hacha vacía (戊) colgada en casa del abuelo juega un chico (尗): es un pariente.'
   ejemplos: [[親戚, しんせき, pariente; familiar], [姻戚, いんせき, pariente político]]
   similares: [威, 成]
 
 養:
   significado: nutrir
   secundarios: [criar, mantener]
+  aceptadas_extra: [nutrición]
   lectura: よう
   motivo_lectura: 'よう domina claramente; やしな(う) va en notas. 羊 da よう también en 洋 y 様.'
   componentes: [羊, 食]
@@ -654,6 +656,7 @@
 募:
   significado: reclutar
   secundarios: [convocar, recaudar]
+  aceptadas_extra: [reclutamiento]
   lectura: ぼ
   motivo_lectura: 'ぼ domina claramente (募集, 応募). 莫 da ぼ también en 墓, 暮 y 慕.'
   componentes: [莫, 力]

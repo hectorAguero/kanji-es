@@ -393,6 +393,7 @@
 還:
   significado: retornar
   secundarios: [devolver]
+  aceptadas_extra: [retorno]
   lectura: かん
   motivo_lectura: 'かん es la única lectura en uso y viene del componente fonético 睘, como en 環.'
   componentes: [睘, ⻌]
@@ -570,6 +571,7 @@
 閲:
   significado: revisar
   secundarios: [inspeccionar, consultar]
+  aceptadas_extra: [revisión]
   lectura: えつ
   motivo_lectura: 'えつ es la única lectura en uso y viene del componente fonético 兌, como en 悦.'
   componentes: [門, 兌]

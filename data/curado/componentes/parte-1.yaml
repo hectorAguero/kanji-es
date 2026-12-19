@@ -141,7 +141,7 @@
   nombre: lanza
   aceptadas: [lanza, alabarda]
   descripcion: Kanji poco usado (alabarda, arma antigua de asta). Forma la parte derecha de 成, 我, 戦 y 戒.
-  mnemotecnia: 'Imagina una lanza de mango curvo, con una cuchilla cruzada y un punto en la punta.'
+  mnemotecnia: 'Imagina una lanza de mango curvo, con una cuchilla cruzada y un punto en el extremo.'
   svg_de: 成
 𠂊:
   nombre: codo
@@ -692,7 +692,7 @@
 戋:
   nombre: doble filo
   aceptadas: [doble filo]
-  descripcion: 'Forma simplificada de 戔: dos rayas cruzadas por un trazo de alabarda. Aparece en 残, 浅, 桟, 銭 y 践.'
+  descripcion: 'Forma simplificada de 戔: dos rayas cruzadas por un trazo de la lanza 戈. Aparece en 残, 浅, 桟, 銭 y 践.'
   mnemotecnia: 'Una lanza (戈) con una raya extra: corta con doble filo.'
   svg_de: 残
 允:

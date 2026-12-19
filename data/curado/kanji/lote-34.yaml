@@ -261,6 +261,7 @@
 嘲:
   significado: burlarse
   secundarios: [ridiculizar, mofarse]
+  aceptadas_extra: [burla]
   lectura: ちょう
   motivo_lectura: 'ちょう es la lectura de los compuestos (嘲笑, 自嘲); あざけ(る) no es vocabulario básico y se deja en las notas.'
   componentes: [口, 朝]
@@ -318,6 +319,7 @@
 償:
   significado: compensar
   secundarios: [indemnizar, expiar]
+  aceptadas_extra: [compensación]
   lectura: しょう
   motivo_lectura: 'しょう domina claramente (賠償, 補償); つぐな(う) se deja en las notas. 賞 también se lee しょう.'
   componentes: [亻, 賞]
@@ -402,6 +404,7 @@
 購:
   significado: adquirir
   secundarios: [comprar]
+  aceptadas_extra: [compra, adquisición]
   lectura: こう
   motivo_lectura: 'こう es la única lectura; 冓 da こう también en 構, 溝 y 講.'
   componentes: [貝, 冓]
@@ -692,7 +695,7 @@
 贈:
   significado: regalar
   secundarios: [donar]
-  aceptadas_extra: [obsequiar]
+  aceptadas_extra: [regalo, obsequiar]
   lectura: ぞう
   lectura2: おく.る
   motivo_lectura: 'ぞう es la on de los compuestos (寄贈, 贈呈), como en 増 y 憎; おく(る) es el verbo «regalar» (贈り物).'

@@ -18,7 +18,7 @@
 侵:
   significado: invadir
   secundarios: [violar, vulnerar]
-  aceptadas_extra: [incursionar, traspasar, allanar]
+  aceptadas_extra: [invasión, incursionar, traspasar, allanar]
   lectura: しん
   motivo_lectura: 'しん domina claramente en compuestos (侵入, 侵略, 侵害); el verbo kun おか(す) es menos frecuente.'
   componentes: [亻, ⺕, 冖, 又]
@@ -44,7 +44,7 @@
 選:
   significado: seleccionar
   secundarios: [elegir, escoger]
-  aceptadas_extra: [optar]
+  aceptadas_extra: [elección, selección, optar]
   lectura: せん
   lectura2: えら.ぶ
   motivo_lectura: 'せん es muy productiva en compuestos (選挙, 選手, 選択); えら(ぶ) es el verbo básico «elegir; seleccionar».'
@@ -88,7 +88,7 @@
 救:
   significado: rescatar
   secundarios: [salvar, socorrer]
-  aceptadas_extra: [auxiliar, salvación, rescate]
+  aceptadas_extra: [auxilio, auxiliar, salvación, rescate]
   lectura: きゅう
   motivo_lectura: 'きゅう domina en compuestos frecuentes (救急車, 救助, 救済) y coincide con el componente fonético 求 (como en 球).'
   componentes: [求, 攵]

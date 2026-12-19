@@ -245,7 +245,7 @@
 築:
   significado: edificar
   secundarios: [construir]
-  aceptadas_extra: [levantar]
+  aceptadas_extra: [construcción, levantar]
   lectura: ちく
   motivo_lectura: 'ちく es la lectura más frecuente (建築, 新築); el verbo きず(く) va en notas.'
   componentes: [筑, 木]
@@ -624,7 +624,7 @@
 搬:
   significado: acarrear
   secundarios: [transportar]
-  aceptadas_extra: [cargar, trasladar]
+  aceptadas_extra: [transporte, cargar, trasladar]
   lectura: はん
   motivo_lectura: 'はん/ぱん es la única lectura del kanji; la comparte con 般.'
   componentes: [扌, 般]

@@ -55,7 +55,7 @@
 求:
   significado: solicitar
   secundarios: [buscar, desear]
-  aceptadas_extra: [pedir]
+  aceptadas_extra: [solicitud, pedir]
   lectura: きゅう
   componentes: [氺, 丶]
   mnemo_significado: Del manantial (氺) queda apenas un punto (丶) de agua. En el formulario anotas los litros que vas a solicitar.
@@ -117,6 +117,7 @@
 払:
   significado: pagar
   secundarios: [quitar, ahuyentar]
+  aceptadas_extra: [pago]
   lectura: はら.う
   componentes: [扌, 厶]
   mnemo_significado: Tu mano (扌) deja sobre el mostrador una moneda con forma de triángulo (厶). Es tu turno de pagar.
@@ -177,6 +178,7 @@
 刊:
   significado: publicar
   secundarios: [grabar]
+  aceptadas_extra: [publicación]
   lectura: かん
   motivo_lectura: かん es la lectura habitual y coincide con la de 干, como también ocurre en 汗 y 肝.
   componentes: [干, 刂]
@@ -329,7 +331,7 @@
 勝:
   significado: ganar
   secundarios: [victoria, superar]
-  aceptadas_extra: [vencer, triunfar]
+  aceptadas_extra: [triunfo, vencer, triunfar]
   lectura: か.つ
   lectura2: しょう
   motivo_lectura: か(つ) es el verbo cotidiano que expresa «ganar». しょう es la lectura más productiva en compuestos como 優勝.
@@ -542,7 +544,7 @@
 問:
   significado: pregunta
   secundarios: [problema, consulta]
-  aceptadas_extra: [interrogante]
+  aceptadas_extra: [preguntar, interrogante]
   lectura: もん
   motivo_lectura: もん predomina en compuestos como 質問 y coincide con la lectura de 門 y 聞.
   componentes: [門, 口]
@@ -568,7 +570,7 @@
 歩:
   significado: caminar
   secundarios: [paso]
-  aceptadas_extra: [andar, ir a pie]
+  aceptadas_extra: [caminata, andar, ir a pie]
   lectura: ほ
   lectura2: ある.く
   motivo_lectura: ほ y su variante ぽ son productivas en compuestos como 徒歩 y 散歩. ある(く) es el verbo cotidiano «caminar».

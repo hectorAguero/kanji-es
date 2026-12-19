@@ -213,7 +213,7 @@
 戎:
   nombre: arsenal
   aceptadas: [arsenal, armas]
-  descripcion: Kanji poco usado (armas). Alabarda 戈 con una forma de cruz dentro. Parte derecha de 賊 (ladrón).
+  descripcion: Kanji poco usado (armas). Lanza 戈 con una forma de cruz dentro. Parte derecha de 賊 (ladrón).
   mnemotecnia: 'Una lanza (戈) cruzada con otra arma (十): un pequeño arsenal.'
   svg_de: 賊
 夸:
@@ -315,7 +315,7 @@
 戠:
   nombre: clarín
   aceptadas: [clarín, trompeta]
-  descripcion: Sonido 音 junto a alabarda 戈. Parte derecha de 職, 織 y 識 (lecturas ショク y シキ).
+  descripcion: Sonido 音 junto a la lanza 戈. Parte derecha de 職, 織 y 識 (lecturas ショク y シキ).
   mnemotecnia: 'Un sonido (音) junto a una lanza (戈): el clarín llama a cada uno a su puesto.'
   svg_de: 職
 乕:
@@ -555,7 +555,7 @@
 戔:
   nombre: tiras
   aceptadas: [tiras]
-  descripcion: Kanji poco usado (poco, pequeño). Dos alabardas 戈 una sobre otra. Parte inferior de 箋 (papel de notas), al que aporta la lectura セン.
+  descripcion: Kanji poco usado (poco, pequeño). Dos lanzas 戈 una sobre otra. Parte inferior de 箋 (papel de notas), al que aporta la lectura セン.
   mnemotecnia: Dos lanzas (戈) apiladas que cortan el papel en tiras.
   svg_de: 箋
 眞:

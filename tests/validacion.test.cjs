@@ -290,3 +290,21 @@ test('orden inicial: como máximo 20 parejas parecidas a seis posiciones o menos
   }
   assert.ok(pairs.size <= 20, [...pairs].join(' '));
 });
+
+test('respuestas breves: pares revisados, alternativas anteriores y límites', () => {
+  const { elementos } = require('../dist/kanji-es.json');
+  for (const [key, answers, wrong] of [
+    ['用', ['uso', 'usar', 'utilizar'], 'usuario'],
+    ['使', ['uso', 'usar', 'utilizacion'], 'usado'],
+    ['以', ['desde', 'a partir de', 'por medio de'], 'a partir'],
+    ['方', ['manera', 'forma', 'modo'], 'formar'],
+    ['払', ['pagar', 'pago'], 'pagado'],
+    ['尗', ['chico', 'nino', 'pequenin'], 'chica'],
+  ]) {
+    const note = elementos.find(n => (n.Kanji || n.Componente) === key);
+    if (key === '以') assert.equal(note['Significado principal'], 'desde');
+    const data = meaningData(KZ._.splitList(note['Respuestas aceptadas']));
+    for (const answer of answers) assert.equal(KZ.evalMeaning(answer, data).status, 'correct', key + answer);
+    assert.notEqual(KZ.evalMeaning(wrong, data).status, 'correct', key + wrong);
+  }
+});

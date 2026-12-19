@@ -70,7 +70,7 @@
 挿:
   significado: insertar
   secundarios: [intercalar]
-  aceptadas_extra: [meter]
+  aceptadas_extra: [inserción, meter]
   lectura: そう
   motivo_lectura: 'そう es la lectura de los compuestos (挿入, 挿話).'
   componentes: [扌, 千, 十, 日]
@@ -432,6 +432,7 @@
 排:
   significado: excluir
   secundarios: [expulsar, eliminar]
+  aceptadas_extra: [exclusión]
   lectura: はい
   motivo_lectura: 'はい es la única lectura del kanji y la comparte con 俳 y 輩.'
   componentes: [扌, 非]
@@ -481,6 +482,7 @@
 販:
   significado: comercializar
   secundarios: [vender, comerciar]
+  aceptadas_extra: [venta]
   lectura: はん
   motivo_lectura: 'はん es la única lectura del kanji y la comparte con 反, 坂, 板 y 飯.'
   componentes: [貝, 反]
@@ -677,7 +679,7 @@
 彫:
   significado: esculpir
   secundarios: [tallar, grabar]
-  aceptadas_extra: [cincelar]
+  aceptadas_extra: [escultura, cincelar]
   lectura: ちょう
   lectura2: ほ.る
   motivo_lectura: 'ちょう es la lectura de los compuestos (彫刻) y la comparte con 調; ほ(る) es el verbo básico «tallar».'

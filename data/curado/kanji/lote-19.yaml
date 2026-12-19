@@ -310,7 +310,7 @@
 混:
   significado: mezclar
   secundarios: [mezclarse, confundir]
-  aceptadas_extra: [combinar]
+  aceptadas_extra: [mezcla, combinar]
   lectura: こん
   lectura2: ま.ぜる
   motivo_lectura: 'こん es la lectura de los compuestos (混乱, 混雑) y la comparte el componente fonético 昆; ま(ぜる) es el verbo básico «mezclar».'
@@ -450,7 +450,7 @@
   motivo_lectura: 'うん es la lectura de los compuestos (星雲, 雲海); くも/ぐも es la palabra suelta «nube».'
   componentes: [雨, 云]
   mnemo_significado: 'Arriba está la lluvia (雨). Abajo, la nube (云) que la dejó caer.'
-  mnemo_lectura: 'Una nube parece un avión. Recuerda «un» → うん.'
+  mnemo_lectura: 'Unta una nube de crema sobre el pan → うん.'
   ejemplos: [[星雲, せいうん, nebulosa], [雲海, うんかい, mar de nubes], [暗雲, あんうん, nubarrones; mal presagio]]
   ejemplos2: [[雲, くも, nube], [雨雲, あまぐも, nube de lluvia], [雲行き, くもゆき, cariz del tiempo; rumbo de las cosas]]
   similares: [曇, 雪, 電]
@@ -780,7 +780,7 @@
 減:
   significado: reducir
   secundarios: [disminuir, restar]
-  aceptadas_extra: [rebajar]
+  aceptadas_extra: [reducción, rebajar]
   lectura: げん
   lectura2: へ.らす
   motivo_lectura: 'げん es la lectura más productiva (減少, 削減); へ(らす) es el verbo «reducir» (transitivo).'

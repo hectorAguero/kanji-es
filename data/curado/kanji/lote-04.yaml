@@ -97,7 +97,7 @@
 
 記:
   significado: anotar
-  aceptadas_extra: [apuntar]
+  aceptadas_extra: [anotación, registro, apuntar]
   lectura: き
   motivo_lectura: き es la lectura productiva en compuestos y coincide con una de las lecturas de 己.
   componentes: [言, 己]
@@ -166,6 +166,7 @@
 
 切:
   significado: cortar
+  aceptadas_extra: [corte]
   lectura: き.る
   componentes: [七, 刀]
   mnemo_significado: A la izquierda han marcado siete (七) tajadas de pastel. A la derecha ya tienes la espada (刀) lista para cortar.
@@ -185,7 +186,7 @@
 送:
   significado: enviar
   secundarios: [despedir, acompañar]
-  aceptadas_extra: [mandar, remitir]
+  aceptadas_extra: [envío, mandar, remitir]
   lectura: そう
   lectura2: おく.る
   motivo_lectura: そう se usa en compuestos como 郵送 y 送信. 送る (おくる) es el verbo básico «enviar».
@@ -368,6 +369,7 @@
 開:
   significado: abrir
   secundarios: [inaugurar, desplegar]
+  aceptadas_extra: [apertura]
   lectura: かい
   lectura2: あ.ける
   motivo_lectura: かい es productiva en compuestos como 開始. 開ける (あける) es el verbo básico para abrir algo como una puerta.
@@ -392,6 +394,7 @@
 改:
   significado: reformar
   secundarios: [corregir, revisar]
+  aceptadas_extra: [reforma]
   lectura: かい
   componentes: [己, 攵]
   mnemo_significado: Dibuja tu propio yo (己) como una figura de arcilla. Con un golpe (攵) suave borras una abolladura y alisas la parte que querías reformar.
@@ -452,7 +455,7 @@
 
 投:
   significado: lanzar
-  aceptadas_extra: [arrojar, tirar]
+  aceptadas_extra: [lanzamiento, arrojar, tirar]
   secundarios: [invertir, emitir un voto]
   lectura: とう
   lectura2: な.げる
@@ -604,6 +607,7 @@
 
 走:
   significado: correr
+  aceptadas_extra: [carrera]
   lectura: そう
   lectura2: はし.る
   motivo_lectura: そう aparece en compuestos como 競走 y 走行. 走る (はしる) es el verbo básico «correr».
@@ -616,6 +620,7 @@
 争:
   significado: disputar
   secundarios: [competir, discutir]
+  aceptadas_extra: [disputa]
   lectura: そう
   componentes: [𠂊, ⺕, 亅]
   mnemo_significado: Un peine (⺕) cuelga del gancho (亅). Dos personas quieren usarlo primero y una ya asoma el codo (𠂊) por encima para mostrar que se lo va a disputar.
@@ -637,6 +642,7 @@
 写:
   significado: copiar
   secundarios: [fotografiar, reproducir]
+  aceptadas_extra: [copia]
   lectura: しゃ
   componentes: [冖, 与]
   mnemo_significado: Levantas la cubierta (冖) de la máquina. Está allí para otorgar (与) una réplica de cada hoja que quieras copiar.

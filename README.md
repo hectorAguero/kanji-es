@@ -7,8 +7,9 @@ Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el ingl�
 ## Novedades de la versión 1.2
 
 - Puedes escribir **nube** para 云 e **hilo** para 幺. Si aprendiste «nubecilla» o «hilillo», esas respuestas siguen funcionando. Los componentes son pistas visuales. 雲 y 糸 tienen sus propias tarjetas de kanji.
+- 用 y 使 admiten «uso» y «usar». También puedes contestar «pago» o «pagar» para 払. En 以 la palabra principal es «desde» y sigue valiendo «a partir de».
 - 方 tiene una segunda tarjeta para かた, como en 読み方 (forma de leer). La primera sigue pidiendo ほう.
-- El orden inicial separa mejor los caracteres que se parecen. Al actualizar, Anki conserva el progreso y puede mantener las posiciones anteriores.
+- El orden inicial separa mejor los caracteres que se parecen. Al actualizar, Anki conserva el progreso y puede mantener las posiciones anteriores. Algunas notas cambian de nivel y de etiqueta.
 
 ## Capturas
 

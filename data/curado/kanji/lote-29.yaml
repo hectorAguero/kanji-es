@@ -46,7 +46,7 @@
 塞:
   significado: obstruir
   secundarios: [bloquear, tapar]
-  aceptadas_extra: [obstaculizar]
+  aceptadas_extra: [obstrucción, obstaculizar]
   lectura: そく
   motivo_lectura: 'そく es la lectura de los compuestos frecuentes (閉塞, 脳梗塞); ふさ(ぐ) solo tiene la palabra suelta, por eso va en notas.'
   componentes: [宀, 三, 八, 土]
@@ -71,7 +71,7 @@
 滞:
   significado: estancarse
   secundarios: [retrasarse, permanecer]
-  aceptadas_extra: [atascarse]
+  aceptadas_extra: [estancamiento, atascarse]
   lectura: たい
   motivo_lectura: 'たい domina; とどこお(る) es poco frecuente y va en notas.'
   componentes: [氵, 帯]
@@ -299,7 +299,7 @@
 請:
   significado: pedir
   secundarios: [solicitar, encargarse]
-  aceptadas_extra: [rogar]
+  aceptadas_extra: [petición, solicitud, rogar]
   lectura: せい
   motivo_lectura: 'せい domina (申請, 請求) y la anticipa el componente 青; う(ける) solo aparece en palabras de contratación (下請け, 請負).'
   componentes: [言, 青]
@@ -755,7 +755,7 @@
 蓄:
   significado: almacenar
   secundarios: [ahorrar, acumular]
-  aceptadas_extra: [acopiar]
+  aceptadas_extra: [almacenamiento, acopiar]
   lectura: ちく
   motivo_lectura: 'ちく domina; たくわ(える) es menos frecuente y va en notas. 畜 da ちく también en 畜.'
   componentes: [艹, 畜]

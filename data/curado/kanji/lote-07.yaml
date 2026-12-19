@@ -311,7 +311,7 @@
 防:
   significado: prevenir
   secundarios: [defender, proteger]
-  aceptadas_extra: [evitar, impedir]
+  aceptadas_extra: [prevención, evitar, impedir]
   lectura: ぼう
   motivo_lectura: ぼう cubre casi todo el uso del kanji (防衛, 消防, 防災) y lo comparte con 房, 坊 y 妨 mediante el fonético 方.
   componentes: [⻖, 方]
@@ -325,7 +325,7 @@
 占:
   significado: ocupar
   secundarios: [adivinar, predecir]
-  aceptadas_extra: [acaparar]
+  aceptadas_extra: [ocupación, acaparar]
   lectura: せん
   lectura2: し.める
   motivo_lectura: せん es la lectura más productiva (占領, 独占); し(める) es el verbo básico que expresa el significado principal «ocupar».
@@ -383,7 +383,7 @@
 抜:
   significado: extraer
   secundarios: [sacar, quitar, omitir]
-  aceptadas_extra: [arrancar, retirar]
+  aceptadas_extra: [extracción, arrancar, retirar]
   lectura: ぬ.く
   lectura2: ばつ
   motivo_lectura: ぬ(く) es el verbo básico para sacar algo; ばつ/ばっ es productiva en compuestos (抜群, 選抜, 抜粋).
@@ -410,7 +410,7 @@
 運:
   significado: transportar
   secundarios: [suerte, destino, conducir]
-  aceptadas_extra: [llevar, acarrear, trasladar]
+  aceptadas_extra: [transporte, llevar, acarrear, trasladar]
   lectura: うん
   lectura2: はこ.ぶ
   motivo_lectura: うん domina en compuestos y palabras básicas (運転, 運動, 運); はこ(ぶ) es el verbo básico N4 «transportar».

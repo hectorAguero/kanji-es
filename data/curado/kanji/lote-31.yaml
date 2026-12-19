@@ -173,7 +173,7 @@
 壊:
   significado: destruir
   secundarios: [romper]
-  aceptadas_extra: [demoler]
+  aceptadas_extra: [destrucción, demoler]
   lectura: かい
   lectura2: こわ.す
   motivo_lectura: 'かい es la más productiva en compuestos (破壊, 崩壊); こわ(す) «romper, destruir» es vocabulario básico.'
@@ -197,7 +197,7 @@
 燃:
   significado: arder
   secundarios: [quemarse]
-  aceptadas_extra: [prender, encenderse]
+  aceptadas_extra: [combustión, prender, encenderse]
   lectura: ねん
   lectura2: も.える
   motivo_lectura: 'ねん es la más productiva en compuestos (燃料, 燃焼); も(える) «arder» es vocabulario básico. 然 da ねん en ambos kanji.'
@@ -262,7 +262,7 @@
 操:
   significado: manipular
   secundarios: [manejar, operar]
-  aceptadas_extra: [maniobrar]
+  aceptadas_extra: [manipulación, maniobrar]
   lectura: そう
   motivo_lectura: 'そう es la lectura más frecuente (操作, 体操). 喿 da そう también en 繰 y 燥.'
   componentes: [扌, 喿]
@@ -275,7 +275,7 @@
 獲:
   significado: capturar
   secundarios: [obtener, cazar]
-  aceptadas_extra: [atrapar, apresar]
+  aceptadas_extra: [captura, atrapar, apresar]
   lectura: かく
   motivo_lectura: 'かく es la lectura de casi todas las palabras (獲得). 蒦 da かく también en 穫.'
   componentes: [⺨, 蒦]
@@ -614,7 +614,7 @@
 蔑:
   significado: menospreciar
   secundarios: [despreciar]
-  aceptadas_extra: [desdeñar]
+  aceptadas_extra: [desprecio, desdeñar]
   lectura: べつ
   componentes: [艹, 罒, 戍]
   mnemo_significado: 'El guardia (戍) mira por la red (罒) a quien duerme sobre la hierba (艹) y empieza a menospreciar su pereza.'

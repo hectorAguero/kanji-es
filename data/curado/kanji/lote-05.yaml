@@ -64,6 +64,7 @@
 呼:
   significado: llamar
   secundarios: [convocar, invitar]
+  aceptadas_extra: [llamada]
   lectura: よ.ぶ
   motivo_lectura: よ(ぶ) es el verbo básico «llamar» y duplica en uso a こ, que aparece sobre todo en 呼吸 (respiración).
   componentes: [口, 乎]
@@ -79,7 +80,7 @@
 応:
   significado: responder
   secundarios: [corresponder, aceptar]
-  aceptadas_extra: [contestar]
+  aceptadas_extra: [respuesta, contestar]
   lectura: おう
   motivo_lectura: おう domina claramente en compuestos; la kun こた(える) es mucho menos frecuente.
   componentes: [广, 心]
@@ -298,7 +299,7 @@
 守:
   significado: proteger
   secundarios: [defender, guardar, cumplir]
-  aceptadas_extra: [cuidar, resguardar]
+  aceptadas_extra: [protección, defensa, cuidar, resguardar]
   lectura: しゅ
   lectura2: まも.る
   motivo_lectura: しゅ es la lectura más productiva en compuestos (保守, 守備, 厳守); まも(る) es el verbo básico N4 que expresa el significado principal «proteger».
@@ -404,7 +405,7 @@
 告:
   significado: anunciar
   secundarios: [informar, declarar]
-  aceptadas_extra: [avisar, comunicar, notificar]
+  aceptadas_extra: [anuncio, avisar, comunicar, notificar]
   lectura: こく
   motivo_lectura: こく cubre casi todo el uso (広告, 警告, 告訴); la kun つ(げる) aparece en pocas palabras.
   componentes: [牛, 口]
@@ -622,7 +623,7 @@
 計:
   significado: calcular
   secundarios: [medir, plan]
-  aceptadas_extra: [contar, computar]
+  aceptadas_extra: [cálculo, contar, computar]
   lectura: けい
   motivo_lectura: けい domina claramente en compuestos (計画, 会計, 家計); la kun はか(る) es mucho menos frecuente.
   componentes: [言, 十]
@@ -753,7 +754,7 @@
 返:
   significado: devolver
   secundarios: [regresar, respuesta]
-  aceptadas_extra: [retornar, reembolsar]
+  aceptadas_extra: [devolución, retornar, reembolsar]
   lectura: かえ.す
   lectura2: へん
   motivo_lectura: かえ(す) es el verbo básico para devolver algo; へん es muy productiva en compuestos (返事, 返済, 返還).
@@ -866,6 +867,7 @@
 知:
   significado: saber
   secundarios: [conocer, sabiduría]
+  aceptadas_extra: [conocimiento]
   lectura: ち
   lectura2: し.る
   motivo_lectura: ち es la lectura más productiva en compuestos (知識, 知恵, 承知); し(る) es el verbo básico N5–N4 «saber; conocer».
@@ -965,7 +967,7 @@
 保:
   significado: conservar
   secundarios: [garantizar, preservar]
-  aceptadas_extra: [mantener, asegurar]
+  aceptadas_extra: [conservación, mantener, asegurar]
   lectura: ほ
   motivo_lectura: ほ (y su variante ぽ) domina ampliamente en compuestos (保険, 確保, 保管); la kun たも(つ) aparece en pocas palabras.
   componentes: [亻, 呆]

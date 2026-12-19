@@ -19,7 +19,7 @@
 招:
   significado: invitar
   secundarios: [convocar, llamar]
-  aceptadas_extra: [citar]
+  aceptadas_extra: [invitación, citar]
   lectura: しょう
   motivo_lectura: 'しょう domina en compuestos y la predice el componente fonético 召; まね(く) aparece en menos palabras.'
   componentes: [扌, 召]
@@ -98,7 +98,7 @@
 望:
   significado: desear
   secundarios: [esperanza, anhelo]
-  aceptadas_extra: [anhelar, aspirar]
+  aceptadas_extra: [deseo, anhelar, aspirar]
   lectura: ぼう
   motivo_lectura: 'ぼう es casi cinco veces más frecuente que のぞ(む) en compuestos básicos (希望, 失望, 絶望).'
   componentes: [亡, 月, 王]
@@ -110,7 +110,7 @@
 説:
   significado: teoría
   secundarios: [explicación, opinión]
-  aceptadas_extra: [doctrina, tesis]
+  aceptadas_extra: [explicar, doctrina, tesis]
   lectura: せつ
   motivo_lectura: 'せつ (y su variante せっ) domina casi todo el uso (説明, 小説, 伝説).'
   componentes: [言, 兌]

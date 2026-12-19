@@ -259,7 +259,7 @@
 調:
   significado: ajustar
   secundarios: [investigar, tono]
-  aceptadas_extra: [afinar]
+  aceptadas_extra: [ajuste, investigación, afinar]
   lectura: ちょう
   motivo_lectura: ちょう domina con mucha diferencia; 周 aporta ちょう también en 彫.
   componentes: [言, 周]
@@ -557,7 +557,7 @@
   lectura: しゅく
   motivo_lectura: しゅく es la única on'yomi; las palabras habituales (叔父, 叔母) tienen lectura especial y se ven en las notas.
   componentes: [尗, 又]
-  mnemo_significado: Además (又) del niño (尗) de la casa, viene de visita el hermano menor de mamá, el tío menor.
+  mnemo_significado: Además (又) del chico (尗) de la casa, viene de visita el hermano menor de mamá, el tío menor.
   ejemplos:
     - [伯叔, はくしゅく, tíos (mayores y menores)]
   notas: '叔父 se lee おじ y 叔母 おば: el hermano o la hermana menor del padre o de la madre, y también sus cónyuges (tíos por matrimonio). Para los hermanos mayores de cualquiera de los progenitores, y sus cónyuges, se escriben 伯父 y 伯母, con la misma lectura.'
@@ -657,7 +657,7 @@
 射:
   significado: disparar
   secundarios: [irradiar]
-  aceptadas_extra: [tirar]
+  aceptadas_extra: [disparo, tirar]
   lectura: しゃ
   motivo_lectura: しゃ es la lectura de casi todas las palabras; い(る) es poco frecuente.
   componentes: [身, 寸]
@@ -916,7 +916,7 @@
 許:
   significado: permitir
   secundarios: [perdonar, permiso]
-  aceptadas_extra: [autorizar]
+  aceptadas_extra: [perdón, autorizar]
   lectura: きょ
   lectura2: ゆる.す
   motivo_lectura: きょ es la lectura de los compuestos (許可, 免許); ゆる(す) es el verbo básico «permitir; perdonar».
