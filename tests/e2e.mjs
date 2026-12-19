@@ -144,7 +144,7 @@ ok(!(await tagShown()), '川 (kun, una sola tarjeta): el anverso dice solo «Lec
 
 await open('青 · 2 · Lectura');
 await typeAndEnter('aoi');
-ok(await state() === 'question' && (await text('#kz-msg')).includes('válida'), '青: あおい permite reintentar');
+ok(await state() === 'question' && (await text('#kz-msg')).includes('otra forma'), '青: あおい permite reintentar');
 await typeAndEnter('ao');
 ok((await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '青: あお es correcta');
 await page.screenshot({ path: path.join(shots, 'azul.png') });

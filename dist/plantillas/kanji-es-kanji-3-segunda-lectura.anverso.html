@@ -174,7 +174,13 @@
 
   function allReadingForms(list) {
     var out = {};
-    list.forEach(function (r) { readingForms(r).forEach(function (f) { out[f] = 1; }); });
+    list.forEach(function (r) {
+      readingForms(r).forEach(function (f) {
+        out[f] = 1;
+        // Compara ダース, だあす y daasu con la misma expansión que usa la entrada.
+        if (f.indexOf('ー') >= 0) readingCandidates(f, true).forEach(function (v) { out[v] = 1; });
+      });
+    });
     return out;
   }
 
@@ -257,8 +263,11 @@
     if (!anyKey(cands, d.baseReadings || d.validReadings) && anyIn(cands, d.variants || []))
       return { status: 'warn', msg: 'Esa forma solo aparece en compuestos o derivados. Aquí se pide la lectura base' + ask + '.',
         msgBack: 'Es una forma de compuesto o derivado de una lectura de este kanji, no la que se pedía.' };
-    // Algunas entradas del diccionario conservan la vocal larga literal (ダース).
-    if (anyKey(cands, d.validReadings) || d.validReadings[kataToHira(nfkc(raw))])
+    if (target.type === 'kun' && stem === full && cands.some(function (c) {
+      return c.indexOf(stem) === 0 && d.validReadings[c];
+    })) return { status: 'warn', msg: 'Es una lectura válida. Aquí se pide otra forma.',
+      msgBack: 'Es una lectura válida, pero se pedía otra forma.' };
+    if (anyKey(cands, d.validReadings))
       return { status: 'warn', msg: ask ? 'Es una lectura válida de este kanji, pero aquí se pide otra' + ask + '.'
         : 'Es una lectura válida de este kanji, pero no la que pide esta tarjeta.',
         msgBack: 'Es una lectura válida, pero no la que se pedía.' };

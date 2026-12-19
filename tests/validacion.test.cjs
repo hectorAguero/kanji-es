@@ -227,6 +227,10 @@ test('respuesta tecleada desde la comparación nativa de Anki', () => {
 
 test('mazo completo: cada objetivo se acepta y las demás lecturas permiten reintentar', () => {
   const deck = require('../dist/kanji-es.json');
+  const variants = {
+    '打': ['ダース', 'だあす', 'da-su', 'daasu'],
+    '粉': ['デシメートル', 'でしめえとる', 'deshime-toru', 'deshimeetoru'],
+  };
   const failures = [];
   let count = 0;
   for (const note of deck.elementos.filter(n => n.Kanji)) {
@@ -242,7 +246,7 @@ test('mazo completo: cada objetivo se acepta y las demás lecturas permiten rein
       if (!raw) continue;
       count++;
       const target = raw.replace(/[()]/g, '');
-      for (const input of new Set([target, ...Object.keys(d.validReadings)])) {
+      for (const input of new Set([target, ...Object.keys(d.validReadings), ...(variants[note.Kanji] || [])])) {
         const r = KZ.evalReading(input, d, slot);
         if (r.status !== (input === target ? 'correct' : 'warn'))
           failures.push([note.Kanji, target, input, r.status]);
