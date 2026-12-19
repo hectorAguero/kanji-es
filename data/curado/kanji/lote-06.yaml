@@ -209,11 +209,12 @@
   notas: 起こる (おこる) significa «ocurrir». 起こす (おこす) puede significar «despertar a alguien» o «causar algo».
 
 条:
-  significado: cláusula
-  secundarios: [artículo, disposición]
+  significado: artículo
+  secundarios: [disposición]
+  aceptadas_extra: [cláusula]
   lectura: じょう
   componentes: [夂, 木]
-  mnemo_significado: Tus pies cansados (夂) descansan sobre un árbol (木) caído. En el permiso del sendero lees «Aquí se puede descansar». Esa es la cláusula.
+  mnemo_significado: Tus pies cansados (夂) descansan sobre un árbol (木) caído. En el permiso del sendero lees «Aquí se puede descansar». Ese es el primer artículo del reglamento.
   ejemplos: [[条件, じょうけん, condición; requisito], [条約, じょうやく, tratado], [条項, じょうこう, cláusula; artículo]]
 
 君:
@@ -402,11 +403,11 @@
   similares: [何, 可]
 
 巨:
-  significado: gigantesco
-  aceptadas_extra: [gigantesca, enorme, colosal]
+  significado: enorme
+  aceptadas_extra: [gigantesco, gigantesca, colosal]
   lectura: きょ
   componentes: [匚]
-  mnemo_significado: En el cajón (匚) metiste una maleta que abulta hacia la derecha. Para guardarla, el cajón tenía que ser gigantesco.
+  mnemo_significado: En el cajón (匚) metiste una maleta que abulta hacia la derecha. Para guardarla, el cajón tenía que ser enorme.
   ejemplos: [[巨大, きょだい, gigantesco], [巨人, きょじん, gigante], [巨額, きょがく, suma enorme de dinero]]
   similares: [臣]
 

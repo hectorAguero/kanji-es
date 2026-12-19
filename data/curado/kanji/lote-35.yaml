@@ -183,13 +183,12 @@
   similares: [固, 個]
 
 襟:
-  significado: cuello de prenda
-  secundarios: [solapa]
-  aceptadas_extra: [cuello de camisa, cuello]
+  significado: solapa
+  aceptadas_extra: [cuello de prenda, cuello de camisa, cuello]
   lectura: えり
   motivo_lectura: 'えり es la lectura más frecuente y es la palabra «cuello (de prenda)»; きん casi solo aparece en 胸襟.'
   componentes: [衤, 禁]
-  mnemo_significado: 'En la ropa (衤) de gala, el protocolo llega a prohibir (禁) llevar arrugado el cuello de prenda.'
+  mnemo_significado: 'En la ropa (衤) de gala, el protocolo llega a prohibir (禁) llevar la solapa arrugada.'
   ejemplos: [[襟, えり, cuello (de prenda); solapa], [襟元, えりもと, zona del cuello], [襟巻き, えりまき, bufanda]]
   notas: 'La on きん aparece en 胸襟 (きょうきん, el fondo del corazón).'
   similares: [禁, 標]
@@ -323,18 +322,19 @@
   lectura: めん
   motivo_lectura: 'めん es la única lectura en uso.'
   componentes: [麦, 面]
-  mnemo_significado: 'El cereal (麦) amasado se estira sobre la superficie (面) de la mesa hasta formar un largo fideo.'
+  mnemo_significado: 'El trigo (麦) amasado se estira sobre la superficie (面) de la mesa hasta formar un largo fideo.'
   ejemplos: [[麺, めん, fideos], [麺類, めんるい, fideos (en general)]]
   similares: [麦, 面]
 
 糧:
-  significado: provisiones
+  significado: alimentos
   secundarios: [víveres, sustento]
+  aceptadas_extra: [provisiones]
   lectura: りょう
   motivo_lectura: 'りょう es la lectura más frecuente; la da 量 (りょう).'
   componentes: [米, 量]
   fonetico: 量 (リョウ)
-  mnemo_significado: 'Arroz (米) en gran volumen (量) guardado para el invierno: son las provisiones.'
+  mnemo_significado: 'Arroz (米) en gran volumen (量) guardado para el invierno: son los alimentos.'
   ejemplos: [[食糧, しょくりょう, alimentos; víveres], [糧食, りょうしょく, víveres]]
   notas: 'También ろう en 兵糧 (ひょうろう, víveres del ejército). La palabra suelta 糧 (かて) es «sustento»: 心の糧 (こころのかて, alimento del espíritu).'
   similares: [量, 種]
@@ -353,13 +353,14 @@
   similares: [徴, 微]
 
 矯:
-  significado: rectificar
-  secundarios: [enderezar, corregir]
+  significado: enderezar
+  secundarios: [corregir]
+  aceptadas_extra: [rectificar]
   lectura: きょう
   motivo_lectura: 'きょう es la única lectura en uso; 喬 da きょう también en 橋.'
   componentes: [矢, 喬]
   fonetico: 喬 (キョウ)
-  mnemo_significado: 'Atan una flecha (矢) torcida a un poste altísimo (喬) para rectificar su forma.'
+  mnemo_significado: 'Atan una flecha (矢) torcida a un poste altísimo (喬) para enderezar su forma.'
   ejemplos: [[矯正, きょうせい, corrección; enderezamiento], [歯列矯正, しれつきょうせい, ortodoncia]]
   notas: 'Prácticamente solo aparece en 矯正 (きょうせい), también en ortodoncia: 歯列矯正 (しれつきょうせい).'
   similares: [橋, 稿]
@@ -387,14 +388,14 @@
   similares: [懇, 銀]
 
 艦:
-  significado: buque de guerra
+  significado: buque militar
   secundarios: [navío de guerra]
-  aceptadas_extra: [buque, buque militar, barco de guerra]
+  aceptadas_extra: [buque de guerra, buque, barco de guerra]
   lectura: かん
   motivo_lectura: 'かん es la única lectura; la da 監 (かん).'
   componentes: [舟, 監]
   fonetico: 監 (カン)
-  mnemo_significado: 'Un bote (舟) con torres de vigilancia (監) y cañones a bordo: es un buque de guerra.'
+  mnemo_significado: 'Un bote (舟) con torres de vigilancia (監) y cañones a bordo: es un buque militar.'
   ejemplos: [[軍艦, ぐんかん, buque de guerra], [潜水艦, せんすいかん, submarino], [艦隊, かんたい, flota]]
   similares: [監, 鑑, 藍]
 
@@ -419,7 +420,7 @@
   lectura: け.る
   motivo_lectura: 'Se elige け(る) en lugar de しゅう: 蹴る es la palabra cotidiana «patear», mientras que しゅう casi solo aparece en 一蹴.'
   componentes: [足, 就]
-  mnemo_significado: 'Al asumir un puesto (就) de delantero, tu pie (足) solo piensa en patear.'
+  mnemo_significado: 'Para emplearse (就) como delantero, el jugador practica cómo patear con el pie (足) izquierdo.'
   ejemplos: [[蹴る, ける, patear], [蹴り, けり, patada]]
   notas: 'La on しゅう aparece en 一蹴 (いっしゅう, rechazar de plano).'
   similares: [就, 跳]
@@ -461,9 +462,9 @@
   similares: [覆, 革]
 
 躍:
-  significado: dar un salto
+  significado: salto
   secundarios: [saltar, brincar]
-  aceptadas_extra: [salto]
+  aceptadas_extra: [dar un salto]
   lectura: やく
   motivo_lectura: 'やく es la lectura más frecuente (活躍, 飛躍).'
   componentes: [足, 翟]
@@ -531,12 +532,13 @@
   similares: [監, 藍, 艦]
 
 艶:
-  significado: lustre
-  secundarios: [brillo, encanto]
+  significado: brillo
+  secundarios: [encanto]
+  aceptadas_extra: [lustre]
   lectura: つや
   motivo_lectura: 'つや es la lectura más frecuente y es la palabra «brillo, lustre».'
   componentes: [豊, 色]
-  mnemo_significado: 'Un color (色) abundante (豊) que reluce con la luz: eso es el lustre.'
+  mnemo_significado: 'Un color (色) abundante (豊) que reluce con la luz: eso es el brillo.'
   ejemplos: [[艶, つや, brillo; lustre], [艶々, つやつや, reluciente; lustroso]]
   notas: 'La on えん aparece en 妖艶 (ようえん, seductor).'
   similares: [豊, 色]
@@ -544,7 +546,7 @@
 麓:
   significado: pie del monte
   secundarios: [falda de la montaña]
-  aceptadas_extra: [pie de la montaña, falda del monte, pie de monte]
+  aceptadas_extra: [pie de la montaña, falda del monte, pie de monte, falda]
   lectura: ふもと
   motivo_lectura: 'ふもと es la palabra «pie del monte» y la lectura más frecuente; ろく solo aparece en 山麓, así que va en notas.'
   componentes: [林, 鹿]
@@ -565,13 +567,13 @@
   similares: [壁, 癖]
 
 簿:
-  significado: libro de cuentas
-  secundarios: [registro, libreta]
-  aceptadas_extra: [libro contable]
+  significado: libreta
+  secundarios: [registro]
+  aceptadas_extra: [libro de cuentas, libro contable]
   lectura: ぼ
   motivo_lectura: 'ぼ es la única lectura.'
   componentes: [竹, 溥]
-  mnemo_significado: 'Tiras de bambú (竹) puestas en remojo (溥), atadas y llenas de números: un libro de cuentas.'
+  mnemo_significado: 'Tiras de bambú (竹) puestas en remojo (溥), atadas y llenas de números: una libreta de cuentas.'
   ejemplos: [[名簿, めいぼ, lista de nombres], [帳簿, ちょうぼ, libro de contabilidad], [家計簿, かけいぼ, libro de gastos domésticos]]
   similares: [薄, 博]
 
@@ -659,13 +661,14 @@
   similares: [警, 敬]
 
 顧:
-  significado: volver la vista
-  secundarios: [mirar atrás, considerar]
+  significado: mirar atrás
+  secundarios: [considerar]
+  aceptadas_extra: [volver la vista]
   lectura: こ
   motivo_lectura: 'こ es la lectura más frecuente; la da 雇 (こ).'
   componentes: [雇, 頁]
   fonetico: 雇 (コ)
-  mnemo_significado: 'La cabeza (頁) del empleado que acabas de contratar (雇) se gira hacia ti: va a volver la vista.'
+  mnemo_significado: 'La cabeza (頁) del empleado que acabas de contratar (雇) se gira hacia ti: va a mirar atrás.'
   ejemplos: [[顧客, こきゃく, cliente], [回顧, かいこ, retrospectiva; recuerdo], [顧問, こもん, asesor]]
   notas: 'El verbo kun es 顧みる (かえりみる, mirar atrás; reflexionar).'
   similares: [雇, 頑]

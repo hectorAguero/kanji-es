@@ -314,13 +314,13 @@
   similares: [術, 街]
 
 隻:
-  significado: contador de barcos
-  secundarios: [uno de un par]
+  significado: contar barcos
+  secundarios: [contador de barcos, uno de un par]
   aceptadas_extra: [contador de buques, contador de embarcaciones]
   lectura: せき
   motivo_lectura: 'せき es la única lectura del kanji.'
   componentes: [隹, 又]
-  mnemo_significado: 'Un pájaro (隹) se posa en cada proa que llega y además (又) lleva la cuenta: un barco, dos barcos… es el contador de barcos.'
+  mnemo_significado: 'Un pájaro (隹) se posa en cada proa que llega y además (又) lleva la cuenta: un barco, dos barcos… así aprende a contar barcos.'
   ejemplos: [[一隻, いっせき, un barco], [数隻, すうせき, varios barcos]]
   notas: 'Cuenta sobre todo barcos grandes. El sentido «uno de un par» aparece en 隻眼 (せきがん, tuerto).'
   similares: [双]
@@ -480,14 +480,14 @@
   similares: [官, 館]
 
 販:
-  significado: comercializar
+  significado: venta
   secundarios: [vender, comerciar]
-  aceptadas_extra: [venta]
+  aceptadas_extra: [comercializar]
   lectura: はん
   motivo_lectura: 'はん es la única lectura del kanji y la comparte con 反, 坂, 板 y 飯.'
   componentes: [貝, 反]
   fonetico: 反 (ハン)
-  mnemo_significado: 'Das una concha (貝) y recibes lo opuesto (反), la mercancía: así se empieza a comercializar.'
+  mnemo_significado: 'Das una concha (貝) y recibes lo opuesto (反), la mercancía: así empieza la venta.'
   ejemplos: [[販売, はんばい, venta], [市販, しはん, venta al público], [自動販売機, じどうはんばいき, máquina expendedora]]
   similares: [飯, 坂, 版]
 
@@ -593,12 +593,12 @@
   similares: [免]
 
 宵:
-  significado: primeras horas nocturnas
-  secundarios: [anochecer]
+  significado: al anochecer
+  secundarios: [primeras horas nocturnas, anochecer]
   lectura: よい
   motivo_lectura: 'よい es la lectura usada; la on しょう casi no aparece en palabras comunes.'
   componentes: [宀, 肖]
-  mnemo_significado: 'Bajo el tejado (宀), todo guarda un parecido (肖) gris con las sombras: son las primeras horas nocturnas.'
+  mnemo_significado: 'Al anochecer, bajo el tejado (宀), todo guarda un parecido (肖) con las sombras.'
   ejemplos: [[宵, よい, anochecer; primeras horas de la noche], [宵の口, よいのくち, comienzo de la noche], [宵っ張り, よいっぱり, trasnochador]]
   similares: [消, 肖]
 
@@ -626,13 +626,13 @@
   similares: [標, 漂]
 
 揮:
-  significado: poner en acción
-  secundarios: [dirigir, blandir]
+  significado: mando
+  secundarios: [poner en acción, dirigir, blandir]
   lectura: き
   motivo_lectura: 'き es la única lectura de uso común (発揮, 指揮) y la comparte con 輝.'
   componentes: [扌, 軍]
   fonetico: 軍 (キ)
-  mnemo_significado: 'La mano (扌) del general levanta la bandera y todo el ejército (軍) se mueve: es hora de poner en acción el plan.'
+  mnemo_significado: 'La mano (扌) del general levanta la bandera y todo el ejército (軍) se mueve: él está al mando.'
   ejemplos: [[発揮, はっき, demostrar (una capacidad)], [指揮, しき, dirección; mando], [指揮者, しきしゃ, director de orquesta]]
   notas: 'El componente 軍 se lee ぐん como kanji suelto; la serie de き es 揮 y 輝.'
   similares: [輝, 運]
@@ -651,14 +651,14 @@
   similares: [京]
 
 端:
-  significado: extremo de algo
-  secundarios: [borde, punta]
-  aceptadas_extra: [extremo, orilla]
+  significado: borde
+  secundarios: [punta]
+  aceptadas_extra: [extremo de algo, extremo, orilla]
   lectura: たん
   lectura2: はし
   motivo_lectura: 'たん es la lectura más productiva (極端, 先端); はし es la palabra suelta «borde, extremo».'
   componentes: [立, 耑]
-  mnemo_significado: 'Ponerse de pie (立) en la punta (耑) del muelle es estar justo en el extremo de algo.'
+  mnemo_significado: 'De pie (立) en la punta (耑) del muelle, miras el agua desde el borde.'
   mnemo_lectura: 'En el extremo del muelle, una pareja baila un tango → たん.'
   ejemplos: [[極端, きょくたん, extremo; exagerado], [先端, せんたん, punta; vanguardia], [途端, とたん, justo en el momento]]
   ejemplos2: [[端, はし, borde; extremo], [切れ端, きれはし, retazo; trozo]]

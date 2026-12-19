@@ -42,15 +42,15 @@
   similares: [能, 熊]
 
 選:
-  significado: seleccionar
-  secundarios: [elegir, escoger]
-  aceptadas_extra: [elección, selección, optar]
+  significado: escoger
+  secundarios: [elegir]
+  aceptadas_extra: [seleccionar, elección, selección, optar]
   lectura: せん
   lectura2: えら.ぶ
   motivo_lectura: 'せん es muy productiva en compuestos (選挙, 選手, 選択); えら(ぶ) es el verbo básico «elegir; seleccionar».'
   componentes: [巽, ⻌]
   semantico: ⻌ (carretera)
-  mnemo_significado: 'Los candidatos (巽) avanzan por la carretera (⻌) mientras el jurado decide a quién seleccionar.'
+  mnemo_significado: 'Los candidatos (巽) avanzan por la carretera (⻌) mientras el jurado decide a quién escoger.'
   mnemo_lectura: 'Con criterio sensato conviene seleccionar la mejor opción → せん.'
   ejemplos: [[選挙, せんきょ, elecciones], [選手, せんしゅ, jugador; deportista], [選択, せんたく, selección; elección]]
   ejemplos2: [[選ぶ, えらぶ, elegir; seleccionar], [選び出す, えらびだす, escoger entre varios]]
@@ -331,13 +331,13 @@
   similares: [害, 轄]
 
 就:
-  significado: asumir un puesto
-  secundarios: [emplearse, tomar posesión]
+  significado: emplearse
+  secundarios: [asumir un puesto, tomar posesión]
   aceptadas_extra: [asumir, ocupar un cargo]
   lectura: しゅう
   motivo_lectura: 'しゅう domina con claridad en compuestos laborales y académicos (就職, 就任, 就業).'
   componentes: [京, 尤]
-  mnemo_significado: 'Llegas a la capital (京) pese a caminar con la pata torcida (尤) para al fin asumir un puesto.'
+  mnemo_significado: 'Un joven con la pata torcida (尤) viaja a la capital (京) para emplearse en una tienda.'
   ejemplos: [[就職, しゅうしょく, conseguir empleo], [就任, しゅうにん, toma de posesión], [就業, しゅうぎょう, empleo; actividad laboral]]
   notas: 'La otra lectura on, じゅ, aparece en 成就 (じょうじゅ, realización; logro). El verbo kun es 就く (つく, asumir un cargo; sentarse).'
   similares: [蹴, 京]
@@ -356,9 +356,9 @@
   similares: [撤, 敢]
 
 拾:
-  significado: levantar del suelo
-  secundarios: [recoger, hallar]
-  aceptadas_extra: [levantar, recoger del suelo]
+  significado: levantar
+  secundarios: [levantar del suelo, recoger, hallar]
+  aceptadas_extra: [recoger del suelo]
   lectura: ひろ.う
   lectura2: しゅう
   motivo_lectura: 'ひろ(う) es el verbo habitual «recoger; levantar del suelo»; しゅう tiene el mismo peso en compuestos (収拾, 拾得).'
@@ -386,14 +386,14 @@
   similares: [泳, 旅]
 
 親:
-  significado: progenitor
-  secundarios: [padres, íntimo, cercano]
-  aceptadas_extra: [padre, madre, familiar]
+  significado: padres
+  secundarios: [íntimo, cercano]
+  aceptadas_extra: [progenitor, padre, madre, familiar]
   lectura: しん
   lectura2: おや
   motivo_lectura: 'しん es muy productiva en compuestos (親切, 親友, 親族); おや es la palabra básica «padre/madre; progenitor».'
   componentes: [立, 木, 見]
-  mnemo_significado: 'Para ponerse de pie (立) sobre un árbol (木) y ver (見) si vuelve su hijo, hace falta ser progenitor.'
+  mnemo_significado: 'Los padres se ponen de pie (立) sobre un árbol (木) para ver (見) si vuelve su hijo.'
   ejemplos: [[親切, しんせつ, amable; atento], [親友, しんゆう, amigo íntimo], [親族, しんぞく, familiares; parientes]]
   ejemplos2: [[親, おや, padre o madre; padres], [親子, おやこ, padre e hijo; padres e hijos], [父親, ちちおや, padre]]
   notas: 'La otra lectura kun es 親しい (したしい, íntimo; cercano) y 親しむ (したしむ, familiarizarse; encariñarse).'
@@ -608,13 +608,13 @@
   similares: [維, 誰, 推]
 
 執:
-  significado: llevar a cabo
+  significado: realizar
   secundarios: [ejecutar, aferrarse, obstinación]
-  aceptadas_extra: [realizar, desempeñar, persistir]
+  aceptadas_extra: [llevar a cabo, desempeñar, persistir]
   lectura: しつ
   motivo_lectura: 'しつ/しっ domina claramente en compuestos (執行, 執筆, 固執); しゅう aparece en un par de palabras frecuentes.'
   componentes: [幸, 丸]
-  mnemo_significado: 'Con felicidad (幸) pules un plan redondo (丸) y lo consigues llevar a cabo.'
+  mnemo_significado: 'Con felicidad (幸) pules un plan redondo (丸) y lo consigues realizar.'
   ejemplos: [[執行, しっこう, ejecución; aplicación], [執筆, しっぴつ, redacción; escritura], [固執, こしつ, aferramiento; obstinación]]
   notas: 'En compuestos como 執行 (しっこう), 執筆 (しっぴつ) y 執刀 (しっとう) gemina a しっ. La lectura しゅう aparece en 執念 (しゅうねん, obsesión) y 執着 (しゅうちゃく, apego obsesivo). El verbo kun es 執る (とる, encargarse de; dirigir), como en 指揮を執る.'
   similares: [報, 熟]
@@ -634,14 +634,14 @@
   similares: [消, 硝, 鎖]
 
 殴:
-  significado: golpear a puñetazos
+  significado: dar puñetazos
   secundarios: [golpear, dar un puñetazo]
-  aceptadas_extra: [pegar, aporrear, golpear con el puño]
+  aceptadas_extra: [golpear a puñetazos, pegar, aporrear, golpear con el puño]
   lectura: なぐ.る
   motivo_lectura: 'なぐ(る) es el verbo habitual y triplica en uso a おう, que solo tiene un compuesto frecuente (殴打) y va en notas.'
   componentes: [区, 殳]
   semantico: 殳 (vara)
-  mnemo_significado: 'En el gimnasio del distrito (区) no se usa la vara (殳): al saco de boxeo se le aprende a golpear a puñetazos.'
+  mnemo_significado: 'En el gimnasio del distrito (区) no se usa la vara (殳): aprendes a dar puñetazos al saco de boxeo.'
   ejemplos: [[殴る, なぐる, golpear; dar un puñetazo], [殴り合い, なぐりあい, pelea a puñetazos]]
   notas: 'La lectura on おう aparece en 殴打 (おうだ, golpe; agresión).'
   similares: [欧, 駆, 枢]

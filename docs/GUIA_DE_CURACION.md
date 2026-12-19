@@ -2,6 +2,10 @@
 
 Cómo se escribe el contenido de los 2.106 kanji que faltan (el prototipo ya cubre 30) y de los componentes que no son kanji Jōyō. Vale igual para una persona que para un modelo de IA. Todo lo que no es dato de una fuente abierta es contenido original de Kanji ES (CC BY-SA 4.0).
 
+## Respuestas breves
+
+Prefiere una palabra cotidiana o dos si ayudan a distinguir el kanji. Reserva las frases más largas para conceptos que pierdan precisión al abreviarse, como «gusano de seda». Al cambiar la respuesta principal, conserva las variantes válidas anteriores y revisa la mnemotecnia. Añade verbos y sustantivos equivalentes caso por caso.
+
 ## Flujo
 
 1. `python src/paquetes.py` genera `build/paquetes/lote-NN.json` (60 kanji cada uno, en orden de aprendizaje) y `build/paquetes/componentes.json`. Cada paquete solo trae datos verificables: lecturas de KANJIDIC2, significados en inglés y español de KANJIDIC2, uso de cada lectura en palabras frecuentes de JMdict, componentes de KanjiVG y palabras candidatas de JMdict para cada lectura.

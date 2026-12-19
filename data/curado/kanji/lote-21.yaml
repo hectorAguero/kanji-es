@@ -42,14 +42,13 @@
   similares: [秘, 必]
 
 紹:
-  significado: dar a conocer
-  secundarios: [presentar]
-  aceptadas_extra: [presentación]
+  significado: presentación
+  secundarios: [dar a conocer, presentar]
   lectura: しょう
   motivo_lectura: 'しょう es la única lectura del kanji y la predice el componente fonético 召 (como en 昭 y 招).'
   componentes: [糸, 召]
   fonetico: 召 (ショウ)
-  mnemo_significado: 'Un hilo (糸) une a la persona que vas a convocar (召) con el resto del grupo: así la puedes dar a conocer.'
+  mnemo_significado: 'Un hilo (糸) une a la persona que vas a convocar (召) con el resto del grupo: es el momento de la presentación.'
   ejemplos: [[紹介, しょうかい, presentación; recomendación], [自己紹介, じこしょうかい, presentación personal], [紹介状, しょうかいじょう, carta de presentación]]
   similares: [招, 昭, 沼]
 
@@ -372,14 +371,14 @@
   similares: [宛, 胸, 腹]
 
 勤:
-  significado: acudir al trabajo
-  secundarios: [servicio, diligencia]
+  significado: diligencia
+  secundarios: [acudir al trabajo, servicio]
   aceptadas_extra: [ir al trabajo, trabajar]
   lectura: きん
   motivo_lectura: 'きん domina en compuestos cotidianos (勤務, 出勤, 通勤).'
   componentes: [菫, 力]
   semantico: 力 (fuerza)
-  mnemo_significado: 'Con una flor de violeta (菫) en la solapa y nueva fuerza (力) cada mañana, te preparas para acudir al trabajo.'
+  mnemo_significado: 'Con una flor de violeta (菫) en la solapa y nueva fuerza (力) cada mañana, cumples tus tareas con diligencia.'
   ejemplos: [[勤務, きんむ, trabajo; servicio], [通勤, つうきん, desplazamiento al trabajo], [出勤, しゅっきん, asistencia al trabajo]]
   notas: 'En kun se lee つと(める): 勤める (つとめる, trabajar en una empresa) y 勤め先 (つとめさき, lugar de trabajo).'
   similares: [勧, 観, 謹]
@@ -517,9 +516,9 @@
   similares: [凝, 擬, 痴]
 
 勃:
-  significado: surgir de golpe
+  significado: surgir
   secundarios: [estallar, repentino]
-  aceptadas_extra: [brotar de golpe, surgir repentinamente]
+  aceptadas_extra: [surgir de golpe, brotar de golpe, surgir repentinamente]
   lectura: ぼつ
   motivo_lectura: 'ぼつ/ぼっ es la lectura habitual en compuestos (勃発, 勃興).'
   componentes: [孛, 力]

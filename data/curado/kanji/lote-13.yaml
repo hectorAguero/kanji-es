@@ -228,13 +228,13 @@
   similares: [彼, 破, 披]
 
 麦:
-  significado: cereal
-  secundarios: [trigo, cebada]
-  aceptadas_extra: [grano, cereales]
+  significado: trigo
+  secundarios: [cebada]
+  aceptadas_extra: [cereal, grano, cereales]
   lectura: むぎ
   motivo_lectura: 'むぎ es con mucho la lectura más usada (麦, 小麦, 大麦, 麦茶); ばく apenas aparece en 麦芽.'
   componentes: [龶, 夂]
-  mnemo_significado: 'Un brote (龶) dorado se mece sobre unos pies cansados (夂) tras la cosecha de cereal.'
+  mnemo_significado: 'Un brote (龶) dorado se mece sobre unos pies cansados (夂) tras la cosecha de trigo.'
   ejemplos: [[麦, むぎ, cereal; trigo; cebada], [小麦, こむぎ, trigo], [大麦, おおむぎ, cebada]]
   notas: 'La lectura on ばく aparece en 麦芽 (ばくが, malta).'
   similares: [表, 青, 素]
@@ -407,7 +407,7 @@
   motivo_lectura: 'はい (y ぱい en 参拝) domina claramente; おが(む) aparece en pocas palabras.'
   componentes: [扌, 一, 丰]
   semantico: 扌 (mano)
-  mnemo_significado: 'Con la mano (扌) tomas un haz de espigas (丰) y ofreces uno (一) en el templo para adorar.'
+  mnemo_significado: 'Con la mano (扌) tomas unas espigas (丰) y ofreces una (一) en el templo para adorar.'
   ejemplos: [[礼拝, れいはい, culto; oración], [崇拝, すうはい, veneración; adoración], [拝見, はいけん, ver (humilde)]]
   notas: 'Suena ぱい en 参拝 (さんぱい, visita a un santuario). El verbo 拝む se lee おがむ (rezar; venerar). También se usa en fórmulas humildes como 拝見.'
   similares: [押, 拍, 邦]

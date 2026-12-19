@@ -338,14 +338,14 @@
   similares: [浴, 容, 谷]
 
 拭:
-  significado: pasar un paño
-  secundarios: [limpiar, enjugar]
-  aceptadas_extra: [secar, frotar, limpiar con un trapo]
+  significado: limpiar
+  secundarios: [enjugar]
+  aceptadas_extra: [pasar un paño, secar, frotar, limpiar con un trapo]
   lectura: ふ.く
   motivo_lectura: 'Se prefiere ふ(く) sobre la propuesta しょく porque 拭く es el verbo cotidiano que significa justo «pasar un paño» (テーブルを拭く), mientras que しょく solo aparece en 払拭.'
   componentes: [扌, 式]
   semantico: 扌 (mano)
-  mnemo_significado: 'Con la mano (扌) sigues la fórmula (式) exacta de limpieza para pasar un paño.'
+  mnemo_significado: 'Con la mano (扌) sigues la fórmula (式) exacta para limpiar el cristal.'
   ejemplos: [[拭く, ふく, limpiar con un paño; secar], [拭き掃除, ふきそうじ, limpieza con trapo]]
   notas: 'También se lee ぬぐう en 拭う (ぬぐう, enjugar; borrar, más formal) y 手拭い (てぬぐい, paño de mano japonés), y しょく en 払拭 (ふっしょく, erradicación; disipación).'
   similares: [試, 弐, 式]
@@ -403,14 +403,14 @@
   similares: [頂, 領, 須]
 
 陰:
-  significado: zona de sombra
-  secundarios: [sombra, negativo]
+  significado: zona sombreada
+  secundarios: [zona de sombra, sombra, negativo]
   aceptadas_extra: [penumbra, oculto, yin]
   lectura: かげ
   lectura2: いん
   motivo_lectura: 'かげ es muy frecuente en palabras cotidianas (日陰, 木陰); いん es casi igual de productiva en compuestos (陰謀, 陰性, 陰陽).'
   componentes: [⻖, 今, 云]
-  mnemo_significado: 'Detrás de la colina (⻖), justo ahora (今), pasa una nube (云) y crea una fresca zona de sombra.'
+  mnemo_significado: 'Detrás de la colina (⻖), justo ahora (今), pasa una nube (云) y crea una zona sombreada.'
   ejemplos: [[陰, かげ, sombra; lado oculto], [日陰, ひかげ, sombra; lugar sin sol], [木陰, こかげ, sombra de un árbol]]
   ejemplos2: [[陰性, いんせい, negativo (resultado)], [陰陽, いんよう, yin y yang], [陰謀, いんぼう, conspiración]]
   notas: '陰口 (かげぐち) significa «hablar a espaldas de alguien». También existe el verbo 陰る (かげる, nublarse; oscurecerse).'
@@ -537,14 +537,14 @@
   similares: [位, 泣, 粒]
 
 挟:
-  significado: aprisionar entre dos
-  secundarios: [sujetar, intercalar]
-  aceptadas_extra: [pinzar, prensar, meter entre]
+  significado: pinzar
+  secundarios: [aprisionar entre dos, intercalar]
+  aceptadas_extra: [sujetar, prensar, meter entre]
   lectura: はさ.む
   motivo_lectura: 'はさ(む) cubre la gran mayoría del uso cotidiano del kanji; la lectura on きょう es muy rara.'
   componentes: [扌, 夹]
   semantico: 扌 (mano)
-  mnemo_significado: 'La mano (扌) cierra una pinza (夹) por ambos lados para aprisionar entre dos.'
+  mnemo_significado: 'La mano (扌) cierra una pinza (夹) para pinzar un papel por ambos lados.'
   ejemplos: [[挟む, はさむ, sujetar entre dos; intercalar], [挟み撃ち, はさみうち, ataque por ambos flancos]]
   notas: 'El intransitivo es 挟まる (はさまる, quedar atrapado entre dos cosas). La lectura on きょう aparece en 挟殺 (きょうさつ, en béisbol, eliminar a un corredor atrapado entre bases).'
   similares: [狭, 峡, 捜]
@@ -672,14 +672,14 @@
   similares: [斉, 剤, 済]
 
 惑:
-  significado: desconcertar
+  significado: confundir
   secundarios: [confusión, seducir]
-  aceptadas_extra: [perplejidad, desconcierto, confundir]
+  aceptadas_extra: [desconcertar, perplejidad, desconcierto]
   lectura: わく
   motivo_lectura: 'わく domina ampliamente en compuestos frecuentes (迷惑, 困惑, 誘惑, 疑惑); la lectura kun まど(う) se usa sobre todo en 戸惑う y va en notas.'
   componentes: [或, 心]
   semantico: 心 (corazón)
-  mnemo_significado: 'Perderse en un territorio (或) desconocido llena el corazón (心) de dudas que llegan a desconcertar.'
+  mnemo_significado: 'Perderse en un territorio (或) desconocido llena el corazón (心) de dudas que llegan a confundir.'
   ejemplos: [[迷惑, めいわく, molestia; fastidio], [困惑, こんわく, perplejidad; desconcierto], [誘惑, ゆうわく, tentación; seducción]]
   notas: 'También aparece en 惑星 (わくせい, planeta) y 疑惑 (ぎわく, sospecha). Con lectura kun se usa en 戸惑う (とまどう, quedarse perplejo) y 惑わす (まどわす, confundir; seducir).'
   similares: [感, 域, 誠]

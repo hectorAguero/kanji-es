@@ -27,15 +27,15 @@
   similares: [幼]
 
 庁:
-  significado: oficina gubernamental
+  significado: agencia
   secundarios: [agencia estatal, organismo público]
-  aceptadas_extra: [agencia, oficina del gobierno, dependencia gubernamental]
+  aceptadas_extra: [oficina gubernamental, oficina del gobierno, dependencia gubernamental]
   lectura: ちょう
   motivo_lectura: ちょう es prácticamente la única lectura en uso y la comparte con otros kanji con componente fonético 丁 (町, 頂).
   componentes: [广, 丁]
   semantico: 广 (cobertizo)
   fonetico: 丁 (チョウ)
-  mnemo_significado: Un gran cobertizo (广) que ocupa todo un barrio (丁) alberga la oficina gubernamental.
+  mnemo_significado: Un gran cobertizo (广) que ocupa todo un barrio (丁) alberga la agencia.
   ejemplos: [[官庁, かんちょう, organismo gubernamental], [県庁, けんちょう, gobierno prefectural], [都庁, とちょう, gobierno metropolitano]]
   notas: Aparece al final de nombres de organismos públicos, como 警察庁 (Agencia Nacional de Policía).
   similares: [町, 訂]
@@ -491,9 +491,9 @@
   similares: [尽, 訳, 沢]
 
 沢:
-  significado: arroyo de montaña
+  significado: arroyo
   secundarios: [pantano, brillo, abundancia]
-  aceptadas_extra: [arroyo, riachuelo de montaña]
+  aceptadas_extra: [arroyo de montaña, riachuelo de montaña]
   lectura: たく
   lectura2: さわ
   motivo_lectura: たく es más frecuente en compuestos (光沢, 贅沢, 沢山) y coincide con 択 por el fonético 尺; さわ es la palabra suelta «arroyo de montaña».
@@ -669,14 +669,14 @@
   similares: [刑, 形, 破]
 
 述:
-  significado: exponer
-  secundarios: [declarar, relatar, mencionar]
-  aceptadas_extra: [enunciar]
+  significado: relatar
+  secundarios: [declarar, mencionar]
+  aceptadas_extra: [exponer, enunciar]
   lectura: じゅつ
   motivo_lectura: じゅつ es claramente la más frecuente (記述, 供述, 陳述) y la comparte con 術 mediante el fonético 朮.
   componentes: [朮, ⻌]
   fonetico: 朮 (ジュツ)
-  mnemo_significado: Sigues las gotas de rocío (朮) a lo largo de la carretera (⻌) para ordenar tus ideas y saberlas exponer.
+  mnemo_significado: Sigues las gotas de rocío (朮) a lo largo de la carretera (⻌) para poder relatar el viaje.
   ejemplos: [[記述, きじゅつ, descripción; redacción], [供述, きょうじゅつ, declaración (judicial)], [口述, こうじゅつ, declaración oral; dictado]]
   notas: 'El verbo suelto es 述べる (のべる, exponer; expresar una opinión).'
   similares: [術, 迷, 送]
@@ -745,13 +745,13 @@
   similares: [板, 版, 仮]
 
 匹:
-  significado: contador de animales
-  secundarios: [rivalizar]
+  significado: contar animales
+  secundarios: [contador de animales, rivalizar]
   aceptadas_extra: [contador de animales pequeños]
   lectura: ひき
   motivo_lectura: ひき/ぴき es el contador básico de animales; la on'yomi ひつ solo destaca en 匹敵, por lo que va en notas.
   componentes: [匸, 儿]
-  mnemo_significado: En un escondite (匸) asoman muchas piernas (儿) diminutas; para saber cuántos bichos hay usas el contador de animales.
+  mnemo_significado: En un escondite (匸) asoman muchas piernas (儿) diminutas; cada par te ayuda a contar animales.
   ejemplos: [[匹, ひき, contador de animales pequeños], [一匹, いっぴき, un animal (pequeño)]]
   notas: 'Cambia de sonido al contar: 一匹 (いっぴき), 三匹 (さんびき), 六匹 (ろっぴき). Cuenta animales pequeños y medianos (perros, gatos, peces, insectos). En 匹敵 (ひってき, igualar; rivalizar) se lee ひっ.'
   similares: [区, 医, 四]

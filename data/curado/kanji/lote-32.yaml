@@ -13,8 +13,9 @@
   similares: [疾]
 
 撲:
-  significado: asestar un golpe
+  significado: golpe
   secundarios: [golpear]
+  aceptadas_extra: [asestar un golpe]
   lectura: ぼく
   motivo_lectura: 'ぼく es la única lectura y viene del componente fonético 菐, como en 僕.'
   componentes: [扌, 菐]
@@ -37,13 +38,13 @@
   similares: [積, 績, 債]
 
 鮮:
-  significado: fresco y vivo
+  significado: color vivo
   secundarios: [fresco, vívido]
-  aceptadas_extra: [fresca, vívida]
+  aceptadas_extra: [fresco y vivo, fresca, vívida]
   lectura: せん
   motivo_lectura: 'せん es la lectura de casi todas las palabras (新鮮, 鮮明); あざ(やか) solo aparece en 鮮やか y va en las notas.'
   componentes: [魚, 羊]
-  mnemo_significado: 'Un pez (魚) recién pescado y una oveja (羊) recién esquilada: en este mercado todo está fresco y vivo.'
+  mnemo_significado: 'Un pez (魚) recién pescado y una oveja (羊) recién esquilada: el color vivo del pez resalta contra la lana blanca.'
   ejemplos: [[新鮮, しんせん, fresco], [鮮明, せんめい, nítido; claro], [鮮魚, せんぎょ, pescado fresco]]
   notas: '鮮やか (あざやか) significa «vivo, brillante (color); hábil». También aparece en 朝鮮 (ちょうせん, Corea).'
 
@@ -144,12 +145,12 @@
   similares: [豆, 短]
 
 輸:
-  significado: envío de mercancías
-  secundarios: [transporte]
+  significado: transporte
+  aceptadas_extra: [envío de mercancías]
   lectura: ゆ
   motivo_lectura: 'ゆ es la lectura de todas las palabras habituales (輸出, 輸入).'
   componentes: [車, 俞]
-  mnemo_significado: 'Un vehículo (車) por tierra y una canoa (俞) por el río: así se organiza el envío de mercancías.'
+  mnemo_significado: 'Un vehículo (車) por tierra y una canoa (俞) por el río: así se organiza el transporte.'
   ejemplos: [[輸出, ゆしゅつ, exportación], [輸入, ゆにゅう, importación], [輸送, ゆそう, transporte]]
   notas: 'También son frecuentes 運輸 (うんゆ, transporte) y 密輸 (みつゆ, contrabando).'
   similares: [輪, 愉]
@@ -167,13 +168,14 @@
   similares: [復, 層]
 
 噴:
-  significado: brotar con fuerza
+  significado: erupción
   secundarios: [hacer erupción, rociar]
+  aceptadas_extra: [brotar con fuerza]
   lectura: ふん
   motivo_lectura: 'ふん es la lectura más frecuente y viene del componente fonético 賁, como en 憤 y 墳.'
   componentes: [口, 賁]
   fonetico: 賁 (フン)
-  mnemo_significado: 'Por la boca (口) del volcán (賁), la lava empieza a brotar con fuerza.'
+  mnemo_significado: 'Por la boca (口) del volcán (賁), sale lava durante la erupción.'
   ejemplos: [[噴火, ふんか, erupción volcánica], [噴水, ふんすい, fuente (de agua)], [噴出, ふんしゅつ, chorro; brote]]
   notas: 'Kun ふ(く): 噴き出す (ふきだす, brotar; echarse a reír).'
   similares: [憤, 墳]
@@ -189,12 +191,13 @@
   similares: [領, 頑]
 
 憂:
-  significado: pesadumbre
-  secundarios: [inquietud, abatimiento]
+  significado: inquietud
+  secundarios: [abatimiento]
+  aceptadas_extra: [pesadumbre]
   lectura: ゆう
   motivo_lectura: 'ゆう es la lectura más productiva (憂鬱, 憂慮); los kun うれ(える) y う(い) son poco frecuentes y van en las notas.'
   componentes: [百, 冖, 心, 夂]
-  mnemo_significado: 'Cien (百) problemas bajo una cubierta (冖) pesan sobre el corazón (心), que avanza con pies cansados (夂): es la pesadumbre.'
+  mnemo_significado: 'Cien (百) problemas bajo una cubierta (冖) pesan sobre el corazón (心), que avanza con pies cansados (夂): es la inquietud.'
   ejemplos: [[憂鬱, ゆううつ, melancolía; abatimiento], [憂慮, ゆうりょ, preocupación; inquietud], [一喜一憂, いっきいちゆう, pasar de la alegría a la inquietud]]
   notas: 'Kun: 憂える (うれえる, inquietarse; lamentar), 憂い (うれい, pena; inquietud), 憂き目 (うきめ, trago amargo). Con persona (亻) delante forma 優.'
   similares: [優, 夏]
@@ -206,7 +209,7 @@
   motivo_lectura: 'ゆう es la lectura de casi todas las palabras (優勝, 女優) y viene del componente fonético 憂. やさ(しい) no lleva tarjeta porque significa «amable», no «sobresaliente»; va en las notas.'
   componentes: [亻, 憂]
   fonetico: 憂 (ユウ)
-  mnemo_significado: 'Una persona (亻) que sigue adelante a pesar de su pesadumbre (憂) acaba siendo sobresaliente.'
+  mnemo_significado: 'Una persona (亻) que sigue adelante a pesar de su inquietud (憂) acaba siendo sobresaliente.'
   ejemplos: [[優勝, ゆうしょう, victoria en un campeonato], [優秀, ゆうしゅう, excelente; sobresaliente], [女優, じょゆう, actriz]]
   notas: '優しい (やさしい, amable; tierno) es una palabra básica; no la confundas con 易しい (やさしい, fácil). 優れる (すぐれる) significa «sobresalir».'
   similares: [憂]
@@ -288,14 +291,14 @@
   similares: [注, 駄]
 
 稼:
-  significado: ganarse la vida
-  secundarios: [ganar dinero]
+  significado: ganar dinero
+  aceptadas_extra: [ganarse la vida]
   lectura: かせ.ぐ
   lectura2: か
   motivo_lectura: 'かせ(ぐ) es el verbo «ganar dinero, ganarse la vida»; か aparece en compuestos como 稼働 y viene del componente fonético 家, como en 嫁.'
   componentes: [禾, 家]
   fonetico: 家 (カ)
-  mnemo_significado: 'Cosechar espigas (禾) de sol a sol para llevarlas a casa (家): así es ganarse la vida en el campo.'
+  mnemo_significado: 'Cosechar espigas (禾) de sol a sol para llevarlas a casa (家): así puedes ganar dinero en el campo.'
   ejemplos: [[稼ぐ, かせぐ, ganar dinero; ganarse la vida], [稼ぎ, かせぎ, ingresos; ganancias], [出稼ぎ, でかせぎ, trabajo lejos de casa]]
   ejemplos2: [[稼働, かどう, funcionamiento (de máquinas)], [稼業, かぎょう, oficio; negocio]]
   similares: [嫁, 稿]
@@ -380,8 +383,8 @@
   similares: [契]
 
 酪:
-  significado: producto lácteo
-  secundarios: [lácteo]
+  significado: lácteo
+  aceptadas_extra: [producto lácteo]
   lectura: らく
   motivo_lectura: 'らく es la única lectura y viene del componente fonético 各, como en 絡.'
   componentes: [酉, 各]
@@ -439,13 +442,14 @@
   similares: [堅, 緊]
 
 閥:
-  significado: camarilla
-  secundarios: [facción, clan]
+  significado: clan
+  secundarios: [facción]
+  aceptadas_extra: [camarilla]
   lectura: ばつ
   motivo_lectura: 'ばつ es la única lectura y viene del componente fonético 伐.'
   componentes: [門, 伐]
   fonetico: 伐 (バツ)
-  mnemo_significado: 'Tras el portón (門) cerrado, un grupito decide a quién talar (伐) de la lista de ascensos: es la camarilla.'
+  mnemo_significado: 'Tras el portón (門) cerrado, un grupito decide a quién talar (伐) de la lista de ascensos: es el clan.'
   ejemplos: [[派閥, はばつ, facción], [財閥, ざいばつ, conglomerado financiero (zaibatsu)], [学閥, がくばつ, camarilla universitaria]]
   similares: [閲, 伐]
 
@@ -487,8 +491,9 @@
   similares: [捕, 補]
 
 幣:
-  significado: dinero en efectivo
+  significado: efectivo
   secundarios: [moneda, billete]
+  aceptadas_extra: [dinero en efectivo]
   lectura: へい
   motivo_lectura: 'へい es la única lectura en uso y viene del componente fonético 敝, como en 弊.'
   componentes: [敝, 巾]
@@ -616,12 +621,13 @@
   similares: [遺, 貴]
 
 遷:
-  significado: cambiar de sede
+  significado: traslado
   secundarios: [trasladar, transición]
+  aceptadas_extra: [cambiar de sede]
   lectura: せん
   motivo_lectura: 'せん es la única lectura en uso (変遷, 左遷).'
   componentes: [覀, 大, 己, ⻌]
-  mnemo_significado: 'Pones la tapadera (覀) a un arcón grande (大), lo cargas tú mismo, tu propio yo (己), y por la carretera (⻌) toca cambiar de sede.'
+  mnemo_significado: 'Pones la tapadera (覀) a un arcón grande (大), lo cargas tú mismo, tu propio yo (己), y por la carretera (⻌) empieza el traslado.'
   ejemplos: [[変遷, へんせん, evolución; cambios sucesivos], [左遷, させん, traslado a un puesto inferior], [遷都, せんと, traslado de la capital]]
 
 賭:

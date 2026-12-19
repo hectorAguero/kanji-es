@@ -404,18 +404,18 @@
   secundarios: [conectar, acercarse]
   lectura: せつ
   componentes: [扌, 妾]
-  mnemo_significado: La mujer de pie (妾) extiende la mano (扌) hasta que las puntas de sus dedos y los tuyos hacen contacto.
+  mnemo_significado: La dama (妾) extiende la mano (扌) hasta que las puntas de sus dedos y los tuyos hacen contacto.
   ejemplos: [[接触, せっしょく, contacto; roce], [接近, せっきん, acercamiento], [接続, せつぞく, conexión]]
   notas: 接ぎ木 (つぎき) significa «injerto». En 接触 y 接近, せつ cambia a せっ.
   similares: [投, 探]
 
 留:
-  significado: permanecer
+  significado: quedarse
   secundarios: [retener, fijar]
-  aceptadas_extra: [quedarse]
+  aceptadas_extra: [permanecer]
   lectura: りゅう
   componentes: [卯, 田]
-  mnemo_significado: El conejo (卯) se acomoda entre los brotes del arrozal (田). Allí tiene sombra y decide permanecer.
+  mnemo_significado: El conejo (卯) se acomoda entre los brotes del arrozal (田). Allí tiene sombra y decide quedarse.
   ejemplos: [[残留, ざんりゅう, permanencia; retención], [留学, りゅうがく, estudios en el extranjero], [保留, ほりゅう, suspensión; decisión pendiente]]
   notas: En 留守 (るす, ausencia de casa) se lee る. 留まる (とまる) puede significar «detenerse» o «quedarse en un lugar».
   similares: [貿, 番]
@@ -564,11 +564,12 @@
   similares: [鉛, 船]
 
 季:
-  significado: estación del año
+  significado: temporada
+  secundarios: [estación del año]
   aceptadas_extra: [estación]
   lectura: き
   componentes: [禾, 子]
-  mnemo_significado: Un niño (子) marca su altura junto a una espiga (禾). Vuelve a medir cómo van creciendo los dos en cada estación del año.
+  mnemo_significado: Un niño (子) marca su altura junto a una espiga (禾). Vuelve a medir cómo van creciendo los dos en cada temporada.
   mnemo_lectura: Compra un kilo de fruta de estación → き.
   ejemplos: [[季節, きせつ, estación del año], [四季, しき, las cuatro estaciones], [冬季, とうき, temporada de invierno]]
   notas: 季語 (きご) es una palabra que indica la estación en un haiku.
@@ -588,7 +589,7 @@
 
 弥:
   significado: cada vez más
-  aceptadas_extra: [cada vez en mayor medida]
+  aceptadas_extra: [cada vez en mayor medida, más y más]
   lectura: み
   componentes: [弓, 尓]
   mnemo_significado: Eres tú (尓) quien va tirando poco a poco de la cuerda del arco (弓). La curva se marca cada vez más.

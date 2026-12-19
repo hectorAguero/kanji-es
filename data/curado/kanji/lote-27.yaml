@@ -180,8 +180,8 @@
 
 練:
   significado: practicar
-  secundarios: [entrenar, pulir]
-  aceptadas_extra: [práctica, entrenamiento, ejercitar, entrenarse]
+  secundarios: [pulir]
+  aceptadas_extra: [entrenar, práctica, entrenamiento, ejercitar, entrenarse]
   lectura: れん
   motivo_lectura: 'れん es la lectura más productiva (練習, 訓練). ね(る) «amasar» no coincide con el significado principal y va en notas.'
   componentes: [糸, 東]
@@ -339,15 +339,15 @@
   similares: [奏]
 
 喝:
-  significado: reprender
+  significado: reñir
   secundarios: [regañar]
-  aceptadas_extra: [increpar, reñir]
+  aceptadas_extra: [reprender, increpar]
   lectura: かつ
   motivo_lectura: 'かつ se conserva en 恐喝 (きょうかつ) e 一喝 (いっかつ). En 喝采 (かっさい) aparece como かっ.'
   componentes: [口, 曷]
   fonetico: 曷 (カツ)
   semantico: 口 (boca)
-  mnemo_significado: 'Con la boca (口) seca de sediento (曷), el maestro aún saca voz para reprender.'
+  mnemo_significado: 'Con la boca (口) seca de sediento (曷), el maestro aún saca voz para reñir.'
   ejemplos: [[恐喝, きょうかつ, extorsión; chantaje], [一喝, いっかつ, grito de reprimenda], [喝采, かっさい, aplauso; ovación]]
   similares: [渇, 褐, 掲]
 
@@ -425,9 +425,9 @@
   similares: [勇, 踊, 通]
 
 舷:
-  significado: costado del barco
+  significado: costado
   secundarios: [borda]
-  aceptadas_extra: [costado]
+  aceptadas_extra: [costado del barco]
   lectura: げん
   motivo_lectura: 'げん es la única lectura de uso común (右舷, 左舷).'
   componentes: [舟, 玄]
@@ -488,14 +488,14 @@
   similares: [間, 閉, 関]
 
 軸:
-  significado: eje de giro
+  significado: eje central
   secundarios: [eje, pivote]
-  aceptadas_extra: [eje central]
+  aceptadas_extra: [eje de giro]
   lectura: じく
   motivo_lectura: 'じく es la única lectura del kanji.'
   componentes: [車, 由]
   semantico: 車 (vehículo)
-  mnemo_significado: 'Las ruedas de un vehículo (車) giran por una razón (由): las atraviesa un eje de giro.'
+  mnemo_significado: 'Las ruedas de un vehículo (車) giran por una razón (由): las atraviesa un eje central.'
   ejemplos: [[軸, じく, eje], [車軸, しゃじく, eje (de las ruedas)], [掛け軸, かけじく, rollo colgante]]
   similares: [油, 抽, 袖]
 

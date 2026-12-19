@@ -426,14 +426,14 @@
   similares: [構, 講, 購]
 
 倹:
-  significado: ahorrativo
+  significado: ahorrador
   secundarios: [frugal, austero]
-  aceptadas_extra: [ahorrador, económico]
+  aceptadas_extra: [ahorrativo, económico]
   lectura: けん
   motivo_lectura: 'けん es la única lectura en uso.'
   componentes: [亻, 㑒]
   semantico: 亻 (persona)
-  mnemo_significado: 'En la asamblea (㑒) del barrio, una persona (亻) vota siempre por gastar lo mínimo: es un vecino ahorrativo.'
+  mnemo_significado: 'En la asamblea (㑒) del barrio, una persona (亻) vota siempre por gastar lo mínimo: es un vecino ahorrador.'
   ejemplos: [[倹約, けんやく, ahorro; economía], [倹約家, けんやくか, persona ahorrativa]]
   similares: [険, 検, 験]
 
@@ -516,12 +516,13 @@
   similares: [峰, 縫]
 
 審:
-  significado: escrutinio
+  significado: revisión
   secundarios: [juicio, examinar, arbitrar]
+  aceptadas_extra: [escrutinio]
   lectura: しん
   motivo_lectura: 'しん es la única lectura.'
   componentes: [宀, 番]
-  mnemo_significado: 'Bajo el tejado (宀) del tribunal, cada caso espera su turno (番) para pasar un escrutinio minucioso.'
+  mnemo_significado: 'Bajo el tejado (宀) del tribunal, cada caso espera su turno (番) para pasar una revisión minuciosa.'
   ejemplos: [[審判, しんぱん, árbitro; juicio], [審査, しんさ, evaluación; examen], [不審, ふしん, sospechoso; duda]]
   similares: [番, 藩]
 
@@ -552,13 +553,14 @@
   similares: [織, 識]
 
 逓:
-  significado: transmitir por relevos
+  significado: por turnos
   secundarios: [sucesivamente, relevo]
+  aceptadas_extra: [transmitir por relevos]
   lectura: てい
   motivo_lectura: 'てい es la única lectura.'
   componentes: [乕, ⻌]
   semantico: ⻌ (carretera)
-  mnemo_significado: 'Por la carretera (⻌), un mensajero pasa el banderín (乕) al siguiente, y este al siguiente: eso es transmitir por relevos.'
+  mnemo_significado: 'Los mensajeros recorren la carretera (⻌) por turnos y se pasan el banderín (乕).'
   ejemplos: [[逓信, ていしん, comunicaciones (correo y telégrafo)], [逓減, ていげん, disminución progresiva]]
 
 愉:
@@ -603,15 +605,15 @@
   similares: [垂, 郵, 唾]
 
 慢:
-  significado: jactarse
+  significado: presumir
   secundarios: [arrogancia, negligencia]
-  aceptadas_extra: [presumir, vanagloriarse]
+  aceptadas_extra: [jactarse, vanagloriarse]
   lectura: まん
   motivo_lectura: 'まん es la única lectura; 曼 da まん también en 漫.'
   componentes: [忄, 曼]
   semantico: 忄 (corazón)
   fonetico: 曼 (マン)
-  mnemo_significado: 'El corazón (忄) del holgazán (曼) solo sabe jactarse de lo que nunca hizo.'
+  mnemo_significado: 'El corazón (忄) del holgazán (曼) solo sabe presumir de lo que nunca hizo.'
   ejemplos: [[自慢, じまん, orgullo; presumir], [我慢, がまん, aguante; paciencia], [慢性, まんせい, crónico]]
   notas: 'En 我慢 (がまん, aguantar) y 慢性 (まんせい, crónico) el sentido no es «jactarse», pero la lectura es la misma.'
   similares: [漫]
@@ -666,13 +668,13 @@
   similares: [数, 桜]
 
 範:
-  significado: ejemplo a seguir
+  significado: pauta
   secundarios: [modelo, ámbito]
-  aceptadas_extra: [pauta, ejemplo]
+  aceptadas_extra: [ejemplo a seguir, ejemplo]
   lectura: はん
   motivo_lectura: 'はん es la única lectura.'
   componentes: [竹, 車, 卩]
-  mnemo_significado: 'Arrodillado (卩) junto al vehículo (車), el aprendiz anota en tiras de bambú (竹) cómo lo repara el maestro: su ejemplo a seguir.'
+  mnemo_significado: 'Arrodillado (卩) junto al vehículo (車), el aprendiz anota en tiras de bambú (竹) cómo lo repara el maestro: esa será su pauta.'
   ejemplos: [[範囲, はんい, alcance; ámbito], [模範, もはん, modelo; ejemplo], [規範, きはん, norma; pauta]]
   similares: [節, 軌]
 

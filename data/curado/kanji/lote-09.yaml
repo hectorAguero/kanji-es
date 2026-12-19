@@ -164,9 +164,9 @@
   similares: [朽, 功]
 
 困:
-  significado: estar en apuros
+  significado: en apuros
   secundarios: [verse en dificultades]
-  aceptadas_extra: [en apuros, apuros, hallarse en apuros]
+  aceptadas_extra: [estar en apuros, apuros, hallarse en apuros]
   lectura: こん
   lectura2: こま.る
   motivo_lectura: こん aparece en compuestos como 困難 y 貧困. El verbo cotidiano こまる significa «estar en apuros».
@@ -281,13 +281,14 @@
   similares: [版, 坂, 枚]
 
 迎:
-  significado: dar la bienvenida
+  significado: acoger
+  secundarios: [dar la bienvenida]
   aceptadas_extra: [recibir]
   lectura: むか.える
   lectura2: げい
   motivo_lectura: むかえる es el verbo cotidiano para recibir a quien llega. げい aparece en expresiones como 歓迎 y 送迎.
   componentes: [卬, ⻌]
-  mnemo_significado: Un admirador (卬) espera junto a la carretera (⻌) con un ramo en las manos para dar la bienvenida.
+  mnemo_significado: Un admirador (卬) espera junto a la carretera (⻌) con un ramo en las manos para acoger a su ídolo.
   ejemplos: [[迎える, むかえる, recibir a quien llega], [出迎える, でむかえる, salir a recibir]]
   ejemplos2: [[歓迎, かんげい, bienvenida], [送迎, そうげい, traslado de ida y vuelta]]
   similares: [近, 返]

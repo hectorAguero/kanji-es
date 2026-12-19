@@ -306,13 +306,13 @@
   similares: [記, 紅, 紙]
 
 囚:
-  significado: prisionero
-  secundarios: [cautivo, preso]
-  aceptadas_extra: [prisionera, recluso]
+  significado: preso
+  secundarios: [cautivo]
+  aceptadas_extra: [prisionero, prisionera, recluso]
   lectura: しゅう
   motivo_lectura: 'しゅう es la lectura principal en compuestos (囚人, 死刑囚).'
   componentes: [囗, 人]
-  mnemo_significado: 'Una persona (人) encerrada dentro de un recinto (囗) de cuatro muros: es un prisionero.'
+  mnemo_significado: 'Una persona (人) encerrada dentro de un recinto (囗) de cuatro muros: es un preso.'
   ejemplos: [[囚人, しゅうじん, prisionero; recluso], [死刑囚, しけいしゅう, condenado a muerte]]
   notas: 'En lectura kun, 囚われる (とらわれる) significa ser capturado o quedar atrapado por una idea.'
   similares: [因, 困, 四]
@@ -737,13 +737,13 @@
   similares: [国, 個, 故]
 
 弔:
-  significado: condolencias
-  secundarios: [pésame, duelo]
-  aceptadas_extra: [condolencia]
+  significado: pésame
+  secundarios: [duelo]
+  aceptadas_extra: [condolencias, condolencia]
   lectura: ちょう
   motivo_lectura: 'ちょう es la lectura principal en uso actual (弔問, 弔辞, 弔意).'
   componentes: [弓, 丨]
-  mnemo_significado: 'Un arco (弓) en reposo atravesado verticalmente por un palo (丨) silencioso marca una visita de condolencias.'
+  mnemo_significado: 'Un arco (弓) en reposo atravesado verticalmente por un palo (丨) silencioso marca una visita para dar el pésame.'
   ejemplos: [[弔問, ちょうもん, visita de pésame], [弔辞, ちょうじ, discurso fúnebre], [弔意, ちょうい, condolencia; pésame]]
   notas: 'En lectura kun, 弔う (とむらう) significa rendir homenaje fúnebre o expresar duelo por alguien.'
   similares: [弓, 弟, 引]
@@ -754,7 +754,7 @@
   lectura: だい
   motivo_lectura: 'だい es la única lectura frecuente en el uso moderno (第一, 次第, 第三者).'
   componentes: [竹, 弔, 丿]
-  mnemo_significado: 'Bajo unas cañas de bambú (竹), los peldaños curvos de condolencias (弔) bajan como un tobogán (丿) escalonado: primero, segundo, tercero… el orden ordinal.'
+  mnemo_significado: 'Para dar el pésame (弔), los vecinos bajan por un tobogán (丿) de bambú (竹). Primero, segundo, tercero… cada uno lleva un número ordinal.'
   ejemplos: [[第一, だいいち, primero; número uno], [次第に, しだいに, gradualmente; poco a poco], [第三者, だいさんしゃ, tercera persona; tercero]]
   notas: 'Se antepone a los números para formar ordinales: 第一 (primero), 第二 (segundo), 第三 (tercero).'
   similares: [弟, 弔]
@@ -767,7 +767,7 @@
   lectura2: おとうと
   motivo_lectura: 'てい es la lectura más productiva en compuestos (実弟, 義弟, 師弟); おとうと se enseña como segunda lectura porque es la palabra N5 básica «hermano menor».'
   componentes: [八, 弔, 丿]
-  mnemo_significado: 'Con dos mechones en forma de ocho (八) arriba, se esconde tras el arco de condolencias (弔) y asoma una pierna en tobogán (丿) por la izquierda: es tu hermano menor.'
+  mnemo_significado: 'Tu hermano menor, con dos mechones en forma de ocho (八), se esconde bajo el tobogán (丿) cuando llegan visitas a dar el pésame (弔).'
   ejemplos: [[実弟, じってい, hermano menor biológico], [義弟, ぎてい, cuñado menor], [師弟, してい, maestro y discípulo]]
   ejemplos2: [[弟, おとうと, hermano menor (propio)]]
   notas: 'También se lee だい en 兄弟 (きょうだい, hermanos) y で en 弟子 (でし, discípulo; aprendiz).'

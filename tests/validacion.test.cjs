@@ -310,3 +310,29 @@ test('respuestas breves: pares revisados, alternativas anteriores y límites', (
     assert.notEqual(KZ.evalMeaning(wrong, data).status, 'correct', key + wrong);
   }
 });
+
+test('las palabras clave breves conservan las respuestas largas de 1.2', () => {
+  const { elementos } = require('../dist/kanji-es.json');
+  const principal = n => n.Kanji ? n['Significado principal'] : n.Nombre;
+  const largas = elementos.filter(n => principal(n).trim().split(/\s+/).length >= 3);
+  assert.ok(largas.length <= 17, largas.map(principal).join(', '));
+  for (const [key, breve, anterior] of [
+    ['立', 'de pie', 'ponerse de pie'],
+    ['喝', 'reñir', 'reprender'],
+    ['窯', 'horno cerámico', 'horno de cerámica'],
+    ['悼', 'guardar duelo', 'llorar una pérdida'],
+    ['践', 'aplicar', 'practicar'],
+    ['帆', 'vela', 'vela de barco'],
+    ['帰', 'regresar', 'regresar a casa'],
+    ['錦', 'brocado', 'tejido con relieve'],
+    ['丰', 'espigas', 'haz de espigas'],
+    ['妾', 'dama', 'mujer de pie'],
+  ]) {
+    const note = elementos.find(n => (n.Kanji || n.Componente) === key);
+    assert.equal(principal(note), breve);
+    const data = meaningData(KZ._.splitList(note['Respuestas aceptadas']));
+    if (note.Kanji) assert.ok(note['Mnemotecnia de significado'].toLowerCase().includes(breve), key);
+    for (const answer of [breve, anterior, KZ._.stripAccents(breve)])
+      assert.equal(KZ.evalMeaning(answer, data).status, 'correct', key + answer);
+  }
+});
