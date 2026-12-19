@@ -58,6 +58,10 @@ def main() -> int:
     media_dir = Path(col.media.dir())
     referenced = set()
     sim_cards = []
+    # El simulador ya incluye esta hoja en <head>. Repetirla en 10.262 caras
+    # supera el límite de longitud de un script en Chrome con el mazo completo.
+    css = col.models.by_name(PREFIX + " · Kanji")["css"]
+    shared_style = f"<style>{css}</style>"
     # Orden de estudio = orden de las tarjetas nuevas
     cards = sorted((col.get_card(c) for c in cids), key=lambda c: (c.due, c.ord))
     for card in cards:
@@ -80,8 +84,8 @@ def main() -> int:
                 check(leak not in vis, f"{note.fields[0]} {card.template()['name']}: el anverso muestra «{leak}»")
         sim_cards.append({
             "label": f"{note.fields[0]} · {card.template()['name']}",
-            "q": TYPE_PAT.sub(INPUT_HTML, q),
-            "a": a,
+            "q": TYPE_PAT.sub(INPUT_HTML, q.removeprefix(shared_style)),
+            "a": a.removeprefix(shared_style),
             "expected": expected,
             "due": card.due,
         })
@@ -104,7 +108,6 @@ def main() -> int:
     sim_dir.mkdir(parents=True, exist_ok=True)
     for f in media_dir.iterdir():
         (sim_dir / f.name).write_bytes(f.read_bytes())
-    css = col.models.by_name(PREFIX + " · Kanji")["css"]
     page = (ROOT / "tests" / "simulador.html").read_text(encoding="utf-8")
     page = page.replace("/*CSS*/", css).replace("/*CARDS*/", json.dumps(sim_cards, ensure_ascii=False).replace("</", "<\\/"))
     (sim_dir / "index.html").write_text(page, encoding="utf-8")

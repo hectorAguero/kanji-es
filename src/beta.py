@@ -25,7 +25,9 @@ def strokes(source, components):
             colors.clear()
     assert paths and all(p.get("d") for p in paths), source
     palette = ''.join(str(keys.index(c) + 1) for c in components) if colors else ''
-    return palette + '|' + '|'.join(str(colors.get(p, 0)) + p.get('d') for p in paths)
+    result = palette + '|' + '|'.join(str(colors.get(p, 0)) + p.get('d') for p in paths)
+    assert '"' not in result and '<' not in result, source
+    return result
 
 
 def insert(html, anchor, replacement):
@@ -44,10 +46,12 @@ def layout(templates, script, kanji):
             before = '<div class="kz-sections">' if side == 'afmt' else '<div class="kz-data"'
             html = insert(html, before, '</div></div>' + before)
             html = insert(html, 'data-key="', 'data-key="beta-')
-            if kanji and side == 'afmt':
+            if kanji:
+                play = ('<button type="button" hidden class="kb-play">▶ {{Número de trazos}} trazos</button>'
+                        if side == 'afmt' else '')
                 html = insert(html, '</div></div><div class="kb-response">',
-                    '</div><button type="button" hidden class="kb-play">▶ {{Número de trazos}} trazos</button>'
-                    '<span hidden class="kb-data">{{Trazos beta}}</span></div><div class="kb-response">')
-                html += '<script>\n' + script + '\n</script>'
+                    '</div>' + play +
+                    '<span hidden class="kb-data" data-s="{{Trazos beta}}"></span></div><div class="kb-response">')
+                html = insert(html, '</script>', '</script><script>\n' + script + '\n</script>')
             card[side] = html
     return templates

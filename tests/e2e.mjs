@@ -264,8 +264,31 @@ await typeAndEnter('go');
 await page.screenshot({ path: path.join(shots, '11-movil-reverso.png'), fullPage: true });
 if (process.argv.includes('--beta')) {
   await open('語 · 1 · Significado');
-  ok(!await page.$('.kb-data, .kb-play, .kz-hero svg'), 'anverso sin trazos ni pistas de color');
+  const geometry = () => page.$$eval('.kz-hero svg path', ps => ps.map(p => p.getAttribute('d')).join('|'));
+  const frontGeometry = await geometry();
+  ok(frontGeometry && !await page.$('.kb-play, .kz-hero path[class], .kz-sections') &&
+    await page.$$eval('.kz-hero path', ps => ps.every(p => getComputedStyle(p).stroke === 'rgb(255, 255, 255)')),
+    'anverso monocromo sin pistas ni controles de trazos');
   await typeAndEnter('idioma');
+  ok(frontGeometry === await geometry(), 'mismo dibujo de 語 en ambas caras');
+  ok((await text('[data-sec="m-comp"]')).includes('吾 → ゴ') &&
+    !(await text('.kz-more')).includes('吾 → ゴ'), 'pista fonética visible sin duplicar');
+  ok(await page.$eval('.kz-c.kb-c2 .kz-cimg', img => img.complete && img.naturalWidth &&
+    getComputedStyle(img).filter.includes('#kb-f2') && !!document.getElementById('kb-f2') && img.offsetWidth === 30),
+    'imagen de 吾 en color mediante filtro SVG');
+  ok(await page.$$eval('[data-sec="m-comp"] .kz-c', cs => cs.length === 2 &&
+    Math.abs(cs[0].getBoundingClientRect().top - cs[1].getBoundingClientRect().top) <= 2 &&
+    Math.abs(cs[0].getBoundingClientRect().height - cs[1].getBoundingClientRect().height) <= 4),
+    'componentes alineados verticalmente');
+  ok(await page.$eval('.kz-override', b => getComputedStyle(b).textDecorationLine === 'none'),
+    'corrección sin subrayado');
+  for (const width of [320, 390, 540]) {
+    await page.setViewport({width, height: 844, isMobile: true, deviceScaleFactor: 2});
+    ok(await page.$eval('.kz-hero', hero => hero.offsetHeight <= 150 &&
+      hero.querySelector('svg').getBoundingClientRect().right <= hero.querySelector('button').getBoundingClientRect().left),
+      'cabecera compacta sin solapamiento a ' + width + ' px');
+  }
+  await page.setViewport({width: 390, height: 844, isMobile: true, deviceScaleFactor: 2});
   ok(await page.$$eval('.kz-hero svg path', ps => ps.length === 14 &&
     ps.every((p, i) => p.classList.contains(i < 7 ? 'kb-c1' : 'kb-c2'))), '語 divide los trazos de 言 y 吾');
   ok(await page.$('.kz-c.kb-c1') && await page.$('.kz-c.kb-c2'), 'leyenda de componentes');

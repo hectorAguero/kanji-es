@@ -1,8 +1,9 @@
 /* KanjiVG, Ulrich Apel y colaboradores. Trazos adaptados en color, CC BY-SA 3.0. */
 (function () {
   var root = document.getElementById('kz');
-  if (!root || !root.querySelector('.kb-data')) return;
-  var data = root.querySelector('.kb-data').textContent.trim().split('|');
+  var dataEl = root && root.querySelector('.kb-data');
+  if (!dataEl) return;
+  var data = (dataEl.getAttribute('data-s') || '').trim().split('|');
   var palette = data.shift(), ns = 'http://www.w3.org/2000/svg';
   var glyph = root.querySelector('.kz-char'), button = root.querySelector('.kb-play');
   var svg = document.createElementNS(ns, 'svg');
@@ -11,16 +12,39 @@
   var paths = data.map(function (part) {
     var path = document.createElementNS(ns, 'path');
     path.setAttribute('d', part.slice(1));
-    path.setAttribute('class', 'kb-c' + part[0]);
+    if (button) path.setAttribute('class', 'kb-c' + part[0]);
     svg.appendChild(path);
     return path;
   });
   if (!data[0] || !svg.createSVGRect) return;
   glyph.parentNode.insertBefore(svg, glyph);
   glyph.classList.add('kb-original');
+  if (!button) return; // El anverso conserva el mismo dibujo en blanco.
   var chips = root.querySelectorAll('.kz-c');
-  if (palette.length === chips.length) {
-    for (var i = 0; i < chips.length; i++) chips[i].classList.add('kb-c' + palette[i]);
+  if (palette && palette.length === chips.length) {
+    var hasImg = false;
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].classList.add('kb-c' + palette[i]);
+      if (chips[i].querySelector('.kz-cimg')) hasImg = true;
+    }
+    if (hasImg) {
+      var defs = document.createElementNS(ns, 'defs');
+      ['--pink', '--purple', '--mint', '--gold'].forEach(function (v, idx) {
+        var f = document.createElementNS(ns, 'filter');
+        f.id = 'kb-f' + (idx + 1);
+        var flood = document.createElementNS(ns, 'feFlood');
+        flood.setAttribute('style', 'flood-color:var(' + v + ')');
+        flood.setAttribute('result', 'c');
+        var comp = document.createElementNS(ns, 'feComposite');
+        comp.setAttribute('in', 'c');
+        comp.setAttribute('in2', 'SourceAlpha');
+        comp.setAttribute('operator', 'in');
+        f.appendChild(flood);
+        f.appendChild(comp);
+        defs.appendChild(f);
+      });
+      svg.appendChild(defs);
+    }
   }
   // También marcar las referencias literales de la historia sin reinterpretar su HTML.
   var story = root.querySelector('[data-sec="m-mnemo"] .kz-mnemo');

@@ -705,9 +705,10 @@ READINGS_BODY = ("<p><span class=\"kz-label\">On'yomi:</span> <span class=\"kz-j
                  "<p><span class=\"kz-label\">Kun'yomi:</span> <span class=\"kz-ja\" lang=\"ja\">{{Kun'yomi}}</span></p>"
                  "<p><span class=\"kz-label\">Lecturas objetivo:</span> <span class=\"kz-ja\" lang=\"ja\">{{Lectura objetivo}}"
                  "{{#Lectura objetivo 2}} · {{Lectura objetivo 2}}{{/Lectura objetivo 2}}</span></p>")
+PHONETIC_BODY = "{{#Componente fonético}}<p><span class=\"kz-label\">Fonético:</span> <span class=\"kz-ja\" lang=\"ja\">{{Componente fonético}}</span></p>{{/Componente fonético}}"
 COMP_BODY = ("{{Componentes}}"
              "{{#Componente semántico}}<p><span class=\"kz-label\">Semántico:</span> <span class=\"kz-ja\" lang=\"ja\">{{Componente semántico}}</span></p>{{/Componente semántico}}"
-             "{{#Componente fonético}}<p><span class=\"kz-label\">Fonético:</span> <span class=\"kz-ja\" lang=\"ja\">{{Componente fonético}}</span></p>{{/Componente fonético}}"
+             + PHONETIC_BODY +
              "{{#Radicales}}<p><span class=\"kz-label\">Radical:</span> {{Radicales}}</p>{{/Radicales}}")
 INFO_BODY = ("<dl class=\"kz-grid\">"
              "<dt>Trazos</dt><dd>{{Número de trazos}}</dd>"
@@ -752,9 +753,9 @@ def kanji_templates():
     m_answer = ('<div class="kz-main">{{Significado principal}}</div>'
                 '{{#Significados secundarios}}<div class="kz-sub">También: {{Significados secundarios}}</div>{{/Significados secundarios}}'
                 '{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}')
-    structure = COMP_BODY.removeprefix("{{Componentes}}")
+    structure = COMP_BODY.removeprefix("{{Componentes}}").replace(PHONETIC_BODY, "")
     extra = sub("Radical y función", structure) if BETA else ""
-    m_sections = (section("m-comp", "Componentes", "{{Componentes}}" if BETA else COMP_BODY)
+    m_sections = (section("m-comp", "Componentes", "{{Componentes}}" + PHONETIC_BODY if BETA else COMP_BODY)
                   + section("m-mnemo", "Mnemotecnia", '<div class="kz-mnemo">{{Mnemotecnia de significado}}</div>', cond="Mnemotecnia de significado")
                   + more("m-more", "lecturas, ejemplos, trazos",
                          extra + similar + sub("Lecturas", READINGS_BODY) + examples_all + strokes + notes + info))

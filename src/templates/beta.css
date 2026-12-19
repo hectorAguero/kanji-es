@@ -8,7 +8,7 @@
 }
 .kb-top { display: grid; grid-template-columns: 42% minmax(0,1fr); min-height: 270px; }
 .kz .kz-hero {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
   padding: 12px; border-radius: 18px 0 0 18px; background: #292046;
 }
 .kz-back .kz-hero { border-bottom-left-radius: 0; }
@@ -39,18 +39,26 @@
 .kz-back .kz-answer { margin: 6px 0 0; text-align: left; border: 0; padding: 0; }
 .kz-main { font-size: 36px; line-height: 1.24; }
 .kz-grade { margin: 16px 0 0; justify-content: flex-start; }
-.kz-grade .kz-override { padding: 9px 6px; border: 0; text-decoration: underline; }
 .kz-sections { margin: 0; padding: 0 24px; }
 .kz-sec { padding: 14px 0; }
 .kz-sec .kz-h { text-transform: none; letter-spacing: normal; font-size: 14px; }
 .kz .kz-mnemo { padding: 0; border: 0; }
-.kz-c { background: transparent; box-shadow: none; font-weight: 600; padding: 0 4px; }
-.kz-c .kz-ja { font-size: 25px; }
+.kz-c {
+  display: inline-flex; align-items: center; gap: 4px; vertical-align: middle;
+  margin: 2px 4px; background: transparent; box-shadow: none; font-weight: 600; padding: 0 4px;
+}
+.kz-c:first-child { margin-left: 0; }
+.kz-c .kz-ja { font-size: 25px; line-height: 1.1; }
 .kz details { border-bottom: none; }
 @media (max-width: 560px) {
   .kb-top { display: block; }
   .kz .kz-hero { border-radius: 16px 16px 0 0; padding: 7px; }
-  .kz-hero > svg { height: 139px; }
+  .kz-front .kz-hero > svg { height: 155px; }
+  .kz-back .kz-hero > svg { width: 40%; height: 126px; }
+  .kb-play {
+    position: absolute; right: 2%; max-width: 27%; padding: 6px 8px;
+    font-size: 14px; line-height: 1.2;
+  }
   .kz-front .kz-hero { padding: 22px 0; }
   .kz-front .kz-char { font-size: 130px; }
   .kb-response { padding: 16px 18px; }
@@ -58,7 +66,12 @@
   .kz-sections { padding: 0 18px; }
   .kz-sec { padding: 10px 0; }
 }
-.kz-c .kz-cimg { height: 1.55em; }
+/* Tinta los SVG con el color del componente (WebKit y Chromium, claro y oscuro). */
+.kz-c .kz-cimg { width: 30px; height: 30px; display: block; }
+.kz-c.kb-c1 .kz-cimg { filter: url(#kb-f1); }
+.kz-c.kb-c2 .kz-cimg { filter: url(#kb-f2); }
+.kz-c.kb-c3 .kz-cimg { filter: url(#kb-f3); }
+.kz-c.kb-c4 .kz-cimg { filter: url(#kb-f4); }
 
 /* Mantener el texto japonés en el árbol de accesibilidad del reverso. */
 .kz .kb-original {
