@@ -218,13 +218,17 @@
     }
     // ¿Ha escrito una expresión más larga que ya contiene el significado?
     var NEGS = /(?:^|\s)(no|sin|ni|nunca|jamas|poco|menos|nada|anti)(?:\s|$)/;
+    var STOP = /^(a|al|asi|aun|con|de|del|el|en|es|eso|ex|la|las|lo|los|ma|mas|mi|muy|ni|no|nos|o|por|que|se|si|sin|su|sub|sus|tal|tu|un|una|y|ya)$/;
     if (us.indexOf(' ') >= 0) {
       var padded = ' ' + us + ' ';
       var item = d.isComp ? 'este componente' : 'este kanji';
       for (i = 0; i < acc.length; i++) {
         a = noMarks(normMeaning(acc[i]));
-        if ((a.length >= 4 || a.indexOf(' ') >= 0) && padded.indexOf(' ' + a + ' ') >= 0) {
-          if (NEGS.test(us) && !NEGS.test(a)) continue;
+        if (a.length < 2 || STOP.test(a)) continue;
+        var idx = padded.indexOf(' ' + a + ' ');
+        if (idx >= 0) {
+          var rest = padded.slice(0, idx) + ' ' + padded.slice(idx + a.length + 2);
+          if (NEGS.test(rest)) continue;
           return { status: 'warn',
             msg: 'Escribiste una expresión más larga. Aquí se pide solo el significado de ' + item + '.',
             msgBack: 'Tu respuesta incluye el significado; aquí se pedía solo el de ' + item + '.' };
@@ -255,7 +259,7 @@
   function isInflection(cands, full, cls) {
     if (!cls || full.length < 2) return false;
     if (cls === 'vk') {
-      var kbase = full.slice(0, -2);
+      var kbase = full.slice(0, -2); // quita «くる» (来 es el único objetivo vk)
       return cands.some(function (c) {
         return c.indexOf(kbase) === 0 && KURU_SUF.test(c.slice(kbase.length));
       });

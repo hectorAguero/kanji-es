@@ -409,16 +409,27 @@ test('significados: expresión más larga avisa sin falsos positivos ni negacion
   assert.equal(KZ.evalMeaning('poco profundo', f).status, 'wrong');
   assert.equal(KZ.evalMeaning('mar profundo', f).status, 'warn');
 
+  const sh = meaningData(['poco profundo', 'superficial']);
+  assert.equal(KZ.evalMeaning('no es poco profundo', sh).status, 'wrong');
+  assert.equal(KZ.evalMeaning('mar poco profundo', sh).status, 'warn');
+
   const comp = meaningData(['varita'], { isComp: true });
   const rc = KZ.evalMeaning('varita grande', comp);
   assert.equal(rc.status, 'warn');
   assert.match(rc.msg, /componente/);
   assert.doesNotMatch(rc.msg, /kanji/);
 
+  const tea = meaningData(['té']);
+  assert.equal(KZ.evalMeaning('té verde', tea).status, 'warn');
+  assert.equal(KZ.evalMeaning('te verde', tea).status, 'warn');
+
   const p = meaningData(['pie', 'pierna']);
   assert.equal(KZ.evalMeaning('piedra', p).status, 'wrong');
-  assert.equal(KZ.evalMeaning('mi pie', p).status, 'wrong'); // palabra corta < 4 letras
+  assert.equal(KZ.evalMeaning('pie izquierdo', p).status, 'warn');
 
   const n = meaningData(['no', 'negación']);
   assert.equal(KZ.evalMeaning('no saber', n).status, 'wrong');
+  const un = meaningData(['uno', 'un', 'una']);
+  assert.equal(KZ.evalMeaning('una casa', un).status, 'wrong');
+  assert.equal(KZ.evalMeaning('un perro', un).status, 'wrong');
 });
