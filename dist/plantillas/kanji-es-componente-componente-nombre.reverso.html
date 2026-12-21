@@ -1,6 +1,6 @@
 <div id="kz" class="kz kz-comp kz-back kz-meaning" data-card="meaning" data-slot="1" data-key="{{ID}}-c"><div class="kz-hero"><div class="kz-kind">Componente</div><div class="kz-char" lang="ja">{{#Imagen}}{{Imagen}}{{/Imagen}}{{^Imagen}}{{Componente}}{{/Imagen}}</div></div><div class="kz-prompt">Nombre del componente</div><div class="kz-typeans">{{type:Nombre}}</div><div id="kz-result" class="kz-result" aria-live="polite"></div><div class="kz-answer"><div class="kz-main">{{Nombre}}</div>{{#Descripción}}<div class="kz-sub">{{Descripción}}</div>{{/Descripción}}{{#Sinónimos personales}}<div class="kz-sub">Tus sinónimos: {{Sinónimos personales}}</div>{{/Sinónimos personales}}</div><div id="kz-grade" class="kz-grade"></div><div class="kz-sections">{{#Mnemotecnia}}<div class="kz-sec" data-sec="c-mnemo"><div class="kz-h">Mnemotecnia</div><div class="kz-body"><div class="kz-mnemo">{{Mnemotecnia}}</div></div></div>{{/Mnemotecnia}}{{#Aparece en}}<div class="kz-sec" data-sec="c-used"><div class="kz-h">Aparece en</div><div class="kz-body">{{Aparece en}}</div></div>{{/Aparece en}}<details class="kz-more" data-sec="c-more"><summary>Más <span class="kz-more-hint">· notas y fuentes</span></summary><div class="kz-body">{{#Notas personales}}<div class="kz-subsec"><div class="kz-h">Mis notas</div>{{Notas personales}}</div>{{/Notas personales}}<div class="kz-subsec"><div class="kz-h">Fuentes</div><p class="kz-small">{{Fuentes}} · {{Licencia}}</p></div></div></details></div><div class="kz-data" hidden aria-hidden="true">
 <div id="kz-acc">{{Respuestas aceptadas}}</div><div id="kz-pers">{{Sinónimos personales}}</div>
-<div id="kz-val">{{Datos de validación}}</div>
+<div id="kz-val" data-v='{{Datos de validación}}'></div>
 </div></div><script>
 /* Kanji ES · validación de respuestas escritas dentro de la tarjeta (sin complementos).
  * Licencia: MIT. Pensado para Anki Desktop, AnkiDroid, AnkiMobile y AnkiWeb.
@@ -208,7 +208,7 @@
           return { status: 'wrong', msgBack: '«' + typed.trim() + '» es ' + sim[i].k + '. Fíjate en la diferencia.' };
       }
     }
-    // ¿Ha escrito una lectura japonesa?
+    // ¿Ha escrito una lectura japonesa? (d.words exige kana para no chocar con español en rōmaji.)
     var rc = readingCandidates(typed, true);
     if (anyKey(rc, d.validReadings) || (d.words && isKanaOnly(kataToHira(nfkc(typed).replace(/\s+/g, ''))) && anyKey(rc, d.words)))
       return { status: 'warn', msg: 'Eso es una lectura. Aquí se pide el significado en español.',
@@ -221,16 +221,17 @@
           msgBack: '¿Errata? Se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
     }
     // ¿Ha escrito una expresión más larga que ya contiene el significado?
-    var NEGS = /^(no|sin|ni|nunca|jamas)\s/;
+    var NEGS = /(?:^|\s)(no|sin|ni|nunca|jamas|poco|menos|nada|anti)(?:\s|$)/;
     if (us.indexOf(' ') >= 0) {
       var padded = ' ' + us + ' ';
+      var item = d.isComp ? 'este componente' : 'este kanji';
       for (i = 0; i < acc.length; i++) {
         a = noMarks(normMeaning(acc[i]));
         if ((a.length >= 4 || a.indexOf(' ') >= 0) && padded.indexOf(' ' + a + ' ') >= 0) {
           if (NEGS.test(us) && !NEGS.test(a)) continue;
           return { status: 'warn',
-            msg: 'Escribiste una expresión más larga. Aquí se pide solo el significado de este kanji.',
-            msgBack: 'Tu respuesta incluye el significado; aquí se pedía solo el de este kanji.' };
+            msg: 'Escribiste una expresión más larga. Aquí se pide solo el significado de ' + item + '.',
+            msgBack: 'Tu respuesta incluye el significado; aquí se pedía solo el de ' + item + '.' };
         }
       }
     }
@@ -238,8 +239,7 @@
   };
 
   var I_ADJ = /^(く|くて|くない|くなかった|かった|かったら|ければ|さ|そう|すぎる)$/;
-  var ICHI_PRE = /[いきしちにひみりぎじぢびぴえけせてねへめれげぜでべぺ]$/;
-  var ICHI_SUF = /^(ます|ました|ません|ませんでした|たい|たくない|た|て|ない|なかった|よう|られる|させる|れば|ろ|よ)$/;
+  var ICHI_SUF = /^(|ます|ました|ません|ませんでした|ましょう|たい|たくない|ながら|た|て|ている|てる|ていた|てた|ない|なかった|よう|られる|させる|れば|ろ|よ)$/;
   var GODAN = {
     う: ['わ', 'い', 'え', 'お', 'った', 'って'],
     く: ['か', 'き', 'け', 'こ', 'いた', 'いて'],
@@ -251,21 +251,30 @@
     む: ['ま', 'み', 'め', 'も', 'んだ', 'んで'],
     る: ['ら', 'り', 'れ', 'ろ', 'った', 'って']
   };
-  var MASU_SUF = /^(|ます|ました|ません|ませんでした|たい|たくない|ながら)$/;
+  var MASU_SUF = /^(|ます|ました|ません|ませんでした|ましょう|たい|たくない|ながら)$/;
   var NAI_SUF = /^(ない|なかった|れる|せる)$/;
+  var TE_CONT = /^(|いる|る|いた|た)$/;
+  var KURU_SUF = /^(きます|きました|きません|きませんでした|きましょう|きたい|きたくない|きながら|きた|きて|きている|きてる|きていた|きてた|こない|こなかった|こられる|こさせる|こよう|くれば|こい)$/;
 
-  function isInflection(cands, full) {
-    if (full.length < 2) return false;
+  function isInflection(cands, full, cls) {
+    if (!cls || full.length < 2) return false;
+    if (cls === 'vk') {
+      var kbase = full.slice(0, -2);
+      return cands.some(function (c) {
+        return c.indexOf(kbase) === 0 && KURU_SUF.test(c.slice(kbase.length));
+      });
+    }
     var base = full.slice(0, -1), last = full.slice(-1), g = GODAN[last];
     return cands.some(function (c) {
       if (c.indexOf(base) !== 0) return false;
       var suf = c.slice(base.length);
-      if (!suf) return last === 'る' && ICHI_PRE.test(base);
-      if (last === 'い' && I_ADJ.test(suf)) return true;
-      if (last === 'る' && ICHI_PRE.test(base) && ICHI_SUF.test(suf)) return true;
-      if (g) {
-        if (suf === g[4] || suf === g[5]) return true;
-        if (full === 'いく' && (suf === 'った' || suf === 'って')) return true;
+      if (cls === 'ai') return last === 'い' && I_ADJ.test(suf);
+      if (cls === 'v1') return last === 'る' && ICHI_SUF.test(suf);
+      if ((cls === 'v5' || cls === 'v5s' || cls === 'v5u') && g) {
+        var ta = cls === 'v5s' ? 'った' : (cls === 'v5u' ? 'うた' : g[4]);
+        var te = cls === 'v5s' ? 'って' : (cls === 'v5u' ? 'うて' : g[5]);
+        if (suf === ta) return true;
+        if (suf.indexOf(te) === 0 && TE_CONT.test(suf.slice(te.length))) return true;
         if (suf.indexOf(g[1]) === 0 && MASU_SUF.test(suf.slice(g[1].length))) return true;
         if (suf.indexOf(g[0]) === 0 && NAI_SUF.test(suf.slice(g[0].length))) return true;
         if (suf === g[2] + 'ば' || suf === g[2] + 'る' || suf === g[3] + 'う') return true;
@@ -321,9 +330,12 @@
       return { status: 'warn', msg: ask ? 'Es una lectura válida de este kanji, pero aquí se pide otra' + ask + '.'
         : 'Es una lectura válida de este kanji, pero no la que pide esta tarjeta.',
         msgBack: 'Es una lectura válida, pero no la que se pedía.' };
-    if (stem !== full && isInflection(cands, full))
+    if (stem !== full && isInflection(cands, full, target.cls))
       return { status: 'warn', msg: 'Es otra forma de la misma palabra. Prueba con la forma que se pide.',
         msgBack: 'Otra forma de la misma palabra; se pedía «' + full + '».' };
+    if (other && other.cls && isInflection(cands, other.forms[other.forms.length - 1], other.cls))
+      return { status: 'warn', msg: 'Es una forma de la otra lectura objetivo, pero en esta tarjeta se pide la ' + label + '.',
+        msgBack: 'Es una forma de la otra lectura objetivo; aquí se pedía la ' + label + '.' };
     if (d.words && anyKey(cands, d.words))
       return { status: 'warn',
         msg: ask ? 'Escribiste una palabra completa. Aquí se pide solo la lectura de este kanji' + ask + '.'
@@ -337,11 +349,13 @@
   function txt(id) { var e = document.getElementById(id); return e ? e.textContent : ''; }
 
   KZ.readData = function (root) {
-    var v = {};
-    try { v = JSON.parse(txt('kz-val') || '{}'); } catch (e) { v = {}; }
+    var v = {}, ve = document.getElementById('kz-val');
+    var vtxt = ve ? ((ve.getAttribute && ve.getAttribute('data-v')) || ve.textContent || '') : '';
+    try { v = JSON.parse(vtxt || '{}'); } catch (e) { v = {}; }
     var on = splitList(txt('kz-on')), kun = splitList(txt('kz-kun'));
     var d = {
       kind: root.getAttribute('data-card'),
+      isComp: !!(root.classList && root.classList.contains('kz-comp')),
       slot: parseInt(root.getAttribute('data-slot') || '1', 10),
       accepted: splitList(txt('kz-acc')),
       personal: splitList(txt('kz-pers')),
@@ -360,10 +374,10 @@
       if (w.indexOf('ー') >= 0) readingCandidates(w, true).forEach(function (x) { words[x] = 1; });
     });
     d.words = words;
-    var types = v.types || [];
+    var types = v.types || [], classes = v.c || [];
     var t1 = txt('kz-r1').trim(), t2 = txt('kz-r2').trim();
-    if (t1) d.r1 = { forms: readingForms(t1), type: types[0] || 'on' };
-    if (t2) d.r2 = { forms: readingForms(t2), type: types[1] || 'kun' };
+    if (t1) d.r1 = { forms: readingForms(t1), type: types[0] || 'on', cls: classes[0] || '' };
+    if (t2) d.r2 = { forms: readingForms(t2), type: types[1] || 'kun', cls: classes[1] || '' };
     return d;
   };
 

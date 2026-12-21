@@ -9,6 +9,7 @@ Salida en dist/: .apkg, base de datos JSON/CSV, plantillas exportadas e informe 
 from __future__ import annotations
 
 import csv
+import gzip
 import hashlib
 import html
 import json
@@ -28,6 +29,7 @@ BUILD = ROOT / "build"
 DIST = ROOT / "dist"
 TPL = ROOT / "src" / "templates"
 KVG = ROOT / "sources" / "kvg" / "kanji"
+JMDICT = ROOT / "sources" / "JMdict.gz"
 VERSION = "1.2.2"
 
 # Identificadores estables: no cambiarlos nunca o se perdería la correspondencia con el progreso.
@@ -274,12 +276,72 @@ def check_example(k: str, ex: list, target: str, vocab: dict, label: str) -> dic
             "frecuente": score > 0, "exacta": exact}
 
 
+def load_pos_classes(need: set[tuple[str, str]]) -> dict[tuple[str, str], str]:
+    """Extrae de JMdict la clase de conjugación verificada de cada objetivo con okurigana."""
+    if not need or not JMDICT.exists():
+        return {}
+    st = JMDICT.stat()
+    sig = f"{st.st_size}:{st.st_mtime_ns}"
+    cache_path = BUILD / "pos_index.json"
+    pos_map: dict[str, list[str]] | None = None
+    if cache_path.exists():
+        try:
+            cached = json.loads(cache_path.read_text(encoding="utf-8"))
+            if cached.get("sig") == sig:
+                pos_map = cached.get("pos")
+        except Exception:
+            pos_map = None
+    if pos_map is None:
+        raw: dict[str, set[str]] = {}
+        with gzip.open(JMDICT, "rb") as f:
+            for _, elem in ET.iterparse(f, events=("end",)):
+                if elem.tag != "entry":
+                    continue
+                kebs = [e.text for e in elem.findall("k_ele/keb") if e.text]
+                rebs = [e.text for e in elem.findall("r_ele/reb") if e.text]
+                poses = {p.text for p in elem.findall("sense/pos") if p.text}
+                cls = set()
+                for p in poses:
+                    if p == "Kuru verb - special class":
+                        cls.add("vk")
+                    elif p == "Godan verb - Iku/Yuku special class":
+                        cls.add("v5s")
+                    elif p == "Godan verb with 'u' ending (special class)":
+                        cls.add("v5u")
+                    elif p == "Ichidan verb":
+                        cls.add("v1")
+                    elif p.startswith("Godan verb with '"):
+                        cls.add("v5")
+                    elif p == "adjective (keiyoushi)":
+                        cls.add("ai")
+                if cls:
+                    for k in kebs:
+                        for r in rebs:
+                            raw.setdefault(f"{k}|{r}", set()).update(cls)
+                elem.clear()
+        pos_map = {k: sorted(v) for k, v in raw.items()}
+        cache_path.write_text(json.dumps({"sig": sig, "pos": pos_map}, ensure_ascii=False), encoding="utf-8")
+    out: dict[tuple[str, str], str] = {}
+    for pair in need:
+        classes = pos_map.get(f"{pair[0]}|{pair[1]}")
+        if classes and len(classes) == 1:
+            out[pair] = classes[0]
+    return out
+
+
 def build_items(src, vocab, cur, rad):
     kd = src["kanji"]
     comps = cur["componentes"]
     kanji_cur = cur["kanji"]
     items = {}
     kana_re = re.compile(r"^[ぁ-ゖー]+$")
+    need_pos: set[tuple[str, str]] = set()
+    for k, c in kanji_cur.items():
+        for raw_t in [c["lectura"]] + ([c["lectura2"]] if c.get("lectura2") else []):
+            if "." in raw_t:
+                a, b = raw_t.split(".", 1)
+                need_pos.add((k + b, hira(a + b).replace("-", "")))
+    pos_classes = load_pos_classes(need_pos)
     vocab_words: dict[str, set[str]] = {}
     for key, val in vocab.items():
         score, segs = val[0], val[1]
@@ -353,8 +415,15 @@ def build_items(src, vocab, cur, rad):
             if len(e["palabra"]) > 1 and kana_re.match(hira(e["lectura"]))
         }
         words = sorted((vocab_words.get(k, set()) | ex_words) - (basic_forms | set(variants)))
+        classes = []
+        for raw_t in targets:
+            if "." in raw_t:
+                a, b = raw_t.split(".", 1)
+                classes.append(pos_classes.get((k + b, hira(a + b).replace("-", "")), ""))
+            else:
+                classes.append("")
         items[k] = {"tipo": "kanji", "k": k, "cur": c, "src": s, "acc": acc, "targets": targets, "types": types,
-                    "variants": variants, "words": words, "ex1": ex1, "ex2": ex2, "rad": r}
+                    "classes": classes, "variants": variants, "words": words, "ex1": ex1, "ex2": ex2, "rad": r}
     for ch, c in comps.items():
         items[ch] = {"tipo": "componente", "k": ch, "cur": c, "acc": [c["nombre"]] + [a for a in c["aceptadas"] if a != c["nombre"]]}
     # Dependencias: cada componente usado debe existir; el orden se calcula después.
@@ -571,7 +640,7 @@ COMP_FIELDS = [
 
 def safe_json(obj) -> str:
     return (json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
-            .replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e"))
+            .replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e").replace("'", "\\u0027"))
 
 
 def fon_family(srcs: dict, cur: dict, k: str) -> tuple[str, str, bool, list[str]]:
@@ -616,6 +685,8 @@ def kanji_record(items, k, level, ambig):
     val = {"types": it["types"], "variants": it["variants"],
            "sim": [{"k": x, "acc": items[x]["acc"]} for x in sims if x in items],
            "ambig": sorted(set(ambig.get(k, [])))}
+    if any(it["classes"]):
+        val["c"] = it["classes"]
     if it["words"]:
         val["w"] = " ".join(it["words"])
     rec = {
@@ -696,12 +767,12 @@ DATA_KANJI = """<div class="kz-data" hidden aria-hidden="true">
 <div id="kz-acc">{{Respuestas aceptadas}}</div><div id="kz-pers">{{Sinónimos personales}}</div>
 <div id="kz-on">{{On'yomi}}</div><div id="kz-kun">{{Kun'yomi}}</div>
 <div id="kz-r1">{{Lectura objetivo}}</div><div id="kz-r2">{{Lectura objetivo 2}}</div>
-<div id="kz-val">{{Datos de validación}}</div>
+<div id="kz-val" data-v='{{Datos de validación}}'></div>
 </div>"""
 
 DATA_COMP = """<div class="kz-data" hidden aria-hidden="true">
 <div id="kz-acc">{{Respuestas aceptadas}}</div><div id="kz-pers">{{Sinónimos personales}}</div>
-<div id="kz-val">{{Datos de validación}}</div>
+<div id="kz-val" data-v='{{Datos de validación}}'></div>
 </div>"""
 
 HERO_KANJI = '<div class="kz-hero"><div class="kz-kind">Kanji</div><div class="kz-char" lang="ja">{{Kanji}}</div></div>'

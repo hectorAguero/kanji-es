@@ -352,12 +352,26 @@ test('lecturas: palabra completa y formas conjugadas avisan sin falsos positivos
   }
   for (const [ch, slot, warns, wrongs] of [
     ['語', 1, ['nihongo', 'にほんご', 'えいご', 'たんご'], ['りんご', 'しごと']],
-    ['休', 1, ['きゅうけい', 'なつやすみ', 'きゅうじつ'], ['きゅ']],
-    ['休', 2, ['やすみます', 'やすんだ', 'なつやすみ'], ['やむ']],
+    ['休', 1, ['きゅうけい', 'なつやすみ', 'きゅうじつ', 'やすみます', 'やすんだ'], ['きゅ']],
+    ['休', 2, ['やすみます', 'やすんだ', 'やすみましょう', 'やすんでいる', 'なつやすみ'], ['やむ']],
     ['学', 1, ['だいがく', 'がくせい', 'がっこう'], ['かぐ']],
     ['電', 1, ['でんわ', 'でんしゃ', 'でんき'], ['てん']],
     ['日', 1, ['まいにち', 'にほん', 'にちようび', 'きょう'], ['に', 'ひと']],
-    ['食', 2, ['たべもの', 'たべます', 'たべた', 'しょくじ'], ['ため']],
+    ['食', 1, ['しょくじ', 'たべます', 'たべた'], ['たべります']],
+    ['食', 2, ['たべもの', 'たべます', 'たべた', 'たべながら', 'たべましょう', 'たべている', 'しょくじ'], ['ため', 'たべります']],
+    ['見', 1, ['みます', 'みた', 'みている'], ['みった', 'みります']],
+    ['帰', 2, ['かえった', 'かえります'], ['かえた', 'かえない']],
+    ['切', 1, ['きった', 'きります'], ['きた', 'きて', 'きます']],
+    ['知', 2, ['しった', 'しります'], ['した', 'しろ', 'します']],
+    ['入', 2, ['はいった', 'はいります'], ['はいた']],
+    ['滑', 2, ['すべった', 'すべります'], ['すべて']],
+    ['着', 2, ['きます', 'きた', 'きている'], ['きった', 'きります']],
+    ['居', 2, ['います', 'いた', 'いない'], ['いった', 'いります']],
+    ['行', 1, ['りょこう', 'いきます', 'いった'], ['いいて', 'いいた']],
+    ['行', 2, ['いきます', 'いった', 'いって', 'いっている'], ['いいて', 'いいた']],
+    ['来', 2, ['きます', 'きた', 'きて', 'こない', 'きている'], ['くった', 'くれる']],
+    ['互', 2, [], ['たがかった', 'たがく']],
+    ['大', 1, ['だいがく', 'おおきく', 'おおきかった'], ['おうきい', 'いぬ']],
     ['大', 2, ['おおきな', 'おおきく', 'おおきかった', 'だいがく'], ['おうきい', 'いぬ']],
     ['火', 1, ['かじ', 'はなび', 'かようび'], ['かわ', 'なか', 'あか', 'カー']],
     ['木', 1, ['もくようび', 'なみき'], ['おおきい', 'えき']],
@@ -383,11 +397,23 @@ test('significados: expresión más larga avisa sin falsos positivos ni negacion
   assert.equal(KZ.evalMeaning('el idioma japonés', g).status, 'warn');
   assert.equal(KZ.evalMeaning('にほんご', g).status, 'warn');
   assert.equal(KZ.evalMeaning('japonés', g).status, 'wrong');
+  assert.equal(KZ.evalMeaning('esto no es un idioma', g).status, 'wrong');
 
   const h = meaningData(['descansar', 'descanso']);
   assert.equal(KZ.evalMeaning('día de descanso', h).status, 'warn');
   assert.equal(KZ.evalMeaning('no descansar', h).status, 'wrong');
   assert.equal(KZ.evalMeaning('sin descanso', h).status, 'wrong');
+  assert.equal(KZ.evalMeaning('día sin descanso', h).status, 'wrong');
+
+  const f = meaningData(['profundo', 'hondo']);
+  assert.equal(KZ.evalMeaning('poco profundo', f).status, 'wrong');
+  assert.equal(KZ.evalMeaning('mar profundo', f).status, 'warn');
+
+  const comp = meaningData(['varita'], { isComp: true });
+  const rc = KZ.evalMeaning('varita grande', comp);
+  assert.equal(rc.status, 'warn');
+  assert.match(rc.msg, /componente/);
+  assert.doesNotMatch(rc.msg, /kanji/);
 
   const p = meaningData(['pie', 'pierna']);
   assert.equal(KZ.evalMeaning('piedra', p).status, 'wrong');
