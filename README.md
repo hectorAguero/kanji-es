@@ -2,9 +2,13 @@
 
 Mazo para aprender a **reconocer, entender y leer kanji** sin pasar por el inglés. Escribes la respuesta y la tarjeta la corrige al estilo de WaniKani. No necesita complementos.
 
-> **Estado: 1.2.1 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.131 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los 36 lotes. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
+> **Estado: 1.2.2 (borrador completo).** Los 2.136 kanji Jōyō, 359 componentes y 5.131 tarjetas. El contenido de 30 kanji (el prototipo) está revisado a fondo. El resto lo redactaron agentes de IA en 36 lotes, a partir de KANJIDIC2, KanjiVG y JMdict. Un validador automático lo comprueba entero, y un consejo de modelos (GPT Sol y Gemini Neon) y Claude Opus lo han revisado; en la ronda final se revisaron completos los 36 lotes. Puede quedar algún error; si encuentras uno, usa **Notas personales** y avísanos.
 
 [Comparar la versión estable y la beta visual](docs/BETA.md) · Se instala como mazo independiente de la estable y conserva los repasos entre betas.
+
+## Aviso por palabra completa en 1.2.2
+
+Si recuerdas una palabra entera donde aparece el kanji pero la tarjeta pide solo una parte, ahora verás un aviso para volver a intentarlo sin perder el repaso ni revelar la respuesta. Funciona con palabras compuestas frecuentes en lectura (como «にほんご» para 語 o «でんわ» para 電), formas conjugadas de verbos y adjetivos kun'yomi (como «やすみます» o «たべた») y expresiones más largas en significado (como «idioma japonés» para 語).
 
 ## Respuestas más breves en 1.2.1
 

@@ -336,3 +336,63 @@ test('las palabras clave breves conservan las respuestas largas de 1.2', () => {
       assert.equal(KZ.evalMeaning(answer, data).status, 'correct', key + answer);
   }
 });
+
+test('lecturas: palabra completa y formas conjugadas avisan sin falsos positivos', () => {
+  const { elementos } = require('../dist/kanji-es.json');
+  function loadKanji(ch) {
+    const note = elementos.find(n => n.Kanji === ch);
+    const fields = {
+      val: note['Datos de validación'], acc: note['Respuestas aceptadas'],
+      on: note["On'yomi"], kun: note["Kun'yomi"],
+      r1: note['Lectura objetivo'], r2: note['Lectura objetivo 2'],
+    };
+    document.getElementById = id => ({ textContent: fields[id.slice(3)] || '' });
+    try { return KZ.readData({ getAttribute() { return null; } }); }
+    finally { delete document.getElementById; }
+  }
+  for (const [ch, slot, warns, wrongs] of [
+    ['語', 1, ['nihongo', 'にほんご', 'えいご', 'たんご'], ['りんご', 'しごと']],
+    ['休', 1, ['きゅうけい', 'なつやすみ', 'きゅうじつ'], ['きゅ']],
+    ['休', 2, ['やすみます', 'やすんだ', 'なつやすみ'], ['やむ']],
+    ['学', 1, ['だいがく', 'がくせい', 'がっこう'], ['かぐ']],
+    ['電', 1, ['でんわ', 'でんしゃ', 'でんき'], ['てん']],
+    ['日', 1, ['まいにち', 'にほん', 'にちようび', 'きょう'], ['に', 'ひと']],
+    ['食', 2, ['たべもの', 'たべます', 'たべた', 'しょくじ'], ['ため']],
+    ['大', 2, ['おおきな', 'おおきく', 'おおきかった', 'だいがく'], ['おうきい', 'いぬ']],
+    ['火', 1, ['かじ', 'はなび', 'かようび'], ['かわ', 'なか', 'あか', 'カー']],
+    ['木', 1, ['もくようび', 'なみき'], ['おおきい', 'えき']],
+    ['人', 2, ['にほんじん', 'おとな', 'ひとり'], ['ひとつ']],
+  ]) {
+    const d = loadKanji(ch);
+    const target = d['r' + slot].forms[d['r' + slot].forms.length - 1];
+    for (const w of warns) {
+      const r = KZ.evalReading(w, d, slot);
+      assert.equal(r.status, 'warn', `${ch} slot ${slot}: esperaba warn para ${w}, dio ${r.status}`);
+      assert.ok(!r.msg.includes(target), `${ch}: el aviso no debe revelar ${target}: ${r.msg}`);
+    }
+    for (const bad of wrongs) {
+      const r = KZ.evalReading(bad, d, slot);
+      assert.equal(r.status, 'wrong', `${ch} slot ${slot}: esperaba wrong para ${bad}, dio ${r.status}`);
+    }
+  }
+});
+
+test('significados: expresión más larga avisa sin falsos positivos ni negaciones', () => {
+  const g = meaningData(['idioma', 'lengua', 'palabra'], { validReadings: { ご: 1 }, words: { にほんご: 1 } });
+  assert.equal(KZ.evalMeaning('idioma japonés', g).status, 'warn');
+  assert.equal(KZ.evalMeaning('el idioma japonés', g).status, 'warn');
+  assert.equal(KZ.evalMeaning('にほんご', g).status, 'warn');
+  assert.equal(KZ.evalMeaning('japonés', g).status, 'wrong');
+
+  const h = meaningData(['descansar', 'descanso']);
+  assert.equal(KZ.evalMeaning('día de descanso', h).status, 'warn');
+  assert.equal(KZ.evalMeaning('no descansar', h).status, 'wrong');
+  assert.equal(KZ.evalMeaning('sin descanso', h).status, 'wrong');
+
+  const p = meaningData(['pie', 'pierna']);
+  assert.equal(KZ.evalMeaning('piedra', p).status, 'wrong');
+  assert.equal(KZ.evalMeaning('mi pie', p).status, 'wrong'); // palabra corta < 4 letras
+
+  const n = meaningData(['no', 'negación']);
+  assert.equal(KZ.evalMeaning('no saber', n).status, 'wrong');
+});

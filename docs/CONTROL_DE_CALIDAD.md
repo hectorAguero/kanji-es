@@ -1,6 +1,12 @@
-# Informe de control de calidad y limitaciones · 1.2.1
+# Informe de control de calidad y limitaciones · 1.2.2
 
 Las secciones «Mazo completo» y «Council final» describen la versión 1.0 (2.136 kanji). El resto del documento recoge las comprobaciones y decisiones del prototipo (30 kanji), que siguen vigentes.
+
+## Aviso por palabra completa (1.2.2)
+
+- **Lecturas:** `src/build.py` incorpora en `Datos de validación` (`w`) las lecturas de palabras frecuentes de JMdict y los ejemplos del propio mazo que contienen cada kanji (46.732 entradas en 2.126 kanji, sin repetir lecturas ya válidas). En `src/templates/kanji.js`, `evalReading` avisa sin revelar la respuesta cuando el usuario escribe una de esas palabras completas (por ejemplo, `にほんご` en 語 o `でんわ` en 電) o una forma conjugada del objetivo kun'yomi (`やすみます`, `たべた`, `おおきく`).
+- **Significados:** `evalMeaning` avisa cuando el usuario escribe una expresión de varias palabras que contiene una respuesta aceptada (de 4 o más caracteres o varias palabras) sin negación al inicio (`idioma japonés` en 語, `día de descanso` en 休), manteniendo `wrong` para kanji parecidos, coincidencias parciales dentro de una sola palabra (`piedra` en 足) y frases negadas (`no descansar`).
+- **Compatibilidad y actualización:** se mantienen los identificadores estables. Al importar 1.2.1 y luego 1.2.2 en la misma colección temporal de Anki, se conservaron las 2.495 notas, las 5.131 tarjetas, los repasos de control (17) y las notas y sinónimos personales de las tarjetas editadas; las tarjetas sin editar actualizaron sus datos de validación y plantillas.
 
 ## Respuestas breves (1.2.1)
 

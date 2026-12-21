@@ -211,7 +211,8 @@
       }
     }
     // ¿Ha escrito una lectura japonesa?
-    if (anyKey(readingCandidates(typed, true), d.validReadings))
+    var rc = readingCandidates(typed, true);
+    if (anyKey(rc, d.validReadings) || (d.words && isKanaOnly(kataToHira(nfkc(typed).replace(/\s+/g, ''))) && anyKey(rc, d.words)))
       return { status: 'warn', msg: 'Eso es una lectura. Aquí se pide el significado en español.',
         msgBack: 'Escribiste una lectura; se pedía el significado.' };
     // ¿Posible errata en una palabra larga? No se da por buena: se avisa.
@@ -221,8 +222,59 @@
         return { status: 'warn', typo: true, msg: 'Casi: revisa la ortografía.',
           msgBack: '¿Errata? Se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
     }
+    // ¿Ha escrito una expresión más larga que ya contiene el significado?
+    var NEGS = /^(no|sin|ni|nunca|jamas)\s/;
+    if (us.indexOf(' ') >= 0) {
+      var padded = ' ' + us + ' ';
+      for (i = 0; i < acc.length; i++) {
+        a = noMarks(normMeaning(acc[i]));
+        if ((a.length >= 4 || a.indexOf(' ') >= 0) && padded.indexOf(' ' + a + ' ') >= 0) {
+          if (NEGS.test(us) && !NEGS.test(a)) continue;
+          return { status: 'warn',
+            msg: 'Escribiste una expresión más larga. Aquí se pide solo el significado de este kanji.',
+            msgBack: 'Tu respuesta incluye el significado; aquí se pedía solo el de este kanji.' };
+        }
+      }
+    }
     return { status: 'wrong' };
   };
+
+  var I_ADJ = /^(く|くて|くない|くなかった|かった|かったら|ければ|さ|そう|すぎる)$/;
+  var ICHI_PRE = /[いきしちにひみりぎじぢびぴえけせてねへめれげぜでべぺ]$/;
+  var ICHI_SUF = /^(ます|ました|ません|ませんでした|たい|たくない|た|て|ない|なかった|よう|られる|させる|れば|ろ|よ)$/;
+  var GODAN = {
+    う: ['わ', 'い', 'え', 'お', 'った', 'って'],
+    く: ['か', 'き', 'け', 'こ', 'いた', 'いて'],
+    ぐ: ['が', 'ぎ', 'げ', 'ご', 'いだ', 'いで'],
+    す: ['さ', 'し', 'せ', 'そ', 'した', 'して'],
+    つ: ['た', 'ち', 'て', 'と', 'った', 'って'],
+    ぬ: ['な', 'に', 'ね', 'の', 'んだ', 'んで'],
+    ぶ: ['ば', 'び', 'べ', 'ぼ', 'んだ', 'んで'],
+    む: ['ま', 'み', 'め', 'も', 'んだ', 'んで'],
+    る: ['ら', 'り', 'れ', 'ろ', 'った', 'って']
+  };
+  var MASU_SUF = /^(|ます|ました|ません|ませんでした|たい|たくない|ながら)$/;
+  var NAI_SUF = /^(ない|なかった|れる|せる)$/;
+
+  function isInflection(cands, full) {
+    if (full.length < 2) return false;
+    var base = full.slice(0, -1), last = full.slice(-1), g = GODAN[last];
+    return cands.some(function (c) {
+      if (c.indexOf(base) !== 0) return false;
+      var suf = c.slice(base.length);
+      if (!suf) return last === 'る' && ICHI_PRE.test(base);
+      if (last === 'い' && I_ADJ.test(suf)) return true;
+      if (last === 'る' && ICHI_PRE.test(base) && ICHI_SUF.test(suf)) return true;
+      if (g) {
+        if (suf === g[4] || suf === g[5]) return true;
+        if (full === 'いく' && (suf === 'った' || suf === 'って')) return true;
+        if (suf.indexOf(g[1]) === 0 && MASU_SUF.test(suf.slice(g[1].length))) return true;
+        if (suf.indexOf(g[0]) === 0 && NAI_SUF.test(suf.slice(g[0].length))) return true;
+        if (suf === g[2] + 'ば' || suf === g[2] + 'る' || suf === g[3] + 'う') return true;
+      }
+      return false;
+    });
+  }
 
   function typeLabel(t) { return t === 'on' ? "on'yomi" : "kun'yomi"; }
 
@@ -271,6 +323,14 @@
       return { status: 'warn', msg: ask ? 'Es una lectura válida de este kanji, pero aquí se pide otra' + ask + '.'
         : 'Es una lectura válida de este kanji, pero no la que pide esta tarjeta.',
         msgBack: 'Es una lectura válida, pero no la que se pedía.' };
+    if (stem !== full && isInflection(cands, full))
+      return { status: 'warn', msg: 'Es otra forma de la misma palabra. Prueba con la forma que se pide.',
+        msgBack: 'Otra forma de la misma palabra; se pedía «' + full + '».' };
+    if (d.words && anyKey(cands, d.words))
+      return { status: 'warn',
+        msg: ask ? 'Escribiste una palabra completa. Aquí se pide solo la lectura de este kanji' + ask + '.'
+          : 'Escribiste una palabra completa. Aquí se pide solo la lectura de este kanji.',
+        msgBack: 'Escribiste una palabra completa; aquí se pedía solo la lectura de este kanji.' };
     return { status: 'wrong' };
   };
 
@@ -295,6 +355,13 @@
     d.variants = v.variants || [];
     (v.variants || []).forEach(function (x) { valid[x] = 1; });
     d.validReadings = valid;
+    var words = {};
+    (v.w ? v.w.split(' ') : []).forEach(function (w) {
+      if (!w) return;
+      words[w] = 1;
+      if (w.indexOf('ー') >= 0) readingCandidates(w, true).forEach(function (x) { words[x] = 1; });
+    });
+    d.words = words;
     var types = v.types || [];
     var t1 = txt('kz-r1').trim(), t2 = txt('kz-r2').trim();
     if (t1) d.r1 = { forms: readingForms(t1), type: types[0] || 'on' };

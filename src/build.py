@@ -28,7 +28,7 @@ BUILD = ROOT / "build"
 DIST = ROOT / "dist"
 TPL = ROOT / "src" / "templates"
 KVG = ROOT / "sources" / "kvg" / "kanji"
-VERSION = "1.2.1"
+VERSION = "1.2.2"
 
 # Identificadores estables: no cambiarlos nunca o se perdería la correspondencia con el progreso.
 MODEL_KANJI_ID = 1764219001
@@ -279,6 +279,22 @@ def build_items(src, vocab, cur, rad):
     comps = cur["componentes"]
     kanji_cur = cur["kanji"]
     items = {}
+    kana_re = re.compile(r"^[ぁ-ゖー]+$")
+    vocab_words: dict[str, set[str]] = {}
+    for key, val in vocab.items():
+        score, segs = val[0], val[1]
+        if score < 1:
+            continue
+        word, reading = key.split("|", 1)
+        if len(word) <= 1:
+            continue
+        r = hira(reading)
+        if not kana_re.match(r):
+            continue
+        for seg_k, _ in segs:
+            for ch in seg_k:
+                if ch in kanji_cur:
+                    vocab_words.setdefault(ch, set()).add(r)
     # Significados aceptados de cada elemento, para detectar choques y kanji parecidos.
     for k, c in kanji_cur.items():
         if k not in kd:
@@ -324,8 +340,21 @@ def build_items(src, vocab, cur, rad):
         for sk in c.get("similares") or []:
             if sk not in kanji_cur and not (PARTIAL and sk in kd):
                 errors.append(f"{k}: el kanji similar {sk} no está en el mazo")
+        basic_forms = set(on_h)
+        for kr in kun_h:
+            rk = hira(kr).replace("-", "")
+            if "." in rk:
+                a, b = rk.split(".", 1)
+                basic_forms |= {a, a + b}
+            else:
+                basic_forms.add(rk)
+        ex_words = {
+            hira(e["lectura"]) for e in (ex1 + ex2)
+            if len(e["palabra"]) > 1 and kana_re.match(hira(e["lectura"]))
+        }
+        words = sorted((vocab_words.get(k, set()) | ex_words) - (basic_forms | set(variants)))
         items[k] = {"tipo": "kanji", "k": k, "cur": c, "src": s, "acc": acc, "targets": targets, "types": types,
-                    "variants": variants, "ex1": ex1, "ex2": ex2, "rad": r}
+                    "variants": variants, "words": words, "ex1": ex1, "ex2": ex2, "rad": r}
     for ch, c in comps.items():
         items[ch] = {"tipo": "componente", "k": ch, "cur": c, "acc": [c["nombre"]] + [a for a in c["aceptadas"] if a != c["nombre"]]}
     # Dependencias: cada componente usado debe existir; el orden se calcula después.
@@ -587,6 +616,8 @@ def kanji_record(items, k, level, ambig):
     val = {"types": it["types"], "variants": it["variants"],
            "sim": [{"k": x, "acc": items[x]["acc"]} for x in sims if x in items],
            "ambig": sorted(set(ambig.get(k, [])))}
+    if it["words"]:
+        val["w"] = " ".join(it["words"])
     rec = {
         "Kanji": k,
         "ID": f"K-{ord(k):05x}",
