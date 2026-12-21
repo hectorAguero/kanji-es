@@ -260,8 +260,16 @@ await page.setViewport({ width: 390, height: 844, isMobile: true, deviceScaleFac
 await open('語 · 2 · Lectura');
 ok(await tagShown() && (await text('.kz-prompt .kz-rtype')).includes("on'yomi"), '語 (on, una sola tarjeta): el anverso lleva siempre 音 on\'yomi');
 await page.screenshot({ path: path.join(shots, '10-movil-anverso.png') });
+await typeAndEnter('nihongo');
+ok(await state() === 'question' && (await text('#kz-msg')).includes('palabra completa'), '語: «nihongo» (palabra completa) avisa y deja reintentar');
 await typeAndEnter('go');
+ok(await state() === 'answer' && (await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '語: tras el aviso, «go» → ご es correcta');
 await page.screenshot({ path: path.join(shots, '11-movil-reverso.png'), fullPage: true });
+await open('語 · 1 · Significado');
+await typeAndEnter('idioma japonés');
+ok(await state() === 'question' && (await text('#kz-msg')).includes('expresión más larga'), '語 significado: «idioma japonés» avisa y deja reintentar');
+await typeAndEnter('idioma');
+ok(await state() === 'answer' && (await page.$eval('#kz-result', (e) => e.className)).includes('kz-correct'), '語 significado: tras el aviso, «idioma» es correcta');
 if (process.argv.includes('--beta')) {
   await open('語 · 1 · Significado');
   const geometry = () => page.$$eval('.kz-hero svg path', ps => ps.map(p => p.getAttribute('d')).join('|'));

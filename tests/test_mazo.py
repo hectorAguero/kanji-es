@@ -123,6 +123,16 @@ def main() -> int:
             auto += 1
     check(auto == (45 if PROTO else 2636), f"cantidad inesperada de tarjetas con audio: {auto}")
     print(f"Tarjetas de lectura con audio automático en el reverso: {auto}")
+    # El navegador de tarjetas de Anki no debe mostrar el JSON ni la lista de palabras de validación.
+    col.set_browser_card_columns(["question", "answer"])
+    for sample_k in ("人", "語"):
+        sample_nids = col.find_notes(f"Kanji:{sample_k}")
+        if sample_nids:
+            for c in col.get_note(sample_nids[0]).cards():
+                q_cell, a_cell = [t for t, _, _ in col.browser_row_for_id(c.id)[0]]
+                check(all('"types":' not in cell and '"w":' not in cell and 'ものがたり' not in cell for cell in (q_cell, a_cell))
+                      and 'にほんご' not in q_cell,
+                      f"{sample_k} ({c.ord + 1}): el navegador muestra Datos de validación")
     col.close()
 
     if fails:

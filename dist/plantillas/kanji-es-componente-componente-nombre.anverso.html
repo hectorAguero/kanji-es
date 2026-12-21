@@ -1,6 +1,6 @@
 <div id="kz" class="kz kz-comp kz-front kz-meaning" data-card="meaning" data-slot="1" data-key="{{ID}}-c"><div class="kz-hero"><div class="kz-kind">Componente</div><div class="kz-char" lang="ja">{{#Imagen}}{{Imagen}}{{/Imagen}}{{^Imagen}}{{Componente}}{{/Imagen}}</div></div><div class="kz-prompt">Nombre del componente</div><div class="kz-input">{{type:Nombre}}</div><div id="kz-msg" class="kz-msg" aria-live="polite"></div><div class="kz-data" hidden aria-hidden="true">
 <div id="kz-acc">{{Respuestas aceptadas}}</div><div id="kz-pers">{{Sinónimos personales}}</div>
-<div id="kz-val">{{Datos de validación}}</div>
+<div id="kz-val" data-v='{{Datos de validación}}'></div>
 </div></div><script>
 /* Kanji ES · validación de respuestas escritas dentro de la tarjeta (sin complementos).
  * Licencia: MIT. Pensado para Anki Desktop, AnkiDroid, AnkiMobile y AnkiWeb.
@@ -208,8 +208,9 @@
           return { status: 'wrong', msgBack: '«' + typed.trim() + '» es ' + sim[i].k + '. Fíjate en la diferencia.' };
       }
     }
-    // ¿Ha escrito una lectura japonesa?
-    if (anyKey(readingCandidates(typed, true), d.validReadings))
+    // ¿Ha escrito una lectura japonesa? (d.words exige kana para no chocar con español en rōmaji.)
+    var rc = readingCandidates(typed, true);
+    if (anyKey(rc, d.validReadings) || (d.words && isKanaOnly(kataToHira(nfkc(typed).replace(/\s+/g, ''))) && anyKey(rc, d.words)))
       return { status: 'warn', msg: 'Eso es una lectura. Aquí se pide el significado en español.',
         msgBack: 'Escribiste una lectura; se pedía el significado.' };
     // ¿Posible errata en una palabra larga? No se da por buena: se avisa.
@@ -219,8 +220,72 @@
         return { status: 'warn', typo: true, msg: 'Casi: revisa la ortografía.',
           msgBack: '¿Errata? Se esperaba «' + acc[i] + '». Decide tú si cuenta.' };
     }
+    // ¿Ha escrito una expresión más larga que ya contiene el significado?
+    var NEGS = /(?:^|\s)(no|sin|ni|nunca|jamas|poco|menos|nada|anti)(?:\s|$)/;
+    var STOP = /^(a|al|asi|aun|con|de|del|el|en|es|eso|ex|la|las|lo|los|ma|mas|mi|muy|ni|no|nos|o|por|que|se|si|sin|su|sub|sus|tal|tu|un|una|y|ya)$/;
+    if (us.indexOf(' ') >= 0) {
+      var padded = ' ' + us + ' ';
+      var item = d.isComp ? 'este componente' : 'este kanji';
+      for (i = 0; i < acc.length; i++) {
+        a = noMarks(normMeaning(acc[i]));
+        if (a.length < 2 || STOP.test(a)) continue;
+        var idx = padded.indexOf(' ' + a + ' ');
+        if (idx >= 0) {
+          var rest = padded.slice(0, idx) + ' ' + padded.slice(idx + a.length + 2);
+          if (NEGS.test(rest)) continue;
+          return { status: 'warn',
+            msg: 'Escribiste una expresión más larga. Aquí se pide solo el significado de ' + item + '.',
+            msgBack: 'Tu respuesta incluye el significado; aquí se pedía solo el de ' + item + '.' };
+        }
+      }
+    }
     return { status: 'wrong' };
   };
+
+  var I_ADJ = /^(く|くて|くない|くなかった|かった|かったら|ければ|さ|そう|すぎる)$/;
+  var ICHI_SUF = /^(|ます|ました|ません|ませんでした|ましょう|たい|たくない|ながら|た|て|ている|てる|ていた|てた|ない|なかった|よう|られる|させる|れば|ろ|よ)$/;
+  var GODAN = {
+    う: ['わ', 'い', 'え', 'お', 'った', 'って'],
+    く: ['か', 'き', 'け', 'こ', 'いた', 'いて'],
+    ぐ: ['が', 'ぎ', 'げ', 'ご', 'いだ', 'いで'],
+    す: ['さ', 'し', 'せ', 'そ', 'した', 'して'],
+    つ: ['た', 'ち', 'て', 'と', 'った', 'って'],
+    ぬ: ['な', 'に', 'ね', 'の', 'んだ', 'んで'],
+    ぶ: ['ば', 'び', 'べ', 'ぼ', 'んだ', 'んで'],
+    む: ['ま', 'み', 'め', 'も', 'んだ', 'んで'],
+    る: ['ら', 'り', 'れ', 'ろ', 'った', 'って']
+  };
+  var MASU_SUF = /^(|ます|ました|ません|ませんでした|ましょう|たい|たくない|ながら)$/;
+  var NAI_SUF = /^(ない|なかった|れる|せる)$/;
+  var TE_CONT = /^(|いる|る|いた|た)$/;
+  var KURU_SUF = /^(きます|きました|きません|きませんでした|きましょう|きたい|きたくない|きながら|きた|きて|きている|きてる|きていた|きてた|こない|こなかった|こられる|こさせる|こよう|くれば|こい)$/;
+
+  function isInflection(cands, full, cls) {
+    if (!cls || full.length < 2) return false;
+    if (cls === 'vk') {
+      var kbase = full.slice(0, -2); // quita «くる» (来 es el único objetivo vk)
+      return cands.some(function (c) {
+        return c.indexOf(kbase) === 0 && KURU_SUF.test(c.slice(kbase.length));
+      });
+    }
+    var base = full.slice(0, -1), last = full.slice(-1), g = GODAN[last];
+    return cands.some(function (c) {
+      if (c.indexOf(base) !== 0) return false;
+      var suf = c.slice(base.length);
+      if (cls === 'ai') return last === 'い' && I_ADJ.test(suf);
+      if (cls === 'v1') return last === 'る' && ICHI_SUF.test(suf);
+      if ((cls === 'v5' || cls === 'v5s' || cls === 'v5u') && g) {
+        var ta = cls === 'v5s' ? 'った' : (cls === 'v5u' ? 'うた' : g[4]);
+        var te = cls === 'v5s' ? 'って' : (cls === 'v5u' ? 'うて' : g[5]);
+        if (suf === ta) return true;
+        if (suf.indexOf(te) === 0 && TE_CONT.test(suf.slice(te.length))) return true;
+        if (suf.indexOf(g[1]) === 0 && MASU_SUF.test(suf.slice(g[1].length))) return true;
+        if (suf.indexOf(g[0]) === 0 && NAI_SUF.test(suf.slice(g[0].length))) return true;
+        if (suf === g[2] + 'ば' || suf === g[2] + 'る' || suf === g[3] + 'う') return true;
+      }
+      return false;
+    });
+  }
 
   function typeLabel(t) { return t === 'on' ? "on'yomi" : "kun'yomi"; }
 
@@ -269,6 +334,17 @@
       return { status: 'warn', msg: ask ? 'Es una lectura válida de este kanji, pero aquí se pide otra' + ask + '.'
         : 'Es una lectura válida de este kanji, pero no la que pide esta tarjeta.',
         msgBack: 'Es una lectura válida, pero no la que se pedía.' };
+    if (stem !== full && isInflection(cands, full, target.cls))
+      return { status: 'warn', msg: 'Es otra forma de la misma palabra. Prueba con la forma que se pide.',
+        msgBack: 'Otra forma de la misma palabra; se pedía «' + full + '».' };
+    if (other && other.cls && isInflection(cands, other.forms[other.forms.length - 1], other.cls))
+      return { status: 'warn', msg: 'Es una forma de la otra lectura objetivo, pero en esta tarjeta se pide la ' + label + '.',
+        msgBack: 'Es una forma de la otra lectura objetivo; aquí se pedía la ' + label + '.' };
+    if (d.words && anyKey(cands, d.words))
+      return { status: 'warn',
+        msg: ask ? 'Escribiste una palabra completa. Aquí se pide solo la lectura de este kanji' + ask + '.'
+          : 'Escribiste una palabra completa. Aquí se pide solo la lectura de este kanji.',
+        msgBack: 'Escribiste una palabra completa; aquí se pedía solo la lectura de este kanji.' };
     return { status: 'wrong' };
   };
 
@@ -277,11 +353,13 @@
   function txt(id) { var e = document.getElementById(id); return e ? e.textContent : ''; }
 
   KZ.readData = function (root) {
-    var v = {};
-    try { v = JSON.parse(txt('kz-val') || '{}'); } catch (e) { v = {}; }
+    var v = {}, ve = document.getElementById('kz-val');
+    var vtxt = ve ? ((ve.getAttribute && ve.getAttribute('data-v')) || ve.textContent || '') : '';
+    try { v = JSON.parse(vtxt || '{}'); } catch (e) { v = {}; }
     var on = splitList(txt('kz-on')), kun = splitList(txt('kz-kun'));
     var d = {
       kind: root.getAttribute('data-card'),
+      isComp: !!(root.classList && root.classList.contains('kz-comp')),
       slot: parseInt(root.getAttribute('data-slot') || '1', 10),
       accepted: splitList(txt('kz-acc')),
       personal: splitList(txt('kz-pers')),
@@ -293,10 +371,17 @@
     d.variants = v.variants || [];
     (v.variants || []).forEach(function (x) { valid[x] = 1; });
     d.validReadings = valid;
-    var types = v.types || [];
+    var words = {};
+    (v.w ? v.w.split(' ') : []).forEach(function (w) {
+      if (!w) return;
+      words[w] = 1;
+      if (w.indexOf('ー') >= 0) readingCandidates(w, true).forEach(function (x) { words[x] = 1; });
+    });
+    d.words = words;
+    var types = v.types || [], classes = v.c || [];
     var t1 = txt('kz-r1').trim(), t2 = txt('kz-r2').trim();
-    if (t1) d.r1 = { forms: readingForms(t1), type: types[0] || 'on' };
-    if (t2) d.r2 = { forms: readingForms(t2), type: types[1] || 'kun' };
+    if (t1) d.r1 = { forms: readingForms(t1), type: types[0] || 'on', cls: classes[0] || '' };
+    if (t2) d.r2 = { forms: readingForms(t2), type: types[1] || 'kun', cls: classes[1] || '' };
     return d;
   };
 
